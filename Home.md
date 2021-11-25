@@ -18,13 +18,13 @@
 
 ## Thor libraries
 
-![Database module](https://i.ibb.co/gTpSyvM/Class-Model-Description-DB.png)
+![Database module](https://i.ibb.co/WP9ws6J/Class-Model-Description-Complete.png)
 
-- [Database](thor_database)
-  - [Database configuration](thor_database#database-configuration)
-  - [PdoExtension](thor_database#pdoextension-public-api)
-  - [PdoTable](thor_database#pdotable-public-api)
-  - [ⓘ How to : create an user class linked to a table](thor_database#example--create-a-user-class-linked-to-a-table-in-db)  
+- [Database](Database)
+  - [Database configuration](Database#database-configuration)
+  - [PdoExtension](Database#pdoextension-public-api)
+  - [PdoTable](Database#pdotable-public-api)
+  - [ⓘ How to : create an user class linked to a table](Database#example--create-a-user-class-linked-to-a-table-in-db)  
     > Use ```CrudHelper``` to create a DAO easily.
 - [Http module](thor_http.md) and [routing](thor_routing)
 - [Cli module](thor_cli)
