@@ -18,7 +18,7 @@
 
 ## Thor libraries
 
-![Database module](https://i.ibb.co/WP9ws6J/Class-Model-Description-Complete.png)
+![Database module]()
 
 - [Database](Database)
   - [Database configuration](Database#database-configuration)
