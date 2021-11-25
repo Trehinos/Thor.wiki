@@ -9,8 +9,8 @@
   - [CLI daemons entry point](entry-points#the-daemonscheduler) (todo)
   - [HTTP entry point](entry-points#the-http-entry-point) (todo)
 
-- [Resources](struct_resources) : configuration, static data and views.
-  - [ⓘ How to : read a configuration/resource file](struct_resources#how-to-read-a-yaml-resource-file-)
+- [Resources](resources) : configuration, static data and views.
+  - [ⓘ How to : read a configuration/resource file](resources#how-to-read-a-yaml-resource-file-)
   
 - Variable files (todo)
   - Cache (todo)
