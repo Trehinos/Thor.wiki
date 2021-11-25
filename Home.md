@@ -3,11 +3,11 @@
 
 ## Application
 
-- [Entry points, Kernel and application](struct_entries.md)
-  - [ⓘ How to : create a custom kernel](struct_entries.md#custom-kernels)
-  - [CLI commands entry point](struct_entries.md#cli-entry-point) (todo)
-  - [CLI daemons entry point](struct_entries.md#the-daemonscheduler) (todo)
-  - [HTTP entry point](struct_entries.md#the-http-entry-point) (todo)
+- [Entry points, Kernel and application](entry-points)
+  - [ⓘ How to : create a custom kernel](entry-points#custom-kernels)
+  - [CLI commands entry point](entry-points#cli-entry-point) (todo)
+  - [CLI daemons entry point](entry-points#the-daemonscheduler) (todo)
+  - [HTTP entry point](entry-points#the-http-entry-point) (todo)
 
 - [Resources](struct_resources) : configuration, static data and views.
   - [ⓘ How to : read a configuration/resource file](struct_resources#how-to-read-a-yaml-resource-file-)
