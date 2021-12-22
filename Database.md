@@ -219,7 +219,7 @@ Performs SQL queries with a `PdoRequester` on a specified class implementing `Pd
     private string $className,
     private bool $isDebug = false
   )
-```
+  ```
 * `createTable(): bool`
 * `dropTable(): bool`
 
@@ -228,7 +228,6 @@ Performs SQL queries with a `PdoRequester` on a specified class implementing `Pd
 1. Create a class extending `AbstractPdoRow` :
 
 ```php
-
 namespace MyApp;
 
 use Thor\Database\PdoTable\AbstractPdoRow;
