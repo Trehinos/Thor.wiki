@@ -25,7 +25,3 @@
     - [Console utility class](cli#console-class-final)
     - [Create a daemon](cli#example--create-a-daemon-and-cron-daemonscheduler)
     - [ⓘ How to : define a command](cli#how-to-define-a-command-)
-- Logger (todo)
-- Extend Twig and Html utilities (todo)
-- Security (todo)
-- Validation utilities (todo)
