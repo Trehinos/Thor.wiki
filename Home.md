@@ -17,7 +17,7 @@
   - [PdoTable](Database#pdotable-public-api)
   - [ⓘ How to : create an user class linked to a table](Database#example--create-a-user-class-linked-to-a-table-in-db)  
     > Use ```CrudHelper``` to create a DAO easily.
-- [Http module](http.md) and [routing](routing)
+- [Http module](http) and [routing](routing)
 - [Cli module](cli)
     - [Console utility class](cli#console-class-final)
     - [Create a daemon](cli#example--create-a-daemon-and-cron-daemonscheduler)
