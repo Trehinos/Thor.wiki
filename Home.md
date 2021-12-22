@@ -12,13 +12,7 @@
 - [Resources](resources) : configuration, static data and views.
   - [ⓘ How to : read a configuration/resource file](resources#how-to-read-a-yaml-resource-file-)
   
-- Variable files (todo)
-  - Cache (todo)
-  - Logs (todo)
-
 ## Thor libraries
-
-![Database module](https://i.ibb.co/WP9ws6J/Class-Model-Description-Complete.png)
 
 - [Database](Database)
   - [Database configuration](Database#database-configuration)
@@ -35,7 +29,3 @@
 - Extend Twig and Html utilities (todo)
 - Security (todo)
 - Validation utilities (todo)
-
-## Thor API
-
-![Database module](https://i.ibb.co/kcxjhpY/Api-Model-Description.png)
