@@ -2,8 +2,8 @@
 
 The **database** module is divided in 2 submodules :
 
-* ```PdoExtension``` which provides a way to easily connect and request a database.
-* ```PdoTable``` which is analog as a light ORM.
+* `PdoExtension` which provides a way to easily connect and request a database.
+* `PdoTable` which is analog as a light ORM.
 
 ![Database module](https://i.ibb.co/gTpSyvM/Class-Model-Description-DB.png)
 
@@ -13,12 +13,12 @@ This submodule goal is to provide a stable API to connect a database and send SQ
 
 ### PdoExtension public API
 
-#### PdoHandler ```class``` ```final```
+#### PdoHandler `class` `final`
 
 This class goal is to handle a PDO constructor parameters set and construct it on demand.
 
-* ```__construct(string $dsn, ?string $user = null, ?string $password = null, int $defaultCase = PDO::CASE_NATURAL)```
-* ```getPdo(): PDO```
+* `__construct(string $dsn, ?string $user = null, ?string $password = null, int $defaultCase = PDO::CASE_NATURAL)`
+* `getPdo(): PDO`
 
 The PDO object is created with these options :
 
@@ -30,39 +30,39 @@ The PDO object is created with these options :
 ]
 ```
 
-#### PdoCollection ```class``` ```final```
+#### PdoCollection `class` `final`
 
-This class is a collection of ```PdoHandler```. It can be constructed from ```thor/app/res/config/database.yml```.
+This class is a collection of `PdoHandler`. It can be constructed from `thor/app/res/config/database.yml`.
 
-* ```__construct()```
-* ```static createFromConfiguration(array $dbConfig): PdoCollection```
-* ```add(string $connectionName, PdoHandler $handler): void```
-* ```get(string $connectionName = 'default'): ?PdoHandler```
-* ```all(): array```
+* `__construct()`
+* `static createFromConfiguration(array $dbConfig): PdoCollection`
+* `add(string $connectionName, PdoHandler $handler): void`
+* `get(string $connectionName = 'default'): ?PdoHandler`
+* `all(): array`
 
-#### PdoRequester ```class```
+#### PdoRequester `class`
 
-This class executes a request or performs a request and returns a result as a native ```PDOStatement```.
+This class executes a request or performs a request and returns a result as a native `PDOStatement`.
 
-* ```__construct(PdoHandler $handler)```
-* ```getPdoHandler(): PdoHandler```
-* ```execute(string $sql, array $parameters): bool```
-* ```executeMultiple(string $sql, array $parameters): bool```
-* ```request(string $sql, array $parameters): PDOStatement```
+* `__construct(PdoHandler $handler)`
+* `getPdoHandler(): PdoHandler`
+* `execute(string $sql, array $parameters): bool`
+* `executeMultiple(string $sql, array $parameters): bool`
+* `request(string $sql, array $parameters): PDOStatement`
 
-#### PdoTransaction ```class``` ```final``` ```extends PdoRequester```
+#### PdoTransaction `class` `final` `extends PdoRequester`
 
-Can replace a ```PdoRequester``` anywhere to send queries as an SQL Transaction if the used driver supports it.
+Can replace a `PdoRequester` anywhere to send queries as an SQL Transaction if the used driver supports it.
 
-* ```__construct(PdoHandler $handler, bool $autoTransaction = true)```
-* ```__destruct()```
-* ```begin(): void```
-* ```commit(): void```
-* ```rollback(): void```
+* `__construct(PdoHandler $handler, bool $autoTransaction = true)`
+* `__destruct()`
+* `begin(): void`
+* `commit(): void`
+* `rollback(): void`
 
 ### Database configuration
 
-The database configuration file is ```thor/app/res/config/database.yml```.  
+The database configuration file is `thor/app/res/config/database.yml`.  
 This file contains all DB connections information as DSN, user and password.
 
 For each DB connection, add an entry :
@@ -93,7 +93,7 @@ $result = $requester->request('SELECT * FROM User WHERE id=?', ['1'])->fetchAll(
 
 #### Controllers and commands shortcuts
 
-In a controller extending ```Thor\Http\BaseController```:
+In a controller extending `Thor\Http\BaseController`:
 
 ```php
 $pdoHandler = $this->getServer()->getHandler('db-connection-identifier');
@@ -109,122 +109,130 @@ $requester = new PdoRequester($pdoHandler);
 
 ## PdoTable submodule
 
-This submodule goal is to provide a stable API for MySql/MariaDB only (for now).  
+This submodule goal is to provide a stable API for databases (for now).  
 With these classes, you can define [Data Access Objects](https://en.wikipedia.org/wiki/Data_access_object) easily.
 
 ### PdoTable public API
 
-#### PdoRowInterface ```interface```
+#### PdoRowInterface `interface`
 
 Define a PdoRow class contract.
 
-* ```static getTableDefinition(): PdoRow```
-* ```static getPdoColumnsDefinitions(): array```
-* ```static getPrimaryKeys(): array```
-* ```static getIndexes(): array```
-* ```toPdoArray(): array```
-* ```fromPdoArray(array $pdoArray): void```
-* ```getPrimary(): array```
-* ```getPrimaryString(): string```
+* `static getPdoTable(): PdoTable` : get the table information
+* `static getPdoColumnsDefinitions(): array` : get each column information
+* `static getPrimaryKeys(): array` : get primary keys of the table
+* `static getIndexes(): array` : get indexes defined for the table
+* `toPdoArray(): array` : get an array representing this row as it would be returned by `PDOStatement->fetch()`
+* `fromPdoArray(array $pdoArray, bool $fromDb = false): void` : hydrates this object from a PDO array
+* `reset(): void` : reset the primary keys
+* `getPrimary(): array` : returns the primary key of this row
+* `getFormerPrimary(): array` : returns the primary key of this row as it was returned by the database
+* `getPrimaryString(): string` : returns the primary keys contatened in a string
 
-#### AdvancedPdoRow ```trait``` ```implements PdoRowInterface```
+#### PdoRowTrait `trait` `implements PdoRowInterface`
 
-Bind a table to a class with PHP attributes.
+Binds a table to a class with PHP attributes.
 
-* ```__construct(array $primaries = [])```
-* ```final static getTableDefinition(): PdoRow```
-* ```final static getPdoColumnsDefinitions(): array```
-* ```final static getPrimaryKeys(): array```
-* ```final static getIndexes(): array```
-* ```final toPdoArray(): array```
-* ```final fromPdoArray(array $pdoArray): void```
-* ```final getPrimary(): array```
-* ```final getPrimaryString(): string```
+#### BasePdoRow `class` `abstract` `use PdoRowTrait`
 
-#### AbstractPdoRow ```class``` ```abstract``` ```use AdvancedPdoRow```
+Base class implementing `PdoRowInterface` to extend.
 
-Defines a ```public_id``` column.
+#### AbstractPdoRow `extends BasePdoRow` `implements HasPublicId` `use HasPublicIdTrait`
 
-* ```__construct(?string $public_id = null, array $primaries = [])```
-* ```getPublicId(): ?string```
-* ```generatePublicId(): void```
+Defines a `public_id` column.
+
+* `__construct(?string $public_id = null, array $primaries = [])`
+* `getPublicId(): ?string`
+* `generatePublicId(): void`
 
 #### Attributes
 
-* ```#[PdoRow]```
-    * ```?string $tableName = null```
-    * ```array $primary = []```
-    * ```?string $auto = null```
-* ```#[PdoColumn]```
-    * ```string $name```
-    * ```string $sqlType```
-    * ```string $phpType```
-    * ```bool $nullable = true```
-    * ```mixed $defaultValue = null```
-    * ```?callable $toSqlValue = null```
-    * ```?callable $toPhpValue = null```
-* ```#[PdoIndex]```
-    * ```array $columnNames```
-    * ```bool $isUnique = false```
-    * ```?string $name = null```
-* ```#[PdoForeignKey]```
-    * ```string $className```
-    * ```array $targetColumns```
-    * ```array $localColumns```
-    * ```?string $name = null```
+Attributes mark `PdoRowInterface` implementors and tell `CrudHelper` and `SchemaHelper` how to deal with the database table.
 
-#### PdoAttributesReader ```class``` ```final```
+* `#[PdoTable`
+    * `?string $tableName = null`
+    * `array $primary = []`
+    * `?string $auto = null`
+* `#[PdoColumn]`
+    * `string $name`
+    * `TableTypeInterface $type`
+    * `bool $nullable = true`
+    * `mixed $defaultValue = null`
+* `#[PdoIndex]`
+    * `array $columnNames`
+    * `bool $isUnique = false`
+    * `?string $name = null`
+* `#[PdoForeignKey]`
+    * `string $className`
+    * `array $targetColumns`
+    * `array $localColumns`
+    * `?string $name = null`
 
-* ```__construct(private string $classname)```
-* ```static pdoRowInfo(string $className): array```  
-  ```#[ArrayShape(['row' => PdoRow::class, 'columns' => 'array', 'indexes' => 'array', 'foreign_keys' => 'array'])```
-* ```getAttributes(): array```  
-  ```#[ArrayShape(['row' => PdoRow::class, 'columns' => 'array', 'indexes' => 'array', 'foreign_keys' => 'array'])```
+#### PdoAttributesReader `class` `final`
 
-#### CrudHelper ```class``` ```final```
+Returns information in this form : `['row' => PdoTable::class, 'columns' => 'array', 'indexes' => 'array', 'foreign_keys' => 'array']`.
 
-Performs SQL queries with a ```PdoRequester``` on a specified class implementing ```PdoRowInterface```.
+* `__construct(private string $classname)`
+* `static pdoTableInformation(string $className): array`  
+* `getAttributes(): array`
 
-* ```__construct(string $className, PdoRequester $requester)```
-* ```static instantiateFromRow(string $className, array $row): mixed```
-* ```table(): string```
-* ```listAll(): array```
-* ```createOne(PdoRowInterface $row): string```
-* ```createMultiple(array $rows): bool```
-* ```readOne(array $primaries): mixed```
-* ```readOneBy(Criteria $criteria): mixed```
-* ```readOneFromPid(string $pid): mixed```
-* ```readMultipleBy(Criteria $criteria): array```
-* ```updateOne(PdoRowInterface $row): bool```
-* ```deleteOne(PdoRowInterface $row): bool```
+#### CrudHelper `class` `final`
 
-#### Criteria ```class``` ```final```
+Performs SQL queries with a `PdoRequester` on a specified class implementing `PdoRowInterface`.
 
-* ```const GLUE_AND = true```
-* ```const GLUE_OR = false```
-* ```__construct(array $criteria = [], bool $glue = self::GLUE_AND)```
-* ```static compile(array $criteria, bool $glue = self::GLUE_AND): array```  
-  ```#[ArrayShape(['sql' => "string", 'params' => "array"])]```
-* ```static getWhere(Criteria $criteria): string```
-* ```getSql(): string```
-* ```getParams(): array```
+* ```php
+  __construct(
+    string $className,
+    PdoRequester $requester,
+    private array $excludeColumnsFromInsert = [],
+    private array $excludeColumnsFromUpdate = []
+  )
+  ```
+* `static instantiateFromRow(string $className, array $row, bool $fromDb = false, mixed ...$constructorArguments): PdoRowInterface`
+* `table(): string`
+* `listAll(): array`
+* `createOne(PdoRowInterface $row): string`
+* `createMultiple(array $rows): bool`
+* `readOne(array $primaries): mixed`
+* `readOneBy(Criteria $criteria): mixed`
+* `readOneFromPid(string $pid): mixed`
+* `readMultipleBy(Criteria $criteria): array`
+* `updateOne(PdoRowInterface $row): bool`
+* `deleteOne(PdoRowInterface $row): bool`
 
-#### SchemaHelper ```class``` ```final```
+#### Criteria `class` `final`
 
-* ```__construct(PdoRequester $requester, PdoAttributesReader $reader)```
-* ```createTable(): bool```
-* ```dropTable(): bool```
+* `const GLUE_AND = true`
+* `const GLUE_OR = false`
+* `__construct(array $criteria = [], bool $glue = self::GLUE_AND)`
+* `static compile(array $criteria, bool $glue = self::GLUE_AND): array` : returns `['sql' => "string", 'params' => "array"]`
+* `static getWhere(Criteria $criteria): string`
+* `getSql(): string`
+* `getParams(): array`
+
+#### SchemaHelper `class` `final`
+
+* ```php
+  __construct(
+    private PdoRequester $requester,
+    private DriverInterface $driver,
+    private string $className,
+    private bool $isDebug = false
+  )
+```
+* `createTable(): bool`
+* `dropTable(): bool`
 
 ### Example : Create a User class linked to a table in DB
 
-1. Create a class extending ```AdvancedPdoRow``` :
+1. Create a class extending `AbstractPdoRow` :
 
 ```php
 
 namespace MyApp;
 
 use Thor\Database\PdoTable\AbstractPdoRow;
-use Thor\Database\PdoTable\Attributes\PdoRow;
+use Thor\Database\PdoTable\Attributes\PdoTable;
 use Thor\Database\PdoTable\Attributes\PdoColumn;
 use Thor\Database\PdoTable\Attributes\PdoIndex;
 
@@ -236,7 +244,7 @@ use Thor\Database\PdoTable\Attributes\PdoIndex;
  * a convention : primary key columns, then indexes, with their columns, then the other columns
  * 
  */
-#[PdoRow('user', ['id'], 'id')]
+#[PdoTable('user', ['id'], 'id')]
 #[PdoColumn('id', 'INT', 'integer', false)]
 #[PdoIndex(['username'], true)]
 #[PdoColumn('username', 'VARCHAR(255)', 'string', false)]
@@ -286,12 +294,12 @@ class User extends AbstractPdoRow
 2. Create the table :
 
 ```php
-
 use MyApp\User;
 use Thor\Database\PdoTable\SchemaHelper;
+use Thor\Database\PdotTable\Driver\Mysql;
 use Thor\Database\PdoTable\Attributes\PdoAttributesReader;
 
-$schema = new SchemaHelper($this->getServer()->getRequester(), new PdoAttributesReader(User::class));
+$schema = new SchemaHelper($this->getServer()->getRequester(), new Mysql(), User::class);
 $schema->createTable(); // execute the CREATE TABLE query in DB.
 ```
 
@@ -316,10 +324,10 @@ CREATE TABLE user
 ```php
 
 use MyApp\User;
+use Thor\Http\Controller\HttpController;
 use Thor\Database\PdoTable\CrudHelper;
-use Thor\Http\BaseController;
 
-class Anywhere extends BaseController {
+class Anywhere extends HttpController {
     public function doSomething(): void
     {
         $crud = new CrudHelper(User::class, $this->getServer()->getRequester());
