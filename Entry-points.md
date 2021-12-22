@@ -70,9 +70,3 @@ require_once __DIR__ . '/../application.php';
 ```
 
 Run the entry point in a terminal : ```php entry/custom.php```.
-
-## CLI Entry point
-
-## The DaemonScheduler
-
-## The Http Entry point
