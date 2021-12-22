@@ -5,9 +5,6 @@
 
 - [Entry points, Kernel and application](entry-points)
   - [ⓘ How to : create a custom kernel](entry-points#custom-kernels)
-  - [CLI commands entry point](entry-points#cli-entry-point) (todo)
-  - [CLI daemons entry point](entry-points#the-daemonscheduler) (todo)
-  - [HTTP entry point](entry-points#the-http-entry-point) (todo)
 
 - [Resources](resources) : configuration, static data and views.
   - [ⓘ How to : read a configuration/resource file](resources#how-to-read-a-yaml-resource-file-)
