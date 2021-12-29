@@ -1,5 +1,8 @@
 # Thor documentation
-(WORK IN PROGRESS)
+
+## Setup
+
+[Setup documentation](setup)
 
 ## Application
 
