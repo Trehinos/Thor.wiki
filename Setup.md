@@ -15,9 +15,9 @@
 
 5. **Create a virtualhost** which has `thor/web/` as *DocumentRoot*,
 6. **Edit permissions** : 
-  * `thor/var/cache` and `thor/var/logs` have to be writable for the user who runs **PHP** (usually `www-data`),
-  * `thor/web` readable for the user who runs **PHP** (usually `www-data`),
-  * `thor/res/static/permissions.yml` has to be writable for the user who runs **PHP** (usually `www-data`) if you want to manage permissions from the web app,
+    * `thor/var/cache` and `thor/var/logs` have to be writable for the user who runs **PHP** (usually `www-data`),
+    * `thor/web` readable for the user who runs **PHP** (usually `www-data`),
+    * `thor/res/static/permissions.yml` has to be writable for the user who runs **PHP** (usually `www-data`) if you want to manage permissions from the web app,
 7. **Download** and copy **web vendors** :
     * Fontawesome `all.min.js` in `thor/web/assets/fontawesome/js/all.min.js`,
     * `bootstrap.min.js` in `thor/web/assets/bootstrap/js/bootstrap.min.js`,
