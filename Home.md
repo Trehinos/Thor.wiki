@@ -6,7 +6,7 @@
 
 ## Application
 
-- [Entry points, Kernel and application](entry-points)
+- [Entry points, Kernel and application](entry-points--Kernels)
   - [ⓘ How to : create a custom kernel](entry-points#custom-kernels)
 
 - [Resources](resources) : configuration, static data and views.
