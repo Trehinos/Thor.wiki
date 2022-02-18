@@ -54,7 +54,7 @@ namespace App\Actions;
 use Thor\Http\Request\Request;
 use Thor\Http\Routing\Route;
 use Thor\Http\BaseController;
-use Thor\Http\Response\Response;
+use Thor\Http\Response\ResponseFactory;
 
 final class MainController extends BaseController
 {
@@ -62,7 +62,7 @@ final class MainController extends BaseController
     #[Route('hello-world', '/hello/$name', Request::GET, ['name' => ['regex' => '[A-Za-z0-9 -]+']])]   
     public function hello(string $name = 'world'): Response
     {
-        return new Response("Hello $name");
+        return ResponseFactory::ok("Hello $name");
     }
     
 }
