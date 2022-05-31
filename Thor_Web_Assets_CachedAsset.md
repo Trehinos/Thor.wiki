@@ -5,7 +5,7 @@
 ## Public methods
 
 * [__construct](#__construct)()
-* [hasExpired](#hasExpired)() : Returns true if the item has expired.
+* [hasExpired](#hasExpired)() : Returns true if the item has expired...
 * [getCacheFilename](#getCacheFilename)()
 * [cache](#cache)()
 * [getFilename](#getFilename)()
@@ -38,7 +38,7 @@
 * `string $cacheFilePath = ""`
 
 ### `hasExpired()`
-Returns true if the item has expired.
+Returns true if the item has expired.  
 
 #### Return type : `bool`
 

@@ -2,17 +2,16 @@
 
 **Namespace** : `Thor\Http\Request\Request`
 
-Describes a base HTTP Request.
-This class is not a
+Describes a base HTTP Request...
 ## Static methods
 
-* [create](#create)() : Creates a new Request with some parameters as opti
+* [create](#create)() : Creates a new Request with some parameters as optionals...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)() : Creates a new Request with some parameters as opti
-* [getRaw](#getRaw)() : Gets the string corresponding the current request.
+* [create](#create)() : Creates a new Request with some parameters as optionals...
+* [getRaw](#getRaw)() : Gets the string corresponding the current request...
 * [getRequestTarget](#getRequestTarget)()
 * [withRequestTarget](#withRequestTarget)()
 * [getMethod](#getMethod)()
@@ -34,7 +33,7 @@ This class is not a
 ## Static methods
 
 ### `create()`
-Creates a new Request with some parameters as optionals.
+Creates a new Request with some parameters as optionals.  
 
 #### Parameters
 
@@ -59,7 +58,7 @@ Creates a new Request with some parameters as optionals.
 * `thor\Http\UriInterface $target`
 
 ### `create()`
-Creates a new Request with some parameters as optionals.
+Creates a new Request with some parameters as optionals.  
 
 #### Parameters
 
@@ -72,7 +71,7 @@ Creates a new Request with some parameters as optionals.
 #### Return type : `self`
 
 ### `getRaw()`
-Gets the string corresponding the current request.
+Gets the string corresponding the current request.  
 
 #### Return type : `string`
 

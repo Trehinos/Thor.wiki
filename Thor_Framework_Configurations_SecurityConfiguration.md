@@ -5,7 +5,7 @@
 ## Static methods
 
 * [get](#get)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resource
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder...
 * [loadYml](#loadYml)()
 * [writeTo](#writeTo)()
 
@@ -17,7 +17,7 @@
 * [securityFactoryName](#securityFactoryName)()
 * [getSecurityFromFactory](#getSecurityFromFactory)()
 * [get](#get)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resource
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder...
 * [loadYml](#loadYml)()
 * [writeTo](#writeTo)()
 * [merge](#merge)()
@@ -56,8 +56,8 @@
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.
-If true, search in the res/static/ folder.
+Gets the configuration from a file in the resources' folder.  
+If true, search in the res/static/ folder.  
 
 #### Parameters
 
@@ -111,8 +111,8 @@ If true, search in the res/static/ folder.
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.
-If true, search in the res/static/ folder.
+Gets the configuration from a file in the resources' folder.  
+If true, search in the res/static/ folder.  
 
 #### Parameters
 

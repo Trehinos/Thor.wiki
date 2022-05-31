@@ -4,31 +4,27 @@
 
 ## Static methods
 
-* [instantiate](#instantiate)() : Instantiate a Daemon from an array.
-The array SHOU
+* [instantiate](#instantiate)() : Instantiate a Daemon from an array...
 
 ## Public methods
 
 * [execute](#execute)()
-* [__construct](#__construct)() : Construct a new Daemon.
-* [instantiate](#instantiate)() : Instantiate a Daemon from an array.
-The array SHOU
-* [getName](#getName)() : Returns the daemon name (MUST match the filename)
-* [getPeriodicity](#getPeriodicity)() : Get daemon periodicity.
-* [isActive](#isActive)() : Returns true if it is active.
-A daemon is active i
-* [isNowRunnable](#isNowRunnable)() : Returns true if it is active and lastTime + period
-* [isEnabled](#isEnabled)() : Returns true if the daemon is enabled.
-* [getStartToday](#getStartToday)() : Gets the start of the active period of the daemon 
-* [getEndToday](#getEndToday)() : Gets the end of the active period of the daemon to
-* [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable.
-In case of a
+* [__construct](#__construct)() : Construct a new Daemon...
+* [instantiate](#instantiate)() : Instantiate a Daemon from an array...
+* [getName](#getName)() : ...
+* [getPeriodicity](#getPeriodicity)() : Get daemon periodicity...
+* [isActive](#isActive)() : Returns true if it is active...
+* [isNowRunnable](#isNowRunnable)() : Returns true if it is active and lastTime + periodicity > now...
+* [isEnabled](#isEnabled)() : Returns true if the daemon is enabled...
+* [getStartToday](#getStartToday)() : Gets the start of the active period of the daemon today...
+* [getEndToday](#getEndToday)() : Gets the end of the active period of the daemon today...
+* [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable...
 
 ## Static methods
 
 ### `instantiate()`
-Instantiate a Daemon from an array.
-The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
+Instantiate a Daemon from an array.  
+The array SHOULD be a Yaml::parseFile() result of a daemon YML file.  
 
 #### Parameters
 
@@ -41,7 +37,7 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 ### `execute()`
 ### `__construct()`
-Construct a new Daemon.
+Construct a new Daemon.  
 
 #### Parameters
 
@@ -52,8 +48,8 @@ Construct a new Daemon.
 * `bool $enabled = false`
 
 ### `instantiate()`
-Instantiate a Daemon from an array.
-The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
+Instantiate a Daemon from an array.  
+The array SHOULD be a Yaml::parseFile() result of a daemon YML file.  
 
 #### Parameters
 
@@ -62,23 +58,23 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 #### Return type : `Thor\Cli\Daemon`
 
 ### `getName()`
-Returns the daemon name (MUST match the filename)
+Returns the daemon name (MUST match the filename)  
 
 #### Return type : `string`
 
 ### `getPeriodicity()`
-Get daemon periodicity.
+Get daemon periodicity.  
 
 #### Return type : `int`
 
 ### `isActive()`
-Returns true if it is active.
-A daemon is active if it is enabled and during it's activation period.
+Returns true if it is active.  
+A daemon is active if it is enabled and during it's activation period.  
 
 #### Return type : `bool`
 
 ### `isNowRunnable()`
-Returns true if it is active and lastTime + periodicity > now.
+Returns true if it is active and lastTime + periodicity > now.  
 
 #### Parameters
 
@@ -87,24 +83,24 @@ Returns true if it is active and lastTime + periodicity > now.
 #### Return type : `bool`
 
 ### `isEnabled()`
-Returns true if the daemon is enabled.
+Returns true if the daemon is enabled.  
 
 #### Return type : `bool`
 
 ### `getStartToday()`
-Gets the start of the active period of the daemon today.
+Gets the start of the active period of the daemon today.  
 
 #### Return type : `DateTime`
 
 ### `getEndToday()`
-Gets the end of the active period of the daemon today.
+Gets the end of the active period of the daemon today.  
 
 #### Return type : `DateTime`
 
 ### `executeIfRunnable()`
-Execute the daemon if it is runnable.
-In case of a Throwable is caught, it writes it in the state file
-and throws it again.
+Execute the daemon if it is runnable.  
+In case of a Throwable is caught, it writes it in the state file  
+and throws it again.  
 
 #### Parameters
 

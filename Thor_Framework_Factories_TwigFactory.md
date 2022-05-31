@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Framework\Factories\TwigFactory`
 
-A factory to create the Twig Environment from conf
+A factory to create the Twig Environment from configuration...
 ## Static methods
 
 * [defaultTwigEnvironment](#defaultTwigEnvironment)()

@@ -2,15 +2,15 @@
 
 **Namespace** : `Thor\Database\PdoTable\HasIdTrait`
 
-Adds an "id" column to a PdoRowInterface.
+Adds an "id" column to a PdoRowInterface...
 ## Public methods
 
-* [getId](#getId)() : Gets the public_id of this class.
+* [getId](#getId)() : Gets the public_id of this class...
 
 ## Public methods
 
 ### `getId()`
-Gets the public_id of this class.
+Gets the public_id of this class.  
 
 #### Return type : `?int`
 

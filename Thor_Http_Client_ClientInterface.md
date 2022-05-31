@@ -4,12 +4,12 @@
 
 ## Public methods
 
-* [sendRequest](#sendRequest)() : Sends a PSR-7 request and returns a PSR-7 response
+* [sendRequest](#sendRequest)() : Sends a PSR-7 request and returns a PSR-7 response...
 
 ## Public methods
 
 ### `sendRequest()`
-Sends a PSR-7 request and returns a PSR-7 response.
+Sends a PSR-7 request and returns a PSR-7 response.  
 
 #### Parameters
 

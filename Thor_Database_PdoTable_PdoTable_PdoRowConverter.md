@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
 
-This class is made to convert various forms of dat
+This class is made to convert various forms of data around PdoRowInterface...
 ## Static methods
 
 * [fromJson](#fromJson)()
@@ -13,8 +13,8 @@ This class is made to convert various forms of dat
 * [__construct](#__construct)()
 * [fromJson](#fromJson)()
 * [fromArray](#fromArray)()
-* [get](#get)() : Gets the instantiated PdoRow.
-* [toJson](#toJson)() : Gets the json string of the current PdoRow.
+* [get](#get)() : Gets the instantiated PdoRow...
+* [toJson](#toJson)() : Gets the json string of the current PdoRow...
 * [toArray](#toArray)()
 
 ## Static methods
@@ -64,12 +64,12 @@ This class is made to convert various forms of dat
 #### Return type : `self`
 
 ### `get()`
-Gets the instantiated PdoRow.
+Gets the instantiated PdoRow.  
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
 ### `toJson()`
-Gets the json string of the current PdoRow.
+Gets the json string of the current PdoRow.  
 
 #### Return type : `string`
 

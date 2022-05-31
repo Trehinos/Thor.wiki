@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Http\Client\ClientExceptionInterface`
 
-Every HTTP client related exception MUST implement
+Every HTTP client related exception MUST implement this interface...
 ## Public methods
 
 * [getMessage](#getMessage)()

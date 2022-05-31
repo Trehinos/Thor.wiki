@@ -2,13 +2,10 @@
 
 **Namespace** : `Thor\Http\Client\RequestExceptionInterface`
 
-Exception for when a request failed.
-Examples:
-- R
+Exception for when a request failed...
 ## Public methods
 
-* [getRequest](#getRequest)() : Returns the request.
-The request object MAY be a d
+* [getRequest](#getRequest)() : Returns the request...
 * [getMessage](#getMessage)()
 * [getCode](#getCode)()
 * [getFile](#getFile)()
@@ -21,8 +18,8 @@ The request object MAY be a d
 ## Public methods
 
 ### `getRequest()`
-Returns the request.
-The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
+Returns the request.  
+The request object MAY be a different object from the one passed to ClientInterface::sendRequest()  
 
 #### Return type : `Thor\Http\Request\RequestInterface`
 

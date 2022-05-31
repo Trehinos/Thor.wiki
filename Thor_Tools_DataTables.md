@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Tools\DataTables`
 
-Bridge for DataTables and PdoTable.
+Bridge for DataTables and PdoTable...
 ## Public methods
 
 * [__construct](#__construct)()

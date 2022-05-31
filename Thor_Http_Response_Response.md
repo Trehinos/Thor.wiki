@@ -2,20 +2,18 @@
 
 **Namespace** : `Thor\Http\Response\Response`
 
-Describes a Response of an HTTP Request.
+Describes a Response of an HTTP Request...
 ## Static methods
 
-* [create](#create)() : Creates a new Response with default parameters.
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
-The body will 
+* [create](#create)() : Creates a new Response with default parameters...
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)() : Creates a new Response with default parameters.
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
-The body will 
-* [getRaw](#getRaw)() : Gets the string corresponding the current request.
+* [create](#create)() : Creates a new Response with default parameters...
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status...
+* [getRaw](#getRaw)() : Gets the string corresponding the current request...
 * [getStatusCode](#getStatusCode)()
 * [withStatus](#withStatus)()
 * [getReasonPhrase](#getReasonPhrase)()
@@ -35,7 +33,7 @@ The body will
 ## Static methods
 
 ### `create()`
-Creates a new Response with default parameters.
+Creates a new Response with default parameters.  
 
 #### Parameters
 
@@ -47,8 +45,8 @@ Creates a new Response with default parameters.
 #### Return type : `self`
 
 ### `createFromStatus()`
-Creates a Response from its status.
-The body will be filled with the reason phrase corresponding the status.
+Creates a Response from its status.  
+The body will be filled with the reason phrase corresponding the status.  
 
 #### Parameters
 
@@ -70,7 +68,7 @@ The body will be filled with the reason phrase corresponding the status.
 * `Thor\Http\Response\HttpStatus $status`
 
 ### `create()`
-Creates a new Response with default parameters.
+Creates a new Response with default parameters.  
 
 #### Parameters
 
@@ -82,8 +80,8 @@ Creates a new Response with default parameters.
 #### Return type : `self`
 
 ### `createFromStatus()`
-Creates a Response from its status.
-The body will be filled with the reason phrase corresponding the status.
+Creates a Response from its status.  
+The body will be filled with the reason phrase corresponding the status.  
 
 #### Parameters
 
@@ -94,7 +92,7 @@ The body will be filled with the reason phrase corresponding the status.
 #### Return type : `self`
 
 ### `getRaw()`
-Gets the string corresponding the current request.
+Gets the string corresponding the current request.  
 
 #### Return type : `string`
 

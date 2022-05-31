@@ -2,10 +2,10 @@
 
 **Namespace** : `Thor\Framework\Commands\DaemonCommand`
 
-This Command contains all daemons related Thor-Api
+...
 ## Static methods
 
-* [getArgs](#getArgs)() : Get arguments of this command with values from the
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
 
 ## Public methods
 
@@ -16,19 +16,17 @@ This Command contains all daemons related Thor-Api
 * [daemonStop](#daemonStop)()
 * [daemonStatus](#daemonStatus)()
 * [daemonKill](#daemonKill)()
-* [getArgs](#getArgs)() : Get arguments of this command with values from the
-* [set](#set)() : Set an argument of this command.
-* [get](#get)() : Get an argument of this command.
-* [error](#error)() : Displays an error and stops the execution of the p
-* [usage](#usage)() : Display this command's usage.
-Uses CliKernel->disp
-* [help](#help)() : Display this command's help.
-Uses CliKernel->displ
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
+* [set](#set)() : Set an argument of this command...
+* [get](#get)() : Get an argument of this command...
+* [error](#error)() : Displays an error and stops the execution of the program...
+* [usage](#usage)() : Display this command's usage...
+* [help](#help)() : Display this command's help...
 
 ## Static methods
 
 ### `getArgs()`
-Get arguments of this command with values from the command line.
+Get arguments of this command with values from the command line.  
 
 #### Parameters
 
@@ -54,7 +52,7 @@ Get arguments of this command with values from the command line.
 ### `daemonStatus()`
 ### `daemonKill()`
 ### `getArgs()`
-Get arguments of this command with values from the command line.
+Get arguments of this command with values from the command line.  
 
 #### Parameters
 
@@ -64,7 +62,7 @@ Get arguments of this command with values from the command line.
 #### Return type : `array`
 
 ### `set()`
-Set an argument of this command.
+Set an argument of this command.  
 
 #### Parameters
 
@@ -72,7 +70,7 @@ Set an argument of this command.
 * `string|bool $value = true`
 
 ### `get()`
-Get an argument of this command.
+Get an argument of this command.  
 
 #### Parameters
 
@@ -81,7 +79,7 @@ Get an argument of this command.
 #### Return type : `string|bool|null`
 
 ### `error()`
-Displays an error and stops the execution of the program.
+Displays an error and stops the execution of the program.  
 
 #### Parameters
 
@@ -93,16 +91,16 @@ Displays an error and stops the execution of the program.
 #### Return type : `never`
 
 ### `usage()`
-Display this command's usage.
-Uses CliKernel->displayCommandUsage().
+Display this command's usage.  
+Uses CliKernel->displayCommandUsage().  
 
 #### Parameters
 
 * `?string $name = null`
 
 ### `help()`
-Display this command's help.
-Uses CliKernel->displayCommandDescription().
+Display this command's help.  
+Uses CliKernel->displayCommandDescription().  
 
 #### Parameters
 

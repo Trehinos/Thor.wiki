@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Http\Request\UploadError`
 
-This enumeration lists all possible file upload er
+This enumeration lists all possible file upload errors...
 ## Cases
 
 ### NO_ERROR

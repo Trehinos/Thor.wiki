@@ -2,10 +2,10 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoCollection`
 
-Holds a collection of PdoHandlers.
+Holds a collection of PdoHandlers...
 ## Static methods
 
-* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration arr
+* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration array...
 * [combine](#combine)()
 * [fillKeys](#fillKeys)()
 * [fill](#fill)()
@@ -14,12 +14,10 @@ Holds a collection of PdoHandlers.
 ## Public methods
 
 * [__construct](#__construct)()
-* [add](#add)() : Adds a new PdoHandler in the collection.
-Fluent me
-* [get](#get)() : Gets a PdoHandler from its name.
-If the PdoHandler
-* [all](#all)() : Gets all PdoHandlers in this collection.
-* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration arr
+* [add](#add)() : Adds a new PdoHandler in the collection...
+* [get](#get)() : Gets a PdoHandler from its name...
+* [all](#all)() : Gets all PdoHandlers in this collection...
+* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration array...
 * [combine](#combine)()
 * [fillKeys](#fillKeys)()
 * [fill](#fill)()
@@ -96,7 +94,7 @@ If the PdoHandler
 ## Static methods
 
 ### `createFromConfiguration()`
-Creates the PdoCollection from a configuration array.
+Creates the PdoCollection from a configuration array.  
 
 #### Parameters
 
@@ -143,8 +141,8 @@ Creates the PdoCollection from a configuration array.
 
 ### `__construct()`
 ### `add()`
-Adds a new PdoHandler in the collection.
-Fluent method.
+Adds a new PdoHandler in the collection.  
+Fluent method.  
 
 #### Parameters
 
@@ -154,8 +152,8 @@ Fluent method.
 #### Return type : `self`
 
 ### `get()`
-Gets a PdoHandler from its name.
-If the PdoHandler is not found in the collection, this method returns null.
+Gets a PdoHandler from its name.  
+If the PdoHandler is not found in the collection, this method returns null.  
 
 #### Parameters
 
@@ -164,12 +162,12 @@ If the PdoHandler is not found in the collection, this method returns null.
 #### Return type : `?Thor\Database\PdoExtension\PdoHandler`
 
 ### `all()`
-Gets all PdoHandlers in this collection.
+Gets all PdoHandlers in this collection.  
 
 #### Return type : `array`
 
 ### `createFromConfiguration()`
-Creates the PdoCollection from a configuration array.
+Creates the PdoCollection from a configuration array.  
 
 #### Parameters
 

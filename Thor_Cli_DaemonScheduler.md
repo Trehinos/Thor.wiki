@@ -2,32 +2,31 @@
 
 **Namespace** : `Thor\Cli\DaemonScheduler`
 
-This class is the Kernel of thor daemons.
-Its entr
+This class is the Kernel of thor daemons...
 ## Static methods
 
-* [create](#create)() : Creates the DaemonScheduler with the daemons' conf
-* [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified con
+* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration...
+* [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)() : Creates the DaemonScheduler with the daemons' conf
-* [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified con
-* [execute](#execute)() : Executed by the entry point `thor/bin/daemons.php`
-* [executeDaemon](#executeDaemon)() : Executes the specified daemon.
-* [getDaemons](#getDaemons)() : Gets daemons of this DaemonScheduler.
+* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration...
+* [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration...
+* [execute](#execute)() : Executed by the entry point `thor/bin/daemons...
+* [executeDaemon](#executeDaemon)() : Executes the specified daemon...
+* [getDaemons](#getDaemons)() : Gets daemons of this DaemonScheduler...
 * [getDaemon](#getDaemon)()
 
 ## Static methods
 
 ### `create()`
-Creates the DaemonScheduler with the daemons' configuration.
+Creates the DaemonScheduler with the daemons' configuration.  
 
 #### Return type : `static`
 
 ### `createFromConfiguration()`
-Creates the DaemonScheduler with the specified configuration.
+Creates the DaemonScheduler with the specified configuration.  
 
 #### Parameters
 
@@ -44,12 +43,12 @@ Creates the DaemonScheduler with the specified configuration.
 * `array $daemons`
 
 ### `create()`
-Creates the DaemonScheduler with the daemons' configuration.
+Creates the DaemonScheduler with the daemons' configuration.  
 
 #### Return type : `static`
 
 ### `createFromConfiguration()`
-Creates the DaemonScheduler with the specified configuration.
+Creates the DaemonScheduler with the specified configuration.  
 
 #### Parameters
 
@@ -58,11 +57,11 @@ Creates the DaemonScheduler with the specified configuration.
 #### Return type : `static`
 
 ### `execute()`
-Executed by the entry point `thor/bin/daemons.php`.
-Usage : php thor/bin/daemons.php [daemonName]
+Executed by the entry point `thor/bin/daemons.php`.  
+Usage : php thor/bin/daemons.php [daemonName]  
 
 ### `executeDaemon()`
-Executes the specified daemon.
+Executes the specified daemon.  
 
 #### Parameters
 
@@ -72,7 +71,7 @@ Executes the specified daemon.
 #### Return type : `bool`
 
 ### `getDaemons()`
-Gets daemons of this DaemonScheduler.
+Gets daemons of this DaemonScheduler.  
 
 #### Return type : `array`
 

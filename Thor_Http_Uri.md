@@ -2,17 +2,17 @@
 
 **Namespace** : `Thor\Http\Uri`
 
-Holds and manages an URI.
+Holds and manages an URI...
 ## Static methods
 
-* [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals.
+* [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals...
 * [extractHostAndPortFromAuthority](#extractHostAndPortFromAuthority)()
-* [create](#create)() : Creates an URI from the specified string.
+* [create](#create)() : Creates an URI from the specified string...
 
 ## Public methods
 
-* [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals.
-* [create](#create)() : Creates an URI from the specified string.
+* [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals...
+* [create](#create)() : Creates an URI from the specified string...
 * [withScheme](#withScheme)()
 * [withHost](#withHost)()
 * [withPort](#withPort)()
@@ -33,7 +33,7 @@ Holds and manages an URI.
 ## Static methods
 
 ### `fromGlobals()`
-Creates and returns an URI from $_SERVER globals.
+Creates and returns an URI from $_SERVER globals.  
 
 #### Return type : `Thor\Http\UriInterface`
 
@@ -45,7 +45,7 @@ Creates and returns an URI from $_SERVER globals.
 #### Return type : `array`
 
 ### `create()`
-Creates an URI from the specified string.
+Creates an URI from the specified string.  
 
 #### Parameters
 
@@ -57,12 +57,12 @@ Creates an URI from the specified string.
 ## Public methods
 
 ### `fromGlobals()`
-Creates and returns an URI from $_SERVER globals.
+Creates and returns an URI from $_SERVER globals.  
 
 #### Return type : `Thor\Http\UriInterface`
 
 ### `create()`
-Creates an URI from the specified string.
+Creates an URI from the specified string.  
 
 #### Parameters
 

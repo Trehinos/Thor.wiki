@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Http\ProtocolVersion`
 
-This enumeration contains different valid versions
+This enumeration contains different valid versions of the HTTP protocol...
 ## Cases
 
 ### HTTP09

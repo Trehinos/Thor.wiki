@@ -2,10 +2,8 @@
 
 **Namespace** : `Thor\Debug\LogLevel`
 
-## INFO (dev)
-Interesting events.
-## NOTICE (dev)
-
+## INFO (dev)  
+Interesting events...
 ## Cases
 
 ### INFO

@@ -2,23 +2,23 @@
 
 **Namespace** : `Thor\KernelInterface`
 
-Defines a Thor Kernel.
+Defines a Thor Kernel...
 ## Static methods
 
-* [createFromConfiguration](#createFromConfiguration)() : This static function MUST return a new KernelInter
-* [create](#create)() : This function return a new KernelInterface with de
+* [createFromConfiguration](#createFromConfiguration)() : This static function MUST return a new KernelInterface with specified confi...
+* [create](#create)() : This function return a new KernelInterface with default configuration...
 
 ## Public methods
 
-* [createFromConfiguration](#createFromConfiguration)() : This static function MUST return a new KernelInter
-* [create](#create)() : This function return a new KernelInterface with de
-* [execute](#execute)() : Executes the process.
+* [createFromConfiguration](#createFromConfiguration)() : This static function MUST return a new KernelInterface with specified confi...
+* [create](#create)() : This function return a new KernelInterface with default configuration...
+* [execute](#execute)() : Executes the process...
 
 ## Static methods
 
 ### `createFromConfiguration()`
-This static function MUST return a new KernelInterface with specified configuration.
-The implementation is responsible on how the $config array is used.
+This static function MUST return a new KernelInterface with specified configuration.  
+The implementation is responsible on how the $config array is used.  
 
 #### Parameters
 
@@ -27,8 +27,8 @@ The implementation is responsible on how the $config array is used.
 #### Return type : `static`
 
 ### `create()`
-This function return a new KernelInterface with default configuration.
-It SHOULD load a configuration file and use it to instantiate the Kernel.
+This function return a new KernelInterface with default configuration.  
+It SHOULD load a configuration file and use it to instantiate the Kernel.  
 
 #### Return type : `static`
 
@@ -36,8 +36,8 @@ It SHOULD load a configuration file and use it to instantiate the Kernel.
 ## Public methods
 
 ### `createFromConfiguration()`
-This static function MUST return a new KernelInterface with specified configuration.
-The implementation is responsible on how the $config array is used.
+This static function MUST return a new KernelInterface with specified configuration.  
+The implementation is responsible on how the $config array is used.  
 
 #### Parameters
 
@@ -46,12 +46,12 @@ The implementation is responsible on how the $config array is used.
 #### Return type : `static`
 
 ### `create()`
-This function return a new KernelInterface with default configuration.
-It SHOULD load a configuration file and use it to instantiate the Kernel.
+This function return a new KernelInterface with default configuration.  
+It SHOULD load a configuration file and use it to instantiate the Kernel.  
 
 #### Return type : `static`
 
 ### `execute()`
-Executes the process.
+Executes the process.  
 
 

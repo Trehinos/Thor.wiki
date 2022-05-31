@@ -2,22 +2,22 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoMigrator`
 
-Defines a class which updates current schema with 
+Defines a class which updates current schema with a set of DQL queries...
 ## Static methods
 
-* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.
+* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [migrate](#migrate)() : Migrates all databases to the specified migrationI
-* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.
+* [migrate](#migrate)() : Migrates all databases to the specified migrationIndex...
+* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update...
 
 ## Static methods
 
 ### `createFromConfiguration()`
-Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
-The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  
+The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`  
 
 #### Return type : `self`
 
@@ -32,8 +32,8 @@ The migration files are loaded from `thor/res/static/{update.migration-folder}/m
 * `int $migrationIndex`
 
 ### `migrate()`
-Migrates all databases to the specified migrationIndex.
-If $nextIndex is explicitly null, it will migrate to the last index.
+Migrates all databases to the specified migrationIndex.  
+If $nextIndex is explicitly null, it will migrate to the last index.  
 
 #### Parameters
 
@@ -42,8 +42,8 @@ If $nextIndex is explicitly null, it will migrate to the last index.
 #### Return type : `int`
 
 ### `createFromConfiguration()`
-Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
-The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  
+The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`  
 
 #### Return type : `self`
 

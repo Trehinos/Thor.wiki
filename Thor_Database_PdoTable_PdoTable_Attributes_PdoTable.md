@@ -2,13 +2,13 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
-Describe a PdoTable attribute. Use this attribute 
+Describe a PdoTable attribute...
 ## Public methods
 
 * [__construct](#__construct)()
-* [getTableName](#getTableName)() : Returns the SQL table name.
-* [getPrimaryKeys](#getPrimaryKeys)() : Returns the primary keys of the class.
-* [getAutoColumnName](#getAutoColumnName)() : Returns the auto-increment column name. Can be nul
+* [getTableName](#getTableName)() : Returns the SQL table name...
+* [getPrimaryKeys](#getPrimaryKeys)() : Returns the primary keys of the class...
+* [getAutoColumnName](#getAutoColumnName)() : Returns the auto-increment column name...
 
 ## Public methods
 
@@ -20,17 +20,17 @@ Describe a PdoTable attribute. Use this attribute
 * `?string $auto = null`
 
 ### `getTableName()`
-Returns the SQL table name.
+Returns the SQL table name.  
 
 #### Return type : `?string`
 
 ### `getPrimaryKeys()`
-Returns the primary keys of the class.
+Returns the primary keys of the class.  
 
 #### Return type : `array`
 
 ### `getAutoColumnName()`
-Returns the auto-increment column name. Can be null if none is defined.
+Returns the auto-increment column name. Can be null if none is defined.  
 
 #### Return type : `?string`
 

@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Http\Response\HttpStatus`
 
-Defines an HTTP status code.
-Every valid HTTP stat
+Defines an HTTP status code...
 ## Cases
 
 ### CONTINUE

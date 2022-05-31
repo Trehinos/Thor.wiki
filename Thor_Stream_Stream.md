@@ -2,33 +2,31 @@
 
 **Namespace** : `Thor\Stream\Stream`
 
-Provides an object-oriented style for stream opera
+Provides an object-oriented style for stream operations...
 ## Static methods
 
-* [copyToString](#copyToString)() : Copy the content of the Stream into the returned s
-* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
-* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
-* [create](#create)() : Creates a new readable Stream on `php://temp` with
-* [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
-* [openFile](#openFile)() : Open a file and returns the resource stream.
-This 
+* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string...
+* [copyToStream](#copyToStream)() : Copy a Stream into another Stream...
+* [createFromResource](#createFromResource)() : Creates a new Stream object from resource...
+* [create](#create)() : Creates a new readable Stream on `php://temp` with specified data...
+* [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream...
+* [openFile](#openFile)() : Open a file and returns the resource stream...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [copyToString](#copyToString)() : Copy the content of the Stream into the returned s
+* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string...
 * [eof](#eof)()
 * [read](#read)()
 * [isReadable](#isReadable)()
 * [getMetadata](#getMetadata)()
-* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
+* [copyToStream](#copyToStream)() : Copy a Stream into another Stream...
 * [write](#write)()
 * [isWritable](#isWritable)()
-* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
-* [create](#create)() : Creates a new readable Stream on `php://temp` with
-* [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
-* [openFile](#openFile)() : Open a file and returns the resource stream.
-This 
+* [createFromResource](#createFromResource)() : Creates a new Stream object from resource...
+* [create](#create)() : Creates a new readable Stream on `php://temp` with specified data...
+* [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream...
+* [openFile](#openFile)() : Open a file and returns the resource stream...
 * [rewind](#rewind)()
 * [seek](#seek)()
 * [isSeekable](#isSeekable)()
@@ -43,7 +41,7 @@ This
 ## Static methods
 
 ### `copyToString()`
-Copy the content of the Stream into the returned string.
+Copy the content of the Stream into the returned string.  
 
 #### Parameters
 
@@ -53,7 +51,7 @@ Copy the content of the Stream into the returned string.
 #### Return type : `string`
 
 ### `copyToStream()`
-Copy a Stream into another Stream.
+Copy a Stream into another Stream.  
 
 #### Parameters
 
@@ -63,7 +61,7 @@ Copy a Stream into another Stream.
 * `int $bufferSize = 8192`
 
 ### `createFromResource()`
-Creates a new Stream object from resource.
+Creates a new Stream object from resource.  
 
 #### Parameters
 
@@ -72,7 +70,7 @@ Creates a new Stream object from resource.
 #### Return type : `self`
 
 ### `create()`
-Creates a new readable Stream on `php://temp` with specified data.
+Creates a new readable Stream on `php://temp` with specified data.  
 
 #### Parameters
 
@@ -81,7 +79,7 @@ Creates a new readable Stream on `php://temp` with specified data.
 #### Return type : `self`
 
 ### `createFromFile()`
-Opens a file and returns the corresponding Stream.
+Opens a file and returns the corresponding Stream.  
 
 #### Parameters
 
@@ -91,8 +89,8 @@ Opens a file and returns the corresponding Stream.
 #### Return type : `self`
 
 ### `openFile()`
-Open a file and returns the resource stream.
-This is a utility function.
+Open a file and returns the resource stream.  
+This is a utility function.  
 
 #### Parameters
 
@@ -109,7 +107,7 @@ This is a utility function.
 * `array $options = []`
 
 ### `copyToString()`
-Copy the content of the Stream into the returned string.
+Copy the content of the Stream into the returned string.  
 
 #### Parameters
 
@@ -139,7 +137,7 @@ Copy the content of the Stream into the returned string.
 #### Return type : `mixed`
 
 ### `copyToStream()`
-Copy a Stream into another Stream.
+Copy a Stream into another Stream.  
 
 #### Parameters
 
@@ -159,7 +157,7 @@ Copy a Stream into another Stream.
 #### Return type : `bool`
 
 ### `createFromResource()`
-Creates a new Stream object from resource.
+Creates a new Stream object from resource.  
 
 #### Parameters
 
@@ -168,7 +166,7 @@ Creates a new Stream object from resource.
 #### Return type : `self`
 
 ### `create()`
-Creates a new readable Stream on `php://temp` with specified data.
+Creates a new readable Stream on `php://temp` with specified data.  
 
 #### Parameters
 
@@ -177,7 +175,7 @@ Creates a new readable Stream on `php://temp` with specified data.
 #### Return type : `self`
 
 ### `createFromFile()`
-Opens a file and returns the corresponding Stream.
+Opens a file and returns the corresponding Stream.  
 
 #### Parameters
 
@@ -187,8 +185,8 @@ Opens a file and returns the corresponding Stream.
 #### Return type : `self`
 
 ### `openFile()`
-Open a file and returns the resource stream.
-This is a utility function.
+Open a file and returns the resource stream.  
+This is a utility function.  
 
 #### Parameters
 

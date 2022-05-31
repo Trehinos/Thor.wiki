@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Framework\Factories\TwigFilterFactory`
 
-A factory to create twig Filters.
+A factory to create twig Filters...
 ## Static methods
 
 * [_](#_)()

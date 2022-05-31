@@ -2,12 +2,11 @@
 
 **Namespace** : `Thor\Structures\Container`
 
-This is NOT the PSR's interface of Container.
-This
+This is NOT the PSR's interface of Container...
 ## Public methods
 
 * [__construct](#__construct)()
-* [getValue](#getValue)() : Gets the container items.
+* [getValue](#getValue)() : Gets the container items...
 * [setItem](#setItem)()
 * [getItem](#getItem)()
 * [hasItem](#hasItem)()
@@ -25,7 +24,7 @@ This
 * `Thor\Structures\Collection\Collection $data = (...)`
 
 ### `getValue()`
-Gets the container items.
+Gets the container items.  
 
 #### Return type : `Thor\Structures\Collection\Collection`
 

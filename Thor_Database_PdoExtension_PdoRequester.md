@@ -2,14 +2,14 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoRequester`
 
-Defines a class which performs SQL queries on a PD
+Defines a class which performs SQL queries on a PDO connection wrapped in a...
 ## Public methods
 
 * [__construct](#__construct)()
-* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHan
-* [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHan
-* [request](#request)() : Executes a parameterized SQL-query with the PdoHan
-* [getPdoHandler](#getPdoHandler)() : Gets the PdoHandler of this requester.
+* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHandler...
+* [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHandler multiple times (one ...
+* [request](#request)() : Executes a parameterized SQL-query with the PdoHandler and returns the resu...
+* [getPdoHandler](#getPdoHandler)() : Gets the PdoHandler of this requester...
 
 ## Public methods
 
@@ -19,7 +19,7 @@ Defines a class which performs SQL queries on a PD
 * `Thor\Database\PdoExtension\PdoHandler $handler`
 
 ### `execute()`
-Executes a parameterized SQL-query with the PdoHandler.
+Executes a parameterized SQL-query with the PdoHandler.  
 
 #### Parameters
 
@@ -29,7 +29,7 @@ Executes a parameterized SQL-query with the PdoHandler.
 #### Return type : `bool`
 
 ### `executeMultiple()`
-Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
+Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).  
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Executes a parameterized SQL-query with the PdoHandler multiple times (one time 
 #### Return type : `bool`
 
 ### `request()`
-Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
+Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.  
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Executes a parameterized SQL-query with the PdoHandler and returns the result as
 #### Return type : `PDOStatement`
 
 ### `getPdoHandler()`
-Gets the PdoHandler of this requester.
+Gets the PdoHandler of this requester.  
 
 #### Return type : `Thor\Database\PdoExtension\PdoHandler`
 

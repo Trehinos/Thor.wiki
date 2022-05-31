@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Web\WebController`
 
-Base controller for web context.
+Base controller for web context...
 ## Public methods
 
 * [__construct](#__construct)()
@@ -11,16 +11,16 @@ Base controller for web context.
 * [getServer](#getServer)()
 * [addMessage](#addMessage)()
 * [getMessages](#getMessages)()
-* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
-* [getRequest](#getRequest)() : Gets the request send by the client.
-* [attribute](#attribute)() : Gets an attribute from the request.
-* [get](#get)() : Gets a query parameter from the request.
-* [post](#post)() : Gets a POST parameter from the request.
-* [server](#server)() : Gets a SERVER attribute from the request.
-* [cookie](#cookie)() : Gets a cookie value.
-* [header](#header)() : Gets a header from the request.
-* [file](#file)() : Gets an uploaded file from the request.
-* [redirect](#redirect)() : Sends a redirect response with an Uri correspondin
+* [twigResponse](#twigResponse)() : Returns a Response with twig rendering...
+* [getRequest](#getRequest)() : Gets the request send by the client...
+* [attribute](#attribute)() : Gets an attribute from the request...
+* [get](#get)() : Gets a query parameter from the request...
+* [post](#post)() : Gets a POST parameter from the request...
+* [server](#server)() : Gets a SERVER attribute from the request...
+* [cookie](#cookie)() : Gets a cookie value...
+* [header](#header)() : Gets a header from the request...
+* [file](#file)() : Gets an uploaded file from the request...
+* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name...
 
 ## Public methods
 
@@ -53,7 +53,7 @@ Base controller for web context.
 #### Return type : `array`
 
 ### `twigResponse()`
-Returns a Response with twig rendering.
+Returns a Response with twig rendering.  
 
 #### Parameters
 
@@ -66,12 +66,12 @@ Returns a Response with twig rendering.
 #### Return type : `Thor\Http\Response\Response`
 
 ### `getRequest()`
-Gets the request send by the client.
+Gets the request send by the client.  
 
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
 
 ### `attribute()`
-Gets an attribute from the request.
+Gets an attribute from the request.  
 
 #### Parameters
 
@@ -81,7 +81,7 @@ Gets an attribute from the request.
 #### Return type : `mixed`
 
 ### `get()`
-Gets a query parameter from the request.
+Gets a query parameter from the request.  
 
 #### Parameters
 
@@ -91,7 +91,7 @@ Gets a query parameter from the request.
 #### Return type : `array|string|null`
 
 ### `post()`
-Gets a POST parameter from the request.
+Gets a POST parameter from the request.  
 
 #### Parameters
 
@@ -101,7 +101,7 @@ Gets a POST parameter from the request.
 #### Return type : `array|string|null`
 
 ### `server()`
-Gets a SERVER attribute from the request.
+Gets a SERVER attribute from the request.  
 
 #### Parameters
 
@@ -111,7 +111,7 @@ Gets a SERVER attribute from the request.
 #### Return type : `array|string|null`
 
 ### `cookie()`
-Gets a cookie value.
+Gets a cookie value.  
 
 #### Parameters
 
@@ -121,7 +121,7 @@ Gets a cookie value.
 #### Return type : `array|string|null`
 
 ### `header()`
-Gets a header from the request.
+Gets a header from the request.  
 
 #### Parameters
 
@@ -131,7 +131,7 @@ Gets a header from the request.
 #### Return type : `array|string|null`
 
 ### `file()`
-Gets an uploaded file from the request.
+Gets an uploaded file from the request.  
 
 #### Parameters
 
@@ -140,7 +140,7 @@ Gets an uploaded file from the request.
 #### Return type : `?Thor\Http\Request\UploadedFileInterface`
 
 ### `redirect()`
-Sends a redirect response with an Uri corresponding the route name.
+Sends a redirect response with an Uri corresponding the route name.  
 
 #### Parameters
 

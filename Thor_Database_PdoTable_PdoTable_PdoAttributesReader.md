@@ -2,18 +2,18 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoAttributesReader`
 
-Class used to read PdoTable\Attributes of a class 
+Class used to read PdoTable\Attributes of a class extending PdoRowInterface...
 ## Static methods
 
 * [parseAttributes](#parseAttributes)()
 * [_merge](#_merge)()
-* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
+* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [getAttributes](#getAttributes)() : Returns attributes of the read class.
-* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
+* [getAttributes](#getAttributes)() : Returns attributes of the read class...
+* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class...
 
 ## Static methods
 
@@ -39,7 +39,7 @@ Class used to read PdoTable\Attributes of a class
 #### Return type : `array`
 
 ### `pdoTableInformation()`
-Returns attributes of the specified class.
+Returns attributes of the specified class.  
 
 #### Parameters
 
@@ -56,12 +56,12 @@ Returns attributes of the specified class.
 * `string $classname`
 
 ### `getAttributes()`
-Returns attributes of the read class.
+Returns attributes of the read class.  
 
 #### Return type : `array`
 
 ### `pdoTableInformation()`
-Returns attributes of the specified class.
+Returns attributes of the specified class.  
 
 #### Parameters
 

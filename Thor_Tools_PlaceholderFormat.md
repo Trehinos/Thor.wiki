@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Tools\PlaceholderFormat`
 
-* `SIGIL` : "Your name is $name."
-* `CURLY` : "You
+* `SIGIL` : "Your name is $name...
 ## Cases
 
 ### SIGIL

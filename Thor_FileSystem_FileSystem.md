@@ -2,45 +2,41 @@
 
 **Namespace** : `Thor\FileSystem\FileSystem`
 
-Static utilities to control filesystem.
+Static utilities to control filesystem...
 ## Static methods
 
 * [isDir](#isDir)()
-* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
+* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists...
 * [readable](#readable)()
 * [writable](#writable)()
-* [exists](#exists)() : Returns if a file exists.
-* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwi
-* [write](#write)() : Writes in a file.
-* [chown](#chown)() : Sets owner (and group) of a file.
-* [chmod](#chmod)() : Sets a file's permissions.
-* [read](#read)() : Reads from a file.
-Returns null if the file doesn'
-* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified pe
-* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
-Retur
-* [permissions](#permissions)() : Gets the file's permissions. If the file is not fo
-* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` co
+* [exists](#exists)() : Returns if a file exists...
+* [appendIfExists](#appendIfExists)() : Appends in a file if it exists...
+* [write](#write)() : Writes in a file...
+* [chown](#chown)() : Sets owner (and group) of a file...
+* [chmod](#chmod)() : Sets a file's permissions...
+* [read](#read)() : Reads from a file...
+* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions...
+* [getExtension](#getExtension)() : Returns the last part of a (*...
+* [permissions](#permissions)() : Gets the file's permissions...
+* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command...
 * [permissionsStringFor](#permissionsStringFor)()
 
 ## Public methods
 
 * [isDir](#isDir)()
-* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
+* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists...
 * [readable](#readable)()
 * [writable](#writable)()
-* [exists](#exists)() : Returns if a file exists.
-* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwi
-* [write](#write)() : Writes in a file.
-* [chown](#chown)() : Sets owner (and group) of a file.
-* [chmod](#chmod)() : Sets a file's permissions.
-* [read](#read)() : Reads from a file.
-Returns null if the file doesn'
-* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified pe
-* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
-Retur
-* [permissions](#permissions)() : Gets the file's permissions. If the file is not fo
-* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` co
+* [exists](#exists)() : Returns if a file exists...
+* [appendIfExists](#appendIfExists)() : Appends in a file if it exists...
+* [write](#write)() : Writes in a file...
+* [chown](#chown)() : Sets owner (and group) of a file...
+* [chmod](#chmod)() : Sets a file's permissions...
+* [read](#read)() : Reads from a file...
+* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions...
+* [getExtension](#getExtension)() : Returns the last part of a (*...
+* [permissions](#permissions)() : Gets the file's permissions...
+* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command...
 
 ## Static methods
 
@@ -52,7 +48,7 @@ Retur
 #### Return type : `bool`
 
 ### `deleteIfExists()`
-Deletes a file if it exists. Do nothing otherwise.
+Deletes a file if it exists. Do nothing otherwise.  
 
 #### Parameters
 
@@ -75,7 +71,7 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `exists()`
-Returns if a file exists.
+Returns if a file exists.  
 
 #### Parameters
 
@@ -84,7 +80,7 @@ Returns if a file exists.
 #### Return type : `bool`
 
 ### `appendIfExists()`
-Appends in a file if it exists. Do nothing otherwise (no error thrown).
+Appends in a file if it exists. Do nothing otherwise (no error thrown).  
 
 #### Parameters
 
@@ -92,7 +88,7 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * `string $data`
 
 ### `write()`
-Writes in a file.
+Writes in a file.  
 
 #### Parameters
 
@@ -101,7 +97,7 @@ Writes in a file.
 * `bool $append = false`
 
 ### `chown()`
-Sets owner (and group) of a file.
+Sets owner (and group) of a file.  
 
 #### Parameters
 
@@ -112,7 +108,7 @@ Sets owner (and group) of a file.
 #### Return type : `bool`
 
 ### `chmod()`
-Sets a file's permissions.
+Sets a file's permissions.  
 
 #### Parameters
 
@@ -122,8 +118,8 @@ Sets a file's permissions.
 #### Return type : `bool`
 
 ### `read()`
-Reads from a file.
-Returns null if the file doesn't exist.
+Reads from a file.  
+Returns null if the file doesn't exist.  
 
 #### Parameters
 
@@ -132,7 +128,7 @@ Returns null if the file doesn't exist.
 #### Return type : `?string`
 
 ### `hasPermission()`
-Returns true if the file as the exact specified permissions.
+Returns true if the file as the exact specified permissions.  
 
 #### Parameters
 
@@ -142,8 +138,8 @@ Returns true if the file as the exact specified permissions.
 #### Return type : `?bool`
 
 ### `getExtension()`
-Returns the last part of a (*.{ext}) string.
-Returns null if no '.' is found.
+Returns the last part of a (*.{ext}) string.  
+Returns null if no '.' is found.  
 
 #### Parameters
 
@@ -152,7 +148,7 @@ Returns null if no '.' is found.
 #### Return type : `?string`
 
 ### `permissions()`
-Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
+Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.  
 
 #### Parameters
 
@@ -161,7 +157,7 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 #### Return type : `int|false|null`
 
 ### `permissionsString()`
-Returns a permissions string like in a `ls -la` command.
+Returns a permissions string like in a `ls -la` command.  
 
 #### Parameters
 
@@ -193,7 +189,7 @@ Returns a permissions string like in a `ls -la` command.
 #### Return type : `bool`
 
 ### `deleteIfExists()`
-Deletes a file if it exists. Do nothing otherwise.
+Deletes a file if it exists. Do nothing otherwise.  
 
 #### Parameters
 
@@ -216,7 +212,7 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `exists()`
-Returns if a file exists.
+Returns if a file exists.  
 
 #### Parameters
 
@@ -225,7 +221,7 @@ Returns if a file exists.
 #### Return type : `bool`
 
 ### `appendIfExists()`
-Appends in a file if it exists. Do nothing otherwise (no error thrown).
+Appends in a file if it exists. Do nothing otherwise (no error thrown).  
 
 #### Parameters
 
@@ -233,7 +229,7 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * `string $data`
 
 ### `write()`
-Writes in a file.
+Writes in a file.  
 
 #### Parameters
 
@@ -242,7 +238,7 @@ Writes in a file.
 * `bool $append = false`
 
 ### `chown()`
-Sets owner (and group) of a file.
+Sets owner (and group) of a file.  
 
 #### Parameters
 
@@ -253,7 +249,7 @@ Sets owner (and group) of a file.
 #### Return type : `bool`
 
 ### `chmod()`
-Sets a file's permissions.
+Sets a file's permissions.  
 
 #### Parameters
 
@@ -263,8 +259,8 @@ Sets a file's permissions.
 #### Return type : `bool`
 
 ### `read()`
-Reads from a file.
-Returns null if the file doesn't exist.
+Reads from a file.  
+Returns null if the file doesn't exist.  
 
 #### Parameters
 
@@ -273,7 +269,7 @@ Returns null if the file doesn't exist.
 #### Return type : `?string`
 
 ### `hasPermission()`
-Returns true if the file as the exact specified permissions.
+Returns true if the file as the exact specified permissions.  
 
 #### Parameters
 
@@ -283,8 +279,8 @@ Returns true if the file as the exact specified permissions.
 #### Return type : `?bool`
 
 ### `getExtension()`
-Returns the last part of a (*.{ext}) string.
-Returns null if no '.' is found.
+Returns the last part of a (*.{ext}) string.  
+Returns null if no '.' is found.  
 
 #### Parameters
 
@@ -293,7 +289,7 @@ Returns null if no '.' is found.
 #### Return type : `?string`
 
 ### `permissions()`
-Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
+Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.  
 
 #### Parameters
 
@@ -302,7 +298,7 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 #### Return type : `int|false|null`
 
 ### `permissionsString()`
-Returns a permissions string like in a `ls -la` command.
+Returns a permissions string like in a `ls -la` command.  
 
 #### Parameters
 

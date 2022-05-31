@@ -4,19 +4,19 @@
 
 ## Public methods
 
-* [getContent](#getContent)() : Gets the file content
-* [getFilename](#getFilename)() : Gets the file name
+* [getContent](#getContent)() : ...
+* [getFilename](#getFilename)() : ...
 * [getType](#getType)()
 
 ## Public methods
 
 ### `getContent()`
-Gets the file content
+Gets the file content  
 
 #### Return type : `string`
 
 ### `getFilename()`
-Gets the file name
+Gets the file name  
 
 #### Return type : `string`
 

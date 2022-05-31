@@ -2,18 +2,18 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoTransaction`
 
-A PdoRequester with transactions. The queries are 
+A PdoRequester with transactions...
 ## Public methods
 
 * [__construct](#__construct)()
 * [__destruct](#__destruct)()
-* [begin](#begin)() : Sends a beginTransaction() to PDO.
-* [commit](#commit)() : Sends a commit() to PDO.
-* [rollback](#rollback)() : Sends a rollBack() to PDO.
-* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHan
-* [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHan
-* [request](#request)() : Executes a parameterized SQL-query with the PdoHan
-* [getPdoHandler](#getPdoHandler)() : Gets the PdoHandler of this requester.
+* [begin](#begin)() : Sends a beginTransaction() to PDO...
+* [commit](#commit)() : Sends a commit() to PDO...
+* [rollback](#rollback)() : Sends a rollBack() to PDO...
+* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHandler...
+* [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHandler multiple times (one ...
+* [request](#request)() : Executes a parameterized SQL-query with the PdoHandler and returns the resu...
+* [getPdoHandler](#getPdoHandler)() : Gets the PdoHandler of this requester...
 
 ## Public methods
 
@@ -25,16 +25,16 @@ A PdoRequester with transactions. The queries are
 
 ### `__destruct()`
 ### `begin()`
-Sends a beginTransaction() to PDO.
+Sends a beginTransaction() to PDO.  
 
 ### `commit()`
-Sends a commit() to PDO.
+Sends a commit() to PDO.  
 
 ### `rollback()`
-Sends a rollBack() to PDO.
+Sends a rollBack() to PDO.  
 
 ### `execute()`
-Executes a parameterized SQL-query with the PdoHandler.
+Executes a parameterized SQL-query with the PdoHandler.  
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Executes a parameterized SQL-query with the PdoHandler.
 #### Return type : `bool`
 
 ### `executeMultiple()`
-Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
+Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).  
 
 #### Parameters
 
@@ -55,7 +55,7 @@ Executes a parameterized SQL-query with the PdoHandler multiple times (one time 
 #### Return type : `bool`
 
 ### `request()`
-Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
+Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.  
 
 #### Parameters
 
@@ -65,7 +65,7 @@ Executes a parameterized SQL-query with the PdoHandler and returns the result as
 #### Return type : `PDOStatement`
 
 ### `getPdoHandler()`
-Gets the PdoHandler of this requester.
+Gets the PdoHandler of this requester.  
 
 #### Return type : `Thor\Database\PdoExtension\PdoHandler`
 

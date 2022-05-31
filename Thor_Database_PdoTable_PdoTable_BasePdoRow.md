@@ -2,30 +2,30 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\BasePdoRow`
 
-Default implementor of PdoRowInterface.
+Default implementor of PdoRowInterface...
 ## Static methods
 
 * [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* at
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
 
 ## Public methods
 
 * [__construct](#__construct)()
 * [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* at
-* [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
+* [toPdoArray](#toPdoArray)() : PDOStatement::fetch()...
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array...
 * [getPrimary](#getPrimary)()
 * [getFormerPrimary](#getFormerPrimary)()
-* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as
+* [reset](#reset)() : ...
 * [getPrimaryString](#getPrimaryString)()
-* [setPrimary](#setPrimary)() : Sets primary key(s).
+* [setPrimary](#setPrimary)() : Sets primary key(s)...
 
 ## Static methods
 
@@ -33,7 +33,7 @@ Default implementor of PdoRowInterface.
 #### Return type : `array`
 
 ### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.  
 
 #### Return type : `array`
 
@@ -44,7 +44,7 @@ Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 #### Return type : `array`
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.
+Gets the PdoTable representing the table information of this PdoRowInterface.  
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
@@ -60,12 +60,12 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `array`
 
 ### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.  
 
 #### Return type : `array`
 
 ### `toPdoArray()`
-PDOStatement::fetch().
+PDOStatement::fetch().  
 
 #### Return type : `array`
 
@@ -76,13 +76,13 @@ PDOStatement::fetch().
 #### Return type : `array`
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.
+Gets the PdoTable representing the table information of this PdoRowInterface.  
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 ### `fromPdoArray()`
-This method hydrates the object from the $pdoArray array.
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+This method hydrates the object from the $pdoArray array.  
+If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.  
 
 #### Parameters
 
@@ -96,13 +96,13 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 #### Return type : `array`
 
 ### `reset()`
-Sets the PdoRowTrait SQL table row primary key  as synced with the DB
+Sets the PdoRowTrait SQL table row primary key  as synced with the DB  
 
 ### `getPrimaryString()`
 #### Return type : `string`
 
 ### `setPrimary()`
-Sets primary key(s).
+Sets primary key(s).  
 
 #### Parameters
 

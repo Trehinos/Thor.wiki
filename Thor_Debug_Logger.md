@@ -2,27 +2,26 @@
 
 **Namespace** : `Thor\Debug\Logger`
 
-Logger class for Thor.
-Provides a static context t
+Logger class for Thor...
 ## Static methods
 
-* [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger.
+* [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger...
 * [getLogLevel](#getLogLevel)()
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an 
-* [write](#write)() : Writes a message with the static Logger.
-* [get](#get)() : Gets the current static Logger.
-* [writeDebug](#writeDebug)() : Writes data encoded into JSON with the static Logg
+* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level...
+* [write](#write)() : Writes a message with the static Logger...
+* [get](#get)() : Gets the current static Logger...
+* [writeDebug](#writeDebug)() : Writes data encoded into JSON with the static Logger...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger.
+* [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger...
 * [getLogLevel](#getLogLevel)()
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an 
-* [write](#write)() : Writes a message with the static Logger.
+* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level...
+* [write](#write)() : Writes a message with the static Logger...
 * [log](#log)()
-* [get](#get)() : Gets the current static Logger.
-* [writeDebug](#writeDebug)() : Writes data encoded into JSON with the static Logg
+* [get](#get)() : Gets the current static Logger...
+* [writeDebug](#writeDebug)() : Writes data encoded into JSON with the static Logger...
 * [emergency](#emergency)()
 * [alert](#alert)()
 * [critical](#critical)()
@@ -35,7 +34,7 @@ Provides a static context t
 ## Static methods
 
 ### `setDefaultLogger()`
-Sets the static Logger.
+Sets the static Logger.  
 
 #### Parameters
 
@@ -49,8 +48,8 @@ Sets the static Logger.
 #### Return type : `Thor\Debug\LogLevel`
 
 ### `logThrowable()`
-Logs a Throwable : the message is written with an LogLevel::ERROR level.
-The details are written with the LogLevel::DEBUG level.
+Logs a Throwable : the message is written with an LogLevel::ERROR level.  
+The details are written with the LogLevel::DEBUG level.  
 
 #### Parameters
 
@@ -59,7 +58,7 @@ The details are written with the LogLevel::DEBUG level.
 #### Return type : `string`
 
 ### `write()`
-Writes a message with the static Logger.
+Writes a message with the static Logger.  
 
 #### Parameters
 
@@ -69,7 +68,7 @@ Writes a message with the static Logger.
 * `bool $print = false`
 
 ### `get()`
-Gets the current static Logger.
+Gets the current static Logger.  
 
 #### Parameters
 
@@ -80,7 +79,7 @@ Gets the current static Logger.
 #### Return type : `self`
 
 ### `writeDebug()`
-Writes data encoded into JSON with the static Logger.
+Writes data encoded into JSON with the static Logger.  
 
 #### Parameters
 
@@ -100,7 +99,7 @@ Writes data encoded into JSON with the static Logger.
 * `?string $filename = null`
 
 ### `setDefaultLogger()`
-Sets the static Logger.
+Sets the static Logger.  
 
 #### Parameters
 
@@ -114,8 +113,8 @@ Sets the static Logger.
 #### Return type : `Thor\Debug\LogLevel`
 
 ### `logThrowable()`
-Logs a Throwable : the message is written with an LogLevel::ERROR level.
-The details are written with the LogLevel::DEBUG level.
+Logs a Throwable : the message is written with an LogLevel::ERROR level.  
+The details are written with the LogLevel::DEBUG level.  
 
 #### Parameters
 
@@ -124,7 +123,7 @@ The details are written with the LogLevel::DEBUG level.
 #### Return type : `string`
 
 ### `write()`
-Writes a message with the static Logger.
+Writes a message with the static Logger.  
 
 #### Parameters
 
@@ -141,7 +140,7 @@ Writes a message with the static Logger.
 * `array $context = []`
 
 ### `get()`
-Gets the current static Logger.
+Gets the current static Logger.  
 
 #### Parameters
 
@@ -152,7 +151,7 @@ Gets the current static Logger.
 #### Return type : `self`
 
 ### `writeDebug()`
-Writes data encoded into JSON with the static Logger.
+Writes data encoded into JSON with the static Logger.  
 
 #### Parameters
 

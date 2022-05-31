@@ -2,12 +2,12 @@
 
 **Namespace** : `Thor\Database\PdoTable\SchemaHelper`
 
-This class provides methods to execute DQL stateme
+This class provides methods to execute DQL statements from a PdoAttributesR...
 ## Public methods
 
 * [__construct](#__construct)()
-* [createTable](#createTable)() : Create the table in the database.
-* [dropTable](#dropTable)() : Drop the table in the database.
+* [createTable](#createTable)() : Create the table in the database...
+* [dropTable](#dropTable)() : Drop the table in the database...
 
 ## Public methods
 
@@ -20,12 +20,12 @@ This class provides methods to execute DQL stateme
 * `bool $isDebug = false`
 
 ### `createTable()`
-Create the table in the database.
+Create the table in the database.  
 
 #### Return type : `string|bool`
 
 ### `dropTable()`
-Drop the table in the database.
+Drop the table in the database.  
 
 #### Return type : `string|bool`
 

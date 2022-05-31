@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Framework\Factories\HttpServerFactory`
 
-A factory to create HttpServers.
+A factory to create HttpServers...
 ## Static methods
 
 * [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)()

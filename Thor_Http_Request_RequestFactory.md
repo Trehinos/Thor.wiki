@@ -5,7 +5,7 @@
 ## Static methods
 
 * [get](#get)()
-* [http11Request](#http11Request)() : Performs a Request::create() with some default hea
+* [http11Request](#http11Request)() : ...
 * [head](#head)()
 * [post](#post)()
 * [formPost](#formPost)()
@@ -17,7 +17,7 @@
 ## Public methods
 
 * [get](#get)()
-* [http11Request](#http11Request)() : Performs a Request::create() with some default hea
+* [http11Request](#http11Request)() : ...
 * [head](#head)()
 * [post](#post)()
 * [formPost](#formPost)()
@@ -37,9 +37,9 @@
 #### Return type : `Thor\Http\Request\Request`
 
 ### `http11Request()`
-Performs a Request::create() with some default headers
-Host: $uri->getHost()
-Content-length: strlen($data)
+Performs a Request::create() with some default headers  
+Host: $uri->getHost()  
+Content-length: strlen($data)  
 
 #### Parameters
 
@@ -126,9 +126,9 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `http11Request()`
-Performs a Request::create() with some default headers
-Host: $uri->getHost()
-Content-length: strlen($data)
+Performs a Request::create() with some default headers  
+Host: $uri->getHost()  
+Content-length: strlen($data)  
 
 #### Parameters
 

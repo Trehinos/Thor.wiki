@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Http\Request\UploadedFile`
 
-This class can be used to manage files uploaded by
+This class can be used to manage files uploaded by an HTML form...
 ## Static methods
 
 * [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...
@@ -23,8 +23,8 @@ This class can be used to manage files uploaded by
 ## Static methods
 
 ### `normalizeFiles()`
-Translate the original $_FILES[field][name] = [...]
-to an $array[name] = UploadedFile(...).
+Translate the original $_FILES[field][name] = [...]  
+to an $array[name] = UploadedFile(...).  
 
 #### Parameters
 
@@ -59,8 +59,8 @@ to an $array[name] = UploadedFile(...).
 * `?string $clientMediaType = null`
 
 ### `normalizeFiles()`
-Translate the original $_FILES[field][name] = [...]
-to an $array[name] = UploadedFile(...).
+Translate the original $_FILES[field][name] = [...]  
+to an $array[name] = UploadedFile(...).  
 
 #### Parameters
 

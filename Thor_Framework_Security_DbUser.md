@@ -2,14 +2,14 @@
 
 **Namespace** : `Thor\Framework\Security\DbUser`
 
-This extension of BaseUser gives a way to have an 
+This extension of BaseUser gives a way to have an Identity stored in DB...
 ## Static methods
 
 * [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* at
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
 
 ## Public methods
 
@@ -17,7 +17,7 @@ This extension of BaseUser gives a way to have an
 * [setUsername](#setUsername)()
 * [setPwdHashFrom](#setPwdHashFrom)()
 * [getIdentifier](#getIdentifier)()
-* [isPassword](#isPassword)() : Returns true if the specified clear password corre
+* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's passwor...
 * [hasPassword](#hasPassword)()
 * [hasPermission](#hasPermission)()
 * [addPermission](#addPermission)()
@@ -28,19 +28,19 @@ This extension of BaseUser gives a way to have an
 * [getParameter](#getParameter)()
 * [getParameters](#getParameters)()
 * [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* at
-* [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
+* [toPdoArray](#toPdoArray)() : PDOStatement::fetch()...
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array...
 * [getPrimary](#getPrimary)()
 * [getFormerPrimary](#getFormerPrimary)()
-* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as
+* [reset](#reset)() : ...
 * [getPrimaryString](#getPrimaryString)()
-* [setPrimary](#setPrimary)() : Sets primary key(s).
-* [getPublicId](#getPublicId)() : Gets the public_id of this class.
-* [generatePublicId](#generatePublicId)() : Generates a new GUID formatted public_id..
+* [setPrimary](#setPrimary)() : Sets primary key(s)...
+* [getPublicId](#getPublicId)() : Gets the public_id of this class...
+* [generatePublicId](#generatePublicId)() : Generates a new GUID formatted public_id...
 
 ## Static methods
 
@@ -48,7 +48,7 @@ This extension of BaseUser gives a way to have an
 #### Return type : `array`
 
 ### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.  
 
 #### Return type : `array`
 
@@ -59,7 +59,7 @@ Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 #### Return type : `array`
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.
+Gets the PdoTable representing the table information of this PdoRowInterface.  
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
@@ -90,7 +90,7 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `string`
 
 ### `isPassword()`
-Returns true if the specified clear password correspond this user's password.
+Returns true if the specified clear password correspond this user's password.  
 
 #### Parameters
 
@@ -146,12 +146,12 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `array`
 
 ### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.  
 
 #### Return type : `array`
 
 ### `toPdoArray()`
-PDOStatement::fetch().
+PDOStatement::fetch().  
 
 #### Return type : `array`
 
@@ -162,13 +162,13 @@ PDOStatement::fetch().
 #### Return type : `array`
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.
+Gets the PdoTable representing the table information of this PdoRowInterface.  
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 ### `fromPdoArray()`
-This method hydrates the object from the $pdoArray array.
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+This method hydrates the object from the $pdoArray array.  
+If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.  
 
 #### Parameters
 
@@ -182,24 +182,24 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 #### Return type : `array`
 
 ### `reset()`
-Sets the PdoRowTrait SQL table row primary key  as synced with the DB
+Sets the PdoRowTrait SQL table row primary key  as synced with the DB  
 
 ### `getPrimaryString()`
 #### Return type : `string`
 
 ### `setPrimary()`
-Sets primary key(s).
+Sets primary key(s).  
 
 #### Parameters
 
 * `array $primary`
 
 ### `getPublicId()`
-Gets the public_id of this class.
+Gets the public_id of this class.  
 
 #### Return type : `?string`
 
 ### `generatePublicId()`
-Generates a new GUID formatted public_id..
+Generates a new GUID formatted public_id..  
 
 

@@ -2,15 +2,15 @@
 
 **Namespace** : `Thor\Validation\ValidatorInterface`
 
-Defines a way to validate data.
+Defines a way to validate data...
 ## Public methods
 
-* [isValid](#isValid)() : Returns true if the value is valid for this Valida
+* [isValid](#isValid)() : Returns true if the value is valid for this Validator...
 
 ## Public methods
 
 ### `isValid()`
-Returns true if the value is valid for this Validator.
+Returns true if the value is valid for this Validator.  
 
 #### Parameters
 

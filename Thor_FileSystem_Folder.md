@@ -2,32 +2,30 @@
 
 **Namespace** : `Thor\FileSystem\Folder`
 
-Static utilities to perform operations on folders.
+Static utilities to perform operations on folders...
 ## Static methods
 
-* [removeTree](#removeTree)() : Removes all elements in the corresponding $path an
+* [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all...
 * [isSpecial](#isSpecial)()
-* [copyTree](#copyTree)() : Copies the specified path to $dest.
-* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path fo
-* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does
+* [copyTree](#copyTree)() : Copies the specified path to $dest...
+* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder...
+* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist...
 * [fileList](#fileList)()
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
-Returns true if t
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty...
 
 ## Public methods
 
-* [removeTree](#removeTree)() : Removes all elements in the corresponding $path an
-* [copyTree](#copyTree)() : Copies the specified path to $dest.
-* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path fo
-* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does
+* [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all...
+* [copyTree](#copyTree)() : Copies the specified path to $dest...
+* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder...
+* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist...
 * [fileList](#fileList)()
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
-Returns true if t
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty...
 
 ## Static methods
 
 ### `removeTree()`
-Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+Removes all elements in the corresponding $path and returns an array of all files effectively deleted.  
 
 #### Parameters
 
@@ -47,7 +45,7 @@ Removes all elements in the corresponding $path and returns an array of all file
 #### Return type : `bool`
 
 ### `copyTree()`
-Copies the specified path to $dest.
+Copies the specified path to $dest.  
 
 #### Parameters
 
@@ -55,7 +53,7 @@ Copies the specified path to $dest.
 * `string $dest`
 
 ### `mapFiles()`
-Performs an operation on each file in the $path folder. Recursively.
+Performs an operation on each file in the $path folder. Recursively.  
 
 #### Parameters
 
@@ -64,7 +62,7 @@ Performs an operation on each file in the $path folder. Recursively.
 * `mixed $functionArguments = ""`
 
 ### `createIfNotExists()`
-Creates (a) folder(s) recursively if the path does not exist.
+Creates (a) folder(s) recursively if the path does not exist.  
 
 #### Parameters
 
@@ -80,8 +78,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `array`
 
 ### `removeIfEmpty()`
-Removes a folder if it is empty.
-Returns true if the folder is effectively deleted.
+Removes a folder if it is empty.  
+Returns true if the folder is effectively deleted.  
 
 #### Parameters
 
@@ -93,7 +91,7 @@ Returns true if the folder is effectively deleted.
 ## Public methods
 
 ### `removeTree()`
-Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+Removes all elements in the corresponding $path and returns an array of all files effectively deleted.  
 
 #### Parameters
 
@@ -106,7 +104,7 @@ Removes all elements in the corresponding $path and returns an array of all file
 #### Return type : `array`
 
 ### `copyTree()`
-Copies the specified path to $dest.
+Copies the specified path to $dest.  
 
 #### Parameters
 
@@ -114,7 +112,7 @@ Copies the specified path to $dest.
 * `string $dest`
 
 ### `mapFiles()`
-Performs an operation on each file in the $path folder. Recursively.
+Performs an operation on each file in the $path folder. Recursively.  
 
 #### Parameters
 
@@ -123,7 +121,7 @@ Performs an operation on each file in the $path folder. Recursively.
 * `mixed $functionArguments = ""`
 
 ### `createIfNotExists()`
-Creates (a) folder(s) recursively if the path does not exist.
+Creates (a) folder(s) recursively if the path does not exist.  
 
 #### Parameters
 
@@ -139,8 +137,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `array`
 
 ### `removeIfEmpty()`
-Removes a folder if it is empty.
-Returns true if the folder is effectively deleted.
+Removes a folder if it is empty.  
+Returns true if the folder is effectively deleted.  
 
 #### Parameters
 

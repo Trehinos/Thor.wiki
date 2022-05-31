@@ -2,23 +2,22 @@
 
 **Namespace** : `Thor\Http\Routing\Route`
 
-Describes a route.
-This class is intended to recog
+Describes a route...
 ## Public methods
 
 * [__construct](#__construct)()
-* [getRouteName](#getRouteName)() : The name of this route.
-* [setControllerClass](#setControllerClass)() : Sets the class to instantiate when this route matc
-* [setControllerMethod](#setControllerMethod)() : Sets the method to execute when this route matches
-* [matches](#matches)() : Returns true if this route matches the specified p
-* [url](#url)() : Gets a URL corresponding this route with provided 
-* [getPath](#getPath)() : Gets this route's path.
-* [getMethod](#getMethod)() : Gets the HttpMethod(s) which matches this route.
-* [getAllowedMethods](#getAllowedMethods)() : Gets the allowed methods names.
-* [getParameters](#getParameters)() : Gets the route parameters.
-* [getFilledParams](#getFilledParams)() : Gets the route parameters with their values from t
-* [getControllerClass](#getControllerClass)() : Gets the class to instantiate when this route matc
-* [getControllerMethod](#getControllerMethod)() : Gets the method to execute when this route matches
+* [getRouteName](#getRouteName)() : The name of this route...
+* [setControllerClass](#setControllerClass)() : Sets the class to instantiate when this route matches the request...
+* [setControllerMethod](#setControllerMethod)() : Sets the method to execute when this route matches the request...
+* [matches](#matches)() : Returns true if this route matches the specified path...
+* [url](#url)() : Gets a URL corresponding this route with provided parameters...
+* [getPath](#getPath)() : Gets this route's path...
+* [getMethod](#getMethod)() : Gets the HttpMethod(s) which matches this route...
+* [getAllowedMethods](#getAllowedMethods)() : Gets the allowed methods names...
+* [getParameters](#getParameters)() : Gets the route parameters...
+* [getFilledParams](#getFilledParams)() : Gets the route parameters with their values from the matched Request...
+* [getControllerClass](#getControllerClass)() : Gets the class to instantiate when this route matches the request...
+* [getControllerMethod](#getControllerMethod)() : Gets the method to execute when this route matches the request...
 
 ## Public methods
 
@@ -34,26 +33,26 @@ This class is intended to recog
 * `?Thor\Security\Authorization\Authorization $authorization = null`
 
 ### `getRouteName()`
-The name of this route.
+The name of this route.  
 
 #### Return type : `?string`
 
 ### `setControllerClass()`
-Sets the class to instantiate when this route matches the request.
+Sets the class to instantiate when this route matches the request.  
 
 #### Parameters
 
 * `?string $controllerClass`
 
 ### `setControllerMethod()`
-Sets the method to execute when this route matches the request.
+Sets the method to execute when this route matches the request.  
 
 #### Parameters
 
 * `?string $controllerMethod`
 
 ### `matches()`
-Returns true if this route matches the specified path.
+Returns true if this route matches the specified path.  
 
 #### Parameters
 
@@ -62,7 +61,7 @@ Returns true if this route matches the specified path.
 #### Return type : `bool`
 
 ### `url()`
-Gets a URL corresponding this route with provided parameters.
+Gets a URL corresponding this route with provided parameters.  
 
 #### Parameters
 
@@ -71,37 +70,37 @@ Gets a URL corresponding this route with provided parameters.
 #### Return type : `string`
 
 ### `getPath()`
-Gets this route's path.
+Gets this route's path.  
 
 #### Return type : `?string`
 
 ### `getMethod()`
-Gets the HttpMethod(s) which matches this route.
+Gets the HttpMethod(s) which matches this route.  
 
 #### Return type : `Thor\Http\Request\HttpMethod|array`
 
 ### `getAllowedMethods()`
-Gets the allowed methods names.
+Gets the allowed methods names.  
 
 #### Return type : `array`
 
 ### `getParameters()`
-Gets the route parameters.
+Gets the route parameters.  
 
 #### Return type : `array`
 
 ### `getFilledParams()`
-Gets the route parameters with their values from the matched Request.
+Gets the route parameters with their values from the matched Request.  
 
 #### Return type : `array`
 
 ### `getControllerClass()`
-Gets the class to instantiate when this route matches the request.
+Gets the class to instantiate when this route matches the request.  
 
 #### Return type : `?string`
 
 ### `getControllerMethod()`
-Gets the method to execute when this route matches the request.
+Gets the method to execute when this route matches the request.  
 
 #### Return type : `?string`
 

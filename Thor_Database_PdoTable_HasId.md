@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoTable\HasId`
 
-Adds an "id" column to a PdoRowInterface.
+Adds an "id" column to a PdoRowInterface...
 ## Public methods
 
 * [getId](#getId)()

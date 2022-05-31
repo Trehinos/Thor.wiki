@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Http\Message`
 
-Default base implementation of MessageInterface.
+Default base implementation of MessageInterface...
 ## Public methods
 
 * [__construct](#__construct)()

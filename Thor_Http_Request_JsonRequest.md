@@ -2,21 +2,21 @@
 
 **Namespace** : `Thor\Http\Request\JsonRequest`
 
-A class too create Json APIs.
+A class too create Json APIs...
 ## Static methods
 
-* [encode](#encode)() : Encodes specified data to JSON.
-* [decode](#decode)() : Decodes the specified JSON string to a scalar or a
-* [create](#create)() : Creates a new Request with some parameters as opti
+* [encode](#encode)() : Encodes specified data to JSON...
+* [decode](#decode)() : Decodes the specified JSON string to a scalar or an array...
+* [create](#create)() : Creates a new Request with some parameters as optionals...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [encode](#encode)() : Encodes specified data to JSON.
-* [getData](#getData)() : Get data as a decoded JSON (it can be any scalar o
-* [decode](#decode)() : Decodes the specified JSON string to a scalar or a
-* [create](#create)() : Creates a new Request with some parameters as opti
-* [getRaw](#getRaw)() : Gets the string corresponding the current request.
+* [encode](#encode)() : Encodes specified data to JSON...
+* [getData](#getData)() : Get data as a decoded JSON (it can be any scalar or array)...
+* [decode](#decode)() : Decodes the specified JSON string to a scalar or an array...
+* [create](#create)() : Creates a new Request with some parameters as optionals...
+* [getRaw](#getRaw)() : Gets the string corresponding the current request...
 * [getRequestTarget](#getRequestTarget)()
 * [withRequestTarget](#withRequestTarget)()
 * [getMethod](#getMethod)()
@@ -38,7 +38,7 @@ A class too create Json APIs.
 ## Static methods
 
 ### `encode()`
-Encodes specified data to JSON.
+Encodes specified data to JSON.  
 
 #### Parameters
 
@@ -47,7 +47,7 @@ Encodes specified data to JSON.
 #### Return type : `string`
 
 ### `decode()`
-Decodes the specified JSON string to a scalar or an array.
+Decodes the specified JSON string to a scalar or an array.  
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Decodes the specified JSON string to a scalar or an array.
 #### Return type : `array|string|int|float|bool|null`
 
 ### `create()`
-Creates a new Request with some parameters as optionals.
+Creates a new Request with some parameters as optionals.  
 
 #### Parameters
 
@@ -81,7 +81,7 @@ Creates a new Request with some parameters as optionals.
 * `Thor\Http\ProtocolVersion $version = (...)`
 
 ### `encode()`
-Encodes specified data to JSON.
+Encodes specified data to JSON.  
 
 #### Parameters
 
@@ -90,12 +90,12 @@ Encodes specified data to JSON.
 #### Return type : `string`
 
 ### `getData()`
-Get data as a decoded JSON (it can be any scalar or array).
+Get data as a decoded JSON (it can be any scalar or array).  
 
 #### Return type : `array|string|int|float|bool|null`
 
 ### `decode()`
-Decodes the specified JSON string to a scalar or an array.
+Decodes the specified JSON string to a scalar or an array.  
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Decodes the specified JSON string to a scalar or an array.
 #### Return type : `array|string|int|float|bool|null`
 
 ### `create()`
-Creates a new Request with some parameters as optionals.
+Creates a new Request with some parameters as optionals.  
 
 #### Parameters
 
@@ -117,7 +117,7 @@ Creates a new Request with some parameters as optionals.
 #### Return type : `self`
 
 ### `getRaw()`
-Gets the string corresponding the current request.
+Gets the string corresponding the current request.  
 
 #### Return type : `string`
 

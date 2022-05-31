@@ -2,11 +2,11 @@
 
 **Namespace** : `Thor\Http\Server\ControllerHandler`
 
-Handles a request by instantiating a controller an
+Handles a request by instantiating a controller and sending its response...
 ## Public methods
 
 * [__construct](#__construct)()
-* [handle](#handle)() : Instantiate the controller class from the Route gi
+* [handle](#handle)() : Instantiate the controller class from the Route given in the constructor an...
 
 ## Public methods
 
@@ -17,7 +17,7 @@ Handles a request by instantiating a controller an
 * `Thor\Http\Routing\Route $route`
 
 ### `handle()`
-Instantiate the controller class from the Route given in the constructor and returns its response.
+Instantiate the controller class from the Route given in the constructor and returns its response.  
 
 #### Parameters
 

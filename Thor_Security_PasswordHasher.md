@@ -2,23 +2,23 @@
 
 **Namespace** : `Thor\Security\PasswordHasher`
 
-A utility class to generate and test hashed passwo
+A utility class to generate and test hashed passwords...
 ## Static methods
 
-* [hashPassword](#hashPassword)() : Hash a password and returns the hash.
-* [verify](#verify)() : Verify if a password correspond a hash.
+* [hashPassword](#hashPassword)() : Hash a password and returns the hash...
+* [verify](#verify)() : Verify if a password correspond a hash...
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [hashPassword](#hashPassword)() : Hash a password and returns the hash.
-* [verify](#verify)() : Verify if a password correspond a hash.
-* [hash](#hash)() : Hash a password and returns it.
+* [hashPassword](#hashPassword)() : Hash a password and returns the hash...
+* [verify](#verify)() : Verify if a password correspond a hash...
+* [hash](#hash)() : Hash a password and returns it...
 
 ## Static methods
 
 ### `hashPassword()`
-Hash a password and returns the hash.
+Hash a password and returns the hash.  
 
 #### Parameters
 
@@ -29,7 +29,7 @@ Hash a password and returns the hash.
 #### Return type : `string`
 
 ### `verify()`
-Verify if a password correspond a hash.
+Verify if a password correspond a hash.  
 
 #### Parameters
 
@@ -48,7 +48,7 @@ Verify if a password correspond a hash.
 * `array $options = []`
 
 ### `hashPassword()`
-Hash a password and returns the hash.
+Hash a password and returns the hash.  
 
 #### Parameters
 
@@ -59,7 +59,7 @@ Hash a password and returns the hash.
 #### Return type : `string`
 
 ### `verify()`
-Verify if a password correspond a hash.
+Verify if a password correspond a hash.  
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Verify if a password correspond a hash.
 #### Return type : `bool`
 
 ### `hash()`
-Hash a password and returns it.
+Hash a password and returns it.  
 
 #### Parameters
 

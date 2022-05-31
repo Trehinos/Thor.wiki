@@ -2,22 +2,21 @@
 
 **Namespace** : `Thor\Cache\Cache`
 
-This class represents a memory cache and a contain
+This class represents a memory cache and a container...
 ## Public methods
 
-* [__construct](#__construct)() : Construct a memory cache.
-The container will be na
+* [__construct](#__construct)() : Construct a memory cache...
 * [get](#get)()
 * [has](#has)()
-* [hasExpired](#hasExpired)() : Returns true if the cache item has expired.
-* [multiple](#multiple)() : Executes the callable for each element in $items.
+* [hasExpired](#hasExpired)() : Returns true if the cache item has expired...
+* [multiple](#multiple)() : Executes the callable for each element in $items...
 * [set](#set)()
 * [delete](#delete)()
 * [clear](#clear)()
 * [getMultiple](#getMultiple)()
 * [setMultiple](#setMultiple)()
 * [deleteMultiple](#deleteMultiple)()
-* [getValue](#getValue)() : Gets the container items.
+* [getValue](#getValue)() : Gets the container items...
 * [setItem](#setItem)()
 * [getItem](#getItem)()
 * [hasItem](#hasItem)()
@@ -29,8 +28,8 @@ The container will be na
 ## Public methods
 
 ### `__construct()`
-Construct a memory cache.
-The container will be named "Memory Cache".
+Construct a memory cache.  
+The container will be named "Memory Cache".  
 
 #### Parameters
 
@@ -52,7 +51,7 @@ The container will be named "Memory Cache".
 #### Return type : `bool`
 
 ### `hasExpired()`
-Returns true if the cache item has expired.
+Returns true if the cache item has expired.  
 
 #### Parameters
 
@@ -61,7 +60,7 @@ Returns true if the cache item has expired.
 #### Return type : `bool`
 
 ### `multiple()`
-Executes the callable for each element in $items.
+Executes the callable for each element in $items.  
 
 #### Parameters
 
@@ -113,7 +112,7 @@ Executes the callable for each element in $items.
 #### Return type : `bool`
 
 ### `getValue()`
-Gets the container items.
+Gets the container items.  
 
 #### Return type : `Thor\Structures\Collection\Collection`
 

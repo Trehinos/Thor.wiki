@@ -2,25 +2,29 @@
 
 **Namespace** : `Thor\Tools\Strings`
 
-Provides static methods to operate on strings.
+Provides static methods to operate on strings...
 ## Static methods
 
-* [split](#split)() : Split a first element (head) and the rest of the s
+* [split](#split)() : Split a first element (head) and the rest of the string (tail) against a sp...
 * [interpolate](#interpolate)()
-* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$
-* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,  
+- otherwi...
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,  
+- otherwi...
 
 ## Public methods
 
-* [split](#split)() : Split a first element (head) and the rest of the s
+* [split](#split)() : Split a first element (head) and the rest of the string (tail) against a sp...
 * [interpolate](#interpolate)()
-* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$
-* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,  
+- otherwi...
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,  
+- otherwi...
 
 ## Static methods
 
 ### `split()`
-Split a first element (head) and the rest of the string (tail) against a specified delimiter.
+Split a first element (head) and the rest of the string (tail) against a specified delimiter.  
 
 #### Parameters
 
@@ -40,8 +44,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 #### Return type : `string`
 
 ### `prefix()`
-- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
-- otherwise : returns `''`.
+- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,  
+- otherwise : returns `''`.  
 
 #### Parameters
 
@@ -51,8 +55,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 #### Return type : `string`
 
 ### `suffix()`
-- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
-- otherwise : returns `''`.
+- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,  
+- otherwise : returns `''`.  
 
 #### Parameters
 
@@ -65,7 +69,7 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 ## Public methods
 
 ### `split()`
-Split a first element (head) and the rest of the string (tail) against a specified delimiter.
+Split a first element (head) and the rest of the string (tail) against a specified delimiter.  
 
 #### Parameters
 
@@ -85,8 +89,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 #### Return type : `string`
 
 ### `prefix()`
-- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
-- otherwise : returns `''`.
+- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,  
+- otherwise : returns `''`.  
 
 #### Parameters
 
@@ -96,8 +100,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 #### Return type : `string`
 
 ### `suffix()`
-- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
-- otherwise : returns `''`.
+- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,  
+- otherwise : returns `''`.  
 
 #### Parameters
 

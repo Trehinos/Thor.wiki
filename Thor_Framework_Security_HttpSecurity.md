@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Framework\Security\HttpSecurity`
 
-Default HTTP security context.
+Default HTTP security context...
 ## Public methods
 
 * [__construct](#__construct)()

@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Security\Identity\MultipleProvider`
 
-Gives a way to look for an Identity in multiple Pr
+Gives a way to look for an Identity in multiple Providers...
 ## Public methods
 
 * [__construct](#__construct)()

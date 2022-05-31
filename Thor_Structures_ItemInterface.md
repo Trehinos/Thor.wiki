@@ -2,21 +2,21 @@
 
 **Namespace** : `Thor\Structures\ItemInterface`
 
-Interface for a Container Item.
+Interface for a Container Item...
 ## Public methods
 
-* [getKey](#getKey)() : Gets the key of the Item.
-* [getValue](#getValue)() : Gets the item's value.
+* [getKey](#getKey)() : Gets the key of the Item...
+* [getValue](#getValue)() : Gets the item's value...
 
 ## Public methods
 
 ### `getKey()`
-Gets the key of the Item.
+Gets the key of the Item.  
 
 #### Return type : `string`
 
 ### `getValue()`
-Gets the item's value.
+Gets the item's value.  
 
 #### Return type : `mixed`
 
