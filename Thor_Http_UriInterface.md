@@ -231,8 +231,6 @@ established TCP and UDP port ranges.
 A null value provided for the port is equivalent to removing the port
 information.
 
-removes the port information.
-
 #### Parameters
 
 * `?int $port`

@@ -56,8 +56,6 @@
 ### `fromFile()`
 Gets the configuration from a file in the resources' folder.
 
-If true, search in the res/static/ folder.
-
 #### Parameters
 
 * `string $name`
@@ -110,8 +108,6 @@ If true, search in the res/static/ folder.
 
 ### `fromFile()`
 Gets the configuration from a file in the resources' folder.
-
-If true, search in the res/static/ folder.
 
 #### Parameters
 

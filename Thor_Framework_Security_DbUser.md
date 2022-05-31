@@ -29,7 +29,7 @@ This extension of BaseUser gives a way to have an Identity stored in DB...
 * [getParameters](#getParameters)()
 * [getIndexes](#getIndexes)()
 * [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
-* [toPdoArray](#toPdoArray)() : PDOStatement::fetch()...
+* [toPdoArray](#toPdoArray)()
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
@@ -193,8 +193,6 @@ Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 <hr>
 
 ### `toPdoArray()`
-PDOStatement::fetch().
-
 #### Return type : `array`
 
 <hr>

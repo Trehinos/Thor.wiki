@@ -16,7 +16,7 @@ Represents a class describing an SQL table...
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
 * [getIndexes](#getIndexes)()
-* [toPdoArray](#toPdoArray)() : PDOStatement::fetch()...
+* [toPdoArray](#toPdoArray)()
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array...
 * [reset](#reset)() : ...
 * [getPrimary](#getPrimary)()
@@ -73,8 +73,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 <hr>
 
 ### `toPdoArray()`
-PDOStatement::fetch().
-
 #### Return type : `array`
 
 <hr>

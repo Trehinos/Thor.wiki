@@ -41,9 +41,6 @@
 ### `http11Request()`
 Performs a Request::create() with some default headers
 
-Host: $uri->getHost()
-Content-length: strlen($data)
-
 #### Parameters
 
 * `Thor\Http\Request\HttpMethod $method`
@@ -148,9 +145,6 @@ Content-length: strlen($data)
 
 ### `http11Request()`
 Performs a Request::create() with some default headers
-
-Host: $uri->getHost()
-Content-length: strlen($data)
 
 #### Parameters
 

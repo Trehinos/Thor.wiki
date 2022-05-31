@@ -51,9 +51,6 @@ This method MUST be implemented in such a way as to retain the
 immutability of the message, and MUST return an instance that has the
 updated status and reason phrase.
 
-provided status code; if none is provided, implementations MAY
-use the defaults as suggested in the HTTP specification.
-
 #### Parameters
 
 * `Thor\Http\Response\HttpStatus $status`
@@ -123,18 +120,12 @@ header(sprintf('%s: %s', $name, $value), false);
 While header names are not case-sensitive, getHeaders() will preserve the
 exact case in which headers were originally specified.
 
-key MUST be a header name, and each value MUST be an array of strings
-for that header.
-
 #### Return type : `array`
 
 <hr>
 
 ### `hasHeader()`
 Checks if a header exists by the given case-insensitive name.
-
-name using a case-insensitive string comparison. Returns false if
-no matching header name is found in the message.
 
 #### Parameters
 
@@ -152,9 +143,6 @@ case-insensitive header name.
 
 If the header does not appear in the message, this method MUST return an
 empty array.
-
-header. If the header does not appear in the message, this method MUST
-return an empty array.
 
 #### Parameters
 
@@ -177,9 +165,6 @@ and supply your own delimiter when concatenating.
 
 If the header does not appear in the message, this method MUST return
 an empty string.
-
-concatenated together using a comma. If the header does not appear in
-the message, this method MUST return an empty string.
 
 #### Parameters
 

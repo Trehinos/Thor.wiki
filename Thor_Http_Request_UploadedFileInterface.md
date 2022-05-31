@@ -26,8 +26,6 @@ native PHP stream wrapper to work with such functions).
 If the moveTo() method has been called previously, this method MUST raise
 an exception.
 
-created.
-
 #### Return type : `Thor\Stream\StreamInterface`
 
 <hr>
@@ -56,8 +54,6 @@ used to ensure permissions and upload status are verified correctly.
 
 If you wish to move to a stream, use getStream(), as SAPI operations
 cannot guarantee writing to stream destinations.
-
-the second or subsequent call to the method.
 
 #### Parameters
 
@@ -101,8 +97,6 @@ application.
 Implementations SHOULD return the value stored in the "name" key of
 the file in the $_FILES array.
 
-was provided.
-
 #### Return type : `?string`
 
 <hr>
@@ -116,8 +110,6 @@ application.
 
 Implementations SHOULD return the value stored in the "type" key of
 the file in the $_FILES array.
-
-was provided.
 
 #### Return type : `?string`
 

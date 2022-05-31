@@ -18,8 +18,7 @@ Describes a data stream...
 * [write](#write)() : Write data to the stream...
 * [isReadable](#isReadable)() : Returns whether or not the stream is readable...
 * [read](#read)() : Read data from the stream...
-* [getContents](#getContents)() : Returns the remaining contents in a string
-  reading...
+* [getContents](#getContents)() : ...
 * [getMetadata](#getMetadata)() : Get stream metadata as an associative array or retrieve a specific key...
 
 ## Public methods
@@ -82,11 +81,6 @@ Returns whether or not the stream is seekable.
 ### `seek()`
 Seek to a position in the stream.
 
-based on the seek offset. Valid values are identical to the built-in
-PHP $whence values for `fseek()`.  SEEK_SET: Set position equal to
-offset bytes SEEK_CUR: Set position to current location plus offset
-SEEK_END: Set position to end-of-stream plus offset.
-
 #### Parameters
 
 * `int $offset`
@@ -130,10 +124,6 @@ Returns whether or not the stream is readable.
 ### `read()`
 Read data from the stream.
 
-them. Fewer than $length bytes may be returned if underlying stream
-call returns fewer bytes.
-if no bytes are available.
-
 #### Parameters
 
 * `int $length`
@@ -145,8 +135,6 @@ if no bytes are available.
 ### `getContents()`
 Returns the remaining contents in a string
 
-reading.
-
 #### Return type : `string`
 
 <hr>
@@ -156,9 +144,6 @@ Get stream metadata as an associative array or retrieve a specific key.
 
 The keys returned are identical to the keys returned from PHP's
 stream_get_meta_data() function.
-
-provided. Returns a specific key value if a key is provided and the
-value is found, or null if the key is not found.
 
 #### Parameters
 

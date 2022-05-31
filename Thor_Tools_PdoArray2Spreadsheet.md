@@ -6,7 +6,7 @@
 
 * [__construct](#__construct)()
 * [toXlsx](#toXlsx)()
-* [build](#build)() : ...
+* [build](#build)()
 
 ## Public methods
 
@@ -24,10 +24,6 @@
 <hr>
 
 ### `build()`
-<ul>
-<li>OPTION_NO_HEADERS</li>
-</ul>
-
 #### Parameters
 
 * `int $options = 0`
