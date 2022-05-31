@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Cli\Console\Console`
 
 A class to control Cli output.
-
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new Console with default mode.
@@ -15,8 +14,8 @@ A class to control Cli output.
 * [clear](#clear)() : Clear the screen
 * [write](#write)() : Print a text on the screen.
 * [writeFix](#writeFix)() : Print a text on the screen.
-* [writeInline](#writeInline)() : Print a text on the screen. And locate the cursor at the beginning of the same line.
-* [writeln](#writeln)() : Print a text on the screen. Then, print a new line.
+* [writeInline](#writeInline)() : Print a text on the screen. And locate the cursor 
+* [writeln](#writeln)() : Print a text on the screen. Then, print a new line
 * [echoes](#echoes)() : Write all the texts with specified modes/colors.
 
 ## Public methods

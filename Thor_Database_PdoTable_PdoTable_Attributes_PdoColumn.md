@@ -2,14 +2,12 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn`
 
-Describe a PdoColumn attribute. Use this attribute on a PdoRowInterface implementor
-to specify a column from which read and which to write data in the database.
-
+Describe a PdoColumn attribute. Use this attribute
 ## Public methods
 
 * [__construct](#__construct)()
-* [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this object callable.
-* [toSql](#toSql)() : Transforms the $phpValue to an SQL value with this object callable.
+* [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this 
+* [toSql](#toSql)() : Transforms the $phpValue to an SQL value with this
 * [getPhpType](#getPhpType)() : Gets the defined PHP type.
 * [isNullable](#isNullable)() : Returns true if this column is nullable.
 * [getDefault](#getDefault)() : The default value of this column.

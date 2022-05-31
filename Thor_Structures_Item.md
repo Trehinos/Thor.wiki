@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Structures\Item`
 
 Container's item default implementation.
-
 ## Public methods
 
 * [__construct](#__construct)()

@@ -2,57 +2,38 @@
 
 **Namespace** : `Thor\Stream\StreamInterface`
 
-Describes a data stream.  
-  Typically, an instance will wrap a PHP stream; this interface provides
-a wrapper around the most common operations, including serialization of
-the entire stream to a string.
-
+Describes a data stream.
+Typically, an instance wi
 ## Public methods
 
-* [__toString](#__toString)() : Reads all data from the stream into a string, from the beginning to end.  
-  This method MUST attempt to seek to the beginning of the stream before
-reading data and read the stream until the end is reached.  
-  Warning: This could attempt to load a large amount of data into memory.  
-  This method MUST NOT raise an exception in order to conform with PHP's
-string casting operations.
+* [__toString](#__toString)() : Reads all data from the stream into a string, from
 * [close](#close)() : Closes the stream and any underlying resources.
-* [detach](#detach)() : Separates any underlying resources from the stream.  
-  After the stream has been detached, the stream is in an unusable state.
+* [detach](#detach)() : Separates any underlying resources from the stream
 * [getSize](#getSize)() : Get the size of the stream if known.
-* [tell](#tell)() : Returns the current position of the file read/write pointer
-* [eof](#eof)() : Returns true if the stream is at the end of the stream.
+* [tell](#tell)() : Returns the current position of the file read/writ
+* [eof](#eof)() : Returns true if the stream is at the end of the st
 * [isSeekable](#isSeekable)() : Returns whether or not the stream is seekable.
-* [seek](#seek)() : Seek to a position in the stream.  
-  based on the seek offset. Valid values are identical to the built-in
-PHP $whence values for `fseek()`.  SEEK_SET: Set position equal to
-offset bytes SEEK_CUR: Set position to current location plus offset
-SEEK_END: Set position to end-of-stream plus offset.
-* [rewind](#rewind)() : Seek to the beginning of the stream.  
-  If the stream is not seekable, this method will raise an exception;
-otherwise, it will perform a seek(0).
+* [seek](#seek)() : Seek to a position in the stream.
+based on the see
+* [rewind](#rewind)() : Seek to the beginning of the stream.
+If the stream
 * [isWritable](#isWritable)() : Returns whether or not the stream is writable.
 * [write](#write)() : Write data to the stream.
 * [isReadable](#isReadable)() : Returns whether or not the stream is readable.
-* [read](#read)() : Read data from the stream.  
-  them. Fewer than $length bytes may be returned if underlying stream
-call returns fewer bytes.
-if no bytes are available.
-* [getContents](#getContents)() : Returns the remaining contents in a string  
-  reading.
-* [getMetadata](#getMetadata)() : Get stream metadata as an associative array or retrieve a specific key.  
-  The keys returned are identical to the keys returned from PHP's
-stream_get_meta_data() function.  
-  provided. Returns a specific key value if a key is provided and the
-value is found, or null if the key is not found.
+* [read](#read)() : Read data from the stream.
+them. Fewer than $lengt
+* [getContents](#getContents)() : Returns the remaining contents in a string
+reading
+* [getMetadata](#getMetadata)() : Get stream metadata as an associative array or ret
 
 ## Public methods
 
 ### `__toString()`
-Reads all data from the stream into a string, from the beginning to end.  
-  This method MUST attempt to seek to the beginning of the stream before
-reading data and read the stream until the end is reached.  
-  Warning: This could attempt to load a large amount of data into memory.  
-  This method MUST NOT raise an exception in order to conform with PHP's
+Reads all data from the stream into a string, from the beginning to end.
+This method MUST attempt to seek to the beginning of the stream before
+reading data and read the stream until the end is reached.
+Warning: This could attempt to load a large amount of data into memory.
+This method MUST NOT raise an exception in order to conform with PHP's
 string casting operations.
 
 #### Return type : `string`
@@ -61,8 +42,8 @@ string casting operations.
 Closes the stream and any underlying resources.
 
 ### `detach()`
-Separates any underlying resources from the stream.  
-  After the stream has been detached, the stream is in an unusable state.
+Separates any underlying resources from the stream.
+After the stream has been detached, the stream is in an unusable state.
 
 ### `getSize()`
 Get the size of the stream if known.
@@ -85,8 +66,8 @@ Returns whether or not the stream is seekable.
 #### Return type : `bool`
 
 ### `seek()`
-Seek to a position in the stream.  
-  based on the seek offset. Valid values are identical to the built-in
+Seek to a position in the stream.
+based on the seek offset. Valid values are identical to the built-in
 PHP $whence values for `fseek()`.  SEEK_SET: Set position equal to
 offset bytes SEEK_CUR: Set position to current location plus offset
 SEEK_END: Set position to end-of-stream plus offset.
@@ -97,8 +78,8 @@ SEEK_END: Set position to end-of-stream plus offset.
 * `int $whence = 0`
 
 ### `rewind()`
-Seek to the beginning of the stream.  
-  If the stream is not seekable, this method will raise an exception;
+Seek to the beginning of the stream.
+If the stream is not seekable, this method will raise an exception;
 otherwise, it will perform a seek(0).
 
 ### `isWritable()`
@@ -121,8 +102,8 @@ Returns whether or not the stream is readable.
 #### Return type : `bool`
 
 ### `read()`
-Read data from the stream.  
-  them. Fewer than $length bytes may be returned if underlying stream
+Read data from the stream.
+them. Fewer than $length bytes may be returned if underlying stream
 call returns fewer bytes.
 if no bytes are available.
 
@@ -133,16 +114,16 @@ if no bytes are available.
 #### Return type : `string`
 
 ### `getContents()`
-Returns the remaining contents in a string  
-  reading.
+Returns the remaining contents in a string
+reading.
 
 #### Return type : `string`
 
 ### `getMetadata()`
-Get stream metadata as an associative array or retrieve a specific key.  
-  The keys returned are identical to the keys returned from PHP's
-stream_get_meta_data() function.  
-  provided. Returns a specific key value if a key is provided and the
+Get stream metadata as an associative array or retrieve a specific key.
+The keys returned are identical to the keys returned from PHP's
+stream_get_meta_data() function.
+provided. Returns a specific key value if a key is provided and the
 value is found, or null if the key is not found.
 
 #### Parameters

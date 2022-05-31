@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoTable\SchemaHelper`
 
-This class provides methods to execute DQL statements from a PdoAttributesReader.
-
+This class provides methods to execute DQL stateme
 ## Public methods
 
 * [__construct](#__construct)()

@@ -2,9 +2,7 @@
 
 **Namespace** : `Thor\Http\HttpController`
 
-This abstract class is a base class for every controller of an HttpServer.  
-  It defines shortcuts to access Server and Request objects.
-
+This abstract class is a base class for every cont
 ## Public methods
 
 * [__construct](#__construct)()
@@ -16,8 +14,8 @@ This abstract class is a base class for every controller of an HttpServer.
 * [cookie](#cookie)() : Gets a cookie value.
 * [header](#header)() : Gets a header from the request.
 * [file](#file)() : Gets an uploaded file from the request.
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name.
-* [getServer](#getServer)() : Gets the server which has executed this Controller.
+* [redirect](#redirect)() : Sends a redirect response with an Uri correspondin
+* [getServer](#getServer)() : Gets the server which has executed this Controller
 
 ## Public methods
 

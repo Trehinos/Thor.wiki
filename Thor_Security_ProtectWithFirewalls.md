@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Security\ProtectWithFirewalls`
 
-Default implementation of SecurityInterface::protect().
-
+Default implementation of SecurityInterface::prote
 ## Public methods
 
 * [protect](#protect)()

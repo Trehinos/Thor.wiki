@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoArrayCrud`
 
-For class CrudHelper : SQL CRUD operation requester for PdoRows.
-
+For class CrudHelper : SQL CRUD operation requeste
 ## Static methods
 
 * [compileRowValues](#compileRowValues)()

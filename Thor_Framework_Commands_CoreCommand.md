@@ -2,18 +2,11 @@
 
 **Namespace** : `Thor\Framework\Commands\CoreCommand`
 
-This Command class Contains main commands of Thor-Api commands :
-- clear/cache
-- clear/logs
-- core/setup
-- core/update
-- route/set
-- route/list
-
+This Command class Contains main commands of Thor-
 ## Static methods
 
 * [loadDaemons](#loadDaemons)()
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [getArgs](#getArgs)() : Get arguments of this command with values from the
 
 ## Public methods
 
@@ -25,14 +18,14 @@ This Command class Contains main commands of Thor-Api commands :
 * [clearCache](#clearCache)()
 * [clearLogs](#clearLogs)()
 * [update](#update)()
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [getArgs](#getArgs)() : Get arguments of this command with values from the
 * [set](#set)() : Set an argument of this command.
 * [get](#get)() : Get an argument of this command.
-* [error](#error)() : Displays an error and stops the execution of the program.
-* [usage](#usage)() : Display this command's usage.  
-  Uses CliKernel->displayCommandUsage().
-* [help](#help)() : Display this command's help.  
-  Uses CliKernel->displayCommandDescription().
+* [error](#error)() : Displays an error and stops the execution of the p
+* [usage](#usage)() : Display this command's usage.
+Uses CliKernel->disp
+* [help](#help)() : Display this command's help.
+Uses CliKernel->displ
 
 ## Static methods
 
@@ -106,16 +99,16 @@ Displays an error and stops the execution of the program.
 #### Return type : `never`
 
 ### `usage()`
-Display this command's usage.  
-  Uses CliKernel->displayCommandUsage().
+Display this command's usage.
+Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
 * `?string $name = null`
 
 ### `help()`
-Display this command's help.  
-  Uses CliKernel->displayCommandDescription().
+Display this command's help.
+Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 

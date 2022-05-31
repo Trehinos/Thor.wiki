@@ -3,20 +3,19 @@
 **Namespace** : `Thor\Http\Request\JsonRequest`
 
 A class too create Json APIs.
-
 ## Static methods
 
 * [encode](#encode)() : Encodes specified data to JSON.
-* [decode](#decode)() : Decodes the specified JSON string to a scalar or an array.
-* [create](#create)() : Creates a new Request with some parameters as optionals.
+* [decode](#decode)() : Decodes the specified JSON string to a scalar or a
+* [create](#create)() : Creates a new Request with some parameters as opti
 
 ## Public methods
 
 * [__construct](#__construct)()
 * [encode](#encode)() : Encodes specified data to JSON.
-* [getData](#getData)() : Get data as a decoded JSON (it can be any scalar or array).
-* [decode](#decode)() : Decodes the specified JSON string to a scalar or an array.
-* [create](#create)() : Creates a new Request with some parameters as optionals.
+* [getData](#getData)() : Get data as a decoded JSON (it can be any scalar o
+* [decode](#decode)() : Decodes the specified JSON string to a scalar or a
+* [create](#create)() : Creates a new Request with some parameters as opti
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
 * [getRequestTarget](#getRequestTarget)()
 * [withRequestTarget](#withRequestTarget)()

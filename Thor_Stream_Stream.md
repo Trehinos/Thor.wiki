@@ -2,22 +2,21 @@
 
 **Namespace** : `Thor\Stream\Stream`
 
-Provides an object-oriented style for stream operations.
-
+Provides an object-oriented style for stream opera
 ## Static methods
 
-* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
+* [copyToString](#copyToString)() : Copy the content of the Stream into the returned s
 * [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
 * [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
-* [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
+* [create](#create)() : Creates a new readable Stream on `php://temp` with
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
-* [openFile](#openFile)() : Open a file and returns the resource stream.  
-  This is a utility function.
+* [openFile](#openFile)() : Open a file and returns the resource stream.
+This 
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
+* [copyToString](#copyToString)() : Copy the content of the Stream into the returned s
 * [eof](#eof)()
 * [read](#read)()
 * [isReadable](#isReadable)()
@@ -26,10 +25,10 @@ Provides an object-oriented style for stream operations.
 * [write](#write)()
 * [isWritable](#isWritable)()
 * [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
-* [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
+* [create](#create)() : Creates a new readable Stream on `php://temp` with
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
-* [openFile](#openFile)() : Open a file and returns the resource stream.  
-  This is a utility function.
+* [openFile](#openFile)() : Open a file and returns the resource stream.
+This 
 * [rewind](#rewind)()
 * [seek](#seek)()
 * [isSeekable](#isSeekable)()
@@ -92,8 +91,8 @@ Opens a file and returns the corresponding Stream.
 #### Return type : `self`
 
 ### `openFile()`
-Open a file and returns the resource stream.  
-  This is a utility function.
+Open a file and returns the resource stream.
+This is a utility function.
 
 #### Parameters
 
@@ -188,8 +187,8 @@ Opens a file and returns the corresponding Stream.
 #### Return type : `self`
 
 ### `openFile()`
-Open a file and returns the resource stream.  
-  This is a utility function.
+Open a file and returns the resource stream.
+This is a utility function.
 
 #### Parameters
 

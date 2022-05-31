@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Thor`
 
 A general utility class for Thor.
-
 ## Static methods
 
 * [config](#config)()
@@ -11,8 +10,8 @@ A general utility class for Thor.
 * [versionName](#versionName)()
 * [appName](#appName)()
 * [vendor](#vendor)()
-* [isDev](#isDev)() : Returns true if the current Thor's environment is Env::DEV.
-* [isDebug](#isDebug)() : Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
+* [isDev](#isDev)() : Returns true if the current Thor's environment is 
+* [isDebug](#isDebug)() : Returns true if the current Thor's environment is 
 * [getEnv](#getEnv)() : Gets the current Thor's environment.
 
 ## Public methods
@@ -21,8 +20,8 @@ A general utility class for Thor.
 * [versionName](#versionName)()
 * [appName](#appName)()
 * [vendor](#vendor)()
-* [isDev](#isDev)() : Returns true if the current Thor's environment is Env::DEV.
-* [isDebug](#isDebug)() : Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
+* [isDev](#isDev)() : Returns true if the current Thor's environment is 
+* [isDebug](#isDebug)() : Returns true if the current Thor's environment is 
 * [getEnv](#getEnv)() : Gets the current Thor's environment.
 
 ## Static methods

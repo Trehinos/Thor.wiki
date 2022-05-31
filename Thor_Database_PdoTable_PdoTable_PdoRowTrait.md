@@ -2,30 +2,28 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowTrait`
 
-Trait PdoRowTrait: implements PdoRowInterface with Pdo Attributes.
-
+Trait PdoRowTrait: implements PdoRowInterface with
 ## Static methods
 
 * [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* at
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
 
 ## Public methods
 
 * [__construct](#__construct)()
 * [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* at
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
-  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray
 * [getPrimary](#getPrimary)()
 * [getFormerPrimary](#getFormerPrimary)()
-* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
+* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as
 * [getPrimaryString](#getPrimaryString)()
 * [setPrimary](#setPrimary)() : Sets primary key(s).
 
@@ -83,8 +81,8 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 ### `fromPdoArray()`
-This method hydrates the object from the $pdoArray array.  
-  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+This method hydrates the object from the $pdoArray array.
+If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters
 

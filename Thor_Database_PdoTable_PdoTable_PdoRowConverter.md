@@ -2,11 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
 
-This class is made to convert various forms of data around PdoRowInterface.  
-  Converts :
-- `PdoRowInterface` `<->` array
-- `PdoRowInterface` `<->` json string
-
+This class is made to convert various forms of dat
 ## Static methods
 
 * [fromJson](#fromJson)()

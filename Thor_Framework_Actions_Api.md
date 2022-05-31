@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Framework\Actions\Api`
 
 HttpController to test the api.php entry point.
-
 ## Public methods
 
 * [index](#index)()
@@ -16,8 +15,8 @@ HttpController to test the api.php entry point.
 * [cookie](#cookie)() : Gets a cookie value.
 * [header](#header)() : Gets a header from the request.
 * [file](#file)() : Gets an uploaded file from the request.
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name.
-* [getServer](#getServer)() : Gets the server which has executed this Controller.
+* [redirect](#redirect)() : Sends a redirect response with an Uri correspondin
+* [getServer](#getServer)() : Gets the server which has executed this Controller
 
 ## Public methods
 

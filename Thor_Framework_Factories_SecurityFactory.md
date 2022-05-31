@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Framework\Factories\SecurityFactory`
 
-A factory to create the security context and firewalls from configuration.
-
+A factory to create the security context and firew
 ## Static methods
 
 * [produceSecurity](#produceSecurity)()

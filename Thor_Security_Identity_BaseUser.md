@@ -2,14 +2,13 @@
 
 **Namespace** : `Thor\Security\Identity\BaseUser`
 
-This implementation of identity provide a simple User with username as identity and a hashed password.
-
+This implementation of identity provide a simple U
 ## Public methods
 
 * [__construct](#__construct)()
 * [getIdentifier](#getIdentifier)()
 * [setUsername](#setUsername)()
-* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
+* [isPassword](#isPassword)() : Returns true if the specified clear password corre
 * [hasPassword](#hasPassword)()
 * [hasPermission](#hasPermission)()
 * [addPermission](#addPermission)()

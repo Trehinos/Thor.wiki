@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Framework\Security\DatabaseUserProvider`
 
-This class provides a way to retrieve a DbUser from DB.
-
+This class provides a way to retrieve a DbUser fro
 ## Public methods
 
 * [__construct](#__construct)()

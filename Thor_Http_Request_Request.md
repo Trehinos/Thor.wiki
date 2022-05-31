@@ -2,17 +2,16 @@
 
 **Namespace** : `Thor\Http\Request\Request`
 
-Describes a base HTTP Request.  
-  This class is not attended to be instantiated directly in any project.
-
+Describes a base HTTP Request.
+This class is not a
 ## Static methods
 
-* [create](#create)() : Creates a new Request with some parameters as optionals.
+* [create](#create)() : Creates a new Request with some parameters as opti
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)() : Creates a new Request with some parameters as optionals.
+* [create](#create)() : Creates a new Request with some parameters as opti
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
 * [getRequestTarget](#getRequestTarget)()
 * [withRequestTarget](#withRequestTarget)()

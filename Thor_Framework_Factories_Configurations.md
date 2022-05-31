@@ -2,32 +2,30 @@
 
 **Namespace** : `Thor\Framework\Factories\Configurations`
 
-This class loads configuration files from thor/res/{static/config}/*yml files
-and keep their in memory accessible statically.
-
+This class loads configuration files from thor/res
 ## Static methods
 
-* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.  
-  If no filename is given, loads all daemons configurations.
-* [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
-* [getHttpConfiguration](#getHttpConfiguration)() : Loads the configuration for Http context (api.php entry point).
+* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.
+If no filename
+* [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php
+* [getHttpConfiguration](#getHttpConfiguration)() : Loads the configuration for Http context (api.php 
 * [getBaseConfiguration](#getBaseConfiguration)()
-* [getConsoleConfiguration](#getConsoleConfiguration)() : Loads the configuration for Console context (thor.php entry point).
+* [getConsoleConfiguration](#getConsoleConfiguration)() : Loads the configuration for Console context (thor.
 
 ## Public methods
 
-* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.  
-  If no filename is given, loads all daemons configurations.
-* [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
-* [getHttpConfiguration](#getHttpConfiguration)() : Loads the configuration for Http context (api.php entry point).
+* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.
+If no filename
+* [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php
+* [getHttpConfiguration](#getHttpConfiguration)() : Loads the configuration for Http context (api.php 
 * [getBaseConfiguration](#getBaseConfiguration)()
-* [getConsoleConfiguration](#getConsoleConfiguration)() : Loads the configuration for Console context (thor.php entry point).
+* [getConsoleConfiguration](#getConsoleConfiguration)() : Loads the configuration for Console context (thor.
 
 ## Static methods
 
 ### `getDaemonsConfig()`
-Gets the configuration of a daemon.  
-  If no filename is given, loads all daemons configurations.
+Gets the configuration of a daemon.
+If no filename is given, loads all daemons configurations.
 
 #### Parameters
 
@@ -57,8 +55,8 @@ Loads the configuration for Console context (thor.php entry point).
 ## Public methods
 
 ### `getDaemonsConfig()`
-Gets the configuration of a daemon.  
-  If no filename is given, loads all daemons configurations.
+Gets the configuration of a daemon.
+If no filename is given, loads all daemons configurations.
 
 #### Parameters
 

@@ -3,19 +3,18 @@
 **Namespace** : `Thor\Http\Response\Response`
 
 Describes a Response of an HTTP Request.
-
 ## Static methods
 
 * [create](#create)() : Creates a new Response with default parameters.
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.  
-  The body will be filled with the reason phrase corresponding the status.
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
+The body will 
 
 ## Public methods
 
 * [__construct](#__construct)()
 * [create](#create)() : Creates a new Response with default parameters.
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.  
-  The body will be filled with the reason phrase corresponding the status.
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
+The body will 
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
 * [getStatusCode](#getStatusCode)()
 * [withStatus](#withStatus)()
@@ -48,8 +47,8 @@ Creates a new Response with default parameters.
 #### Return type : `self`
 
 ### `createFromStatus()`
-Creates a Response from its status.  
-  The body will be filled with the reason phrase corresponding the status.
+Creates a Response from its status.
+The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 
@@ -83,8 +82,8 @@ Creates a new Response with default parameters.
 #### Return type : `self`
 
 ### `createFromStatus()`
-Creates a Response from its status.  
-  The body will be filled with the reason phrase corresponding the status.
+Creates a Response from its status.
+The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 

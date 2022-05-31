@@ -2,9 +2,7 @@
 
 **Namespace** : `Thor\Web\WebServer`
 
-Handles a ServerRequestInterface and send a ResponseInterface.  
-  In comparison with an HttpServer, this server handles a Twig Environment.
-
+Handles a ServerRequestInterface and send a Respon
 ## Public methods
 
 * [__construct](#__construct)()
@@ -12,15 +10,13 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 * [getRequest](#getRequest)() : Gets the served request.
 * [handle](#handle)()
 * [getRouter](#getRouter)() : Gets the router of this server.
-* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.  
-  If no PdoHandler is found, returns `null`.
-* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.  
-  If no PdoHandler is found, returns `null`.
+* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler 
+* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCo
 * [getPdos](#getPdos)() : Gets the PdoCollection.
 * [setSecurity](#setSecurity)() : Sets the security context of the server.
 * [getSecurity](#getSecurity)() : Returns the security context of the server.
 * [getLanguage](#getLanguage)() : Gets the dictionary of the server.
-* [redirect](#redirect)() : Returns a redirect Response depending on the routeName.
+* [redirect](#redirect)() : Returns a redirect Response depending on the route
 * [redirectTo](#redirectTo)() : Returns a redirect Response to the specified Uri.
 * [generateUrl](#generateUrl)() : Generates an Uri from the routeName.
 
@@ -62,8 +58,8 @@ Gets the router of this server.
 #### Return type : `Thor\Http\Routing\Router`
 
 ### `getRequester()`
-Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.  
-  If no PdoHandler is found, returns `null`.
+Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
+If no PdoHandler is found, returns `null`.
 
 #### Parameters
 
@@ -72,8 +68,8 @@ Gets a new PdoRequester corresponding the handler $name in this server's PdoColl
 #### Return type : `?Thor\Database\PdoExtension\PdoRequester`
 
 ### `getHandler()`
-Gets the handler from $name in this server's PdoCollection.  
-  If no PdoHandler is found, returns `null`.
+Gets the handler from $name in this server's PdoCollection.
+If no PdoHandler is found, returns `null`.
 
 #### Parameters
 

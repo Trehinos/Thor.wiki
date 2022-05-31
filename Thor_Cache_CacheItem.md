@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Cache\CacheItem`
 
-This class represent an element of a Thor\Cache\Cache object.
-
+This class represent an element of a Thor\Cache\Ca
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new CacheItem.

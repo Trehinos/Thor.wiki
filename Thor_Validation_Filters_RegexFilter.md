@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Validation\Filters\RegexFilter`
 
-Filters strings corresponding a regular expression.
-
+Filters strings corresponding a regular expression
 ## Public methods
 
 * [__construct](#__construct)()

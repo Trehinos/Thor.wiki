@@ -2,24 +2,23 @@
 
 **Namespace** : `Thor\Cli\Command`
 
-Base class for any Thor command.  
-  The command MUST extends this class and be defined in ``thor/res/static/commands.yml`.
-
+Base class for any Thor command.
+The command MUST 
 ## Static methods
 
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [getArgs](#getArgs)() : Get arguments of this command with values from the
 
 ## Public methods
 
 * [__construct](#__construct)() : Construct a new Command in a CliKernel.
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [getArgs](#getArgs)() : Get arguments of this command with values from the
 * [set](#set)() : Set an argument of this command.
 * [get](#get)() : Get an argument of this command.
-* [error](#error)() : Displays an error and stops the execution of the program.
-* [usage](#usage)() : Display this command's usage.  
-  Uses CliKernel->displayCommandUsage().
-* [help](#help)() : Display this command's help.  
-  Uses CliKernel->displayCommandDescription().
+* [error](#error)() : Displays an error and stops the execution of the p
+* [usage](#usage)() : Display this command's usage.
+Uses CliKernel->disp
+* [help](#help)() : Display this command's help.
+Uses CliKernel->displ
 
 ## Static methods
 
@@ -85,16 +84,16 @@ Displays an error and stops the execution of the program.
 #### Return type : `never`
 
 ### `usage()`
-Display this command's usage.  
-  Uses CliKernel->displayCommandUsage().
+Display this command's usage.
+Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
 * `?string $name = null`
 
 ### `help()`
-Display this command's help.  
-  Uses CliKernel->displayCommandDescription().
+Display this command's help.
+Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 

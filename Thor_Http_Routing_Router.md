@@ -2,22 +2,17 @@
 
 **Namespace** : `Thor\Http\Routing\Router`
 
-Describes a router.  
-  This class hold an array of routes which can match a Request.
-
+Describes a router.
+This class hold an array of ro
 ## Public methods
 
 * [__construct](#__construct)()
 * [getUrl](#getUrl)()
 * [getRoute](#getRoute)() : Gets a route from its name.
-* [match](#match)() : Returns the route corresponding the specified RequestInterface.  
-  Returns `false` if the HttpMethod is invalid.
-The route will be retrievable from outside context with `$router->errorRoute`.  
-  Returns `null` if no Route was found for this request.
-In this case, `$router->errorRoute` stays null.
-* [getMatchedRouteName](#getMatchedRouteName)() : To be called after `$router->matches(...)`.  
-  Returns the matched route name or null if none matched.
-* [getErrorRoute](#getErrorRoute)() : Returns the route which matches the request if the HttpMethod is invalid. Null otherwise.
+* [match](#match)() : Returns the route corresponding the specified Requ
+* [getMatchedRouteName](#getMatchedRouteName)() : To be called after `$router->matches(...)`.
+Return
+* [getErrorRoute](#getErrorRoute)() : Returns the route which matches the request if the
 * [getRoutes](#getRoutes)() : Gets all the routes of this Router.
 
 ## Public methods
@@ -46,10 +41,10 @@ Gets a route from its name.
 #### Return type : `?Thor\Http\Routing\Route`
 
 ### `match()`
-Returns the route corresponding the specified RequestInterface.  
-  Returns `false` if the HttpMethod is invalid.
-The route will be retrievable from outside context with `$router->errorRoute`.  
-  Returns `null` if no Route was found for this request.
+Returns the route corresponding the specified RequestInterface.
+Returns `false` if the HttpMethod is invalid.
+The route will be retrievable from outside context with `$router->errorRoute`.
+Returns `null` if no Route was found for this request.
 In this case, `$router->errorRoute` stays null.
 
 #### Parameters
@@ -60,8 +55,8 @@ In this case, `$router->errorRoute` stays null.
 #### Return type : `Thor\Http\Routing\Route|false|null`
 
 ### `getMatchedRouteName()`
-To be called after `$router->matches(...)`.  
-  Returns the matched route name or null if none matched.
+To be called after `$router->matches(...)`.
+Returns the matched route name or null if none matched.
 
 #### Return type : `?string`
 

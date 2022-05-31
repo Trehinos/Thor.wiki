@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Framework\Factories\TwigFunctionFactory`
 
 A factory to create twig Functions.
-
 ## Static methods
 
 * [toast](#toast)()

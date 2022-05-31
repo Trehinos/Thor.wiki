@@ -3,10 +3,9 @@
 **Namespace** : `Thor\Security\Identity\IdentityInterface`
 
 This interface provides a way to identify a user.
-
 ## Public methods
 
-* [getIdentifier](#getIdentifier)() : Gets this identity identifier (a unique string identifying this identity).
+* [getIdentifier](#getIdentifier)() : Gets this identity identifier (a unique string ide
 
 ## Public methods
 

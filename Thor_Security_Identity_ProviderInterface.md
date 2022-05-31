@@ -2,18 +2,17 @@
 
 **Namespace** : `Thor\Security\Identity\ProviderInterface`
 
-This interface provides a way to retrieve an Identity from its identifier.
-
+This interface provides a way to retrieve an Ident
 ## Public methods
 
-* [getIdentity](#getIdentity)() : Gets an Identity.  
-  If no identity is found from the specified identifier, this method MUST return null.
+* [getIdentity](#getIdentity)() : Gets an Identity.
+If no identity is found from the
 
 ## Public methods
 
 ### `getIdentity()`
-Gets an Identity.  
-  If no identity is found from the specified identifier, this method MUST return null.
+Gets an Identity.
+If no identity is found from the specified identifier, this method MUST return null.
 
 #### Parameters
 

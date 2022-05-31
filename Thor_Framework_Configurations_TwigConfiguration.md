@@ -5,8 +5,7 @@
 ## Static methods
 
 * [get](#get)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resource
 * [loadYml](#loadYml)()
 * [writeTo](#writeTo)()
 
@@ -16,8 +15,7 @@
 * [getStaticPath](#getStaticPath)()
 * [getWebCachePath](#getWebCachePath)()
 * [get](#get)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resource
 * [loadYml](#loadYml)()
 * [writeTo](#writeTo)()
 * [merge](#merge)()
@@ -56,8 +54,8 @@
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 
@@ -109,8 +107,8 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 

@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Structures\ItemInterface`
 
 Interface for a Container Item.
-
 ## Public methods
 
 * [getKey](#getKey)() : Gets the key of the Item.

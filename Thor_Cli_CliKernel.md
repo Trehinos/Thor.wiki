@@ -2,42 +2,38 @@
 
 **Namespace** : `Thor\Cli\CliKernel`
 
-This class is the Kernel launched by the `thor.php` entry point.  
-  It is made to run the command defined in `thor/res/static/commands.yml` and specified in the command line.
-
+This class is the Kernel launched by the `thor.php
 ## Static methods
 
-* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.  
-  An output file can be specified to catch echoes.
-* [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the backgrou
+* [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, fa
 * [create](#create)()
-* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
-* [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
-* [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with its specified arguments values.
+* [guardCli](#guardCli)() : This function exit the program if PHP is not run f
+* [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands c
+* [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with 
 * [executeProgram](#executeProgram)() : Run the terminal command specified in a terminal.
 * [getArgs](#getArgs)()
 
 ## Public methods
 
-* [__construct](#__construct)() : Construct a CliKernel with database and commands configuration.
-* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.  
-  An output file can be specified to catch echoes.
-* [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
+* [__construct](#__construct)() : Construct a CliKernel with database and commands c
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the backgrou
+* [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, fa
 * [create](#create)()
-* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
-* [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
-* [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with its specified arguments values.
+* [guardCli](#guardCli)() : This function exit the program if PHP is not run f
+* [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands c
+* [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with 
 * [executeProgram](#executeProgram)() : Run the terminal command specified in a terminal.
 * [execute](#execute)() : Executes a command from the command line.
 * [getArgs](#getArgs)()
-* [displayCommandDescription](#displayCommandDescription)() : This method prints a command description in a terminal.
+* [displayCommandDescription](#displayCommandDescription)() : This method prints a command description in a term
 * [displayCommandUsage](#displayCommandUsage)() : This method prints a command usage in a terminal.
 
 ## Static methods
 
 ### `executeBackgroundProgram()`
-Run the terminal command specified in the background.  
-  An output file can be specified to catch echoes.
+Run the terminal command specified in the background.
+An output file can be specified to catch echoes.
 
 #### Parameters
 
@@ -93,8 +89,8 @@ Construct a CliKernel with database and commands configuration.
 * `Thor\Configuration\Configuration $configuration`
 
 ### `executeBackgroundProgram()`
-Run the terminal command specified in the background.  
-  An output file can be specified to catch echoes.
+Run the terminal command specified in the background.
+An output file can be specified to catch echoes.
 
 #### Parameters
 

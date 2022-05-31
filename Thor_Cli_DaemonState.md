@@ -3,21 +3,18 @@
 **Namespace** : `Thor\Cli\DaemonState`
 
 Represents the current state of a Thor daemon.
-
 ## Public methods
 
 * [__construct](#__construct)()
-* [getFileName](#getFileName)() : Gets the configuration filepath of the daemon bound with this state object.
-* [getPid](#getPid)() : Gets system PID of the daemon. Returns null if the daemon is not running.  
-  The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
-* [setPid](#setPid)() : Sets the system PID. It does not **change** the PID :
-this method is used to update the daemon state.
-* [load](#load)() : Loads the current state of the daemon from state file.
+* [getFileName](#getFileName)() : Gets the configuration filepath of the daemon boun
+* [getPid](#getPid)() : Gets system PID of the daemon. Returns null if the
+* [setPid](#setPid)() : Sets the system PID. It does not **change** the PI
+* [load](#load)() : Loads the current state of the daemon from state f
 * [write](#write)() : Writes the state of the daemon in the state file.
-* [error](#error)() : Sets the error field. Set to null to disable error.
+* [error](#error)() : Sets the error field. Set to null to disable error
 * [getError](#getError)() : Gets the last error of this daemon.
-* [setRunning](#setRunning)() : Sets the running state of the daemon.  
-  If set to true, the lastRun field will also be set.
+* [setRunning](#setRunning)() : Sets the running state of the daemon.
+If set to tr
 * [isRunning](#isRunning)() : Returns true if the daemon is now running.
 * [getNextRun](#getNextRun)()
 * [getLastRun](#getLastRun)()
@@ -37,8 +34,8 @@ Gets the configuration filepath of the daemon bound with this state object.
 #### Return type : `string`
 
 ### `getPid()`
-Gets system PID of the daemon. Returns null if the daemon is not running.  
-  The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
+Gets system PID of the daemon. Returns null if the daemon is not running.
+The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
 
 #### Return type : `?string`
 
@@ -69,8 +66,8 @@ Gets the last error of this daemon.
 #### Return type : `?string`
 
 ### `setRunning()`
-Sets the running state of the daemon.  
-  If set to true, the lastRun field will also be set.
+Sets the running state of the daemon.
+If set to true, the lastRun field will also be set.
 
 #### Parameters
 

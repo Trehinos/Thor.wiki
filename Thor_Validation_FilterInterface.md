@@ -3,10 +3,9 @@
 **Namespace** : `Thor\Validation\FilterInterface`
 
 Defines a way to filter data.
-
 ## Public methods
 
-* [filter](#filter)() : Returns the value if the data passes the filter or `false` if the filter fails.
+* [filter](#filter)() : Returns the value if the data passes the filter or
 
 ## Public methods
 

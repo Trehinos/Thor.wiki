@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Framework\Actions\Main`
 
-WebController, this is the main controller to serve Responses for the main routes of Thor.
-
+WebController, this is the main controller to serv
 ## Public methods
 
 * [index](#index)()
@@ -29,7 +28,7 @@ WebController, this is the main controller to serve Responses for the main route
 * [cookie](#cookie)() : Gets a cookie value.
 * [header](#header)() : Gets a header from the request.
 * [file](#file)() : Gets an uploaded file from the request.
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name.
+* [redirect](#redirect)() : Sends a redirect response with an Uri correspondin
 
 ## Public methods
 

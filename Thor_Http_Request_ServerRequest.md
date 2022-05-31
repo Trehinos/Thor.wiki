@@ -3,10 +3,9 @@
 **Namespace** : `Thor\Http\Request\ServerRequest`
 
 Describes an HTTP Request send to a Server.
-
 ## Static methods
 
-* [create](#create)() : Creates a new Request with some parameters as optionals.
+* [create](#create)() : Creates a new Request with some parameters as opti
 
 ## Public methods
 
@@ -24,7 +23,7 @@ Describes an HTTP Request send to a Server.
 * [getAttribute](#getAttribute)()
 * [withAttribute](#withAttribute)()
 * [withoutAttribute](#withoutAttribute)()
-* [create](#create)() : Creates a new Request with some parameters as optionals.
+* [create](#create)() : Creates a new Request with some parameters as opti
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
 * [getRequestTarget](#getRequestTarget)()
 * [withRequestTarget](#withRequestTarget)()

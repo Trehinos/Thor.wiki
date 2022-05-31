@@ -2,23 +2,18 @@
 
 **Namespace** : `Thor\Http\Client\CurlClient`
 
-Provides an implementation of ClientInterface to send requests with Curl.
-
+Provides an implementation of ClientInterface to s
 ## Static methods
 
-* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if value is a string,
-* ['Header: value1, value2...'] if value is an array.
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response.
+* [sendRequest](#sendRequest)() : Sends the specified request and returns the server
 * [execute](#execute)() : Sends the request to the server.
 * [prepare](#prepare)() : Prepares a request to be sent with `execute()`.
-* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if value is a string,
-* ['Header: value1, value2...'] if value is an array.
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array
 * [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client.
 * [__destruct](#__destruct)()
 

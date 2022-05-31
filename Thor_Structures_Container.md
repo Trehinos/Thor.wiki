@@ -2,10 +2,8 @@
 
 **Namespace** : `Thor\Structures\Container`
 
-This is NOT the PSR's interface of Container.  
-  This file defines a container & composite implementation.  
-  A composite can contains Items and other composites (as a composite IS an item).
-
+This is NOT the PSR's interface of Container.
+This
 ## Public methods
 
 * [__construct](#__construct)()

@@ -3,10 +3,9 @@
 **Namespace** : `Thor\Database\PdoExtension\PdoCollection`
 
 Holds a collection of PdoHandlers.
-
 ## Static methods
 
-* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration array.
+* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration arr
 * [combine](#combine)()
 * [fillKeys](#fillKeys)()
 * [fill](#fill)()
@@ -15,12 +14,12 @@ Holds a collection of PdoHandlers.
 ## Public methods
 
 * [__construct](#__construct)()
-* [add](#add)() : Adds a new PdoHandler in the collection.  
-  Fluent method.
-* [get](#get)() : Gets a PdoHandler from its name.  
-  If the PdoHandler is not found in the collection, this method returns null.
+* [add](#add)() : Adds a new PdoHandler in the collection.
+Fluent me
+* [get](#get)() : Gets a PdoHandler from its name.
+If the PdoHandler
 * [all](#all)() : Gets all PdoHandlers in this collection.
-* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration array.
+* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration arr
 * [combine](#combine)()
 * [fillKeys](#fillKeys)()
 * [fill](#fill)()
@@ -144,8 +143,8 @@ Creates the PdoCollection from a configuration array.
 
 ### `__construct()`
 ### `add()`
-Adds a new PdoHandler in the collection.  
-  Fluent method.
+Adds a new PdoHandler in the collection.
+Fluent method.
 
 #### Parameters
 
@@ -155,8 +154,8 @@ Adds a new PdoHandler in the collection.
 #### Return type : `self`
 
 ### `get()`
-Gets a PdoHandler from its name.  
-  If the PdoHandler is not found in the collection, this method returns null.
+Gets a PdoHandler from its name.
+If the PdoHandler is not found in the collection, this method returns null.
 
 #### Parameters
 

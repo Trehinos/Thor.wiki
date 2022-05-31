@@ -3,13 +3,12 @@
 **Namespace** : `Thor\Security\Firewall`
 
 Thor firewall.
-
 ## Public methods
 
 * [__construct](#__construct)()
 * [redirect](#redirect)() : True if the Request will cause a redirection.
 * [pathIsExcluded](#pathIsExcluded)() : True if the Request is excluded with its path.
-* [routeIsExcluded](#routeIsExcluded)() : True if the matched route of the router is in this firewall's excluded routes.
+* [routeIsExcluded](#routeIsExcluded)() : True if the matched route of the router is in this
 * [handle](#handle)()
 
 ## Public methods

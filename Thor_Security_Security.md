@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Security\Security`
 
-Default abstract implementation of a Thor's Security context.
-
+Default abstract implementation of a Thor's Securi
 ## Public methods
 
 * [__construct](#__construct)() : Security constructor.
@@ -12,8 +11,8 @@ Default abstract implementation of a Thor's Security context.
 * [getAuthenticator](#getAuthenticator)()
 * [getProvider](#getProvider)()
 * [getCurrentIdentity](#getCurrentIdentity)()
-* [protect](#protect)() : Protect the server from a Request.  
-  Returns null or a redirect response.
+* [protect](#protect)() : Protect the server from a Request.
+Returns null or
 
 ## Public methods
 
@@ -44,8 +43,8 @@ Security constructor.
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
 
 ### `protect()`
-Protect the server from a Request.  
-  Returns null or a redirect response.
+Protect the server from a Request.
+Returns null or a redirect response.
 
 #### Parameters
 

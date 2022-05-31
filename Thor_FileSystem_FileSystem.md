@@ -3,7 +3,6 @@
 **Namespace** : `Thor\FileSystem\FileSystem`
 
 Static utilities to control filesystem.
-
 ## Static methods
 
 * [isDir](#isDir)()
@@ -11,17 +10,17 @@ Static utilities to control filesystem.
 * [readable](#readable)()
 * [writable](#writable)()
 * [exists](#exists)() : Returns if a file exists.
-* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
+* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwi
 * [write](#write)() : Writes in a file.
 * [chown](#chown)() : Sets owner (and group) of a file.
 * [chmod](#chmod)() : Sets a file's permissions.
 * [read](#read)() : Reads from a file.
-Returns null if the file doesn't exist.
-* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
+Returns null if the file doesn'
+* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified pe
 * [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
-Returns null if no '.' is found.
-* [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
-* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
+Retur
+* [permissions](#permissions)() : Gets the file's permissions. If the file is not fo
+* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` co
 * [permissionsStringFor](#permissionsStringFor)()
 
 ## Public methods
@@ -31,17 +30,17 @@ Returns null if no '.' is found.
 * [readable](#readable)()
 * [writable](#writable)()
 * [exists](#exists)() : Returns if a file exists.
-* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
+* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwi
 * [write](#write)() : Writes in a file.
 * [chown](#chown)() : Sets owner (and group) of a file.
 * [chmod](#chmod)() : Sets a file's permissions.
 * [read](#read)() : Reads from a file.
-Returns null if the file doesn't exist.
-* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
+Returns null if the file doesn'
+* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified pe
 * [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
-Returns null if no '.' is found.
-* [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
-* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
+Retur
+* [permissions](#permissions)() : Gets the file's permissions. If the file is not fo
+* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` co
 
 ## Static methods
 

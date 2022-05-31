@@ -2,26 +2,23 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
-Represents a class describing an SQL table.  
-  The class implementing this interface can then be used with CrudHelper or SchemaHelper.  
-  Use PdoRowTrait, AbstractPdoRow or BasePdoRow to implement easily all methods and use with PdoTable\Attributes.
-
+Represents a class describing an SQL table.
+The cl
 ## Static methods
 
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
 * [getIndexes](#getIndexes)()
 
 ## Public methods
 
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table informati
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
 * [getIndexes](#getIndexes)()
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
-  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray
 * [reset](#reset)() : Copy formerPrimary on primary array
 * [getPrimary](#getPrimary)()
 * [getFormerPrimary](#getFormerPrimary)()
@@ -66,8 +63,8 @@ PDOStatement::fetch().
 #### Return type : `array`
 
 ### `fromPdoArray()`
-This method hydrates the object from the $pdoArray array.  
-  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+This method hydrates the object from the $pdoArray array.
+If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters
 

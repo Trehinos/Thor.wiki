@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Framework\Actions\Users`
 
 User forms view and action and list WebController.
-
 ## Public methods
 
 * [__construct](#__construct)()
@@ -33,7 +32,7 @@ User forms view and action and list WebController.
 * [cookie](#cookie)() : Gets a cookie value.
 * [header](#header)() : Gets a header from the request.
 * [file](#file)() : Gets an uploaded file from the request.
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name.
+* [redirect](#redirect)() : Sends a redirect response with an Uri correspondin
 
 ## Public methods
 

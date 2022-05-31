@@ -19,7 +19,7 @@
 * [cookie](#cookie)() : Gets a cookie value.
 * [header](#header)() : Gets a header from the request.
 * [file](#file)() : Gets an uploaded file from the request.
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name.
+* [redirect](#redirect)() : Sends a redirect response with an Uri correspondin
 
 ## Protected methods
 

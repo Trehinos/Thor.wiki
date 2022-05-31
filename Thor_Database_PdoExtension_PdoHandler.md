@@ -2,15 +2,13 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoHandler`
 
-This class offer a PDO wrapper, to differ the database connection from the object instantiation.  
-  Use PdoHandler->getPdo() to get the PDO object and connect to the database.
-
+This class offer a PDO wrapper, to differ the data
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new PdoHandler.
 * [getDriverName](#getDriverName)()
-* [isConnected](#isConnected)() : Returns true if PDO object has been constructed, false otherwise.
-* [getPdo](#getPdo)() : Returns the current PDO object or constructs it with the PdoHandler parameters.
+* [isConnected](#isConnected)() : Returns true if PDO object has been constructed, f
+* [getPdo](#getPdo)() : Returns the current PDO object or constructs it wi
 
 ## Public methods
 

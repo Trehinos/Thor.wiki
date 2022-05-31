@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Framework\Factories\RouterFactory`
 
 The router from configuration.
-
 ## Static methods
 
 * [createRouterFromConfiguration](#createRouterFromConfiguration)()

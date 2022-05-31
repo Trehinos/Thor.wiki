@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Framework\Factories\ServerRequestFactory`
 
 A factory to create a ServerRequest from globals.
-
 ## Static methods
 
 * [createFromGlobals](#createFromGlobals)()

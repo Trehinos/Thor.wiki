@@ -2,20 +2,17 @@
 
 **Namespace** : `Thor\Http\Request\UploadedFile`
 
-This class can be used to manage files uploaded by an HTML form.
-
+This class can be used to manage files uploaded by
 ## Static methods
 
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
-to an $array[name] = UploadedFile(...).
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...
 * [createUploadedFileFromSpec](#createUploadedFileFromSpec)()
 * [normalizeNestedFileSpec](#normalizeNestedFileSpec)()
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
-to an $array[name] = UploadedFile(...).
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...
 * [getStream](#getStream)()
 * [moveTo](#moveTo)()
 * [getSize](#getSize)()

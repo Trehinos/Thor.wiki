@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Http\Uri`
 
 Holds and manages an URI.
-
 ## Static methods
 
 * [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals.

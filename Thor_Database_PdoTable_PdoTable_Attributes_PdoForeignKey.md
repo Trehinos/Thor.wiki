@@ -2,15 +2,14 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoForeignKey`
 
-Represents a foreign key between two classes describing SQL tables.
-
+Represents a foreign key between two classes descr
 ## Public methods
 
 * [__construct](#__construct)()
 * [getName](#getName)() : Gets the foreign key name.
-* [getClassName](#getClassName)() : Gets the bound PdoRowInterface implementor class name.
+* [getClassName](#getClassName)() : Gets the bound PdoRowInterface implementor class n
 * [getTargetColumns](#getTargetColumns)() : Gets a list of target column names.
-* [getLocalColumns](#getLocalColumns)() : Gets the local columns names of the foreign relation.
+* [getLocalColumns](#getLocalColumns)() : Gets the local columns names of the foreign relati
 
 ## Public methods
 

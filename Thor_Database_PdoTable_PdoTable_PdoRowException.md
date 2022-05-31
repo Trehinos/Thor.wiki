@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowException`
 
-This class describes a RuntimeException thrown by the Thor's PdoTable module.
-
+This class describes a RuntimeException thrown by 
 ## Public methods
 
 * [__construct](#__construct)()

@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Framework\Actions\Permissions`
 
-User permissions view and action and list WebController.
-
+User permissions view and action and list WebContr
 ## Public methods
 
 * [__construct](#__construct)()
@@ -24,7 +23,7 @@ User permissions view and action and list WebController.
 * [cookie](#cookie)() : Gets a cookie value.
 * [header](#header)() : Gets a header from the request.
 * [file](#file)() : Gets an uploaded file from the request.
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name.
+* [redirect](#redirect)() : Sends a redirect response with an Uri correspondin
 
 ## Public methods
 

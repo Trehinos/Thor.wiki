@@ -8,8 +8,8 @@
 * [moveDown](#moveDown)() : Moves the cursor down.
 * [moveLeft](#moveLeft)() : Moves the cursor left.
 * [moveRight](#moveRight)() : Moves the cursors right.
-* [locate](#locate)() : Locate the cursor at the specified row ($y) and column ($x).
-* [home](#home)() : Locate the cursor at the specified row ($y) and column ($x).
+* [locate](#locate)() : Locate the cursor at the specified row ($y) and co
+* [home](#home)() : Locate the cursor at the specified row ($y) and co
 
 ## Public methods
 
@@ -18,8 +18,8 @@
 * [moveDown](#moveDown)() : Moves the cursor down.
 * [moveLeft](#moveLeft)() : Moves the cursor left.
 * [moveRight](#moveRight)() : Moves the cursors right.
-* [locate](#locate)() : Locate the cursor at the specified row ($y) and column ($x).
-* [home](#home)() : Locate the cursor at the specified row ($y) and column ($x).
+* [locate](#locate)() : Locate the cursor at the specified row ($y) and co
+* [home](#home)() : Locate the cursor at the specified row ($y) and co
 
 ## Static methods
 

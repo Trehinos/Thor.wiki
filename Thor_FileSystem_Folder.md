@@ -3,27 +3,26 @@
 **Namespace** : `Thor\FileSystem\Folder`
 
 Static utilities to perform operations on folders.
-
 ## Static methods
 
-* [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+* [removeTree](#removeTree)() : Removes all elements in the corresponding $path an
 * [isSpecial](#isSpecial)()
 * [copyTree](#copyTree)() : Copies the specified path to $dest.
-* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder. Recursively.
-* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
+* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path fo
+* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does
 * [fileList](#fileList)()
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
-  Returns true if the folder is effectively deleted.
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
+Returns true if t
 
 ## Public methods
 
-* [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+* [removeTree](#removeTree)() : Removes all elements in the corresponding $path an
 * [copyTree](#copyTree)() : Copies the specified path to $dest.
-* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder. Recursively.
-* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
+* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path fo
+* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does
 * [fileList](#fileList)()
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
-  Returns true if the folder is effectively deleted.
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
+Returns true if t
 
 ## Static methods
 
@@ -81,8 +80,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `array`
 
 ### `removeIfEmpty()`
-Removes a folder if it is empty.  
-  Returns true if the folder is effectively deleted.
+Removes a folder if it is empty.
+Returns true if the folder is effectively deleted.
 
 #### Parameters
 
@@ -140,8 +139,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `array`
 
 ### `removeIfEmpty()`
-Removes a folder if it is empty.  
-  Returns true if the folder is effectively deleted.
+Removes a folder if it is empty.
+Returns true if the folder is effectively deleted.
 
 #### Parameters
 

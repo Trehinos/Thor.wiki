@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Framework\Factories\WebServerFactory`
 
 A factory to create the WebServer.
-
 ## Static methods
 
 * [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()

@@ -2,32 +2,21 @@
 
 **Namespace** : `Thor\Debug\LoggerInterface`
 
-Describes a logger instance.  
-  The message MUST be a string or object implementing __toString().  
-  The message MAY contain placeholders in the form: {foo} where foo
-will be replaced by the context data in key "foo".  
-  The context array can contain arbitrary data, the only assumption that
-can be made by implementors is that if an Exception instance is given
-to produce a stack trace, it MUST be in a key named "exception".  
-  See https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md
-for the full interface specification.
-
+Describes a logger instance.
+The message MUST be a
 ## Public methods
 
 * [emergency](#emergency)() : System is unusable.
-* [alert](#alert)() : Action must be taken immediately.  
-  Example: Entire website down, database unavailable, etc. This should
-trigger the SMS alerts and wake you up.
-* [critical](#critical)() : Critical conditions.  
-  Example: Application component unavailable, unexpected exception.
-* [error](#error)() : Runtime errors that do not require immediate action but should typically
-be logged and monitored.
-* [warning](#warning)() : Exceptional occurrences that are not errors.  
-  Example: Use of deprecated APIs, poor use of an API, undesirable things
-that are not necessarily wrong.
+* [alert](#alert)() : Action must be taken immediately.
+Example: Entire 
+* [critical](#critical)() : Critical conditions.
+Example: Application componen
+* [error](#error)() : Runtime errors that do not require immediate actio
+* [warning](#warning)() : Exceptional occurrences that are not errors.
+Examp
 * [notice](#notice)() : Normal but significant events.
-* [info](#info)() : Interesting events.  
-  Example: User logs in, SQL logs.
+* [info](#info)() : Interesting events.
+Example: User logs in, SQL log
 * [debug](#debug)() : Detailed debug information.
 * [log](#log)() : Logs with an arbitrary level.
 
@@ -42,8 +31,8 @@ System is unusable.
 * `array $context = []`
 
 ### `alert()`
-Action must be taken immediately.  
-  Example: Entire website down, database unavailable, etc. This should
+Action must be taken immediately.
+Example: Entire website down, database unavailable, etc. This should
 trigger the SMS alerts and wake you up.
 
 #### Parameters
@@ -52,8 +41,8 @@ trigger the SMS alerts and wake you up.
 * `array $context = []`
 
 ### `critical()`
-Critical conditions.  
-  Example: Application component unavailable, unexpected exception.
+Critical conditions.
+Example: Application component unavailable, unexpected exception.
 
 #### Parameters
 
@@ -70,8 +59,8 @@ be logged and monitored.
 * `array $context = []`
 
 ### `warning()`
-Exceptional occurrences that are not errors.  
-  Example: Use of deprecated APIs, poor use of an API, undesirable things
+Exceptional occurrences that are not errors.
+Example: Use of deprecated APIs, poor use of an API, undesirable things
 that are not necessarily wrong.
 
 #### Parameters
@@ -88,8 +77,8 @@ Normal but significant events.
 * `array $context = []`
 
 ### `info()`
-Interesting events.  
-  Example: User logs in, SQL logs.
+Interesting events.
+Example: User logs in, SQL logs.
 
 #### Parameters
 

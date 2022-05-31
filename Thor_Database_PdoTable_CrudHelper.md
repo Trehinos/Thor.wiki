@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoTable\CrudHelper`
 
-Class CrudHelper : SQL CRUD operation requester for PdoRows.
-
+Class CrudHelper : SQL CRUD operation requester fo
 ## Static methods
 
 * [instantiateFromRow](#instantiateFromRow)()
@@ -11,22 +10,21 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 ## Public methods
 
 * [__construct](#__construct)() : CrudHelper constructor.
-Creates a new CRUD requester to manage PdoRows
+Creates a new CRUD request
 * [listAll](#listAll)() : List all rows of the entity managed by this Crud.
 * [table](#table)()
 * [createOne](#createOne)() : Create one row in DB.
 * [createMultiple](#createMultiple)() : Creates multiple rows in DB.
-* [readOne](#readOne)() : Gets one row from its primary keys.  
-  Returns `null` if the row has not been found.
-* [read](#read)() : Gets one/some/all column(s) of one row.  
-  Returns `null` if the row has not been found.
-* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.  
-  Returns `null` if the row has not been found.
+* [readOne](#readOne)() : Gets one row from its primary keys.
+Returns `null`
+* [read](#read)() : Gets one/some/all column(s) of one row.
+Returns `n
+* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.
+Returns 
 * [readMultipleBy](#readMultipleBy)() : Gets multiple rows from the specified criteria.
-* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.  
-  Returns true if the statement has correctly been executed.
-* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.  
-  Returns true if the statement has correctly been executed.
+* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.
+* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.
+Returns true i
 * [instantiateFromRow](#instantiateFromRow)()
 
 ## Static methods
@@ -80,8 +78,8 @@ Creates multiple rows in DB.
 #### Return type : `bool`
 
 ### `readOne()`
-Gets one row from its primary keys.  
-  Returns `null` if the row has not been found.
+Gets one row from its primary keys.
+Returns `null` if the row has not been found.
 
 #### Parameters
 
@@ -90,8 +88,8 @@ Gets one row from its primary keys.
 #### Return type : `?object`
 
 ### `read()`
-Gets one/some/all column(s) of one row.  
-  Returns `null` if the row has not been found.
+Gets one/some/all column(s) of one row.
+Returns `null` if the row has not been found.
 
 #### Parameters
 
@@ -101,8 +99,8 @@ Gets one/some/all column(s) of one row.
 #### Return type : `?array`
 
 ### `readOneBy()`
-Gets one row from the specified criteria.  
-  Returns `null` if the row has not been found.
+Gets one row from the specified criteria.
+Returns `null` if the row has not been found.
 
 #### Parameters
 
@@ -120,8 +118,8 @@ Gets multiple rows from the specified criteria.
 #### Return type : `array`
 
 ### `updateOne()`
-Updates all column of the corresponding row in DB.  
-  Returns true if the statement has correctly been executed.
+Updates all column of the corresponding row in DB.
+Returns true if the statement has correctly been executed.
 
 #### Parameters
 
@@ -130,8 +128,8 @@ Updates all column of the corresponding row in DB.
 #### Return type : `bool`
 
 ### `deleteOne()`
-Delete the corresponding row in DB.  
-  Returns true if the statement has correctly been executed.
+Delete the corresponding row in DB.
+Returns true if the statement has correctly been executed.
 
 #### Parameters
 

@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Security\PasswordHasher`
 
-A utility class to generate and test hashed passwords.
-
+A utility class to generate and test hashed passwo
 ## Static methods
 
 * [hashPassword](#hashPassword)() : Hash a password and returns the hash.

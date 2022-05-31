@@ -2,14 +2,11 @@
 
 **Namespace** : `Thor\Cache\Cache`
 
-This class represents a memory cache and a container.  
-  As this class never effectively persists data in persistent memory, it should not be used as is.
-It can be used as a temporary memory.
-
+This class represents a memory cache and a contain
 ## Public methods
 
-* [__construct](#__construct)() : Construct a memory cache.  
-  The container will be named "Memory Cache".
+* [__construct](#__construct)() : Construct a memory cache.
+The container will be na
 * [get](#get)()
 * [has](#has)()
 * [hasExpired](#hasExpired)() : Returns true if the cache item has expired.
@@ -32,8 +29,8 @@ It can be used as a temporary memory.
 ## Public methods
 
 ### `__construct()`
-Construct a memory cache.  
-  The container will be named "Memory Cache".
+Construct a memory cache.
+The container will be named "Memory Cache".
 
 #### Parameters
 

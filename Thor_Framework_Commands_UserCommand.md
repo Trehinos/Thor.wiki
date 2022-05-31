@@ -2,32 +2,27 @@
 
 **Namespace** : `Thor\Framework\Commands\UserCommand`
 
-This Command contains user management Thor-Api commands :
-- user/create
-- user/edit
-- user/delete
-- user/list
-
+This Command contains user management Thor-Api com
 ## Static methods
 
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [getArgs](#getArgs)() : Get arguments of this command with values from the
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [createUser](#createUser)() : Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
-* [editUser](#editUser)() : Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
+* [createUser](#createUser)() : Thor\Framework user/create -username USERNAME -pas
+* [editUser](#editUser)() : Thor\Framework user/create -pid PID [-username NEW
 * [guardPid](#guardPid)()
 * [deleteUser](#deleteUser)() : Thor\Framework user/delete -pid PID
 * [listUsers](#listUsers)() : Thor\Framework user/list [-search SEARCH_STRING]
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [getArgs](#getArgs)() : Get arguments of this command with values from the
 * [set](#set)() : Set an argument of this command.
 * [get](#get)() : Get an argument of this command.
-* [error](#error)() : Displays an error and stops the execution of the program.
-* [usage](#usage)() : Display this command's usage.  
-  Uses CliKernel->displayCommandUsage().
-* [help](#help)() : Display this command's help.  
-  Uses CliKernel->displayCommandDescription().
+* [error](#error)() : Displays an error and stops the execution of the p
+* [usage](#usage)() : Display this command's usage.
+Uses CliKernel->disp
+* [help](#help)() : Display this command's help.
+Uses CliKernel->displ
 
 ## Static methods
 
@@ -108,16 +103,16 @@ Displays an error and stops the execution of the program.
 #### Return type : `never`
 
 ### `usage()`
-Display this command's usage.  
-  Uses CliKernel->displayCommandUsage().
+Display this command's usage.
+Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
 * `?string $name = null`
 
 ### `help()`
-Display this command's help.  
-  Uses CliKernel->displayCommandDescription().
+Display this command's help.
+Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 

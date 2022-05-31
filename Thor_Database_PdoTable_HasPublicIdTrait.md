@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Database\PdoTable\HasPublicIdTrait`
 
 Adds a "public_id" column to a PdoRowInterface.
-
 ## Public methods
 
 * [getPublicId](#getPublicId)() : Gets the public_id of this class.

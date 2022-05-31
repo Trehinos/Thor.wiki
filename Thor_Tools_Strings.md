@@ -3,24 +3,19 @@
 **Namespace** : `Thor\Tools\Strings`
 
 Provides static methods to operate on strings.
-
 ## Static methods
 
-* [split](#split)() : Split a first element (head) and the rest of the string (tail) against a specified delimiter.
+* [split](#split)() : Split a first element (head) and the rest of the s
 * [interpolate](#interpolate)()
-* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
-- otherwise : returns `''`.
-* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
-- otherwise : returns `''`.
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$
 
 ## Public methods
 
-* [split](#split)() : Split a first element (head) and the rest of the string (tail) against a specified delimiter.
+* [split](#split)() : Split a first element (head) and the rest of the s
 * [interpolate](#interpolate)()
-* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
-- otherwise : returns `''`.
-* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
-- otherwise : returns `''`.
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$
 
 ## Static methods
 

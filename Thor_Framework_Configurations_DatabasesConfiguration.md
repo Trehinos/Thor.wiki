@@ -5,8 +5,7 @@
 ## Static methods
 
 * [get](#get)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resource
 * [loadYml](#loadYml)()
 * [writeTo](#writeTo)()
 
@@ -15,10 +14,9 @@
 * [__construct](#__construct)()
 * [getDefault](#getDefault)()
 * [getConfigurationOf](#getConfigurationOf)()
-* [createPdoCollection](#createPdoCollection)() : Creates the PdoCollection from a configuration array.
+* [createPdoCollection](#createPdoCollection)() : Creates the PdoCollection from a configuration arr
 * [get](#get)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resource
 * [loadYml](#loadYml)()
 * [writeTo](#writeTo)()
 * [merge](#merge)()
@@ -57,8 +55,8 @@
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 
@@ -111,8 +109,8 @@ Creates the PdoCollection from a configuration array.
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-  If true, search in the res/static/ folder.
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 

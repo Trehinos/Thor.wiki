@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoAttributesReader`
 
-Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
-
+Class used to read PdoTable\Attributes of a class 
 ## Static methods
 
 * [parseAttributes](#parseAttributes)()

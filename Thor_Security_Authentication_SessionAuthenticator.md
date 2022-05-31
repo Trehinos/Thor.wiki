@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Security\Authentication\SessionAuthenticator`
 
 Authenticator interface of Thor security contexts.
-
 ## Public methods
 
 * [__construct](#__construct)()

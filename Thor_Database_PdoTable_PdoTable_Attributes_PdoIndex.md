@@ -3,7 +3,6 @@
 **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`
 
 Represents an table index.
-
 ## Public methods
 
 * [__construct](#__construct)()

@@ -2,15 +2,13 @@
 
 **Namespace** : `Thor\Application`
 
-Main class of the framework. It loads the global configuration, sets the logger level
-and executes the kernel corresponding the calling entry point.
-
+Main class of the framework. It loads the global c
 ## Static methods
 
 * [create](#create)() : Creates the application with the configuration.
 * [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
 * [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level.
-* [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
+* [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel str
 
 ## Public methods
 
@@ -18,10 +16,9 @@ and executes the kernel corresponding the calling entry point.
 * [create](#create)() : Creates the application with the configuration.
 * [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
 * [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level.
-* [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
-* [execute](#execute)() : Executes the kernel.  
-  This function catches any Throwable not cached by a nested function to log it and displays it if  
-  `Thor::isDev() === true`
+* [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel str
+* [execute](#execute)() : Executes the kernel.
+This function catches any Thr
 
 ## Static methods
 
@@ -96,8 +93,8 @@ Gets the kernel corresponding the $thor_kernel string.
 #### Return type : `?Thor\KernelInterface`
 
 ### `execute()`
-Executes the kernel.  
-  This function catches any Throwable not cached by a nested function to log it and displays it if  
-  `Thor::isDev() === true`
+Executes the kernel.
+This function catches any Throwable not cached by a nested function to log it and displays it if
+`Thor::isDev() === true`
 
 

@@ -2,26 +2,22 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoMigrator`
 
-Defines a class which updates current schema with a set of DQL queries.
-
+Defines a class which updates current schema with 
 ## Static methods
 
-* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  
-  The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [migrate](#migrate)() : Migrates all databases to the specified migrationIndex.  
-  If $nextIndex is explicitly null, it will migrate to the last index.
-* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  
-  The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+* [migrate](#migrate)() : Migrates all databases to the specified migrationI
+* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.
 
 ## Static methods
 
 ### `createFromConfiguration()`
-Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  
-  The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
+The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
 
 #### Return type : `self`
 
@@ -36,8 +32,8 @@ Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/data
 * `int $migrationIndex`
 
 ### `migrate()`
-Migrates all databases to the specified migrationIndex.  
-  If $nextIndex is explicitly null, it will migrate to the last index.
+Migrates all databases to the specified migrationIndex.
+If $nextIndex is explicitly null, it will migrate to the last index.
 
 #### Parameters
 
@@ -46,8 +42,8 @@ Migrates all databases to the specified migrationIndex.
 #### Return type : `int`
 
 ### `createFromConfiguration()`
-Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  
-  The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
+The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
 
 #### Return type : `self`
 

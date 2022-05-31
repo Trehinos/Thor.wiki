@@ -2,11 +2,7 @@
 
 **Namespace** : `Thor\Database\PdoExtension\PdoTransaction`
 
-A PdoRequester with transactions. The queries are only executed at this object destruction or when
-commit() is explicitly called.  
-  If $autoTransaction is set to false, it will not perform the queries at destruction but only with commit().  
-  The DBMS MUST be compatible with transactions.
-
+A PdoRequester with transactions. The queries are 
 ## Public methods
 
 * [__construct](#__construct)()
@@ -14,9 +10,9 @@ commit() is explicitly called.
 * [begin](#begin)() : Sends a beginTransaction() to PDO.
 * [commit](#commit)() : Sends a commit() to PDO.
 * [rollback](#rollback)() : Sends a rollBack() to PDO.
-* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHandler.
-* [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
-* [request](#request)() : Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
+* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHan
+* [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHan
+* [request](#request)() : Executes a parameterized SQL-query with the PdoHan
 * [getPdoHandler](#getPdoHandler)() : Gets the PdoHandler of this requester.
 
 ## Public methods

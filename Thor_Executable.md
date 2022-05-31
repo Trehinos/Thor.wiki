@@ -2,8 +2,7 @@
 
 **Namespace** : `Thor\Executable`
 
-This interface describes a process that can be executed.
-
+This interface describes a process that can be exe
 ## Public methods
 
 * [execute](#execute)() : Executes the process.
