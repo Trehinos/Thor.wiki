@@ -8,14 +8,16 @@ This class hold an array of routes which can match a Request.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * array $routes
 
-### function getUrl : Thor\Http\UriInterface
+#### Return type
+
+### function getUrl()
 
 
 #### Parameters
@@ -24,14 +26,18 @@ This class hold an array of routes which can match a Request.
 * array $params = []
 * array $queryArguments = []
 
-### function getRoute : ?Thor\Http\Routing\Route
+#### Return type
+
+Thor\Http\UriInterface### function getRoute()
 Gets a route from its name.
 
 #### Parameters
 
 * string $name
 
-### function match : Thor\Http\Routing\Route|false|null
+#### Return type
+
+?Thor\Http\Routing\Route### function match()
 Returns the route corresponding the specified RequestInterface.
 
 Returns `false` if the HttpMethod is invalid.
@@ -45,15 +51,23 @@ In this case, `$router->errorRoute` stays null.
 * Thor\Http\Request\RequestInterface $request
 * string $prefix = ""
 
-### function getMatchedRouteName : ?string
+#### Return type
+
+Thor\Http\Routing\Route|false|null### function getMatchedRouteName()
 To be called after `$router->matches(...)`.
 
 Returns the matched route name or null if none matched.
 
-### function getErrorRoute : ?Thor\Http\Routing\Route
+#### Return type
+
+?string### function getErrorRoute()
 Returns the route which matches the request if the HttpMethod is invalid. Null otherwise.
 
-### function getRoutes : array
+#### Return type
+
+?Thor\Http\Routing\Route### function getRoutes()
 Gets all the routes of this Router.
 
+#### Return type
 
+array

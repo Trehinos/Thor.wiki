@@ -6,20 +6,26 @@ HttpController to test the api.php entry point.
 
 ## Public methods
 
-### function index : Thor\Http\Response\Response
+### function index()
 
 
-### function __construct : 
+#### Return type
+
+Thor\Http\Response\Response### function __construct()
 
 
 #### Parameters
 
 * Thor\Http\Server\HttpServer $httpServer
 
-### function getRequest : Thor\Http\Request\ServerRequestInterface
+#### Return type
+
+### function getRequest()
 Gets the request send by the client.
 
-### function attribute : mixed
+#### Return type
+
+Thor\Http\Request\ServerRequestInterface### function attribute()
 Gets an attribute from the request.
 
 #### Parameters
@@ -27,7 +33,9 @@ Gets an attribute from the request.
 * string $name
 * mixed $default = null
 
-### function get : array|string|null
+#### Return type
+
+mixed### function get()
 Gets a query parameter from the request.
 
 #### Parameters
@@ -35,7 +43,9 @@ Gets a query parameter from the request.
 * string $name
 * array|string|null $default = null
 
-### function post : array|string|null
+#### Return type
+
+array|string|null### function post()
 Gets a POST parameter from the request.
 
 #### Parameters
@@ -43,7 +53,9 @@ Gets a POST parameter from the request.
 * string $name
 * array|string|null $default = null
 
-### function server : array|string|null
+#### Return type
+
+array|string|null### function server()
 Gets a SERVER attribute from the request.
 
 #### Parameters
@@ -51,7 +63,9 @@ Gets a SERVER attribute from the request.
 * string $name
 * array|string|null $default = null
 
-### function cookie : array|string|null
+#### Return type
+
+array|string|null### function cookie()
 Gets a cookie value.
 
 #### Parameters
@@ -59,7 +73,9 @@ Gets a cookie value.
 * string $name
 * array|string|null $default = null
 
-### function header : array|string|null
+#### Return type
+
+array|string|null### function header()
 Gets a header from the request.
 
 #### Parameters
@@ -67,14 +83,18 @@ Gets a header from the request.
 * string $name
 * array|string|null $default = null
 
-### function file : ?Thor\Http\Request\UploadedFileInterface
+#### Return type
+
+array|string|null### function file()
 Gets an uploaded file from the request.
 
 #### Parameters
 
 * string $name
 
-### function redirect : Thor\Http\Response\ResponseInterface
+#### Return type
+
+?Thor\Http\Request\UploadedFileInterface### function redirect()
 Sends a redirect response with an Uri corresponding the route name.
 
 #### Parameters
@@ -84,10 +104,14 @@ Sends a redirect response with an Uri corresponding the route name.
 * array $query = []
 * Thor\Http\Response\HttpStatus $status = (not string)
 
-### function getServer : Thor\Http\Server\HttpServer
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function getServer()
 Gets the server which has executed this Controller.
 
+#### Return type
 
+Thor\Http\Server\HttpServer
 ## Public properties
 
 ### method:Thor\Http\Request\HttpMethod

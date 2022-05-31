@@ -18,7 +18,7 @@ for the full interface specification.
 
 ## Public methods
 
-### function emergency : void
+### function emergency()
 System is unusable.
 
 #### Parameters
@@ -26,7 +26,9 @@ System is unusable.
 * Stringable|string $message
 * array $context = []
 
-### function alert : void
+#### Return type
+
+void### function alert()
 Action must be taken immediately.
 
 Example: Entire website down, database unavailable, etc. This should
@@ -37,7 +39,9 @@ trigger the SMS alerts and wake you up.
 * Stringable|string $message
 * array $context = []
 
-### function critical : void
+#### Return type
+
+void### function critical()
 Critical conditions.
 
 Example: Application component unavailable, unexpected exception.
@@ -47,7 +51,9 @@ Example: Application component unavailable, unexpected exception.
 * Stringable|string $message
 * array $context = []
 
-### function error : void
+#### Return type
+
+void### function error()
 Runtime errors that do not require immediate action but should typically
 be logged and monitored.
 
@@ -56,7 +62,9 @@ be logged and monitored.
 * Stringable|string $message
 * array $context = []
 
-### function warning : void
+#### Return type
+
+void### function warning()
 Exceptional occurrences that are not errors.
 
 Example: Use of deprecated APIs, poor use of an API, undesirable things
@@ -67,7 +75,9 @@ that are not necessarily wrong.
 * Stringable|string $message
 * array $context = []
 
-### function notice : void
+#### Return type
+
+void### function notice()
 Normal but significant events.
 
 #### Parameters
@@ -75,7 +85,9 @@ Normal but significant events.
 * Stringable|string $message
 * array $context = []
 
-### function info : void
+#### Return type
+
+void### function info()
 Interesting events.
 
 Example: User logs in, SQL logs.
@@ -85,7 +97,9 @@ Example: User logs in, SQL logs.
 * Stringable|string $message
 * array $context = []
 
-### function debug : void
+#### Return type
+
+void### function debug()
 Detailed debug information.
 
 #### Parameters
@@ -93,7 +107,9 @@ Detailed debug information.
 * Stringable|string $message
 * array $context = []
 
-### function log : void
+#### Return type
+
+void### function log()
 Logs with an arbitrary level.
 
 #### Parameters
@@ -102,4 +118,6 @@ Logs with an arbitrary level.
 * Stringable|string $message
 * array $context = []
 
+#### Return type
 
+void

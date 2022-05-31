@@ -6,18 +6,22 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * string $permissions = ""
 
-### function isAuthorized : bool
+#### Return type
+
+### function isAuthorized()
 
 
 #### Parameters
 
 * Thor\Security\Authorization\HasPermissions $hasPermissions
 
+#### Return type
 
+bool

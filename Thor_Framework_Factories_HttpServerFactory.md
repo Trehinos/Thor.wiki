@@ -6,14 +6,16 @@ A factory to create HttpServers.
 
 ## Static methods
 
-### function createHttpServerFromConfiguration : Thor\Http\Server\HttpServer
+### function createHttpServerFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $config
 
-### function produceSecurity : ?Thor\Security\SecurityInterface
+#### Return type
+
+Thor\Http\Server\HttpServer### function produceSecurity()
 
 
 #### Parameters
@@ -21,7 +23,9 @@ A factory to create HttpServers.
 * Thor\Http\Server\HttpServer $server
 * Thor\Framework\Configurations\SecurityConfiguration $config
 
-### function produce : Thor\Http\Server\HttpServer
+#### Return type
+
+?Thor\Security\SecurityInterface### function produce()
 
 
 #### Parameters
@@ -31,17 +35,21 @@ A factory to create HttpServers.
 * Thor\Database\PdoExtension\PdoCollection $pdoCollection
 * Thor\Configuration\Configuration $language
 
+#### Return type
 
+Thor\Http\Server\HttpServer
 ## Public methods
 
-### function createHttpServerFromConfiguration : Thor\Http\Server\HttpServer
+### function createHttpServerFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $config
 
-### function produceSecurity : ?Thor\Security\SecurityInterface
+#### Return type
+
+Thor\Http\Server\HttpServer### function produceSecurity()
 
 
 #### Parameters
@@ -49,7 +57,9 @@ A factory to create HttpServers.
 * Thor\Http\Server\HttpServer $server
 * Thor\Framework\Configurations\SecurityConfiguration $config
 
-### function produce : Thor\Http\Server\HttpServer
+#### Return type
+
+?Thor\Security\SecurityInterface### function produce()
 
 
 #### Parameters
@@ -59,4 +69,6 @@ A factory to create HttpServers.
 * Thor\Database\PdoExtension\PdoCollection $pdoCollection
 * Thor\Configuration\Configuration $language
 
+#### Return type
 
+Thor\Http\Server\HttpServer

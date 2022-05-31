@@ -9,7 +9,7 @@ HTTP response.
 
 ## Public methods
 
-### function handle : Thor\Http\Response\ResponseInterface
+### function handle()
 Handles a request and produces a response.
 
 May call other collaborating code to generate the response.
@@ -18,4 +18,6 @@ May call other collaborating code to generate the response.
 
 * Thor\Http\Request\ServerRequestInterface $request
 
+#### Return type
 
+Thor\Http\Response\ResponseInterface

@@ -6,17 +6,19 @@
 
 ## Static methods
 
-### function normalize : string
+### function normalize()
 
 
 #### Parameters
 
 * string $message
 
+#### Return type
 
+string
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -28,7 +30,9 @@
 * array $headers = []
 * int $type = 1
 
-### function file : array
+#### Return type
+
+### function file()
 
 
 #### Parameters
@@ -36,28 +40,36 @@
 * string $filepath
 * ?string $filename = null
 
-### function from : string
+#### Return type
+
+array### function from()
 
 
 #### Parameters
 
 * ?string $from = null
 
-### function subject : string
+#### Return type
+
+string### function subject()
 
 
 #### Parameters
 
 * ?string $subject = null
 
-### function rawMessage : string
+#### Return type
+
+string### function rawMessage()
 
 
 #### Parameters
 
 * ?string $rawMessage = null
 
-### function set : static
+#### Return type
+
+string### function set()
 
 
 #### Parameters
@@ -65,7 +77,9 @@
 * string $varName
 * mixed $value = true
 
-### function header : array
+#### Return type
+
+static### function header()
 
 
 #### Parameters
@@ -73,27 +87,37 @@
 * ?string $header = null
 * ?string $value = null
 
-### function to : array
+#### Return type
+
+array### function to()
 
 
 #### Parameters
 
 * ?string $email
 
-### function getMessage : string
+#### Return type
+
+array### function getMessage()
 
 
-### function normalize : string
+#### Return type
+
+string### function normalize()
 
 
 #### Parameters
 
 * string $message
 
-### function send : bool
+#### Return type
+
+string### function send()
 
 
-### function addPart : string
+#### Return type
+
+bool### function addPart()
 
 
 #### Parameters
@@ -101,4 +125,6 @@
 * array $headers
 * string $body
 
+#### Return type
 
+string

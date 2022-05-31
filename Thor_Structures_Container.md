@@ -10,7 +10,7 @@ A composite can contains Items and other composites (as a composite IS an item).
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -18,31 +18,41 @@ A composite can contains Items and other composites (as a composite IS an item).
 * string $key
 * Thor\Structures\Collection\Collection $data = (not string)
 
-### function getValue : Thor\Structures\Collection\Collection
+#### Return type
+
+### function getValue()
 Gets the container items.
 
-### function setItem : static
+#### Return type
+
+Thor\Structures\Collection\Collection### function setItem()
 
 
 #### Parameters
 
 * Thor\Structures\ItemInterface $child
 
-### function getItem : ?Thor\Structures\ItemInterface
+#### Return type
+
+static### function getItem()
 
 
 #### Parameters
 
 * string $key
 
-### function hasItem : bool
+#### Return type
+
+?Thor\Structures\ItemInterface### function hasItem()
 
 
 #### Parameters
 
 * string $key
 
-### function eachItem : array
+#### Return type
+
+bool### function eachItem()
 
 
 #### Parameters
@@ -50,7 +60,9 @@ Gets the container items.
 * callable $operation
 * ?array $keys = null
 
-### function copyInto : static
+#### Return type
+
+array### function copyInto()
 
 
 #### Parameters
@@ -58,14 +70,20 @@ Gets the container items.
 * Thor\Structures\ContainerInterface $container
 * ?array $keys = null
 
-### function removeItem : bool
+#### Return type
+
+static### function removeItem()
 
 
 #### Parameters
 
 * string $key
 
-### function getKey : string
+#### Return type
+
+bool### function getKey()
 
 
+#### Return type
 
+string

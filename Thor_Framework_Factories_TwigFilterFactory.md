@@ -6,57 +6,85 @@ A factory to create twig Filters.
 
 ## Static methods
 
-### function _ : Twig\TwigFilter
+### function _()
 
 
 #### Parameters
 
 * Thor\Web\WebServer $server
 
-### function classname : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function classname()
 
 
-### function datetimeRelative : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function datetimeRelative()
 
 
-### function date2date : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function date2date()
 
 
-### function toUtf8 : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function toUtf8()
 
 
-### function fromUtf8 : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function fromUtf8()
 
 
-### function format : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function format()
 
 
+#### Return type
 
+Twig\TwigFilter
 ## Public methods
 
-### function _ : Twig\TwigFilter
+### function _()
 
 
 #### Parameters
 
 * Thor\Web\WebServer $server
 
-### function classname : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function classname()
 
 
-### function datetimeRelative : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function datetimeRelative()
 
 
-### function date2date : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function date2date()
 
 
-### function toUtf8 : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function toUtf8()
 
 
-### function fromUtf8 : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function fromUtf8()
 
 
-### function format : Twig\TwigFilter
+#### Return type
+
+Twig\TwigFilter### function format()
 
 
+#### Return type
 
+Twig\TwigFilter

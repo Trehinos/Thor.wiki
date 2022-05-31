@@ -6,35 +6,43 @@
 
 ## Static methods
 
-### function moveUp : self
+### function moveUp()
 Moves the cursor up.
 
 #### Parameters
 
 * int $y
 
-### function moveDown : self
+#### Return type
+
+self### function moveDown()
 Moves the cursor down.
 
 #### Parameters
 
 * int $y
 
-### function moveLeft : self
+#### Return type
+
+self### function moveLeft()
 Moves the cursor left.
 
 #### Parameters
 
 * int $x
 
-### function moveRight : self
+#### Return type
+
+self### function moveRight()
 Moves the cursors right.
 
 #### Parameters
 
 * int $x
 
-### function locate : self
+#### Return type
+
+self### function locate()
 Locate the cursor at the specified row ($y) and column ($x).
 
 #### Parameters
@@ -42,44 +50,58 @@ Locate the cursor at the specified row ($y) and column ($x).
 * int $y
 * int $x
 
-### function home : self
+#### Return type
+
+self### function home()
 Locate the cursor at the specified row ($y) and column ($x).
 
+#### Return type
 
+self
 ## Public methods
 
-### function resolves : void
+### function resolves()
 
 
-### function moveUp : self
+#### Return type
+
+void### function moveUp()
 Moves the cursor up.
 
 #### Parameters
 
 * int $y
 
-### function moveDown : self
+#### Return type
+
+self### function moveDown()
 Moves the cursor down.
 
 #### Parameters
 
 * int $y
 
-### function moveLeft : self
+#### Return type
+
+self### function moveLeft()
 Moves the cursor left.
 
 #### Parameters
 
 * int $x
 
-### function moveRight : self
+#### Return type
+
+self### function moveRight()
 Moves the cursors right.
 
 #### Parameters
 
 * int $x
 
-### function locate : self
+#### Return type
+
+self### function locate()
 Locate the cursor at the specified row ($y) and column ($x).
 
 #### Parameters
@@ -87,7 +109,11 @@ Locate the cursor at the specified row ($y) and column ($x).
 * int $y
 * int $x
 
-### function home : self
+#### Return type
+
+self### function home()
 Locate the cursor at the specified row ($y) and column ($x).
 
+#### Return type
 
+self

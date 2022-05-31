@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -15,24 +15,34 @@
 * string $sqlTrue = "1"
 * string $sqlFalse = "0"
 
-### function toPhpValue : bool
+#### Return type
+
+### function toPhpValue()
 
 
 #### Parameters
 
 * mixed $sqlValue
 
-### function toSqlValue : string
+#### Return type
+
+bool### function toSqlValue()
 
 
 #### Parameters
 
 * mixed $phpValue
 
-### function phpType : string
+#### Return type
+
+string### function phpType()
 
 
-### function sqlType : string
+#### Return type
+
+string### function sqlType()
 
 
+#### Return type
 
+string

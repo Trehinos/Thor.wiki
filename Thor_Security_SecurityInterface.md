@@ -6,16 +6,22 @@ Interface of a Security context of Thor.
 
 ## Public methods
 
-### function getFirewalls : array
+### function getFirewalls()
 Gets the firewalls of the security context.
 
-### function getAuthenticator : Thor\Security\Authentication\AuthenticatorInterface
+#### Return type
+
+array### function getAuthenticator()
 Gets the authenticator of this context.
 
-### function getProvider : Thor\Security\Identity\ProviderInterface
+#### Return type
+
+Thor\Security\Authentication\AuthenticatorInterface### function getProvider()
 Gets the provider of this context.
 
-### function protect : ?Thor\Http\Response\ResponseInterface
+#### Return type
+
+Thor\Security\Identity\ProviderInterface### function protect()
 Protect the server from a Request.
 
 Returns null or a redirect response.
@@ -24,7 +30,11 @@ Returns null or a redirect response.
 
 * Thor\Http\Request\ServerRequestInterface $request
 
-### function getCurrentIdentity : ?Thor\Security\Identity\IdentityInterface
+#### Return type
+
+?Thor\Http\Response\ResponseInterface### function getCurrentIdentity()
 Gets the current authenticated identity.
 
+#### Return type
 
+?Thor\Security\Identity\IdentityInterface

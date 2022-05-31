@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -14,7 +14,9 @@
 * Thor\Http\Client\CurlClient $curl
 * string $baseUrl
 
-### function operation : Thor\Http\Response\ResponseInterface
+#### Return type
+
+### function operation()
 
 
 #### Parameters
@@ -27,14 +29,20 @@
 * bool $isJson = true
 * bool $isAuthenticated = false
 
-### function getAuthenticationToken : ?string
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function getAuthenticationToken()
 
 
-### function sendRequest : Thor\Http\Response\ResponseInterface
+#### Return type
+
+?string### function sendRequest()
 
 
 #### Parameters
 
 * Thor\Http\Request\RequestInterface $request
 
+#### Return type
 
+Thor\Http\Response\ResponseInterface

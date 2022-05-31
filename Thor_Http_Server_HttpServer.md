@@ -6,7 +6,7 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -16,20 +16,28 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 * Thor\Database\PdoExtension\PdoCollection $pdoCollection
 * Thor\Configuration\Configuration $language
 
-### function getRequest : ?Thor\Http\Request\ServerRequestInterface
+#### Return type
+
+### function getRequest()
 Gets the served request.
 
-### function handle : Thor\Http\Response\ResponseInterface
+#### Return type
+
+?Thor\Http\Request\ServerRequestInterface### function handle()
 
 
 #### Parameters
 
 * Thor\Http\Request\ServerRequestInterface $request
 
-### function getRouter : Thor\Http\Routing\Router
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function getRouter()
 Gets the router of this server.
 
-### function getRequester : ?Thor\Database\PdoExtension\PdoRequester
+#### Return type
+
+Thor\Http\Routing\Router### function getRequester()
 Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
 
 If no PdoHandler is found, returns `null`.
@@ -38,7 +46,9 @@ If no PdoHandler is found, returns `null`.
 
 * string $name = "default"
 
-### function getHandler : ?Thor\Database\PdoExtension\PdoHandler
+#### Return type
+
+?Thor\Database\PdoExtension\PdoRequester### function getHandler()
 Gets the handler from $name in this server's PdoCollection.
 
 If no PdoHandler is found, returns `null`.
@@ -47,23 +57,33 @@ If no PdoHandler is found, returns `null`.
 
 * string $name = "default"
 
-### function getPdos : Thor\Database\PdoExtension\PdoCollection
+#### Return type
+
+?Thor\Database\PdoExtension\PdoHandler### function getPdos()
 Gets the PdoCollection.
 
-### function setSecurity : void
+#### Return type
+
+Thor\Database\PdoExtension\PdoCollection### function setSecurity()
 Sets the security context of the server.
 
 #### Parameters
 
 * ?Thor\Security\SecurityInterface $security
 
-### function getSecurity : ?Thor\Security\SecurityInterface
+#### Return type
+
+void### function getSecurity()
 Returns the security context of the server.
 
-### function getLanguage : array
+#### Return type
+
+?Thor\Security\SecurityInterface### function getLanguage()
 Gets the dictionary of the server.
 
-### function redirect : Thor\Http\Response\ResponseInterface
+#### Return type
+
+array### function redirect()
 Returns a redirect Response depending on the routeName.
 
 #### Parameters
@@ -73,7 +93,9 @@ Returns a redirect Response depending on the routeName.
 * array $query = []
 * Thor\Http\Response\HttpStatus $status = (not string)
 
-### function redirectTo : Thor\Http\Response\ResponseInterface
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function redirectTo()
 Returns a redirect Response to the specified Uri.
 
 #### Parameters
@@ -81,7 +103,9 @@ Returns a redirect Response to the specified Uri.
 * Thor\Http\UriInterface $uri
 * Thor\Http\Response\HttpStatus $status = (not string)
 
-### function generateUrl : Thor\Http\UriInterface
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function generateUrl()
 Generates an Uri from the routeName.
 
 #### Parameters
@@ -90,10 +114,12 @@ Generates an Uri from the routeName.
 * array $params = []
 * array $query = []
 
+#### Return type
 
+Thor\Http\UriInterface
 ## Protected methods
 
-### function route : Thor\Http\Routing\Route|false|null
+### function route()
 Uses the router to return the Route corresponding the $request Request.
 
 Returns `false` if the HttpMethod is invalid.
@@ -106,4 +132,6 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 
 * Thor\Http\Request\ServerRequestInterface $request
 
+#### Return type
 
+Thor\Http\Routing\Route|false|null

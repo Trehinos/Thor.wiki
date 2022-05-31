@@ -10,7 +10,7 @@ A composite can contains Items and other composites (as a composite IS an item).
 
 ## Public methods
 
-### function setItem : static
+### function setItem()
 Sets one item in the container.
 
 If another item with the same name is already in the container, it is replaced by the specified item.
@@ -19,7 +19,9 @@ If another item with the same name is already in the container, it is replaced b
 
 * Thor\Structures\ItemInterface $child
 
-### function getItem : ?Thor\Structures\ItemInterface
+#### Return type
+
+static### function getItem()
 Gets one item from the container.
 
 If no item matches the specified key, this method returns null.
@@ -28,7 +30,9 @@ If no item matches the specified key, this method returns null.
 
 * string $key
 
-### function removeItem : bool
+#### Return type
+
+?Thor\Structures\ItemInterface### function removeItem()
 Removes one item in the container.
 
 Returns true if the item was successfully removed, or false otherwise.
@@ -37,14 +41,18 @@ Returns true if the item was successfully removed, or false otherwise.
 
 * string $key
 
-### function hasItem : bool
+#### Return type
+
+bool### function hasItem()
 Returns true if an item matches the specified key.
 
 #### Parameters
 
 * string $key
 
-### function eachItem : array
+#### Return type
+
+bool### function eachItem()
 Performs an operation on each item in the container.
 
 If $keys is specified, only performs the operation on the matched items.
@@ -58,7 +66,9 @@ This function returns the list of $operation results.
 * callable $operation
 * ?array $keys = null
 
-### function copyInto : static
+#### Return type
+
+array### function copyInto()
 Copy the content of this Container into the specified Container.
 
 #### Parameters
@@ -66,10 +76,16 @@ Copy the content of this Container into the specified Container.
 * Thor\Structures\ContainerInterface $container
 * ?array $keys = null
 
-### function getKey : string
+#### Return type
+
+static### function getKey()
 Gets the key of the Item.
 
-### function getValue : mixed
+#### Return type
+
+string### function getValue()
 Gets the item's value.
 
+#### Return type
 
+mixed

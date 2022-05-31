@@ -6,14 +6,16 @@ Describes a where SQL statement.
 
 ## Static methods
 
-### function getWhere : string
+### function getWhere()
 Returns a WHERE statement for the specified Criteria.
 
 #### Parameters
 
 * Thor\Database\PdoTable\Criteria $criteria
 
-### function compile : array
+#### Return type
+
+string### function compile()
 Static method to generate SQL without a Criteria instantiation.
 
 'fieldName' =>  ''  -> DIRECT VALUE
@@ -29,17 +31,21 @@ Static method to generate SQL without a Criteria instantiation.
 * array $criteria
 * string $glue = "AND"
 
-### function parseValue : array
+#### Return type
+
+array### function parseValue()
 
 
 #### Parameters
 
 * ?string $value
 
+#### Return type
 
+array
 ## Public methods
 
-### function __construct : 
+### function __construct()
 **An example of criteria** :
 
 ['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]
@@ -78,17 +84,23 @@ Write '=operator' to test the equality with one of these special operators.
 * array $criteria = []
 * string $glue = "AND"
 
-### function getWhere : string
+#### Return type
+
+### function getWhere()
 Returns a WHERE statement for the specified Criteria.
 
 #### Parameters
 
 * Thor\Database\PdoTable\Criteria $criteria
 
-### function getSql : string
+#### Return type
+
+string### function getSql()
 Get the SQL statement. Without "WHERE".
 
-### function compile : array
+#### Return type
+
+string### function compile()
 Static method to generate SQL without a Criteria instantiation.
 
 'fieldName' =>  ''  -> DIRECT VALUE
@@ -104,10 +116,14 @@ Static method to generate SQL without a Criteria instantiation.
 * array $criteria
 * string $glue = "AND"
 
-### function getParams : array
+#### Return type
+
+array### function getParams()
 Returns the parameters of the SQL statement.
 
+#### Return type
 
+array
 ## Public properties
 
 ### criteria:array

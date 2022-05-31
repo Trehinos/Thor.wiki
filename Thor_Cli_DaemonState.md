@@ -6,22 +6,28 @@ Represents the current state of a Thor daemon.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * Thor\Cli\Daemon $daemon
 
-### function getFileName : string
+#### Return type
+
+### function getFileName()
 Gets the configuration filepath of the daemon bound with this state object.
 
-### function getPid : ?string
+#### Return type
+
+string### function getPid()
 Gets system PID of the daemon. Returns null if the daemon is not running.
 
 The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
 
-### function setPid : void
+#### Return type
+
+?string### function setPid()
 Sets the system PID. It does not **change** the PID :
 this method is used to update the daemon state.
 
@@ -29,23 +35,33 @@ this method is used to update the daemon state.
 
 * ?string $pid
 
-### function load : void
+#### Return type
+
+void### function load()
 Loads the current state of the daemon from state file.
 
-### function write : void
+#### Return type
+
+void### function write()
 Writes the state of the daemon in the state file.
 
-### function error : void
+#### Return type
+
+void### function error()
 Sets the error field. Set to null to disable error.
 
 #### Parameters
 
 * ?string $errorMessage
 
-### function getError : ?string
+#### Return type
+
+void### function getError()
 Gets the last error of this daemon.
 
-### function setRunning : void
+#### Return type
+
+?string### function setRunning()
 Sets the running state of the daemon.
 
 If set to true, the lastRun field will also be set.
@@ -54,27 +70,39 @@ If set to true, the lastRun field will also be set.
 
 * bool $running
 
-### function isRunning : bool
+#### Return type
+
+void### function isRunning()
 Returns true if the daemon is now running.
 
-### function getNextRun : ?DateTime
+#### Return type
+
+bool### function getNextRun()
 
 
-### function getLastRun : ?DateTime
+#### Return type
+
+?DateTime### function getLastRun()
 
 
-### function setLastRun : void
+#### Return type
+
+?DateTime### function setLastRun()
 Sets the lastRun field.
 
 #### Parameters
 
 * ?DateTime $lastRun
 
-### function setNextRun : void
+#### Return type
+
+void### function setNextRun()
 Sets the lastRun field.
 
 #### Parameters
 
 * ?DateTime $nextRun
 
+#### Return type
 
+void

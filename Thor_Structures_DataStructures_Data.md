@@ -6,7 +6,7 @@
 
 ## Static methods
 
-### function combine : static
+### function combine()
 
 
 #### Parameters
@@ -14,7 +14,9 @@
 * self $keys
 * self $values
 
-### function fillKeys : static
+#### Return type
+
+static### function fillKeys()
 
 
 #### Parameters
@@ -22,7 +24,9 @@
 * self $keys
 * mixed $value
 
-### function fill : static
+#### Return type
+
+static### function fill()
 
 
 #### Parameters
@@ -31,7 +35,9 @@
 * int $count = 1
 * mixed $value = ""
 
-### function range : static
+#### Return type
+
+static### function range()
 
 
 #### Parameters
@@ -40,25 +46,37 @@
 * string|int|float $end
 * int|float $step = 1
 
+#### Return type
 
+static
 ## Public methods
 
-### function last : mixed
+### function last()
 
 
-### function first : mixed
+#### Return type
+
+mixed### function first()
 
 
-### function dequeue : mixed
+#### Return type
+
+mixed### function dequeue()
 
 
-### function second : mixed
+#### Return type
+
+mixed### function second()
 
 
-### function penultimate : mixed
+#### Return type
+
+mixed### function penultimate()
 
 
-### function queue : void
+#### Return type
+
+mixed### function queue()
 
 
 #### Parameters
@@ -66,17 +84,23 @@
 * mixed $value
 * string|int|null $key = null
 
-### function previous : mixed
+#### Return type
+
+void### function previous()
 
 
-### function __construct : 
+#### Return type
+
+mixed### function __construct()
 
 
 #### Parameters
 
 * array $data = []
 
-### function combine : static
+#### Return type
+
+### function combine()
 
 
 #### Parameters
@@ -84,7 +108,9 @@
 * self $keys
 * self $values
 
-### function fillKeys : static
+#### Return type
+
+static### function fillKeys()
 
 
 #### Parameters
@@ -92,7 +118,9 @@
 * self $keys
 * mixed $value
 
-### function fill : static
+#### Return type
+
+static### function fill()
 
 
 #### Parameters
@@ -101,7 +129,9 @@
 * int $count = 1
 * mixed $value = ""
 
-### function range : static
+#### Return type
+
+static### function range()
 
 
 #### Parameters
@@ -110,34 +140,46 @@
 * string|int|float $end
 * int|float $step = 1
 
-### function __serialize : array
+#### Return type
+
+static### function __serialize()
 
 
-### function __unserialize : void
+#### Return type
+
+array### function __unserialize()
 
 
 #### Parameters
 
 * array $data
 
-### function toArray : array
+#### Return type
+
+void### function toArray()
 
 
-### function offsetExists : bool
+#### Return type
 
-
-#### Parameters
-
-* mixed $offset
-
-### function offsetGet : mixed
+array### function offsetExists()
 
 
 #### Parameters
 
 * mixed $offset
 
-### function offsetSet : void
+#### Return type
+
+bool### function offsetGet()
+
+
+#### Parameters
+
+* mixed $offset
+
+#### Return type
+
+mixed### function offsetSet()
 
 
 #### Parameters
@@ -145,43 +187,61 @@
 * mixed $offset
 * mixed $value
 
-### function offsetUnset : void
+#### Return type
+
+void### function offsetUnset()
 
 
 #### Parameters
 
 * mixed $offset
 
-### function count : int
+#### Return type
+
+void### function count()
 
 
 #### Parameters
 
 * bool $recursive = false
 
-### function current : mixed
+#### Return type
+
+int### function current()
 
 
-### function next : void
+#### Return type
+
+mixed### function next()
 
 
-### function key : string|int
+#### Return type
+
+void### function key()
 
 
-### function valid : bool
+#### Return type
+
+string|int### function valid()
 
 
-### function rewind : void
+#### Return type
+
+bool### function rewind()
 
 
-### function changeKeyCase : static
+#### Return type
+
+void### function changeKeyCase()
 
 
 #### Parameters
 
 * Thor\Structures\Collection\KeyCase $case
 
-### function chunk : static
+#### Return type
+
+static### function chunk()
 
 
 #### Parameters
@@ -189,7 +249,9 @@
 * int $length
 * bool $preserveKeys = false
 
-### function column : static
+#### Return type
+
+static### function column()
 
 
 #### Parameters
@@ -197,10 +259,14 @@
 * string|int|null $columnKey
 * string|int|null $indexKey = null
 
-### function countValues : static
+#### Return type
+
+static### function countValues()
 
 
-### function filter : static
+#### Return type
+
+static### function filter()
 
 
 #### Parameters
@@ -208,10 +274,14 @@
 * ?callable $filterFunction = null
 * Thor\Structures\Collection\FilterMode $mode = (not string)
 
-### function flip : static
+#### Return type
+
+static### function flip()
 
 
-### function keys : static
+#### Return type
+
+static### function keys()
 
 
 #### Parameters
@@ -219,7 +289,9 @@
 * mixed $searchValue = null
 * bool $strict = false
 
-### function map : static
+#### Return type
+
+static### function map()
 
 
 #### Parameters
@@ -227,21 +299,27 @@
 * ?callable $function
 * self $arrays = ""
 
-### function merge : static
+#### Return type
+
+static### function merge()
 
 
 #### Parameters
 
 * self $arrays = ""
 
-### function mergeRecursive : static
+#### Return type
+
+static### function mergeRecursive()
 
 
 #### Parameters
 
 * self $arrays = ""
 
-### function pad : static
+#### Return type
+
+static### function pad()
 
 
 #### Parameters
@@ -249,28 +327,36 @@
 * int $length
 * mixed $value
 
-### function replace : static
+#### Return type
+
+static### function replace()
 
 
 #### Parameters
 
 * self $replacements = ""
 
-### function replaceRecursive : static
+#### Return type
+
+static### function replaceRecursive()
 
 
 #### Parameters
 
 * self $replacements = ""
 
-### function reverse : static
+#### Return type
+
+static### function reverse()
 
 
 #### Parameters
 
 * bool $preserveKeys = false
 
-### function slice : static
+#### Return type
+
+static### function slice()
 
 
 #### Parameters
@@ -279,7 +365,9 @@
 * ?int $length = null
 * bool $preserveKeys = false
 
-### function splice : static
+#### Return type
+
+static### function splice()
 
 
 #### Parameters
@@ -288,39 +376,32 @@
 * ?int $length = null
 * self $replacement = (not string)
 
-### function unique : static
+#### Return type
+
+static### function unique()
 
 
 #### Parameters
 
 * Thor\Structures\Collection\UniqueSortFlag $sortFlag = (not string)
 
-### function values : static
+#### Return type
+
+static### function values()
 
 
-### function diff : static
+#### Return type
 
-
-#### Parameters
-
-* self $arrays = ""
-
-### function uDiff : static
-
-
-#### Parameters
-
-* callable $compare
-* self $arrays = ""
-
-### function diffAssoc : static
+static### function diff()
 
 
 #### Parameters
 
 * self $arrays = ""
 
-### function diffUAssoc : static
+#### Return type
+
+static### function uDiff()
 
 
 #### Parameters
@@ -328,7 +409,18 @@
 * callable $compare
 * self $arrays = ""
 
-### function uDiffAssoc : static
+#### Return type
+
+static### function diffAssoc()
+
+
+#### Parameters
+
+* self $arrays = ""
+
+#### Return type
+
+static### function diffUAssoc()
 
 
 #### Parameters
@@ -336,7 +428,19 @@
 * callable $compare
 * self $arrays = ""
 
-### function uDiffUAssoc : static
+#### Return type
+
+static### function uDiffAssoc()
+
+
+#### Parameters
+
+* callable $compare
+* self $arrays = ""
+
+#### Return type
+
+static### function uDiffUAssoc()
 
 
 #### Parameters
@@ -345,29 +449,18 @@
 * callable $compareValue
 * self $arrays = ""
 
-### function diffKey : static
+#### Return type
+
+static### function diffKey()
 
 
 #### Parameters
 
 * self $arrays = ""
 
-### function diffUKey : static
+#### Return type
 
-
-#### Parameters
-
-* callable $compare
-* self $arrays = ""
-
-### function intersect : static
-
-
-#### Parameters
-
-* self $arrays = ""
-
-### function uIntersect : static
+static### function diffUKey()
 
 
 #### Parameters
@@ -375,29 +468,18 @@
 * callable $compare
 * self $arrays = ""
 
-### function intersectAssoc : static
+#### Return type
+
+static### function intersect()
 
 
 #### Parameters
 
 * self $arrays = ""
 
-### function uIntersectAssoc : static
+#### Return type
 
-
-#### Parameters
-
-* callable $compare
-* self $arrays = ""
-
-### function intersectKey : static
-
-
-#### Parameters
-
-* self $arrays = ""
-
-### function intersectUAssoc : static
+static### function uIntersect()
 
 
 #### Parameters
@@ -405,7 +487,47 @@
 * callable $compare
 * self $arrays = ""
 
-### function uIntersectUAssoc : static
+#### Return type
+
+static### function intersectAssoc()
+
+
+#### Parameters
+
+* self $arrays = ""
+
+#### Return type
+
+static### function uIntersectAssoc()
+
+
+#### Parameters
+
+* callable $compare
+* self $arrays = ""
+
+#### Return type
+
+static### function intersectKey()
+
+
+#### Parameters
+
+* self $arrays = ""
+
+#### Return type
+
+static### function intersectUAssoc()
+
+
+#### Parameters
+
+* callable $compare
+* self $arrays = ""
+
+#### Return type
+
+static### function uIntersectUAssoc()
 
 
 #### Parameters
@@ -414,7 +536,9 @@
 * callable $compareValue
 * self $arrays = ""
 
-### function intersectUKey : static
+#### Return type
+
+static### function intersectUKey()
 
 
 #### Parameters
@@ -422,14 +546,18 @@
 * callable $compare
 * self $arrays = ""
 
-### function rand : static|string|int
+#### Return type
+
+static### function rand()
 
 
 #### Parameters
 
 * int $num = 1
 
-### function search : string|int|false
+#### Return type
+
+static|string|int### function search()
 
 
 #### Parameters
@@ -437,29 +565,43 @@
 * mixed $needle
 * bool $strict = false
 
-### function isList : bool
+#### Return type
+
+string|int|false### function isList()
 
 
-### function keyExists : bool
+#### Return type
+
+bool### function keyExists()
 
 
 #### Parameters
 
 * string|int $key
 
-### function keyFirst : string|int|null
+#### Return type
+
+bool### function keyFirst()
 
 
-### function keyLast : string|int|null
+#### Return type
+
+string|int|null### function keyLast()
 
 
-### function product : int|float
+#### Return type
+
+string|int|null### function product()
 
 
-### function sum : int|float
+#### Return type
+
+int|float### function sum()
 
 
-### function reduce : mixed
+#### Return type
+
+int|float### function reduce()
 
 
 #### Parameters
@@ -467,7 +609,9 @@
 * callable $callback
 * mixed $initial = null
 
-### function in : bool
+#### Return type
+
+mixed### function in()
 
 
 #### Parameters
@@ -475,7 +619,9 @@
 * mixed $needle
 * bool $strict = false
 
-### function multiSort : void
+#### Return type
+
+bool### function multiSort()
 
 
 #### Parameters
@@ -483,27 +629,37 @@
 * Thor\Structures\Collection\SortOrder $sortOrder = (not string)
 * Thor\Structures\Collection\SortFlag $sortFlag = (not string)
 
-### function pop : mixed
+#### Return type
+
+void### function pop()
 
 
-### function push : int
+#### Return type
 
-
-#### Parameters
-
-* mixed $values = ""
-
-### function shift : mixed
-
-
-### function unshift : int
+mixed### function push()
 
 
 #### Parameters
 
 * mixed $values = ""
 
-### function walk : bool
+#### Return type
+
+int### function shift()
+
+
+#### Return type
+
+mixed### function unshift()
+
+
+#### Parameters
+
+* mixed $values = ""
+
+#### Return type
+
+int### function walk()
 
 
 #### Parameters
@@ -511,10 +667,14 @@
 * callable $callback
 * mixed $arg = null
 
-### function shuffle : bool
+#### Return type
+
+bool### function shuffle()
 
 
-### function sort : bool
+#### Return type
+
+bool### function sort()
 
 
 #### Parameters
@@ -523,7 +683,9 @@
 * Thor\Structures\Collection\SortFlag $flag = (not string)
 * bool $preserveKeys = false
 
-### function kSort : bool
+#### Return type
+
+bool### function kSort()
 
 
 #### Parameters
@@ -531,14 +693,18 @@
 * Thor\Structures\Collection\SortOrder $order = (not string)
 * Thor\Structures\Collection\SortFlag $flag = (not string)
 
-### function natSort : bool
+#### Return type
+
+bool### function natSort()
 
 
 #### Parameters
 
 * bool $caseInsensitive = false
 
-### function uSort : bool
+#### Return type
+
+bool### function uSort()
 
 
 #### Parameters
@@ -547,4 +713,6 @@
 * bool $sortKeys = false
 * bool $preserveKeys = false
 
+#### Return type
 
+bool

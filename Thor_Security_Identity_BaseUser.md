@@ -6,7 +6,7 @@ This implementation of identity provide a simple User with username as identity 
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -16,58 +16,78 @@ This implementation of identity provide a simple User with username as identity 
 * array $permissions = []
 * array $parameters = []
 
-### function getIdentifier : string
+#### Return type
+
+### function getIdentifier()
 
 
-### function setUsername : void
+#### Return type
+
+string### function setUsername()
 
 
 #### Parameters
 
 * string $username
 
-### function isPassword : bool
+#### Return type
+
+void### function isPassword()
 Returns true if the specified clear password correspond this user's password.
 
 #### Parameters
 
 * string $clearPassword
 
-### function hasPassword : bool
+#### Return type
+
+bool### function hasPassword()
 
 
-### function hasPermission : bool
+#### Return type
 
-
-#### Parameters
-
-* string $permission
-
-### function addPermission : void
+bool### function hasPermission()
 
 
 #### Parameters
 
 * string $permission
 
-### function removePermission : void
+#### Return type
+
+bool### function addPermission()
 
 
 #### Parameters
 
 * string $permission
 
-### function getPermissions : array
+#### Return type
+
+void### function removePermission()
 
 
-### function setPermissions : void
+#### Parameters
+
+* string $permission
+
+#### Return type
+
+void### function getPermissions()
+
+
+#### Return type
+
+array### function setPermissions()
 
 
 #### Parameters
 
 * array $permissions
 
-### function setParameter : void
+#### Return type
+
+void### function setParameter()
 
 
 #### Parameters
@@ -75,14 +95,20 @@ Returns true if the specified clear password correspond this user's password.
 * string $key
 * mixed $value
 
-### function getParameter : mixed
+#### Return type
+
+void### function getParameter()
 
 
 #### Parameters
 
 * string $key
 
-### function getParameters : array
+#### Return type
+
+mixed### function getParameters()
 
 
+#### Return type
 
+array

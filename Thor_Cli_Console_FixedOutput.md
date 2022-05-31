@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -15,7 +15,11 @@
 * int $size = 10
 * int $direction = 1
 
-### function __toString : string
+#### Return type
+
+### function __toString()
 
 
+#### Return type
 
+string

@@ -6,7 +6,7 @@ Provides some Date and Time utilities.
 
 ## Static methods
 
-### function format : string
+### function format()
 
 
 #### Parameters
@@ -15,7 +15,9 @@ Provides some Date and Time utilities.
 * string $from = "Y-m-d"
 * string $to = "d/m/Y"
 
-### function getRelativeDateTime : string
+#### Return type
+
+string### function getRelativeDateTime()
 Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"
@@ -29,7 +31,9 @@ between $relativeTo (default is now) and $date :
 * string $yesterday = "Yesterday"
 * DateTimeInterface $relativeTo = (not string)
 
-### function period : DatePeriod
+#### Return type
+
+string### function period()
 Returns a DatePeriod between $start and $end with $interval interval.
 
 Il $end is not specified, it will be the last day of $start's month.
@@ -40,10 +44,12 @@ Il $end is not specified, it will be the last day of $start's month.
 * ?DateTimeInterface $end = null
 * string $interval = "P1D"
 
+#### Return type
 
+DatePeriod
 ## Public methods
 
-### function format : string
+### function format()
 
 
 #### Parameters
@@ -52,7 +58,9 @@ Il $end is not specified, it will be the last day of $start's month.
 * string $from = "Y-m-d"
 * string $to = "d/m/Y"
 
-### function getRelativeDateTime : string
+#### Return type
+
+string### function getRelativeDateTime()
 Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"
@@ -66,7 +74,9 @@ between $relativeTo (default is now) and $date :
 * string $yesterday = "Yesterday"
 * DateTimeInterface $relativeTo = (not string)
 
-### function period : DatePeriod
+#### Return type
+
+string### function period()
 Returns a DatePeriod between $start and $end with $interval interval.
 
 Il $end is not specified, it will be the last day of $start's month.
@@ -77,4 +87,6 @@ Il $end is not specified, it will be the last day of $start's month.
 * ?DateTimeInterface $end = null
 * string $interval = "P1D"
 
+#### Return type
 
+DatePeriod

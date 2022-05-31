@@ -6,7 +6,7 @@ Container's item default implementation.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -14,10 +14,16 @@ Container's item default implementation.
 * string $key
 * mixed $value
 
-### function getKey : string
+#### Return type
+
+### function getKey()
 
 
-### function getValue : mixed
+#### Return type
+
+string### function getValue()
 
 
+#### Return type
 
+mixed

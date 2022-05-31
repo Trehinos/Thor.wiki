@@ -6,11 +6,13 @@
 
 ## Public methods
 
-### function apply : void
+### function apply()
 
 
 #### Parameters
 
 * PhpOffice\PhpSpreadsheet\Cell\Cell $cell
 
+#### Return type
 
+void

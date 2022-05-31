@@ -10,7 +10,7 @@ request to a subsequent middleware and possibly acting on its response.
 
 ## Public methods
 
-### function process : Thor\Http\Response\ResponseInterface
+### function process()
 Process an incoming server request.
 
 Processes an incoming server request in order to produce a response.
@@ -22,4 +22,6 @@ request handler to do so.
 * Thor\Http\Request\ServerRequestInterface $request
 * Thor\Http\Server\RequestHandlerInterface $handler
 
+#### Return type
 
+Thor\Http\Response\ResponseInterface

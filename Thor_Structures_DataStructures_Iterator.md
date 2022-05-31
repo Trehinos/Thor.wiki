@@ -6,22 +6,34 @@
 
 ## Public methods
 
-### function previous : mixed
+### function previous()
 
 
-### function current : 
+#### Return type
+
+mixed### function current()
 
 
-### function next : 
+#### Return type
+
+### function next()
 
 
-### function key : 
+#### Return type
+
+### function key()
 
 
-### function valid : 
+#### Return type
+
+### function valid()
 
 
-### function rewind : 
+#### Return type
 
+### function rewind()
+
+
+#### Return type
 
 

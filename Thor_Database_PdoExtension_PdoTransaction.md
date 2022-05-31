@@ -11,7 +11,7 @@ The DBMS MUST be compatible with transactions.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -19,19 +19,29 @@ The DBMS MUST be compatible with transactions.
 * Thor\Database\PdoExtension\PdoHandler $handler
 * bool $autoTransaction = true
 
-### function __destruct : 
+#### Return type
+
+### function __destruct()
 
 
-### function begin : void
+#### Return type
+
+### function begin()
 Sends a beginTransaction() to PDO.
 
-### function commit : void
+#### Return type
+
+void### function commit()
 Sends a commit() to PDO.
 
-### function rollback : void
+#### Return type
+
+void### function rollback()
 Sends a rollBack() to PDO.
 
-### function execute : bool
+#### Return type
+
+void### function execute()
 Executes a parameterized SQL-query with the PdoHandler.
 
 #### Parameters
@@ -39,7 +49,9 @@ Executes a parameterized SQL-query with the PdoHandler.
 * string $sql
 * array $parameters = []
 
-### function executeMultiple : bool
+#### Return type
+
+bool### function executeMultiple()
 Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
 
 #### Parameters
@@ -48,7 +60,9 @@ Executes a parameterized SQL-query with the PdoHandler multiple times (one time 
 * array $parameters
 * bool $continueIfError = false
 
-### function request : PDOStatement
+#### Return type
+
+bool### function request()
 Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
 
 #### Parameters
@@ -56,7 +70,11 @@ Executes a parameterized SQL-query with the PdoHandler and returns the result as
 * string $sql
 * array $parameters = []
 
-### function getPdoHandler : Thor\Database\PdoExtension\PdoHandler
+#### Return type
+
+PDOStatement### function getPdoHandler()
 Gets the PdoHandler of this requester.
 
+#### Return type
 
+Thor\Database\PdoExtension\PdoHandler

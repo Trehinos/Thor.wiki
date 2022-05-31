@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -14,24 +14,34 @@
 * string $sqlType
 * string $phpType
 
-### function phpType : string
+#### Return type
+
+### function phpType()
 
 
-### function sqlType : string
+#### Return type
+
+string### function sqlType()
 
 
-### function toPhpValue : mixed
+#### Return type
+
+string### function toPhpValue()
 
 
 #### Parameters
 
 * mixed $sqlValue
 
-### function toSqlValue : mixed
+#### Return type
+
+mixed### function toSqlValue()
 
 
 #### Parameters
 
 * mixed $phpValue
 
+#### Return type
 
+mixed

@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -19,31 +19,49 @@
 * string $cacheHostPath = ""
 * string $cacheFilePath = ""
 
-### function hasExpired : bool
+#### Return type
+
+### function hasExpired()
 Returns true if the item has expired.
 
-### function getCacheFilename : string
+#### Return type
+
+bool### function getCacheFilename()
 
 
-### function cache : void
+#### Return type
+
+string### function cache()
 
 
-### function getFilename : string
+#### Return type
+
+void### function getFilename()
 
 
-### function setNode : void
+#### Return type
+
+string### function setNode()
 
 
-### function getContent : string
+#### Return type
+
+void### function getContent()
 
 
-### function getType : Thor\Web\Assets\AssetType
+#### Return type
+
+string### function getType()
 
 
-### function getParent : ?Thor\Web\Node
+#### Return type
+
+Thor\Web\Assets\AssetType### function getParent()
 
 
-### function setAttribute : void
+#### Return type
+
+?Thor\Web\Node### function setAttribute()
 
 
 #### Parameters
@@ -51,50 +69,70 @@ Returns true if the item has expired.
 * string $name
 * string|bool|null $value
 
-### function getAttributes : array
+#### Return type
+
+void### function getAttributes()
 
 
-### function getAttribute : ?string
+#### Return type
+
+array### function getAttribute()
 
 
 #### Parameters
 
 * string $name
 
-### function addChild : void
+#### Return type
+
+?string### function addChild()
 
 
 #### Parameters
 
 * Thor\Web\Node $node
 
-### function getName : string
+#### Return type
+
+void### function getName()
 
 
-### function setName : void
+#### Return type
+
+string### function setName()
 
 
 #### Parameters
 
 * string $name
 
-### function getData : string
+#### Return type
+
+void### function getData()
 
 
-### function getChildren : array
+#### Return type
+
+string### function getChildren()
 
 
-### function getHtml : string
+#### Return type
+
+array### function getHtml()
 
 
-### function setData : void
+#### Return type
+
+string### function setData()
 
 
 #### Parameters
 
 * mixed $data
 
+#### Return type
 
+void
 ## Public properties
 
 ### type:Thor\Web\Assets\AssetType

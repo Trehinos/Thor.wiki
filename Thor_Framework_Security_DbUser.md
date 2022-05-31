@@ -6,25 +6,35 @@ This extension of BaseUser gives a way to have an Identity stored in DB.
 
 ## Static methods
 
-### function getIndexes : array
+### function getIndexes()
 
 
-### function getTableAttributes : array
+#### Return type
+
+array### function getTableAttributes()
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-### function getPdoColumnsDefinitions : array
+#### Return type
+
+array### function getPdoColumnsDefinitions()
 
 
-### function getPrimaryKeys : array
+#### Return type
+
+array### function getPrimaryKeys()
 
 
-### function getPdoTable : Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+#### Return type
+
+array### function getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
+#### Return type
 
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -36,65 +46,87 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 * array $parameters = []
 * ?string $public_id = null
 
-### function setUsername : void
+#### Return type
+
+### function setUsername()
 
 
 #### Parameters
 
 * string $username
 
-### function setPwdHashFrom : void
+#### Return type
+
+void### function setPwdHashFrom()
 
 
 #### Parameters
 
 * string $clearPassword
 
-### function getIdentifier : string
+#### Return type
+
+void### function getIdentifier()
 
 
-### function isPassword : bool
+#### Return type
+
+string### function isPassword()
 Returns true if the specified clear password correspond this user's password.
 
 #### Parameters
 
 * string $clearPassword
 
-### function hasPassword : bool
+#### Return type
+
+bool### function hasPassword()
 
 
-### function hasPermission : bool
+#### Return type
 
-
-#### Parameters
-
-* string $permission
-
-### function addPermission : void
+bool### function hasPermission()
 
 
 #### Parameters
 
 * string $permission
 
-### function removePermission : void
+#### Return type
+
+bool### function addPermission()
 
 
 #### Parameters
 
 * string $permission
 
-### function getPermissions : array
+#### Return type
+
+void### function removePermission()
 
 
-### function setPermissions : void
+#### Parameters
+
+* string $permission
+
+#### Return type
+
+void### function getPermissions()
+
+
+#### Return type
+
+array### function setPermissions()
 
 
 #### Parameters
 
 * array $permissions
 
-### function setParameter : void
+#### Return type
+
+void### function setParameter()
 
 
 #### Parameters
@@ -102,35 +134,53 @@ Returns true if the specified clear password correspond this user's password.
 * string $key
 * mixed $value
 
-### function getParameter : mixed
+#### Return type
+
+void### function getParameter()
 
 
 #### Parameters
 
 * string $key
 
-### function getParameters : array
+#### Return type
+
+mixed### function getParameters()
 
 
-### function getIndexes : array
+#### Return type
+
+array### function getIndexes()
 
 
-### function getTableAttributes : array
+#### Return type
+
+array### function getTableAttributes()
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-### function toPdoArray : array
+#### Return type
+
+array### function toPdoArray()
 PDOStatement::fetch().
 
-### function getPdoColumnsDefinitions : array
+#### Return type
+
+array### function getPdoColumnsDefinitions()
 
 
-### function getPrimaryKeys : array
+#### Return type
+
+array### function getPrimaryKeys()
 
 
-### function getPdoTable : Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+#### Return type
+
+array### function getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-### function fromPdoArray : void
+#### Return type
+
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable### function fromPdoArray()
 This method hydrates the object from the $pdoArray array.
 
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
@@ -140,29 +190,45 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 * array $pdoArray
 * bool $fromDb = false
 
-### function getPrimary : array
+#### Return type
+
+void### function getPrimary()
 
 
-### function getFormerPrimary : array
+#### Return type
+
+array### function getFormerPrimary()
 
 
-### function reset : void
+#### Return type
+
+array### function reset()
 Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
-### function getPrimaryString : string
+#### Return type
+
+void### function getPrimaryString()
 
 
-### function setPrimary : void
+#### Return type
+
+string### function setPrimary()
 Sets primary key(s).
 
 #### Parameters
 
 * array $primary
 
-### function getPublicId : ?string
+#### Return type
+
+void### function getPublicId()
 Gets the public_id of this class.
 
-### function generatePublicId : void
+#### Return type
+
+?string### function generatePublicId()
 Generates a new GUID formatted public_id..
 
+#### Return type
 
+void

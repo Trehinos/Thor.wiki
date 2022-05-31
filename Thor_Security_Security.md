@@ -6,7 +6,7 @@ Default abstract implementation of a Thor's Security context.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 Security constructor.
 
 #### Parameters
@@ -15,26 +15,38 @@ Security constructor.
 * Thor\Security\Authentication\AuthenticatorInterface $authenticator
 * array $firewalls = []
 
-### function getFirewalls : array
+#### Return type
+
+### function getFirewalls()
 
 
-### function addFirewall : void
+#### Return type
+
+array### function addFirewall()
 
 
 #### Parameters
 
 * Thor\Security\Firewall $firewall
 
-### function getAuthenticator : Thor\Security\Authentication\AuthenticatorInterface
+#### Return type
+
+void### function getAuthenticator()
 
 
-### function getProvider : Thor\Security\Identity\ProviderInterface
+#### Return type
+
+Thor\Security\Authentication\AuthenticatorInterface### function getProvider()
 
 
-### function getCurrentIdentity : ?Thor\Security\Identity\IdentityInterface
+#### Return type
+
+Thor\Security\Identity\ProviderInterface### function getCurrentIdentity()
 
 
-### function protect : ?Thor\Http\Response\ResponseInterface
+#### Return type
+
+?Thor\Security\Identity\IdentityInterface### function protect()
 Protect the server from a Request.
 
 Returns null or a redirect response.
@@ -43,4 +55,6 @@ Returns null or a redirect response.
 
 * Thor\Http\Request\ServerRequestInterface $request
 
+#### Return type
 
+?Thor\Http\Response\ResponseInterface

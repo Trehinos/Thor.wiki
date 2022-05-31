@@ -6,54 +6,82 @@
 
 ## Public methods
 
-### function penultimate : mixed
+### function penultimate()
 
 
-### function second : mixed
+#### Return type
+
+mixed### function second()
 
 
-### function first : mixed
+#### Return type
+
+mixed### function first()
 
 
-### function last : mixed
+#### Return type
+
+mixed### function last()
 
 
-### function dequeue : mixed
+#### Return type
+
+mixed### function dequeue()
 
 
-### function queue : void
+#### Return type
+
+mixed### function queue()
 
 
 #### Parameters
 
 * mixed $value
 
-### function previous : mixed
+#### Return type
+
+void### function previous()
 
 
-### function current : 
+#### Return type
+
+mixed### function current()
 
 
-### function next : 
+#### Return type
+
+### function next()
 
 
-### function key : 
+#### Return type
+
+### function key()
 
 
-### function valid : 
+#### Return type
+
+### function valid()
 
 
-### function rewind : 
+#### Return type
+
+### function rewind()
 
 
-### function pop : mixed
+#### Return type
+
+### function pop()
 
 
-### function push : int
+#### Return type
+
+mixed### function push()
 
 
 #### Parameters
 
 * mixed $value = ""
 
+#### Return type
 
+int

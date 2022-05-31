@@ -6,75 +6,97 @@
 
 ## Static methods
 
-### function create : self
+### function create()
 
 
 #### Parameters
 
 * array $headers = []
 
+#### Return type
 
+self
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
-### function create : self
+#### Return type
+
+### function create()
 
 
 #### Parameters
 
 * array $headers = []
 
-### function clear : self
+#### Return type
+
+self### function clear()
 
 
-### function get : array
+#### Return type
+
+self### function get()
 
 
-### function host : self
+#### Return type
+
+array### function host()
 
 
 #### Parameters
 
 * string $host
 
-### function merge : self
+#### Return type
+
+self### function merge()
 
 
 #### Parameters
 
 * array $headersToAdd
 
-### function date : self
+#### Return type
+
+self### function date()
 
 
 #### Parameters
 
 * DateTimeInterface $dateTime = (not string)
 
-### function userAgent : self
+#### Return type
+
+self### function userAgent()
 
 
 #### Parameters
 
 * string $userAgent
 
-### function contentType : self
+#### Return type
+
+self### function contentType()
 
 
 #### Parameters
 
 * string $mimeType
 
-### function contentLength : self
+#### Return type
+
+self### function contentLength()
 
 
 #### Parameters
 
 * int $length
 
-### function authorization : self
+#### Return type
+
+self### function authorization()
 
 
 #### Parameters
@@ -82,4 +104,6 @@
 * string $type
 * array $data
 
+#### Return type
 
+self

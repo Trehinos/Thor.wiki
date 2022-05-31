@@ -6,17 +6,21 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * mixed $value = null
 
-### function getState : Thor\Structures\Promise\PromiseState
+#### Return type
+
+### function getState()
 
 
-### function then : static
+#### Return type
+
+Thor\Structures\Promise\PromiseState### function then()
 
 
 #### Parameters
@@ -24,11 +28,15 @@
 * ?callable $onFulfillment = null
 * ?callable $onRejection = null
 
-### function wait : 
+#### Return type
+
+static### function wait()
 
 
 #### Parameters
 
 * bool $unwrap = true
+
+#### Return type
 
 

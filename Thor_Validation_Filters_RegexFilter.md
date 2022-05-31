@@ -6,18 +6,22 @@ Filters strings corresponding a regular expression.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * string $regExp = ".*"
 
-### function filter : array|string|null
+#### Return type
+
+### function filter()
 
 
 #### Parameters
 
 * mixed $value
 
+#### Return type
 
+array|string|null

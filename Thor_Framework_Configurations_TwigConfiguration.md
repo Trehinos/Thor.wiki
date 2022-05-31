@@ -6,14 +6,16 @@
 
 ## Static methods
 
-### function get : static
+### function get()
 
 
 #### Parameters
 
 * mixed $args = ""
 
-### function fromFile : static
+#### Return type
+
+static### function fromFile()
 Gets the configuration from a file in the resources' folder.
 
 If true, search in the res/static/ folder.
@@ -23,7 +25,9 @@ If true, search in the res/static/ folder.
 * string $name
 * bool $staticResource = false
 
-### function loadYml : array
+#### Return type
+
+static### function loadYml()
 
 
 #### Parameters
@@ -31,7 +35,9 @@ If true, search in the res/static/ folder.
 * string $name
 * bool $staticResource = false
 
-### function writeTo : bool
+#### Return type
+
+array### function writeTo()
 
 
 #### Parameters
@@ -40,34 +46,44 @@ If true, search in the res/static/ folder.
 * string $name
 * bool $staticResource = false
 
+#### Return type
 
+bool
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
-### function getStaticPath : string
+#### Return type
 
-
-#### Parameters
-
-* string $filename
-
-### function getWebCachePath : string
+### function getStaticPath()
 
 
 #### Parameters
 
 * string $filename
 
-### function get : static
+#### Return type
+
+string### function getWebCachePath()
+
+
+#### Parameters
+
+* string $filename
+
+#### Return type
+
+string### function get()
 
 
 #### Parameters
 
 * mixed $args = ""
 
-### function fromFile : static
+#### Return type
+
+static### function fromFile()
 Gets the configuration from a file in the resources' folder.
 
 If true, search in the res/static/ folder.
@@ -77,7 +93,9 @@ If true, search in the res/static/ folder.
 * string $name
 * bool $staticResource = false
 
-### function loadYml : array
+#### Return type
+
+static### function loadYml()
 
 
 #### Parameters
@@ -85,7 +103,9 @@ If true, search in the res/static/ folder.
 * string $name
 * bool $staticResource = false
 
-### function writeTo : bool
+#### Return type
+
+array### function writeTo()
 
 
 #### Parameters
@@ -94,28 +114,36 @@ If true, search in the res/static/ folder.
 * string $name
 * bool $staticResource = false
 
-### function merge : static
+#### Return type
+
+bool### function merge()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $configuration
 
-### function offsetExists : 
+#### Return type
+
+static### function offsetExists()
 
 
 #### Parameters
 
 * mixed $key
 
-### function offsetGet : 
+#### Return type
+
+### function offsetGet()
 
 
 #### Parameters
 
 * mixed $key
 
-### function offsetSet : 
+#### Return type
+
+### function offsetSet()
 
 
 #### Parameters
@@ -123,111 +151,155 @@ If true, search in the res/static/ folder.
 * mixed $key
 * mixed $value
 
-### function offsetUnset : 
+#### Return type
+
+### function offsetUnset()
 
 
 #### Parameters
 
 * mixed $key
 
-### function append : 
+#### Return type
+
+### function append()
 
 
 #### Parameters
 
 * mixed $value
 
-### function getArrayCopy : 
+#### Return type
+
+### function getArrayCopy()
 
 
-### function count : 
+#### Return type
+
+### function count()
 
 
-### function getFlags : 
+#### Return type
+
+### function getFlags()
 
 
-### function setFlags : 
+#### Return type
+
+### function setFlags()
 
 
 #### Parameters
 
 * int $flags
 
-### function asort : 
+#### Return type
+
+### function asort()
 
 
 #### Parameters
 
 * int $flags = 0
 
-### function ksort : 
+#### Return type
+
+### function ksort()
 
 
 #### Parameters
 
 * int $flags = 0
 
-### function uasort : 
+#### Return type
+
+### function uasort()
 
 
 #### Parameters
 
 * callable $callback
 
-### function uksort : 
+#### Return type
+
+### function uksort()
 
 
 #### Parameters
 
 * callable $callback
 
-### function natsort : 
+#### Return type
+
+### function natsort()
 
 
-### function natcasesort : 
+#### Return type
+
+### function natcasesort()
 
 
-### function unserialize : 
+#### Return type
+
+### function unserialize()
 
 
 #### Parameters
 
 * string $data
 
-### function serialize : 
+#### Return type
+
+### function serialize()
 
 
-### function __serialize : 
+#### Return type
+
+### function __serialize()
 
 
-### function __unserialize : 
+#### Return type
+
+### function __unserialize()
 
 
 #### Parameters
 
 * array $data
 
-### function getIterator : 
+#### Return type
+
+### function getIterator()
 
 
-### function exchangeArray : 
+#### Return type
+
+### function exchangeArray()
 
 
 #### Parameters
 
 * object|array $array
 
-### function setIteratorClass : 
+#### Return type
+
+### function setIteratorClass()
 
 
 #### Parameters
 
 * string $iteratorClass
 
-### function getIteratorClass : 
+#### Return type
+
+### function getIteratorClass()
 
 
-### function __debugInfo : 
+#### Return type
 
+### function __debugInfo()
+
+
+#### Return type
 
 

@@ -6,14 +6,16 @@ A factory to create the WebServer.
 
 ## Static methods
 
-### function creatWebServerFromConfiguration : Thor\Web\WebServer
+### function creatWebServerFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $config
 
-### function produce : Thor\Web\WebServer
+#### Return type
+
+Thor\Web\WebServer### function produce()
 
 
 #### Parameters
@@ -24,17 +26,21 @@ A factory to create the WebServer.
 * Thor\Configuration\Configuration $language
 * ?Thor\Configuration\Configuration $twig_config = null
 
+#### Return type
 
+Thor\Web\WebServer
 ## Public methods
 
-### function creatWebServerFromConfiguration : Thor\Web\WebServer
+### function creatWebServerFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $config
 
-### function produce : Thor\Web\WebServer
+#### Return type
+
+Thor\Web\WebServer### function produce()
 
 
 #### Parameters
@@ -45,4 +51,6 @@ A factory to create the WebServer.
 * Thor\Configuration\Configuration $language
 * ?Thor\Configuration\Configuration $twig_config = null
 
+#### Return type
 
+Thor\Web\WebServer

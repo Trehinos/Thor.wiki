@@ -6,7 +6,7 @@ PSR-16 : SimpleCache interface
 
 ## Public methods
 
-### function get : mixed
+### function get()
 Fetches a value from the cache.
 
 
@@ -18,7 +18,9 @@ MUST be thrown if the $key string is not a legal value.
 * string $key
 * mixed $default = null
 
-### function set : bool
+#### Return type
+
+mixed### function set()
 Persists data in the cache, uniquely referenced by a key with an optional expiration TTL time.
 
 the driver supports TTL then the library may set a default value
@@ -33,7 +35,9 @@ MUST be thrown if the $key string is not a legal value.
 * mixed $value
 * DateInterval|int|null $ttl = null
 
-### function delete : bool
+#### Return type
+
+bool### function delete()
 Delete an item from the cache by its unique key.
 
 
@@ -44,10 +48,14 @@ MUST be thrown if the $key string is not a legal value.
 
 * string $key
 
-### function clear : bool
+#### Return type
+
+bool### function clear()
 Wipes clean the entire cache's keys.
 
-### function getMultiple : iterable
+#### Return type
+
+bool### function getMultiple()
 Obtains multiple cache items by their unique keys.
 
 
@@ -60,7 +68,9 @@ or if any of the $keys are not a legal value.
 * iterable $keys
 * mixed $default = null
 
-### function setMultiple : bool
+#### Return type
+
+iterable### function setMultiple()
 Persists a set of key => value pairs in the cache, with an optional TTL.
 
 the driver supports TTL then the library may set a default value
@@ -75,7 +85,9 @@ or if any of the $values are not a legal value.
 * iterable $values
 * DateInterval|int|null $ttl = null
 
-### function deleteMultiple : bool
+#### Return type
+
+bool### function deleteMultiple()
 Deletes multiple cache items in a single operation.
 
 
@@ -87,7 +99,9 @@ or if any of the $keys are not a legal value.
 
 * iterable $keys
 
-### function has : bool
+#### Return type
+
+bool### function has()
 Determines whether an item is present in the cache.
 
 NOTE: It is recommended that has() is only to be used for cache warming type purposes
@@ -103,4 +117,6 @@ MUST be thrown if the $key string is not a legal value.
 
 * string $key
 
+#### Return type
 
+bool

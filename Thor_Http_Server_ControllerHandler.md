@@ -6,7 +6,7 @@ Handles a request by instantiating a controller and sending its response.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -14,11 +14,15 @@ Handles a request by instantiating a controller and sending its response.
 * Thor\Http\Server\HttpServer $server
 * Thor\Http\Routing\Route $route
 
-### function handle : Thor\Http\Response\ResponseInterface
+#### Return type
+
+### function handle()
 Instantiate the controller class from the Route given in the constructor and returns its response.
 
 #### Parameters
 
 * Thor\Http\Request\ServerRequestInterface $request
 
+#### Return type
 
+Thor\Http\Response\ResponseInterface

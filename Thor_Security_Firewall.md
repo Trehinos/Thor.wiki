@@ -6,7 +6,7 @@ Thor firewall.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -21,31 +21,41 @@ Thor firewall.
 * array $excludedRoutes = []
 * array $excludedPaths = []
 
-### function redirect : bool
+#### Return type
+
+### function redirect()
 True if the Request will cause a redirection.
 
 #### Parameters
 
 * Thor\Http\Request\ServerRequestInterface $request
 
-### function pathIsExcluded : bool
+#### Return type
+
+bool### function pathIsExcluded()
 True if the Request is excluded with its path.
 
 #### Parameters
 
 * Thor\Http\Request\ServerRequestInterface $request
 
-### function routeIsExcluded : bool
+#### Return type
+
+bool### function routeIsExcluded()
 True if the matched route of the router is in this firewall's excluded routes.
 
-### function handle : Thor\Http\Response\ResponseInterface
+#### Return type
+
+bool### function handle()
 
 
 #### Parameters
 
 * Thor\Http\Request\ServerRequestInterface $request
 
+#### Return type
 
+Thor\Http\Response\ResponseInterface
 ## Public properties
 
 ### isAuthenticated:bool

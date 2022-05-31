@@ -6,7 +6,7 @@
 
 ## Static methods
 
-### function instantiate : Thor\Cli\Daemon
+### function instantiate()
 Instantiate a Daemon from an array.
 
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
@@ -15,32 +15,46 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 * array $info
 
+#### Return type
 
+Thor\Cli\Daemon
 ## Public methods
 
-### function execute : void
+### function execute()
 
 
-### function init : void
+#### Return type
+
+void### function init()
 
 
-### function before : void
+#### Return type
+
+void### function before()
 
 
-### function after : void
+#### Return type
+
+void### function after()
 
 
-### function load : array
+#### Return type
+
+void### function load()
 
 
-### function one : bool
+#### Return type
+
+array### function one()
 
 
 #### Parameters
 
 * mixed $item
 
-### function __construct : 
+#### Return type
+
+bool### function __construct()
 Construct a new Daemon.
 
 #### Parameters
@@ -51,7 +65,9 @@ Construct a new Daemon.
 * string $endHi = "235959"
 * bool $enabled = false
 
-### function instantiate : Thor\Cli\Daemon
+#### Return type
+
+### function instantiate()
 Instantiate a Daemon from an array.
 
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
@@ -60,34 +76,50 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 * array $info
 
-### function getName : string
+#### Return type
+
+Thor\Cli\Daemon### function getName()
 Returns the daemon name (MUST match the filename)
 
-### function getPeriodicity : int
+#### Return type
+
+string### function getPeriodicity()
 Get daemon periodicity.
 
-### function isActive : bool
+#### Return type
+
+int### function isActive()
 Returns true if it is active.
 
 A daemon is active if it is enabled and during it's activation period.
 
-### function isNowRunnable : bool
+#### Return type
+
+bool### function isNowRunnable()
 Returns true if it is active and lastTime + periodicity > now.
 
 #### Parameters
 
 * ?DateTime $nextTime = null
 
-### function isEnabled : bool
+#### Return type
+
+bool### function isEnabled()
 Returns true if the daemon is enabled.
 
-### function getStartToday : DateTime
+#### Return type
+
+bool### function getStartToday()
 Gets the start of the active period of the daemon today.
 
-### function getEndToday : DateTime
+#### Return type
+
+DateTime### function getEndToday()
 Gets the end of the active period of the daemon today.
 
-### function executeIfRunnable : void
+#### Return type
+
+DateTime### function executeIfRunnable()
 Execute the daemon if it is runnable.
 
 In case of a Throwable is caught, it writes it in the state file
@@ -98,4 +130,6 @@ and throws it again.
 * Thor\Cli\DaemonState $state
 * bool $force = false
 
+#### Return type
 
+void

@@ -6,14 +6,16 @@
 
 ## Static methods
 
-### function color : PhpOffice\PhpSpreadsheet\Style\Color
+### function color()
 
 
 #### Parameters
 
 * string $name
 
-### function setColor : void
+#### Return type
+
+PhpOffice\PhpSpreadsheet\Style\Color### function setColor()
 
 
 #### Parameters
@@ -21,7 +23,9 @@
 * string $name
 * PhpOffice\PhpSpreadsheet\Style\Color $color
 
-### function createStyle : self
+#### Return type
+
+void### function createStyle()
 
 
 #### Parameters
@@ -37,10 +41,12 @@
 * ?PhpOffice\PhpSpreadsheet\Style\Border $borderBottom = null
 * ?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null
 
+#### Return type
 
+self
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -49,14 +55,18 @@
 * ?PhpOffice\PhpSpreadsheet\Style\Fill $fill = null
 * ?PhpOffice\PhpSpreadsheet\Style\Borders $borders = null
 
-### function color : PhpOffice\PhpSpreadsheet\Style\Color
+#### Return type
+
+### function color()
 
 
 #### Parameters
 
 * string $name
 
-### function setColor : void
+#### Return type
+
+PhpOffice\PhpSpreadsheet\Style\Color### function setColor()
 
 
 #### Parameters
@@ -64,14 +74,18 @@
 * string $name
 * PhpOffice\PhpSpreadsheet\Style\Color $color
 
-### function apply : void
+#### Return type
+
+void### function apply()
 
 
 #### Parameters
 
 * PhpOffice\PhpSpreadsheet\Cell\Cell $cell
 
-### function createStyle : self
+#### Return type
+
+void### function createStyle()
 
 
 #### Parameters
@@ -87,7 +101,9 @@
 * ?PhpOffice\PhpSpreadsheet\Style\Border $borderBottom = null
 * ?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null
 
+#### Return type
 
+self
 ## Public properties
 
 ### font:?PhpOffice\PhpSpreadsheet\Style\Font

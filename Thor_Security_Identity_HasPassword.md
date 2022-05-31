@@ -6,10 +6,12 @@
 
 ## Public methods
 
-### function hasPassword : bool
+### function hasPassword()
 Return true if this identity has a password.
 
-### function isPassword : bool
+#### Return type
+
+bool### function isPassword()
 Returns true if the specified clear password correspond this identity's password.
 
 If hasPassword() === false, this method MUST return true.
@@ -18,4 +20,6 @@ If hasPassword() === false, this method MUST return true.
 
 * string $clearPassword
 
+#### Return type
 
+bool

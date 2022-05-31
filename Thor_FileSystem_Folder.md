@@ -6,7 +6,7 @@ Static utilities to perform operations on folders.
 
 ## Static methods
 
-### function removeTree : array
+### function removeTree()
 Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
@@ -17,14 +17,18 @@ Removes all elements in the corresponding $path and returns an array of all file
 * bool $removeFirst = true
 * ?callable $removeCondition = null
 
-### function isSpecial : bool
+#### Return type
+
+array### function isSpecial()
 
 
 #### Parameters
 
 * string $file
 
-### function copyTree : void
+#### Return type
+
+bool### function copyTree()
 Copies the specified path to $dest.
 
 #### Parameters
@@ -32,7 +36,9 @@ Copies the specified path to $dest.
 * string $path
 * string $dest
 
-### function mapFiles : void
+#### Return type
+
+void### function mapFiles()
 Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
@@ -41,7 +47,9 @@ Performs an operation on each file in the $path folder. Recursively.
 * callable $mappedFunction
 * mixed $functionArguments = ""
 
-### function createIfNotExists : void
+#### Return type
+
+void### function createIfNotExists()
 Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
@@ -50,14 +58,18 @@ Creates (a) folder(s) recursively if the path does not exist.
 * int $permissions = 511
 * ?string $user = null
 
-### function fileList : array
+#### Return type
+
+void### function fileList()
 
 
 #### Parameters
 
 * string $path
 
-### function removeIfEmpty : bool
+#### Return type
+
+array### function removeIfEmpty()
 Removes a folder if it is empty.
 
 Returns true if the folder is effectively deleted.
@@ -66,10 +78,12 @@ Returns true if the folder is effectively deleted.
 
 * string $name
 
+#### Return type
 
+bool
 ## Public methods
 
-### function removeTree : array
+### function removeTree()
 Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
@@ -80,7 +94,9 @@ Removes all elements in the corresponding $path and returns an array of all file
 * bool $removeFirst = true
 * ?callable $removeCondition = null
 
-### function copyTree : void
+#### Return type
+
+array### function copyTree()
 Copies the specified path to $dest.
 
 #### Parameters
@@ -88,7 +104,9 @@ Copies the specified path to $dest.
 * string $path
 * string $dest
 
-### function mapFiles : void
+#### Return type
+
+void### function mapFiles()
 Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
@@ -97,7 +115,9 @@ Performs an operation on each file in the $path folder. Recursively.
 * callable $mappedFunction
 * mixed $functionArguments = ""
 
-### function createIfNotExists : void
+#### Return type
+
+void### function createIfNotExists()
 Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
@@ -106,14 +126,18 @@ Creates (a) folder(s) recursively if the path does not exist.
 * int $permissions = 511
 * ?string $user = null
 
-### function fileList : array
+#### Return type
+
+void### function fileList()
 
 
 #### Parameters
 
 * string $path
 
-### function removeIfEmpty : bool
+#### Return type
+
+array### function removeIfEmpty()
 Removes a folder if it is empty.
 
 Returns true if the folder is effectively deleted.
@@ -122,4 +146,6 @@ Returns true if the folder is effectively deleted.
 
 * string $name
 
+#### Return type
 
+bool

@@ -21,7 +21,7 @@ server parameters.
 
 ## Public methods
 
-### function getScheme : string
+### function getScheme()
 Retrieve the scheme component of the URI.
 
 If no scheme is present, this method MUST return an empty string.
@@ -32,7 +32,9 @@ Section 3.1.
 The trailing ":" character is not part of the scheme and MUST NOT be
 added.
 
-### function getAuthority : string
+#### Return type
+
+string### function getAuthority()
 Retrieve the authority component of the URI.
 
 If no authority information is present, this method MUST return an empty
@@ -47,7 +49,9 @@ The authority syntax of the URI is:
 If the port component is not set or is the standard port for the current
 scheme, it SHOULD NOT be included.
 
-### function getUserInfo : string
+#### Return type
+
+string### function getUserInfo()
 Retrieve the user information component of the URI.
 
 If no user information is present, this method MUST return an empty
@@ -60,7 +64,9 @@ user value, with a colon (":") separating the values.
 The trailing "@" character is not part of the user information and MUST
 NOT be added.
 
-### function getHost : string
+#### Return type
+
+string### function getHost()
 Retrieve the host component of the URI.
 
 If no host is present, this method MUST return an empty string.
@@ -68,7 +74,9 @@ If no host is present, this method MUST return an empty string.
 The value returned MUST be normalized to lowercase, per RFC 3986
 Section 3.2.2.
 
-### function getPort : ?int
+#### Return type
+
+string### function getPort()
 Retrieve the port component of the URI.
 
 If a port is present, and it is non-standard for the current scheme,
@@ -81,7 +89,9 @@ a null value.
 If no port is present, but a scheme is present, this method MAY return
 the standard port for that scheme, but SHOULD return null.
 
-### function getPath : string
+#### Return type
+
+?int### function getPath()
 Retrieve the path component of the URI.
 
 The path can either be empty or absolute (starting with a slash) or
@@ -102,7 +112,9 @@ As an example, if the value should include a slash ("/") not intended as
 delimiter between path segments, that value MUST be passed in encoded
 form (e.g., "%2F") to the instance.
 
-### function getQuery : string
+#### Return type
+
+string### function getQuery()
 Retrieve the query string of the URI.
 
 If no query string is present, this method MUST return an empty string.
@@ -118,7 +130,9 @@ As an example, if a value in a key/value pair of the query string should
 include an ampersand ("&") not intended as a delimiter between values,
 that value MUST be passed in encoded form (e.g., "%26") to the instance.
 
-### function getFragment : string
+#### Return type
+
+string### function getFragment()
 Retrieve the fragment component of the URI.
 
 If no fragment is present, this method MUST return an empty string.
@@ -130,7 +144,9 @@ The value returned MUST be percent-encoded, but MUST NOT double-encode
 any characters. To determine what characters to encode, please refer to
 RFC 3986, Sections 2 and 3.5.
 
-### function withScheme : static
+#### Return type
+
+string### function withScheme()
 Return an instance with the specified scheme.
 
 This method MUST retain the state of the current instance, and return
@@ -145,7 +161,9 @@ An empty scheme is equivalent to removing the scheme.
 
 * string $scheme
 
-### function withUserInfo : static
+#### Return type
+
+static### function withUserInfo()
 Return an instance with the specified user information.
 
 This method MUST retain the state of the current instance, and return
@@ -160,7 +178,9 @@ information.
 * string $user
 * ?string $password = null
 
-### function withHost : static
+#### Return type
+
+static### function withHost()
 Return an instance with the specified host.
 
 This method MUST retain the state of the current instance, and return
@@ -172,7 +192,9 @@ An empty host value is equivalent to removing the host.
 
 * string $host
 
-### function withPort : static
+#### Return type
+
+static### function withPort()
 Return an instance with the specified port.
 
 This method MUST retain the state of the current instance, and return
@@ -190,7 +212,9 @@ removes the port information.
 
 * ?int $port
 
-### function withPath : static
+#### Return type
+
+static### function withPath()
 Return an instance with the specified path.
 
 This method MUST retain the state of the current instance, and return
@@ -212,7 +236,9 @@ Implementations ensure the correct encoding as outlined in getPath().
 
 * string $path
 
-### function withQuery : static
+#### Return type
+
+static### function withQuery()
 Return an instance with the specified query string.
 
 This method MUST retain the state of the current instance, and return
@@ -222,7 +248,9 @@ an instance that contains the specified query string.
 
 * array $queryArguments
 
-### function withFragment : static
+#### Return type
+
+static### function withFragment()
 Return an instance with the specified URI fragment.
 
 This method MUST retain the state of the current instance, and return
@@ -237,7 +265,9 @@ An empty fragment value is equivalent to removing the fragment.
 
 * string $fragment
 
-### function __toString : string
+#### Return type
+
+static### function __toString()
 Return the string representation as a URI reference.
 
 Depending on which components of the URI are present, the resulting
@@ -257,4 +287,6 @@ present, the starting slashes MUST be reduced to one.
 - If a query is present, it MUST be prefixed by "?".
 - If a fragment is present, it MUST be prefixed by "#".
 
+#### Return type
 
+string

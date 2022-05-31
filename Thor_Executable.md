@@ -6,7 +6,9 @@ This interface describes a process that can be executed.
 
 ## Public methods
 
-### function execute : void
+### function execute()
 Executes the process.
 
+#### Return type
 
+void

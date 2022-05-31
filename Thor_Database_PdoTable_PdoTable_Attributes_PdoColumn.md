@@ -7,7 +7,7 @@ to specify a column from which read and which to write data in the database.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -17,33 +17,49 @@ to specify a column from which read and which to write data in the database.
 * bool $nullable = true
 * mixed $defaultValue = null
 
-### function toPhp : mixed
+#### Return type
+
+### function toPhp()
 Transforms the $sqlValue to a PHP value with this object callable.
 
 #### Parameters
 
 * mixed $sqlValue
 
-### function toSql : mixed
+#### Return type
+
+mixed### function toSql()
 Transforms the $phpValue to an SQL value with this object callable.
 
 #### Parameters
 
 * mixed $phpValue
 
-### function getPhpType : string
+#### Return type
+
+mixed### function getPhpType()
 Gets the defined PHP type.
 
-### function isNullable : bool
+#### Return type
+
+string### function isNullable()
 Returns true if this column is nullable.
 
-### function getDefault : mixed
+#### Return type
+
+bool### function getDefault()
 The default value of this column.
 
-### function getName : string
+#### Return type
+
+mixed### function getName()
 Gets the name of the SQL column.
 
-### function getSqlType : string
+#### Return type
+
+string### function getSqlType()
 Gets the defined SQL type.
 
+#### Return type
 
+string

@@ -6,7 +6,7 @@
 
 ## Static methods
 
-### function depthArray : array
+### function depthArray()
 
 
 #### Parameters
@@ -14,60 +14,82 @@
 * ?Thor\Structures\BinaryNode $tree
 * Thor\Structures\BinaryOrder $order = (not string)
 
-### function breadthArray : array
+#### Return type
+
+array### function breadthArray()
 
 
 #### Parameters
 
 * ?Thor\Structures\BinaryNode $tree
 
+#### Return type
 
+array
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * mixed $value
 
-### function left : static
+#### Return type
+
+### function left()
 
 
 #### Parameters
 
 * mixed $left = null
 
-### function right : static
+#### Return type
+
+static### function right()
 
 
 #### Parameters
 
 * mixed $right = null
 
-### function leftNode : ?static
+#### Return type
+
+static### function leftNode()
 
 
-### function rightNode : ?static
+#### Return type
+
+?static### function rightNode()
 
 
-### function hasLeft : bool
+#### Return type
+
+?static### function hasLeft()
 
 
-### function hasRight : bool
+#### Return type
+
+bool### function hasRight()
 
 
-### function isLeaf : bool
+#### Return type
+
+bool### function isLeaf()
 
 
-### function has : bool
+#### Return type
+
+bool### function has()
 
 
 #### Parameters
 
 * mixed $value
 
-### function each : mixed
+#### Return type
+
+bool### function each()
 
 
 #### Parameters
@@ -75,7 +97,9 @@
 * callable $callback
 * Thor\Structures\BinaryOrder $order = (not string)
 
-### function depthArray : array
+#### Return type
+
+mixed### function depthArray()
 
 
 #### Parameters
@@ -83,14 +107,18 @@
 * ?Thor\Structures\BinaryNode $tree
 * Thor\Structures\BinaryOrder $order = (not string)
 
-### function breadthArray : array
+#### Return type
+
+array### function breadthArray()
 
 
 #### Parameters
 
 * ?Thor\Structures\BinaryNode $tree
 
+#### Return type
 
+array
 ## Public properties
 
 ### value:mixed

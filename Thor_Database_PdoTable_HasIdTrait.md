@@ -6,7 +6,9 @@ Adds an "id" column to a PdoRowInterface.
 
 ## Public methods
 
-### function getId : ?int
+### function getId()
 Gets the public_id of this class.
 
+#### Return type
 
+?int

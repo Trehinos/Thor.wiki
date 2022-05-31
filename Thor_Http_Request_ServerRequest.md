@@ -6,7 +6,7 @@ Describes an HTTP Request send to a Server.
 
 ## Static methods
 
-### function create : self
+### function create()
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
@@ -17,10 +17,12 @@ Creates a new Request with some parameters as optionals.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
+#### Return type
 
+self
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -37,53 +39,75 @@ Creates a new Request with some parameters as optionals.
 * array $serverParams = []
 * array $uploadedFiles = []
 
-### function getServerParams : array
+#### Return type
+
+### function getServerParams()
 
 
-### function getCookieParams : array
+#### Return type
+
+array### function getCookieParams()
 
 
-### function withCookieParams : static
+#### Return type
+
+array### function withCookieParams()
 
 
 #### Parameters
 
 * array $cookies
 
-### function getQueryParams : array
+#### Return type
+
+static### function getQueryParams()
 
 
-### function withQueryParams : static
+#### Return type
+
+array### function withQueryParams()
 
 
 #### Parameters
 
 * array $query
 
-### function getUploadedFiles : array
+#### Return type
+
+static### function getUploadedFiles()
 
 
-### function withUploadedFiles : static
+#### Return type
+
+array### function withUploadedFiles()
 
 
 #### Parameters
 
 * array $uploadedFiles
 
-### function getParsedBody : object|array|null
+#### Return type
+
+static### function getParsedBody()
 
 
-### function withParsedBody : static
+#### Return type
+
+object|array|null### function withParsedBody()
 
 
 #### Parameters
 
 * object|array|null $data
 
-### function getAttributes : array
+#### Return type
+
+static### function getAttributes()
 
 
-### function getAttribute : mixed
+#### Return type
+
+array### function getAttribute()
 
 
 #### Parameters
@@ -91,7 +115,9 @@ Creates a new Request with some parameters as optionals.
 * string $name
 * mixed $default = null
 
-### function withAttribute : static
+#### Return type
+
+mixed### function withAttribute()
 
 
 #### Parameters
@@ -99,14 +125,18 @@ Creates a new Request with some parameters as optionals.
 * string $name
 * mixed $value
 
-### function withoutAttribute : static
+#### Return type
+
+static### function withoutAttribute()
 
 
 #### Parameters
 
 * string $name
 
-### function create : self
+#### Return type
+
+static### function create()
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
@@ -117,33 +147,47 @@ Creates a new Request with some parameters as optionals.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
-### function getRaw : string
+#### Return type
+
+self### function getRaw()
 Gets the string corresponding the current request.
 
-### function getRequestTarget : string
+#### Return type
+
+string### function getRequestTarget()
 
 
-### function withRequestTarget : static
+#### Return type
+
+string### function withRequestTarget()
 
 
 #### Parameters
 
 * string $requestTarget
 
-### function getMethod : Thor\Http\Request\HttpMethod
+#### Return type
+
+static### function getMethod()
 
 
-### function withMethod : static
+#### Return type
+
+Thor\Http\Request\HttpMethod### function withMethod()
 
 
 #### Parameters
 
 * Thor\Http\Request\HttpMethod $method
 
-### function getUri : thor\Http\UriInterface
+#### Return type
+
+static### function getUri()
 
 
-### function withUri : static
+#### Return type
+
+thor\Http\UriInterface### function withUri()
 
 
 #### Parameters
@@ -151,41 +195,55 @@ Gets the string corresponding the current request.
 * thor\Http\UriInterface $uri
 * bool $preserveHost = false
 
-### function getProtocolVersion : Thor\Http\ProtocolVersion
+#### Return type
+
+static### function getProtocolVersion()
 
 
-### function withProtocolVersion : static
+#### Return type
+
+Thor\Http\ProtocolVersion### function withProtocolVersion()
 
 
 #### Parameters
 
 * Thor\Http\ProtocolVersion $version
 
-### function getHeaders : array
+#### Return type
+
+static### function getHeaders()
 
 
-### function getHeaderLine : string
+#### Return type
 
-
-#### Parameters
-
-* string $name
-
-### function getHeader : array
+array### function getHeaderLine()
 
 
 #### Parameters
 
 * string $name
 
-### function hasHeader : bool
+#### Return type
+
+string### function getHeader()
 
 
 #### Parameters
 
 * string $name
 
-### function withHeader : static
+#### Return type
+
+array### function hasHeader()
+
+
+#### Parameters
+
+* string $name
+
+#### Return type
+
+bool### function withHeader()
 
 
 #### Parameters
@@ -193,7 +251,9 @@ Gets the string corresponding the current request.
 * string $name
 * array|string $value
 
-### function withAddedHeader : static
+#### Return type
+
+static### function withAddedHeader()
 
 
 #### Parameters
@@ -201,21 +261,29 @@ Gets the string corresponding the current request.
 * string $name
 * array|string $value
 
-### function withoutHeader : static
+#### Return type
+
+static### function withoutHeader()
 
 
 #### Parameters
 
 * string $name
 
-### function getBody : Thor\Stream\StreamInterface
+#### Return type
+
+static### function getBody()
 
 
-### function withBody : static
+#### Return type
+
+Thor\Stream\StreamInterface### function withBody()
 
 
 #### Parameters
 
 * Thor\Stream\StreamInterface $body
 
+#### Return type
 
+static

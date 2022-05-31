@@ -6,101 +6,137 @@ A factory to create twig Functions.
 
 ## Static methods
 
-### function toast : Twig\TwigFunction
+### function toast()
 
 
-### function asset : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function asset()
 
 
 #### Parameters
 
 * array $assetsList
 
-### function option : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function option()
 
 
-### function authorized : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function authorized()
 
 
 #### Parameters
 
 * ?Thor\Security\SecurityInterface $security = null
 
-### function url : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function url()
 
 
 #### Parameters
 
 * Thor\Http\Routing\Router $router
 
-### function icon : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function icon()
 
 
-### function render : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function render()
 
 
 #### Parameters
 
 * Thor\Web\WebServer $server
 
-### function dump : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function dump()
 
 
-### function uuid : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function uuid()
 
 
 #### Parameters
 
 * int $defaultSize = 8
 
+#### Return type
 
+Twig\TwigFunction
 ## Public methods
 
-### function toast : Twig\TwigFunction
+### function toast()
 
 
-### function asset : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function asset()
 
 
 #### Parameters
 
 * array $assetsList
 
-### function option : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function option()
 
 
-### function authorized : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function authorized()
 
 
 #### Parameters
 
 * ?Thor\Security\SecurityInterface $security = null
 
-### function url : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function url()
 
 
 #### Parameters
 
 * Thor\Http\Routing\Router $router
 
-### function icon : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function icon()
 
 
-### function render : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function render()
 
 
 #### Parameters
 
 * Thor\Web\WebServer $server
 
-### function dump : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function dump()
 
 
-### function uuid : Twig\TwigFunction
+#### Return type
+
+Twig\TwigFunction### function uuid()
 
 
 #### Parameters
 
 * int $defaultSize = 8
 
+#### Return type
 
+Twig\TwigFunction

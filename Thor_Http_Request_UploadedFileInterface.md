@@ -11,7 +11,7 @@ changed state.
 
 ## Public methods
 
-### function getStream : Thor\Stream\StreamInterface
+### function getStream()
 Retrieve a stream representing the uploaded file.
 
 This method MUST return a StreamInterface instance, representing the
@@ -25,7 +25,9 @@ an exception.
 
 created.
 
-### function moveTo : void
+#### Return type
+
+Thor\Stream\StreamInterface### function moveTo()
 Move the uploaded file to a new location.
 
 Use this method as an alternative to move_uploaded_file(). This method is
@@ -56,14 +58,18 @@ the second or subsequent call to the method.
 
 * string $targetPath
 
-### function getSize : ?int
+#### Return type
+
+void### function getSize()
 Retrieve the file size.
 
 Implementations SHOULD return the value stored in the "size" key of
 the file in the $_FILES array if available, as PHP calculates this based
 on the actual size transmitted.
 
-### function getError : Thor\Http\Request\UploadError
+#### Return type
+
+?int### function getError()
 Retrieve the error associated with the uploaded file.
 
 The return value MUST be one of PHP's UPLOAD_ERR_XXX constants.
@@ -74,7 +80,9 @@ UPLOAD_ERR_OK.
 Implementations SHOULD return the value stored in the "error" key of
 the file in the $_FILES array.
 
-### function getClientFilename : ?string
+#### Return type
+
+Thor\Http\Request\UploadError### function getClientFilename()
 Retrieve the filename sent by the client.
 
 Do not trust the value returned by this method. A client could send
@@ -86,7 +94,9 @@ the file in the $_FILES array.
 
 was provided.
 
-### function getClientMediaType : ?string
+#### Return type
+
+?string### function getClientMediaType()
 Retrieve the media type sent by the client.
 
 Do not trust the value returned by this method. A client could send
@@ -98,4 +108,6 @@ the file in the $_FILES array.
 
 was provided.
 
+#### Return type
 
+?string

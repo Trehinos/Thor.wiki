@@ -6,7 +6,7 @@ Provides static methods to operate on strings.
 
 ## Static methods
 
-### function split : string
+### function split()
 Split a first element (head) and the rest of the string (tail) against a specified delimiter.
 
 #### Parameters
@@ -15,7 +15,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * string $delimiter
 * string $head
 
-### function interpolate : string
+#### Return type
+
+string### function interpolate()
 
 
 #### Parameters
@@ -24,7 +26,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * array $context = []
 * Thor\Tools\PlaceholderFormat $placeholder = (not string)
 
-### function prefix : string
+#### Return type
+
+string### function prefix()
 - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
 - otherwise : returns `''`.
 
@@ -33,7 +37,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * string $prefix
 * ?string $str
 
-### function suffix : string
+#### Return type
+
+string### function suffix()
 - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
 - otherwise : returns `''`.
 
@@ -42,10 +48,12 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * ?string $str
 * string $suffix
 
+#### Return type
 
+string
 ## Public methods
 
-### function split : string
+### function split()
 Split a first element (head) and the rest of the string (tail) against a specified delimiter.
 
 #### Parameters
@@ -54,7 +62,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * string $delimiter
 * string $head
 
-### function interpolate : string
+#### Return type
+
+string### function interpolate()
 
 
 #### Parameters
@@ -63,7 +73,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * array $context = []
 * Thor\Tools\PlaceholderFormat $placeholder = (not string)
 
-### function prefix : string
+#### Return type
+
+string### function prefix()
 - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
 - otherwise : returns `''`.
 
@@ -72,7 +84,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * string $prefix
 * ?string $str
 
-### function suffix : string
+#### Return type
+
+string### function suffix()
 - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
 - otherwise : returns `''`.
 
@@ -81,4 +95,6 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * ?string $str
 * string $suffix
 
+#### Return type
 
+string

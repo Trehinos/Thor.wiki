@@ -8,7 +8,7 @@ This class is intended to recognize a request target and let the RequestHandler 
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -21,59 +21,85 @@ This class is intended to recognize a request target and let the RequestHandler 
 * ?string $controllerMethod = null
 * ?Thor\Security\Authorization\Authorization $authorization = null
 
-### function getRouteName : ?string
+#### Return type
+
+### function getRouteName()
 The name of this route.
 
-### function setControllerClass : void
+#### Return type
+
+?string### function setControllerClass()
 Sets the class to instantiate when this route matches the request.
 
 #### Parameters
 
 * ?string $controllerClass
 
-### function setControllerMethod : void
+#### Return type
+
+void### function setControllerMethod()
 Sets the method to execute when this route matches the request.
 
 #### Parameters
 
 * ?string $controllerMethod
 
-### function matches : bool
+#### Return type
+
+void### function matches()
 Returns true if this route matches the specified path.
 
 #### Parameters
 
 * string $pathInfo
 
-### function url : string
+#### Return type
+
+bool### function url()
 Gets a URL corresponding this route with provided parameters.
 
 #### Parameters
 
 * array $parameters
 
-### function getPath : ?string
+#### Return type
+
+string### function getPath()
 Gets this route's path.
 
-### function getMethod : Thor\Http\Request\HttpMethod|array
+#### Return type
+
+?string### function getMethod()
 Gets the HttpMethod(s) which matches this route.
 
-### function getAllowedMethods : array
+#### Return type
+
+Thor\Http\Request\HttpMethod|array### function getAllowedMethods()
 Gets the allowed methods names.
 
-### function getParameters : array
+#### Return type
+
+array### function getParameters()
 Gets the route parameters.
 
-### function getFilledParams : array
+#### Return type
+
+array### function getFilledParams()
 Gets the route parameters with their values from the matched Request.
 
-### function getControllerClass : ?string
+#### Return type
+
+array### function getControllerClass()
 Gets the class to instantiate when this route matches the request.
 
-### function getControllerMethod : ?string
+#### Return type
+
+?string### function getControllerMethod()
 Gets the method to execute when this route matches the request.
 
+#### Return type
 
+?string
 ## Public properties
 
 ### authorization:?Thor\Security\Authorization\Authorization

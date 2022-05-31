@@ -6,23 +6,31 @@
 
 ## Public methods
 
-### function getName : string
+### function getName()
 
 
-### function getValue : mixed
+#### Return type
+
+string### function getValue()
 
 
-### function setValue : void
+#### Return type
+
+mixed### function setValue()
 
 
 #### Parameters
 
 * mixed $value
 
-### function getParent : ?Thor\Web\Node
+#### Return type
+
+void### function getParent()
 
 
-### function setAttribute : void
+#### Return type
+
+?Thor\Web\Node### function setAttribute()
 
 
 #### Parameters
@@ -30,44 +38,62 @@
 * string $name
 * string|bool|null $value
 
-### function getAttributes : array
+#### Return type
+
+void### function getAttributes()
 
 
-### function getAttribute : ?string
+#### Return type
+
+array### function getAttribute()
 
 
 #### Parameters
 
 * string $name
 
-### function addChild : void
+#### Return type
+
+?string### function addChild()
 
 
 #### Parameters
 
 * Thor\Web\Node $node
 
-### function setName : void
+#### Return type
+
+void### function setName()
 
 
 #### Parameters
 
 * string $name
 
-### function getData : string
+#### Return type
+
+void### function getData()
 
 
-### function getChildren : array
+#### Return type
+
+string### function getChildren()
 
 
-### function getHtml : string
+#### Return type
+
+array### function getHtml()
 
 
-### function setData : void
+#### Return type
+
+string### function setData()
 
 
 #### Parameters
 
 * mixed $data
 
+#### Return type
 
+void

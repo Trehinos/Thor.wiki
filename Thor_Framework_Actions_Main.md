@@ -6,41 +6,61 @@ WebController, this is the main controller to serve Responses for the main route
 
 ## Public methods
 
-### function index : Thor\Http\Response\Response
+### function index()
 
 
-### function indexPage : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function indexPage()
 
 
-### function help : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function help()
 
 
-### function documentationPage : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function documentationPage()
 
 
-### function menu : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function menu()
 
 
-### function changelog : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function changelog()
 
 
-### function about : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function about()
 
 
-### function legal : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function legal()
 
 
-### function __construct : 
+#### Return type
+
+Thor\Http\Response\Response### function __construct()
 
 
 #### Parameters
 
 * Thor\Web\WebServer $webServer
 
-### function hasMessages : bool
+#### Return type
+
+### function hasMessages()
 
 
-### function error : void
+#### Return type
+
+bool### function error()
 
 
 #### Parameters
@@ -48,10 +68,14 @@ WebController, this is the main controller to serve Responses for the main route
 * string $languageKey
 * string $hint = ""
 
-### function getServer : Thor\Web\WebServer
+#### Return type
+
+void### function getServer()
 
 
-### function addMessage : void
+#### Return type
+
+Thor\Web\WebServer### function addMessage()
 
 
 #### Parameters
@@ -61,10 +85,14 @@ WebController, this is the main controller to serve Responses for the main route
 * string $type = "info"
 * string $muted = ""
 
-### function getMessages : array
+#### Return type
+
+void### function getMessages()
 
 
-### function twigResponse : Thor\Http\Response\Response
+#### Return type
+
+array### function twigResponse()
 Returns a Response with twig rendering.
 
 #### Parameters
@@ -75,10 +103,14 @@ Returns a Response with twig rendering.
 * array $headers = []
 * bool $retrieveMessages = false
 
-### function getRequest : Thor\Http\Request\ServerRequestInterface
+#### Return type
+
+Thor\Http\Response\Response### function getRequest()
 Gets the request send by the client.
 
-### function attribute : mixed
+#### Return type
+
+Thor\Http\Request\ServerRequestInterface### function attribute()
 Gets an attribute from the request.
 
 #### Parameters
@@ -86,7 +118,9 @@ Gets an attribute from the request.
 * string $name
 * mixed $default = null
 
-### function get : array|string|null
+#### Return type
+
+mixed### function get()
 Gets a query parameter from the request.
 
 #### Parameters
@@ -94,7 +128,9 @@ Gets a query parameter from the request.
 * string $name
 * array|string|null $default = null
 
-### function post : array|string|null
+#### Return type
+
+array|string|null### function post()
 Gets a POST parameter from the request.
 
 #### Parameters
@@ -102,7 +138,9 @@ Gets a POST parameter from the request.
 * string $name
 * array|string|null $default = null
 
-### function server : array|string|null
+#### Return type
+
+array|string|null### function server()
 Gets a SERVER attribute from the request.
 
 #### Parameters
@@ -110,7 +148,9 @@ Gets a SERVER attribute from the request.
 * string $name
 * array|string|null $default = null
 
-### function cookie : array|string|null
+#### Return type
+
+array|string|null### function cookie()
 Gets a cookie value.
 
 #### Parameters
@@ -118,7 +158,9 @@ Gets a cookie value.
 * string $name
 * array|string|null $default = null
 
-### function header : array|string|null
+#### Return type
+
+array|string|null### function header()
 Gets a header from the request.
 
 #### Parameters
@@ -126,14 +168,18 @@ Gets a header from the request.
 * string $name
 * array|string|null $default = null
 
-### function file : ?Thor\Http\Request\UploadedFileInterface
+#### Return type
+
+array|string|null### function file()
 Gets an uploaded file from the request.
 
 #### Parameters
 
 * string $name
 
-### function redirect : Thor\Http\Response\ResponseInterface
+#### Return type
+
+?Thor\Http\Request\UploadedFileInterface### function redirect()
 Sends a redirect response with an Uri corresponding the route name.
 
 #### Parameters
@@ -143,7 +189,9 @@ Sends a redirect response with an Uri corresponding the route name.
 * array $query = []
 * Thor\Http\Response\HttpStatus $status = (not string)
 
+#### Return type
 
+Thor\Http\Response\ResponseInterface
 ## Public properties
 
 ### method:Thor\Http\Request\HttpMethod

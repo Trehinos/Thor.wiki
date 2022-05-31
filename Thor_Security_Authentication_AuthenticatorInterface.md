@@ -6,7 +6,7 @@ Authenticator interface of Thor security contexts.
 
 ## Public methods
 
-### function authenticate : void
+### function authenticate()
 Authenticate an identity.
 
 After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`
@@ -16,13 +16,21 @@ and `$this->isAuthenticated()` MUST return true.
 
 * Thor\Security\Identity\IdentityInterface $identity
 
-### function current : ?string
+#### Return type
+
+void### function current()
 Returns the identifier of the current authenticated identity.
 
-### function quash : void
+#### Return type
+
+?string### function quash()
 De-authenticate the current authenticated identity.
 
-### function isAuthenticated : bool
+#### Return type
+
+void### function isAuthenticated()
 Returns true if an identity is currently authenticated.
 
+#### Return type
 
+bool

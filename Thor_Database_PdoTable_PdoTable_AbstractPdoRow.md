@@ -6,25 +6,35 @@ Merges BasePdoRow and HasPublicId.
 
 ## Static methods
 
-### function getIndexes : array
+### function getIndexes()
 
 
-### function getTableAttributes : array
+#### Return type
+
+array### function getTableAttributes()
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-### function getPdoColumnsDefinitions : array
+#### Return type
+
+array### function getPdoColumnsDefinitions()
 
 
-### function getPrimaryKeys : array
+#### Return type
+
+array### function getPrimaryKeys()
 
 
-### function getPdoTable : Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+#### Return type
+
+array### function getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
+#### Return type
 
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -32,25 +42,39 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 * ?string $public_id = null
 * array $primaries = []
 
-### function getIndexes : array
+#### Return type
+
+### function getIndexes()
 
 
-### function getTableAttributes : array
+#### Return type
+
+array### function getTableAttributes()
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-### function toPdoArray : array
+#### Return type
+
+array### function toPdoArray()
 PDOStatement::fetch().
 
-### function getPdoColumnsDefinitions : array
+#### Return type
+
+array### function getPdoColumnsDefinitions()
 
 
-### function getPrimaryKeys : array
+#### Return type
+
+array### function getPrimaryKeys()
 
 
-### function getPdoTable : Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+#### Return type
+
+array### function getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-### function fromPdoArray : void
+#### Return type
+
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable### function fromPdoArray()
 This method hydrates the object from the $pdoArray array.
 
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
@@ -60,29 +84,45 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 * array $pdoArray
 * bool $fromDb = false
 
-### function getPrimary : array
+#### Return type
+
+void### function getPrimary()
 
 
-### function getFormerPrimary : array
+#### Return type
+
+array### function getFormerPrimary()
 
 
-### function reset : void
+#### Return type
+
+array### function reset()
 Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
-### function getPrimaryString : string
+#### Return type
+
+void### function getPrimaryString()
 
 
-### function setPrimary : void
+#### Return type
+
+string### function setPrimary()
 Sets primary key(s).
 
 #### Parameters
 
 * array $primary
 
-### function getPublicId : ?string
+#### Return type
+
+void### function getPublicId()
 Gets the public_id of this class.
 
-### function generatePublicId : void
+#### Return type
+
+?string### function generatePublicId()
 Generates a new GUID formatted public_id..
 
+#### Return type
 
+void

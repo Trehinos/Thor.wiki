@@ -6,14 +6,18 @@
 
 ## Public methods
 
-### function dequeue : mixed
+### function dequeue()
 
 
-### function queue : void
+#### Return type
+
+mixed### function queue()
 
 
 #### Parameters
 
 * mixed $value
 
+#### Return type
 
+void

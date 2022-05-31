@@ -6,11 +6,13 @@ Default implementation of SecurityInterface::protect().
 
 ## Public methods
 
-### function protect : ?Thor\Http\Response\ResponseInterface
+### function protect()
 
 
 #### Parameters
 
 * Thor\Http\Request\ServerRequestInterface $request
 
+#### Return type
 
+?Thor\Http\Response\ResponseInterface

@@ -6,7 +6,7 @@ Represents an table index.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -15,16 +15,26 @@ Represents an table index.
 * bool $isUnique = false
 * ?string $name = null
 
-### function getName : string
+#### Return type
+
+### function getName()
 Gets the index's name.
 
-### function getColumnNames : array
+#### Return type
+
+string### function getColumnNames()
 Gets the column names of this index.
 
-### function isUnique : bool
+#### Return type
+
+array### function isUnique()
 Returns true if the index is an unique index.
 
-### function getSql : string
+#### Return type
+
+bool### function getSql()
 Gets the constraint's SQL.
 
+#### Return type
 
+string

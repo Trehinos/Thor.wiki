@@ -6,7 +6,7 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Static methods
 
-### function instantiateFromRow : object
+### function instantiateFromRow()
 
 
 #### Parameters
@@ -16,10 +16,12 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 * bool $fromDb = false
 * mixed $constructorArguments = ""
 
+#### Return type
 
+object
 ## Public methods
 
-### function __construct : 
+### function __construct()
 CrudHelper constructor.
 Creates a new CRUD requester to manage PdoRows
 
@@ -28,27 +30,37 @@ Creates a new CRUD requester to manage PdoRows
 * string $className
 * Thor\Database\PdoExtension\PdoRequester $requester
 
-### function listAll : array
+#### Return type
+
+### function listAll()
 List all rows of the entity managed by this Crud.
 
-### function table : string
+#### Return type
+
+array### function table()
 
 
-### function createOne : string
+#### Return type
+
+string### function createOne()
 Create one row in DB.
 
 #### Parameters
 
 * object $row
 
-### function createMultiple : bool
+#### Return type
+
+string### function createMultiple()
 Creates multiple rows in DB.
 
 #### Parameters
 
 * array $rows
 
-### function readOne : ?object
+#### Return type
+
+bool### function readOne()
 Gets one row from its primary keys.
 
 Returns `null` if the row has not been found.
@@ -57,7 +69,9 @@ Returns `null` if the row has not been found.
 
 * array $primaries
 
-### function read : ?array
+#### Return type
+
+?object### function read()
 Gets one/some/all column(s) of one row.
 
 Returns `null` if the row has not been found.
@@ -67,7 +81,9 @@ Returns `null` if the row has not been found.
 * Thor\Database\PdoTable\Criteria $criteria
 * array|string|null $columns = null
 
-### function readOneBy : ?object
+#### Return type
+
+?array### function readOneBy()
 Gets one row from the specified criteria.
 
 Returns `null` if the row has not been found.
@@ -76,14 +92,18 @@ Returns `null` if the row has not been found.
 
 * Thor\Database\PdoTable\Criteria $criteria
 
-### function readMultipleBy : array
+#### Return type
+
+?object### function readMultipleBy()
 Gets multiple rows from the specified criteria.
 
 #### Parameters
 
 * Thor\Database\PdoTable\Criteria $criteria
 
-### function updateOne : bool
+#### Return type
+
+array### function updateOne()
 Updates all column of the corresponding row in DB.
 
 Returns true if the statement has correctly been executed.
@@ -92,7 +112,9 @@ Returns true if the statement has correctly been executed.
 
 * object $row
 
-### function deleteOne : bool
+#### Return type
+
+bool### function deleteOne()
 Delete the corresponding row in DB.
 
 Returns true if the statement has correctly been executed.
@@ -101,7 +123,9 @@ Returns true if the statement has correctly been executed.
 
 * object $row
 
-### function instantiateFromRow : object
+#### Return type
+
+bool### function instantiateFromRow()
 
 
 #### Parameters
@@ -111,4 +135,6 @@ Returns true if the statement has correctly been executed.
 * bool $fromDb = false
 * mixed $constructorArguments = ""
 
+#### Return type
 
+object

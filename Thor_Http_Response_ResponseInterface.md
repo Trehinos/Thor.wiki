@@ -18,16 +18,20 @@ message and return an instance that contains the changed state.
 
 ## Public methods
 
-### function getStatus : Thor\Http\Response\HttpStatus
+### function getStatus()
 Gets the response status.
 
-### function getStatusCode : int
+#### Return type
+
+Thor\Http\Response\HttpStatus### function getStatusCode()
 Gets the response status code.
 
 The status code is a 3-digit integer result code of the server's attempt
 to understand and satisfy the request.
 
-### function withStatus : static
+#### Return type
+
+int### function withStatus()
 Return an instance with the specified status code and, optionally, reason phrase.
 
 If no reason phrase is specified, implementations MAY choose to default
@@ -45,7 +49,9 @@ use the defaults as suggested in the HTTP specification.
 
 * Thor\Http\Response\HttpStatus $status
 
-### function getReasonPhrase : string
+#### Return type
+
+static### function getReasonPhrase()
 Gets the response reason phrase associated with the status code.
 
 Because a reason phrase is not a required element in a response
@@ -54,12 +60,16 @@ choose to return the default RFC 7231 recommended reason phrase (or those
 listed in the IANA HTTP Status Code Registry) for the response's
 status code.
 
-### function getProtocolVersion : Thor\Http\ProtocolVersion
+#### Return type
+
+string### function getProtocolVersion()
 Retrieves the HTTP protocol version as a string.
 
 The string MUST contain only the HTTP version number (e.g., "1.1", "1.0").
 
-### function withProtocolVersion : static
+#### Return type
+
+Thor\Http\ProtocolVersion### function withProtocolVersion()
 Return an instance with the specified HTTP protocol version.
 
 The version string MUST contain only the HTTP version number (e.g.,
@@ -73,7 +83,9 @@ new protocol version.
 
 * Thor\Http\ProtocolVersion $version
 
-### function getHeaders : array
+#### Return type
+
+static### function getHeaders()
 Retrieves all message header values.
 
 The keys represent the header name as it will be sent over the wire, and
@@ -97,7 +109,9 @@ exact case in which headers were originally specified.
 key MUST be a header name, and each value MUST be an array of strings
 for that header.
 
-### function hasHeader : bool
+#### Return type
+
+array### function hasHeader()
 Checks if a header exists by the given case-insensitive name.
 
 
@@ -108,7 +122,9 @@ no matching header name is found in the message.
 
 * string $name
 
-### function getHeader : array
+#### Return type
+
+bool### function getHeader()
 Retrieves a message header value by the given case-insensitive name.
 
 This method returns an array of all the header values of the given
@@ -125,7 +141,9 @@ return an empty array.
 
 * string $name
 
-### function getHeaderLine : string
+#### Return type
+
+array### function getHeaderLine()
 Retrieves a comma-separated string of the values for a single header.
 
 This method returns all of the header values of the given
@@ -147,7 +165,9 @@ the message, this method MUST return an empty string.
 
 * string $name
 
-### function withHeader : static
+#### Return type
+
+string### function withHeader()
 Return an instance with the provided value replacing the specified header.
 
 While header names are case-insensitive, the casing of the header will
@@ -162,7 +182,9 @@ new and/or updated header and value.
 * string $name
 * array|string $value
 
-### function withAddedHeader : static
+#### Return type
+
+static### function withAddedHeader()
 Return an instance with the specified header appended with the given value.
 
 Existing values for the specified header will be maintained. The new
@@ -178,7 +200,9 @@ new header and/or value.
 * string $name
 * array|string $value
 
-### function withoutHeader : static
+#### Return type
+
+static### function withoutHeader()
 Return an instance without the specified header.
 
 Header resolution MUST be done without case-sensitivity.
@@ -191,10 +215,14 @@ the named header.
 
 * string $name
 
-### function getBody : Thor\Stream\StreamInterface
+#### Return type
+
+static### function getBody()
 Gets the body of the message.
 
-### function withBody : static
+#### Return type
+
+Thor\Stream\StreamInterface### function withBody()
 Return an instance with the specified message body.
 
 The body MUST be a StreamInterface object.
@@ -207,4 +235,6 @@ new body stream.
 
 * Thor\Stream\StreamInterface $body
 
+#### Return type
 
+static

@@ -6,17 +6,19 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Static methods
 
-### function compileRowValues : array
+### function compileRowValues()
 
 
 #### Parameters
 
 * array $row
 
+#### Return type
 
+array
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -25,34 +27,46 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 * array $primary
 * Thor\Database\PdoExtension\PdoRequester $requester
 
-### function listAll : array
+#### Return type
+
+### function listAll()
 
 
-### function table : string
+#### Return type
+
+array### function table()
 
 
-### function createOne : string
+#### Return type
+
+string### function createOne()
 
 
 #### Parameters
 
 * array $row
 
-### function createMultiple : bool
+#### Return type
+
+string### function createMultiple()
 
 
 #### Parameters
 
 * array $rows
 
-### function readOne : ?array
+#### Return type
+
+bool### function readOne()
 
 
 #### Parameters
 
 * array $primaries
 
-### function read : ?array
+#### Return type
+
+?array### function read()
 
 
 #### Parameters
@@ -60,39 +74,51 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 * Thor\Database\PdoTable\Criteria $criteria
 * array|string|null $columns = null
 
-### function readOneBy : ?array
+#### Return type
+
+?array### function readOneBy()
 
 
 #### Parameters
 
 * Thor\Database\PdoTable\Criteria $criteria
 
-### function readOneFromPid : ?array
+#### Return type
+
+?array### function readOneFromPid()
 
 
 #### Parameters
 
 * string $pid
 
-### function readMultipleBy : array
+#### Return type
+
+?array### function readMultipleBy()
 
 
 #### Parameters
 
 * Thor\Database\PdoTable\Criteria $criteria
 
-### function updateOne : bool
+#### Return type
+
+array### function updateOne()
 
 
 #### Parameters
 
 * array $row
 
-### function deleteOne : bool
+#### Return type
+
+bool### function deleteOne()
 
 
 #### Parameters
 
 * array $row
 
+#### Return type
 
+bool

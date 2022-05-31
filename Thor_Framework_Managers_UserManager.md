@@ -6,49 +6,67 @@ User manager class.
 
 ## Static methods
 
-### function generatePassword : string
+### function generatePassword()
 Generates a random password.
 
 #### Parameters
 
 * int $size = 16
 
-### function getPermissions : array
+#### Return type
+
+string### function getPermissions()
 
 
-### function getPermissionLabelsFunction : callable
+#### Return type
+
+array### function getPermissionLabelsFunction()
 
 
-### function getLanguages : array
+#### Return type
+
+callable### function getLanguages()
 
 
+#### Return type
 
+array
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * Thor\Database\PdoTable\CrudHelper $userCrud
 
-### function generatePassword : string
+#### Return type
+
+### function generatePassword()
 Generates a random password.
 
 #### Parameters
 
 * int $size = 16
 
-### function getPermissions : array
+#### Return type
+
+string### function getPermissions()
 
 
-### function getPermissionLabelsFunction : callable
+#### Return type
+
+array### function getPermissionLabelsFunction()
 
 
-### function getLanguages : array
+#### Return type
+
+callable### function getLanguages()
 
 
-### function createUser : string
+#### Return type
+
+array### function createUser()
 Creates a user with specified username and password and returns public ID.
 
 #### Parameters
@@ -57,7 +75,9 @@ Creates a user with specified username and password and returns public ID.
 * string $clearPassword
 * array $permissions = []
 
-### function updateUser : bool
+#### Return type
+
+string### function updateUser()
 Updates a user in the database from its public ID.
 
 Returns `false` if the query fail or the user has not been persisted yet.
@@ -68,7 +88,9 @@ Returns `false` if the query fail or the user has not been persisted yet.
 * ?string $username = null
 * ?array $permissions = null
 
-### function setPassword : bool
+#### Return type
+
+bool### function setPassword()
 Sets the password of an existing user identified by the specified public ID.
 
 Returns `false` if the query fail or the user has not been persisted yet.
@@ -78,7 +100,9 @@ Returns `false` if the query fail or the user has not been persisted yet.
 * string $public_id
 * string $password
 
-### function deleteOne : bool
+#### Return type
+
+bool### function deleteOne()
 Deletes a user from its public ID.
 
 Returns `false` if the query fail or the user has not been persisted yet.
@@ -87,7 +111,9 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 * string $public_id
 
-### function getFromUsername : ?Thor\Framework\Security\DbUser
+#### Return type
+
+bool### function getFromUsername()
 Gets a user from Database from its username.
 
 Returns `null` if the user is not found.
@@ -96,7 +122,9 @@ Returns `null` if the user is not found.
 
 * string $username
 
-### function verifyUserPassword : ?bool
+#### Return type
+
+?Thor\Framework\Security\DbUser### function verifyUserPassword()
 Verify if the clear password specified corresponds the user found with the specified public ID.
 
 Returns true if it corresponds, false if not and null if the user is not found.
@@ -106,7 +134,9 @@ Returns true if it corresponds, false if not and null if the user is not found.
 * string $public_id
 * string $clearPassword
 
-### function getFromPublicId : ?Thor\Framework\Security\DbUser
+#### Return type
+
+?bool### function getFromPublicId()
 Gets a user from Database from its public ID.
 
 Returns `null` if the user is not found.
@@ -115,7 +145,11 @@ Returns `null` if the user is not found.
 
 * string $public_id
 
-### function getUserCrud : Thor\Database\PdoTable\CrudHelper
+#### Return type
+
+?Thor\Framework\Security\DbUser### function getUserCrud()
 Gets the CrudHelper of this manager.
 
+#### Return type
 
+Thor\Database\PdoTable\CrudHelper

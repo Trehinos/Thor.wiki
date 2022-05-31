@@ -6,11 +6,13 @@ Defines a way to validate data.
 
 ## Public methods
 
-### function isValid : bool
+### function isValid()
 Returns true if the value is valid for this Validator.
 
 #### Parameters
 
 * mixed $value
 
+#### Return type
 
+bool

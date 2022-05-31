@@ -6,7 +6,7 @@ A factory to create standard Responses.
 
 ## Static methods
 
-### function json : Thor\Http\Response\Response
+### function json()
 Generates a custom JSON Response from specified data.
 
 #### Parameters
@@ -16,7 +16,9 @@ Generates a custom JSON Response from specified data.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
-### function text : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function text()
 Generates a custom plain text response.
 
 #### Parameters
@@ -26,7 +28,9 @@ Generates a custom plain text response.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
-### function html : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function html()
 Generates a custom HTML response.
 
 #### Parameters
@@ -36,7 +40,9 @@ Generates a custom HTML response.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
-### function ok : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function ok()
 200 OK
 
 OK response but respond with no content.
@@ -46,7 +52,9 @@ OK response but respond with no content.
 * string $body = ""
 * array $headers = []
 
-### function created : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function created()
 201 CREATED
 
 OK response, a resource has been created and the response will point it.
@@ -57,7 +65,9 @@ OK response, a resource has been created and the response will point it.
 * string $etag = ""
 * ?DateTimeInterface $lastModified = (not string)
 
-### function accepted : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function accepted()
 202 ACCEPTED
 
 OK response but still processing.
@@ -68,17 +78,23 @@ The payload MAY describe the request's status and point a status monitor.
 
 * string $payload = ""
 
-### function noContent : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function noContent()
 204 NO CONTENT
 
 OK response but respond with no content.
 
-### function resetContent : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function resetContent()
 205 RESET CONTENT
 
 OK response with no content but tell the user agent to reload the resource.
 
-### function moved : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function moved()
 301 MOVED PERMANENTLY
 
 The resource has been moved permanently with no guaranty on the method and body idempotence.
@@ -87,7 +103,9 @@ The resource has been moved permanently with no guaranty on the method and body 
 
 * Thor\Http\UriInterface $uri
 
-### function found : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function found()
 302 FOUND
 
 Used for a temporary redirect with no guaranties on the method and body idempotence.
@@ -96,7 +114,9 @@ Used for a temporary redirect with no guaranties on the method and body idempote
 
 * Thor\Http\UriInterface $uri
 
-### function seeOther : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function seeOther()
 303 SEE OTHER
 
 Used for redirection after a PUT or POST operation.
@@ -107,7 +127,9 @@ Always redirect to a GET request.
 
 * Thor\Http\UriInterface $uri
 
-### function notModified : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function notModified()
 304 NOT MODIFIED
 
 The resource has not changed.
@@ -123,7 +145,9 @@ Always redirect to a GET request.
 * ?DateInterval $expires = null
 * array|string $vary = "*"
 
-### function temporaryRedirect : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function temporaryRedirect()
 307 TEMPORARY REDIRECT
 
 Used for a temporary redirect with guaranties on the method and body idempotence.
@@ -132,7 +156,9 @@ Used for a temporary redirect with guaranties on the method and body idempotence
 
 * Thor\Http\UriInterface $uri
 
-### function permanentRedirect : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function permanentRedirect()
 308 PERMANENT REDIRECT
 
 Used for a permanent redirect with guaranties on the method and body idempotence.
@@ -141,7 +167,9 @@ Used for a permanent redirect with guaranties on the method and body idempotence
 
 * Thor\Http\UriInterface $uri
 
-### function badRequest : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function badRequest()
 400 BAD REQUEST
 
 Signal to the client that the request contains some client's errors (syntax, message, etc.)
@@ -150,7 +178,9 @@ Signal to the client that the request contains some client's errors (syntax, mes
 
 * string $message = ""
 
-### function unauthorized : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function unauthorized()
 401 UNAUTHORIZED
 
 "Unauthenticated". MUST provide a way to authenticate.
@@ -161,12 +191,16 @@ Signal to the client that the request contains some client's errors (syntax, mes
 * ?string $realm = null
 * bool $utf8 = true
 
-### function forbidden : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function forbidden()
 403 FORBIDDEN
 
 Signal to the client that the user has not the permission to access the resource.
 
-### function notFound : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function notFound()
 404 NOT FOUND
 
 Signal to the client that the resource is not found at this Uri.
@@ -175,7 +209,9 @@ Signal to the client that the resource is not found at this Uri.
 
 * string $message = ""
 
-### function methodNotAllowed : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function methodNotAllowed()
 405 METHOD NOT ALLOWED
 
 Used to signal to a client that the request method is not valid for this resource.
@@ -184,7 +220,9 @@ Used to signal to a client that the request method is not valid for this resourc
 
 * array|string $allow
 
-### function conflict : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function conflict()
 409 CONFLICT
 
 Used to signal to a client that the request generate conflict with the current state of the server.
@@ -193,7 +231,9 @@ Used to signal to a client that the request generate conflict with the current s
 
 * string $payload
 
-### function internalServerError : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function internalServerError()
 500 INTERNAL SERVER ERROR
 
 Indicates that the server encountered an unexpected condition.
@@ -202,12 +242,16 @@ Indicates that the server encountered an unexpected condition.
 
 * string $payload = ""
 
-### function notImplemented : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function notImplemented()
 501 NOT IMPLEMENTED
 
 Indicates that the server does not support the functionality to fulfill the request.
 
-### function serviceUnavailable : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function serviceUnavailable()
 503 SERVICE UNAVAILABLE
 
 Indicates that the server is not ready to respond. The response MUST contain a Retry-After field.
@@ -216,10 +260,12 @@ Indicates that the server is not ready to respond. The response MUST contain a R
 
 * DateTimeInterface|int $retryAfter
 
+#### Return type
 
+Thor\Http\Response\Response
 ## Public methods
 
-### function json : Thor\Http\Response\Response
+### function json()
 Generates a custom JSON Response from specified data.
 
 #### Parameters
@@ -229,7 +275,9 @@ Generates a custom JSON Response from specified data.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
-### function text : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function text()
 Generates a custom plain text response.
 
 #### Parameters
@@ -239,7 +287,9 @@ Generates a custom plain text response.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
-### function html : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function html()
 Generates a custom HTML response.
 
 #### Parameters
@@ -249,7 +299,9 @@ Generates a custom HTML response.
 * array $headers = []
 * Thor\Http\ProtocolVersion $version = (not string)
 
-### function ok : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function ok()
 200 OK
 
 OK response but respond with no content.
@@ -259,7 +311,9 @@ OK response but respond with no content.
 * string $body = ""
 * array $headers = []
 
-### function created : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function created()
 201 CREATED
 
 OK response, a resource has been created and the response will point it.
@@ -270,7 +324,9 @@ OK response, a resource has been created and the response will point it.
 * string $etag = ""
 * ?DateTimeInterface $lastModified = (not string)
 
-### function accepted : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function accepted()
 202 ACCEPTED
 
 OK response but still processing.
@@ -281,17 +337,23 @@ The payload MAY describe the request's status and point a status monitor.
 
 * string $payload = ""
 
-### function noContent : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function noContent()
 204 NO CONTENT
 
 OK response but respond with no content.
 
-### function resetContent : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function resetContent()
 205 RESET CONTENT
 
 OK response with no content but tell the user agent to reload the resource.
 
-### function moved : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function moved()
 301 MOVED PERMANENTLY
 
 The resource has been moved permanently with no guaranty on the method and body idempotence.
@@ -300,7 +362,9 @@ The resource has been moved permanently with no guaranty on the method and body 
 
 * Thor\Http\UriInterface $uri
 
-### function found : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function found()
 302 FOUND
 
 Used for a temporary redirect with no guaranties on the method and body idempotence.
@@ -309,7 +373,9 @@ Used for a temporary redirect with no guaranties on the method and body idempote
 
 * Thor\Http\UriInterface $uri
 
-### function seeOther : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function seeOther()
 303 SEE OTHER
 
 Used for redirection after a PUT or POST operation.
@@ -320,7 +386,9 @@ Always redirect to a GET request.
 
 * Thor\Http\UriInterface $uri
 
-### function notModified : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function notModified()
 304 NOT MODIFIED
 
 The resource has not changed.
@@ -336,7 +404,9 @@ Always redirect to a GET request.
 * ?DateInterval $expires = null
 * array|string $vary = "*"
 
-### function temporaryRedirect : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function temporaryRedirect()
 307 TEMPORARY REDIRECT
 
 Used for a temporary redirect with guaranties on the method and body idempotence.
@@ -345,7 +415,9 @@ Used for a temporary redirect with guaranties on the method and body idempotence
 
 * Thor\Http\UriInterface $uri
 
-### function permanentRedirect : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function permanentRedirect()
 308 PERMANENT REDIRECT
 
 Used for a permanent redirect with guaranties on the method and body idempotence.
@@ -354,7 +426,9 @@ Used for a permanent redirect with guaranties on the method and body idempotence
 
 * Thor\Http\UriInterface $uri
 
-### function badRequest : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function badRequest()
 400 BAD REQUEST
 
 Signal to the client that the request contains some client's errors (syntax, message, etc.)
@@ -363,7 +437,9 @@ Signal to the client that the request contains some client's errors (syntax, mes
 
 * string $message = ""
 
-### function unauthorized : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function unauthorized()
 401 UNAUTHORIZED
 
 "Unauthenticated". MUST provide a way to authenticate.
@@ -374,12 +450,16 @@ Signal to the client that the request contains some client's errors (syntax, mes
 * ?string $realm = null
 * bool $utf8 = true
 
-### function forbidden : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function forbidden()
 403 FORBIDDEN
 
 Signal to the client that the user has not the permission to access the resource.
 
-### function notFound : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function notFound()
 404 NOT FOUND
 
 Signal to the client that the resource is not found at this Uri.
@@ -388,7 +468,9 @@ Signal to the client that the resource is not found at this Uri.
 
 * string $message = ""
 
-### function methodNotAllowed : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function methodNotAllowed()
 405 METHOD NOT ALLOWED
 
 Used to signal to a client that the request method is not valid for this resource.
@@ -397,7 +479,9 @@ Used to signal to a client that the request method is not valid for this resourc
 
 * array|string $allow
 
-### function conflict : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function conflict()
 409 CONFLICT
 
 Used to signal to a client that the request generate conflict with the current state of the server.
@@ -406,7 +490,9 @@ Used to signal to a client that the request generate conflict with the current s
 
 * string $payload
 
-### function internalServerError : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function internalServerError()
 500 INTERNAL SERVER ERROR
 
 Indicates that the server encountered an unexpected condition.
@@ -415,12 +501,16 @@ Indicates that the server encountered an unexpected condition.
 
 * string $payload = ""
 
-### function notImplemented : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function notImplemented()
 501 NOT IMPLEMENTED
 
 Indicates that the server does not support the functionality to fulfill the request.
 
-### function serviceUnavailable : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function serviceUnavailable()
 503 SERVICE UNAVAILABLE
 
 Indicates that the server is not ready to respond. The response MUST contain a Retry-After field.
@@ -429,4 +519,6 @@ Indicates that the server is not ready to respond. The response MUST contain a R
 
 * DateTimeInterface|int $retryAfter
 
+#### Return type
 
+Thor\Http\Response\Response

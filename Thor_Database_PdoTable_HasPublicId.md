@@ -6,7 +6,9 @@ Adds a "public_id" column to a PdoRowInterface.
 
 ## Public methods
 
-### function getPublicId : ?string
+### function getPublicId()
 
 
+#### Return type
 
+?string

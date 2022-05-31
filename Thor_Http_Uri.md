@@ -6,72 +6,92 @@ Holds and manages an URI.
 
 ## Static methods
 
-### function fromGlobals : Thor\Http\UriInterface
+### function fromGlobals()
 Creates and returns an URI from $_SERVER globals.
 
-### function extractHostAndPortFromAuthority : array
+#### Return type
+
+Thor\Http\UriInterface### function extractHostAndPortFromAuthority()
 
 
 #### Parameters
 
 * string $authority
 
-### function create : self|false
+#### Return type
+
+array### function create()
 Creates an URI from the specified string.
 
 #### Parameters
 
 * string $url
 
+#### Return type
 
+self|false
 ## Public methods
 
-### function fromGlobals : Thor\Http\UriInterface
+### function fromGlobals()
 Creates and returns an URI from $_SERVER globals.
 
-### function create : self|false
+#### Return type
+
+Thor\Http\UriInterface### function create()
 Creates an URI from the specified string.
 
 #### Parameters
 
 * string $url
 
-### function withScheme : static
+#### Return type
+
+self|false### function withScheme()
 
 
 #### Parameters
 
 * string $scheme
 
-### function withHost : static
+#### Return type
+
+static### function withHost()
 
 
 #### Parameters
 
 * string $host
 
-### function withPort : static
+#### Return type
+
+static### function withPort()
 
 
 #### Parameters
 
 * ?int $port = null
 
-### function withPath : static
+#### Return type
+
+static### function withPath()
 
 
 #### Parameters
 
 * string $path
 
-### function withQuery : static
+#### Return type
+
+static### function withQuery()
 
 
 #### Parameters
 
 * array $queryArguments
 
-### function withUserInfo : static
+#### Return type
+
+static### function withUserInfo()
 
 
 #### Parameters
@@ -79,38 +99,60 @@ Creates an URI from the specified string.
 * string $user
 * ?string $password = null
 
-### function withFragment : static
+#### Return type
+
+static### function withFragment()
 
 
 #### Parameters
 
 * string $fragment
 
-### function __toString : string
+#### Return type
+
+static### function __toString()
 
 
-### function getQuery : string
+#### Return type
+
+string### function getQuery()
 
 
-### function getFragment : string
+#### Return type
+
+string### function getFragment()
 
 
-### function getPath : string
+#### Return type
+
+string### function getPath()
 
 
-### function getAuthority : string
+#### Return type
+
+string### function getAuthority()
 
 
-### function getScheme : string
+#### Return type
+
+string### function getScheme()
 
 
-### function getPort : ?int
+#### Return type
+
+string### function getPort()
 
 
-### function getUserInfo : string
+#### Return type
+
+?int### function getUserInfo()
 
 
-### function getHost : string
+#### Return type
+
+string### function getHost()
 
 
+#### Return type
 
+string

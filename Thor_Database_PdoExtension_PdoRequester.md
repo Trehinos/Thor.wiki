@@ -6,14 +6,16 @@ Defines a class which performs SQL queries on a PDO connection wrapped in a PdoH
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * Thor\Database\PdoExtension\PdoHandler $handler
 
-### function execute : bool
+#### Return type
+
+### function execute()
 Executes a parameterized SQL-query with the PdoHandler.
 
 #### Parameters
@@ -21,7 +23,9 @@ Executes a parameterized SQL-query with the PdoHandler.
 * string $sql
 * array $parameters = []
 
-### function executeMultiple : bool
+#### Return type
+
+bool### function executeMultiple()
 Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
 
 #### Parameters
@@ -30,7 +34,9 @@ Executes a parameterized SQL-query with the PdoHandler multiple times (one time 
 * array $parameters
 * bool $continueIfError = false
 
-### function request : PDOStatement
+#### Return type
+
+bool### function request()
 Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
 
 #### Parameters
@@ -38,7 +44,11 @@ Executes a parameterized SQL-query with the PdoHandler and returns the result as
 * string $sql
 * array $parameters = []
 
-### function getPdoHandler : Thor\Database\PdoExtension\PdoHandler
+#### Return type
+
+PDOStatement### function getPdoHandler()
 Gets the PdoHandler of this requester.
 
+#### Return type
 
+Thor\Database\PdoExtension\PdoHandler

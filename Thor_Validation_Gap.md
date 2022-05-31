@@ -6,7 +6,7 @@
 
 ## Static methods
 
-### function guard : int|float
+### function guard()
 
 
 #### Parameters
@@ -15,10 +15,12 @@
 * int|float $min
 * int|float $max
 
+#### Return type
 
+int|float
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -26,14 +28,18 @@
 * int|float $min
 * int|float $max
 
-### function __invoke : int|float
+#### Return type
+
+### function __invoke()
 
 
 #### Parameters
 
 * int|float $value
 
-### function guard : int|float
+#### Return type
+
+int|float### function guard()
 
 
 #### Parameters
@@ -42,7 +48,9 @@
 * int|float $min
 * int|float $max
 
+#### Return type
 
+int|float
 ## Public properties
 
 ### min:int|float

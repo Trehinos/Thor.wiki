@@ -7,7 +7,7 @@ Provides a static context to have a unique global Logger object.
 
 ## Static methods
 
-### function setDefaultLogger : self
+### function setDefaultLogger()
 Sets the static Logger.
 
 #### Parameters
@@ -16,10 +16,14 @@ Sets the static Logger.
 * string $basePath = "/home/seb/thor2/thor/Debug/../"
 * string $dateFormat = "Y-m-d H:i:s.v"
 
-### function getLogLevel : Thor\Debug\LogLevel
+#### Return type
+
+self### function getLogLevel()
 
 
-### function logThrowable : string
+#### Return type
+
+Thor\Debug\LogLevel### function logThrowable()
 Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
@@ -27,7 +31,9 @@ The details are written with the LogLevel::DEBUG level.
 
 * Throwable $e
 
-### function write : void
+#### Return type
+
+string### function write()
 Writes a message with the static Logger.
 
 #### Parameters
@@ -37,7 +43,9 @@ Writes a message with the static Logger.
 * array $context = []
 * bool $print = false
 
-### function get : self
+#### Return type
+
+void### function get()
 Gets the current static Logger.
 
 #### Parameters
@@ -46,7 +54,9 @@ Gets the current static Logger.
 * string $basePath = "/home/seb/thor2/thor/Debug/../"
 * string $dateFormat = "Y-m-d H:i:s.v"
 
-### function writeDebug : void
+#### Return type
+
+self### function writeDebug()
 Writes data encoded into JSON with the static Logger.
 
 #### Parameters
@@ -55,10 +65,12 @@ Writes data encoded into JSON with the static Logger.
 * mixed $data
 * Thor\Debug\LogLevel $level = (not string)
 
+#### Return type
 
+void
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -68,7 +80,9 @@ Writes data encoded into JSON with the static Logger.
 * string $dateFormat = ""
 * ?string $filename = null
 
-### function setDefaultLogger : self
+#### Return type
+
+### function setDefaultLogger()
 Sets the static Logger.
 
 #### Parameters
@@ -77,10 +91,14 @@ Sets the static Logger.
 * string $basePath = "/home/seb/thor2/thor/Debug/../"
 * string $dateFormat = "Y-m-d H:i:s.v"
 
-### function getLogLevel : Thor\Debug\LogLevel
+#### Return type
+
+self### function getLogLevel()
 
 
-### function logThrowable : string
+#### Return type
+
+Thor\Debug\LogLevel### function logThrowable()
 Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
@@ -88,7 +106,9 @@ The details are written with the LogLevel::DEBUG level.
 
 * Throwable $e
 
-### function write : void
+#### Return type
+
+string### function write()
 Writes a message with the static Logger.
 
 #### Parameters
@@ -98,7 +118,9 @@ Writes a message with the static Logger.
 * array $context = []
 * bool $print = false
 
-### function log : void
+#### Return type
+
+void### function log()
 
 
 #### Parameters
@@ -107,7 +129,9 @@ Writes a message with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function get : self
+#### Return type
+
+void### function get()
 Gets the current static Logger.
 
 #### Parameters
@@ -116,7 +140,9 @@ Gets the current static Logger.
 * string $basePath = "/home/seb/thor2/thor/Debug/../"
 * string $dateFormat = "Y-m-d H:i:s.v"
 
-### function writeDebug : void
+#### Return type
+
+self### function writeDebug()
 Writes data encoded into JSON with the static Logger.
 
 #### Parameters
@@ -125,7 +151,9 @@ Writes data encoded into JSON with the static Logger.
 * mixed $data
 * Thor\Debug\LogLevel $level = (not string)
 
-### function emergency : void
+#### Return type
+
+void### function emergency()
 
 
 #### Parameters
@@ -133,7 +161,9 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function alert : void
+#### Return type
+
+void### function alert()
 
 
 #### Parameters
@@ -141,7 +171,9 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function critical : void
+#### Return type
+
+void### function critical()
 
 
 #### Parameters
@@ -149,7 +181,9 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function error : void
+#### Return type
+
+void### function error()
 
 
 #### Parameters
@@ -157,7 +191,9 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function warning : void
+#### Return type
+
+void### function warning()
 
 
 #### Parameters
@@ -165,7 +201,9 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function notice : void
+#### Return type
+
+void### function notice()
 
 
 #### Parameters
@@ -173,7 +211,9 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function info : void
+#### Return type
+
+void### function info()
 
 
 #### Parameters
@@ -181,7 +221,9 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
-### function debug : void
+#### Return type
+
+void### function debug()
 
 
 #### Parameters
@@ -189,4 +231,6 @@ Writes data encoded into JSON with the static Logger.
 * Stringable|string $message
 * array $context = []
 
+#### Return type
 
+void

@@ -41,14 +41,16 @@ message and return an instance that contains the changed state.
 
 ## Public methods
 
-### function getServerParams : array
+### function getServerParams()
 Retrieve server parameters.
 
 Retrieves data related to the incoming request environment,
 typically derived from PHP's $_SERVER superglobal. The data IS NOT
 REQUIRED to originate from $_SERVER.
 
-### function getCookieParams : array
+#### Return type
+
+array### function getCookieParams()
 Retrieve cookies.
 
 Retrieves cookies sent by the client to the server.
@@ -56,7 +58,9 @@ Retrieves cookies sent by the client to the server.
 The data MUST be compatible with the structure of the $_COOKIE
 superglobal.
 
-### function withCookieParams : static
+#### Return type
+
+array### function withCookieParams()
 Return an instance with the specified cookies.
 
 The data IS NOT REQUIRED to come from the $_COOKIE superglobal, but MUST
@@ -74,7 +78,9 @@ updated cookie values.
 
 * array $cookies
 
-### function getQueryParams : array
+#### Return type
+
+static### function getQueryParams()
 Retrieve query string arguments.
 
 Retrieves the deserialized query string arguments, if any.
@@ -84,7 +90,9 @@ params. If you need to ensure you are only getting the original
 values, you may need to parse the query string from `getUri()->getQuery()`
 or from the `QUERY_STRING` server param.
 
-### function withQueryParams : static
+#### Return type
+
+array### function withQueryParams()
 Return an instance with the specified query string arguments.
 
 These values SHOULD remain immutable over the course of the incoming
@@ -108,7 +116,9 @@ $_GET.
 
 * array $query
 
-### function getUploadedFiles : array
+#### Return type
+
+static### function getUploadedFiles()
 Retrieve normalized file upload data.
 
 This method returns upload metadata in a normalized tree, with each leaf
@@ -119,7 +129,9 @@ instantiation, or MAY be injected via withUploadedFiles().
 
 array MUST be returned if no data is present.
 
-### function withUploadedFiles : static
+#### Return type
+
+array### function withUploadedFiles()
 Create a new instance with the specified uploaded files.
 
 This method MUST be implemented in such a way as to retain the
@@ -130,7 +142,9 @@ updated body parameters.
 
 * array $uploadedFiles
 
-### function getParsedBody : object|array|null
+#### Return type
+
+static### function getParsedBody()
 Retrieve any parameters provided in the request body.
 
 If the request Content-Type is either application/x-www-form-urlencoded
@@ -144,7 +158,9 @@ the absence of body content.
 
 These will typically be an array or object.
 
-### function withParsedBody : static
+#### Return type
+
+object|array|null### function withParsedBody()
 Return an instance with the specified body parameters.
 
 These MAY be injected during instantiation.
@@ -173,7 +189,9 @@ provided.
 
 * object|array|null $data
 
-### function getAttributes : array
+#### Return type
+
+static### function getAttributes()
 Retrieve attributes derived from the request.
 
 The request "attributes" may be used to allow injection of any
@@ -182,7 +200,9 @@ match operations; the results of decrypting cookies; the results of
 deserializing non-form-encoded message bodies; etc. Attributes
 will be application and request specific, and CAN be mutable.
 
-### function getAttribute : mixed
+#### Return type
+
+array### function getAttribute()
 Retrieve a single derived request attribute.
 
 Retrieves a single derived request attribute as described in
@@ -197,7 +217,9 @@ specifying a default value to return if the attribute is not found.
 * string $name
 * mixed $default = null
 
-### function withAttribute : static
+#### Return type
+
+mixed### function withAttribute()
 Return an instance with the specified derived request attribute.
 
 This method allows setting a single derived request attribute as
@@ -212,7 +234,9 @@ updated attribute.
 * string $name
 * mixed $value
 
-### function withoutAttribute : static
+#### Return type
+
+static### function withoutAttribute()
 Return an instance that removes the specified derived request attribute.
 
 This method allows removing a single derived request attribute as
@@ -226,7 +250,9 @@ the attribute.
 
 * string $name
 
-### function getRequestTarget : string
+#### Return type
+
+static### function getRequestTarget()
 Retrieves the message's request target.
 
 Retrieves the message's request-target either as it will appear (for
@@ -240,7 +266,9 @@ withRequestTarget() below).
 If no URI is available, and no request-target has been specifically
 provided, this method MUST return the string "/".
 
-### function withRequestTarget : static
+#### Return type
+
+string### function withRequestTarget()
 Return an instance with the specific request-target.
 
 If the request needs a non-origin-form request-target — e.g., for
@@ -258,10 +286,14 @@ request-target forms allowed in request messages)
 
 * string $requestTarget
 
-### function getMethod : Thor\Http\Request\HttpMethod
+#### Return type
+
+static### function getMethod()
 Retrieves the HTTP method of the request.
 
-### function withMethod : static
+#### Return type
+
+Thor\Http\Request\HttpMethod### function withMethod()
 Return an instance with the provided HTTP method.
 
 While HTTP method names are typically all uppercase characters, HTTP
@@ -276,14 +308,18 @@ changed request method.
 
 * Thor\Http\Request\HttpMethod $method
 
-### function getUri : thor\Http\UriInterface
+#### Return type
+
+static### function getUri()
 Retrieves the URI instance.
 
 This method MUST return a UriInterface instance.
 
 representing the URI of the request.
 
-### function withUri : static
+#### Return type
+
+thor\Http\UriInterface### function withUri()
 Returns an instance with the provided URI.
 
 This method MUST update the Host header of the returned request by
@@ -313,12 +349,16 @@ new UriInterface instance.
 * thor\Http\UriInterface $uri
 * bool $preserveHost = false
 
-### function getProtocolVersion : Thor\Http\ProtocolVersion
+#### Return type
+
+static### function getProtocolVersion()
 Retrieves the HTTP protocol version as a string.
 
 The string MUST contain only the HTTP version number (e.g., "1.1", "1.0").
 
-### function withProtocolVersion : static
+#### Return type
+
+Thor\Http\ProtocolVersion### function withProtocolVersion()
 Return an instance with the specified HTTP protocol version.
 
 The version string MUST contain only the HTTP version number (e.g.,
@@ -332,7 +372,9 @@ new protocol version.
 
 * Thor\Http\ProtocolVersion $version
 
-### function getHeaders : array
+#### Return type
+
+static### function getHeaders()
 Retrieves all message header values.
 
 The keys represent the header name as it will be sent over the wire, and
@@ -356,7 +398,9 @@ exact case in which headers were originally specified.
 key MUST be a header name, and each value MUST be an array of strings
 for that header.
 
-### function hasHeader : bool
+#### Return type
+
+array### function hasHeader()
 Checks if a header exists by the given case-insensitive name.
 
 
@@ -367,7 +411,9 @@ no matching header name is found in the message.
 
 * string $name
 
-### function getHeader : array
+#### Return type
+
+bool### function getHeader()
 Retrieves a message header value by the given case-insensitive name.
 
 This method returns an array of all the header values of the given
@@ -384,7 +430,9 @@ return an empty array.
 
 * string $name
 
-### function getHeaderLine : string
+#### Return type
+
+array### function getHeaderLine()
 Retrieves a comma-separated string of the values for a single header.
 
 This method returns all of the header values of the given
@@ -406,7 +454,9 @@ the message, this method MUST return an empty string.
 
 * string $name
 
-### function withHeader : static
+#### Return type
+
+string### function withHeader()
 Return an instance with the provided value replacing the specified header.
 
 While header names are case-insensitive, the casing of the header will
@@ -421,7 +471,9 @@ new and/or updated header and value.
 * string $name
 * array|string $value
 
-### function withAddedHeader : static
+#### Return type
+
+static### function withAddedHeader()
 Return an instance with the specified header appended with the given value.
 
 Existing values for the specified header will be maintained. The new
@@ -437,7 +489,9 @@ new header and/or value.
 * string $name
 * array|string $value
 
-### function withoutHeader : static
+#### Return type
+
+static### function withoutHeader()
 Return an instance without the specified header.
 
 Header resolution MUST be done without case-sensitivity.
@@ -450,10 +504,14 @@ the named header.
 
 * string $name
 
-### function getBody : Thor\Stream\StreamInterface
+#### Return type
+
+static### function getBody()
 Gets the body of the message.
 
-### function withBody : static
+#### Return type
+
+Thor\Stream\StreamInterface### function withBody()
 Return an instance with the specified message body.
 
 The body MUST be a StreamInterface object.
@@ -466,4 +524,6 @@ new body stream.
 
 * Thor\Stream\StreamInterface $body
 
+#### Return type
 
+static

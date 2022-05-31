@@ -6,7 +6,7 @@ Default HTTP security context.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -14,30 +14,44 @@ Default HTTP security context.
 * Thor\Database\PdoExtension\PdoRequester $requester
 * array $firewalls = []
 
-### function getFirewalls : array
+#### Return type
+
+### function getFirewalls()
 
 
-### function addFirewall : void
+#### Return type
+
+array### function addFirewall()
 
 
 #### Parameters
 
 * Thor\Security\Firewall $firewall
 
-### function getAuthenticator : Thor\Security\Authentication\AuthenticatorInterface
+#### Return type
+
+void### function getAuthenticator()
 
 
-### function getProvider : Thor\Security\Identity\ProviderInterface
+#### Return type
+
+Thor\Security\Authentication\AuthenticatorInterface### function getProvider()
 
 
-### function getCurrentIdentity : ?Thor\Security\Identity\IdentityInterface
+#### Return type
+
+Thor\Security\Identity\ProviderInterface### function getCurrentIdentity()
 
 
-### function protect : ?Thor\Http\Response\ResponseInterface
+#### Return type
+
+?Thor\Security\Identity\IdentityInterface### function protect()
 
 
 #### Parameters
 
 * Thor\Http\Request\ServerRequestInterface $request
 
+#### Return type
 
+?Thor\Http\Response\ResponseInterface

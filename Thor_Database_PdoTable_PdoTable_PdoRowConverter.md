@@ -10,7 +10,7 @@ Converts :
 
 ## Static methods
 
-### function fromJson : self
+### function fromJson()
 
 
 #### Parameters
@@ -19,7 +19,9 @@ Converts :
 * string $json
 * mixed $constructorArguments = ""
 
-### function fromArray : self
+#### Return type
+
+self### function fromArray()
 
 
 #### Parameters
@@ -28,17 +30,21 @@ Converts :
 * array $data
 * mixed $constructorArguments = ""
 
+#### Return type
 
+self
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * Thor\Database\PdoTable\PdoTable\PdoRowInterface $pdoRow
 
-### function fromJson : self
+#### Return type
+
+### function fromJson()
 
 
 #### Parameters
@@ -47,7 +53,9 @@ Converts :
 * string $json
 * mixed $constructorArguments = ""
 
-### function fromArray : self
+#### Return type
+
+self### function fromArray()
 
 
 #### Parameters
@@ -56,13 +64,21 @@ Converts :
 * array $data
 * mixed $constructorArguments = ""
 
-### function get : Thor\Database\PdoTable\PdoTable\PdoRowInterface
+#### Return type
+
+self### function get()
 Gets the instantiated PdoRow.
 
-### function toJson : string
+#### Return type
+
+Thor\Database\PdoTable\PdoTable\PdoRowInterface### function toJson()
 Gets the json string of the current PdoRow.
 
-### function toArray : array
+#### Return type
+
+string### function toArray()
 
 
+#### Return type
 
+array

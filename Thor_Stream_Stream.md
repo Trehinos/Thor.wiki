@@ -6,7 +6,7 @@ Provides an object-oriented style for stream operations.
 
 ## Static methods
 
-### function copyToString : string
+### function copyToString()
 Copy the content of the Stream into the returned string.
 
 #### Parameters
@@ -14,7 +14,9 @@ Copy the content of the Stream into the returned string.
 * Thor\Stream\StreamInterface $stream
 * int $maxLen = -1
 
-### function copyToStream : void
+#### Return type
+
+string### function copyToStream()
 Copy a Stream into another Stream.
 
 #### Parameters
@@ -24,21 +26,27 @@ Copy a Stream into another Stream.
 * int $maxLen = -1
 * int $bufferSize = 8192
 
-### function createFromResource : self
+#### Return type
+
+void### function createFromResource()
 Creates a new Stream object from resource.
 
 #### Parameters
 
 *  $resource
 
-### function create : self
+#### Return type
+
+self### function create()
 Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
 * string $data
 
-### function createFromFile : self
+#### Return type
+
+self### function createFromFile()
 Opens a file and returns the corresponding Stream.
 
 #### Parameters
@@ -46,7 +54,9 @@ Opens a file and returns the corresponding Stream.
 * string $filename
 * string $mode
 
-### function openFile : 
+#### Return type
+
+self### function openFile()
 Open a file and returns the resource stream.
 
 This is a utility function.
@@ -56,10 +66,12 @@ This is a utility function.
 * string $filename
 * string $mode
 
+#### Return type
+
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -67,7 +79,9 @@ This is a utility function.
 *  $stream
 * array $options = []
 
-### function copyToString : string
+#### Return type
+
+### function copyToString()
 Copy the content of the Stream into the returned string.
 
 #### Parameters
@@ -75,27 +89,37 @@ Copy the content of the Stream into the returned string.
 * Thor\Stream\StreamInterface $stream
 * int $maxLen = -1
 
-### function eof : bool
+#### Return type
+
+string### function eof()
 
 
-### function read : string
+#### Return type
+
+bool### function read()
 
 
 #### Parameters
 
 * int $length
 
-### function isReadable : bool
+#### Return type
+
+string### function isReadable()
 
 
-### function getMetadata : mixed
+#### Return type
+
+bool### function getMetadata()
 
 
 #### Parameters
 
 * ?string $key = null
 
-### function copyToStream : void
+#### Return type
+
+mixed### function copyToStream()
 Copy a Stream into another Stream.
 
 #### Parameters
@@ -105,31 +129,41 @@ Copy a Stream into another Stream.
 * int $maxLen = -1
 * int $bufferSize = 8192
 
-### function write : int
+#### Return type
+
+void### function write()
 
 
 #### Parameters
 
 * string $string
 
-### function isWritable : bool
+#### Return type
+
+int### function isWritable()
 
 
-### function createFromResource : self
+#### Return type
+
+bool### function createFromResource()
 Creates a new Stream object from resource.
 
 #### Parameters
 
 *  $resource
 
-### function create : self
+#### Return type
+
+self### function create()
 Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
 * string $data
 
-### function createFromFile : self
+#### Return type
+
+self### function createFromFile()
 Opens a file and returns the corresponding Stream.
 
 #### Parameters
@@ -137,7 +171,9 @@ Opens a file and returns the corresponding Stream.
 * string $filename
 * string $mode
 
-### function openFile : 
+#### Return type
+
+self### function openFile()
 Open a file and returns the resource stream.
 
 This is a utility function.
@@ -147,10 +183,14 @@ This is a utility function.
 * string $filename
 * string $mode
 
-### function rewind : void
+#### Return type
+
+### function rewind()
 
 
-### function seek : void
+#### Return type
+
+void### function seek()
 
 
 #### Parameters
@@ -158,28 +198,46 @@ This is a utility function.
 * int $offset
 * int $whence = 0
 
-### function isSeekable : bool
+#### Return type
+
+void### function isSeekable()
 
 
-### function __destruct : 
+#### Return type
+
+bool### function __destruct()
 
 
-### function close : void
+#### Return type
+
+### function close()
 
 
-### function detach : 
+#### Return type
+
+void### function detach()
 
 
-### function __toString : string
+#### Return type
+
+### function __toString()
 
 
-### function getContents : string
+#### Return type
+
+string### function getContents()
 
 
-### function getSize : ?int
+#### Return type
+
+string### function getSize()
 
 
-### function tell : int
+#### Return type
+
+?int### function tell()
 
 
+#### Return type
 
+int

@@ -6,14 +6,16 @@
 
 ## Static methods
 
-### function produce : array
+### function produce()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $assetsDataList
 
-### function getAsset : Thor\Web\Assets\AssetInterface
+#### Return type
+
+array### function getAsset()
 
 
 #### Parameters
@@ -24,20 +26,28 @@
 * array|string $file
 * ?string $type = null
 
-### function listFromConfiguration : array
+#### Return type
+
+Thor\Web\Assets\AssetInterface### function listFromConfiguration()
 
 
+#### Return type
 
+array
 ## Public methods
 
-### function produce : array
+### function produce()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $assetsDataList
 
-### function listFromConfiguration : array
+#### Return type
+
+array### function listFromConfiguration()
 
 
+#### Return type
 
+array

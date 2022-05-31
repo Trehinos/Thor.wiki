@@ -6,7 +6,7 @@
 
 ## Static methods
 
-### function get : Thor\Http\Request\Request
+### function get()
 
 
 #### Parameters
@@ -14,7 +14,9 @@
 * Thor\Http\UriInterface $uri
 * array $headers = []
 
-### function http11Request : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function http11Request()
 Performs a Request::create() with some default headers
 
 
@@ -29,7 +31,9 @@ Content-length: strlen($data)
 * array $headers = []
 * string $contentType = "text/plain"
 
-### function head : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function head()
 
 
 #### Parameters
@@ -37,7 +41,9 @@ Content-length: strlen($data)
 * Thor\Http\UriInterface $uri
 * array $headers = []
 
-### function post : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function post()
 
 
 #### Parameters
@@ -46,7 +52,9 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
-### function formPost : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function formPost()
 
 
 #### Parameters
@@ -56,7 +64,9 @@ Content-length: strlen($data)
 * array $headers = []
 * ?string $boundary = null
 
-### function multipart : string
+#### Return type
+
+Thor\Http\Request\Request### function multipart()
 
 
 #### Parameters
@@ -65,7 +75,9 @@ Content-length: strlen($data)
 * string $boundary
 * string $contentDisposition = "form-data"
 
-### function jsonPost : Thor\Http\Request\Request
+#### Return type
+
+string### function jsonPost()
 
 
 #### Parameters
@@ -74,7 +86,9 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
-### function put : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function put()
 
 
 #### Parameters
@@ -83,7 +97,9 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
-### function jsonPut : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function jsonPut()
 
 
 #### Parameters
@@ -92,10 +108,12 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
+#### Return type
 
+Thor\Http\Request\Request
 ## Public methods
 
-### function get : Thor\Http\Request\Request
+### function get()
 
 
 #### Parameters
@@ -103,7 +121,9 @@ Content-length: strlen($data)
 * Thor\Http\UriInterface $uri
 * array $headers = []
 
-### function http11Request : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function http11Request()
 Performs a Request::create() with some default headers
 
 
@@ -118,7 +138,9 @@ Content-length: strlen($data)
 * array $headers = []
 * string $contentType = "text/plain"
 
-### function head : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function head()
 
 
 #### Parameters
@@ -126,7 +148,9 @@ Content-length: strlen($data)
 * Thor\Http\UriInterface $uri
 * array $headers = []
 
-### function post : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function post()
 
 
 #### Parameters
@@ -135,7 +159,9 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
-### function formPost : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function formPost()
 
 
 #### Parameters
@@ -145,7 +171,9 @@ Content-length: strlen($data)
 * array $headers = []
 * ?string $boundary = null
 
-### function multipart : string
+#### Return type
+
+Thor\Http\Request\Request### function multipart()
 
 
 #### Parameters
@@ -154,7 +182,9 @@ Content-length: strlen($data)
 * string $boundary
 * string $contentDisposition = "form-data"
 
-### function jsonPost : Thor\Http\Request\Request
+#### Return type
+
+string### function jsonPost()
 
 
 #### Parameters
@@ -163,7 +193,9 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
-### function put : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function put()
 
 
 #### Parameters
@@ -172,7 +204,9 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
-### function jsonPut : Thor\Http\Request\Request
+#### Return type
+
+Thor\Http\Request\Request### function jsonPut()
 
 
 #### Parameters
@@ -181,7 +215,9 @@ Content-length: strlen($data)
 * array $data
 * array $headers = []
 
+#### Return type
 
+Thor\Http\Request\Request
 ## Public properties
 
 ### userAgent:string

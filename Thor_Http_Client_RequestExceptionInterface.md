@@ -10,33 +10,51 @@ Examples:
 
 ## Public methods
 
-### function getRequest : Thor\Http\Request\RequestInterface
+### function getRequest()
 Returns the request.
 
 The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
-### function getMessage : string
+#### Return type
+
+Thor\Http\Request\RequestInterface### function getMessage()
 
 
-### function getCode : 
+#### Return type
+
+string### function getCode()
 
 
-### function getFile : string
+#### Return type
+
+### function getFile()
 
 
-### function getLine : int
+#### Return type
+
+string### function getLine()
 
 
-### function getTrace : array
+#### Return type
+
+int### function getTrace()
 
 
-### function getPrevious : ?Throwable
+#### Return type
+
+array### function getPrevious()
 
 
-### function getTraceAsString : string
+#### Return type
+
+?Throwable### function getTraceAsString()
 
 
-### function __toString : string
+#### Return type
+
+string### function __toString()
 
 
+#### Return type
 
+string

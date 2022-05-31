@@ -6,28 +6,34 @@ The router from configuration.
 
 ## Static methods
 
-### function createRouterFromConfiguration : Thor\Http\Routing\Router
+### function createRouterFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Framework\Configurations\RoutesConfiguration $routes
 
-### function createRouterFromRoutes : Thor\Http\Routing\Router
+#### Return type
+
+Thor\Http\Routing\Router### function createRouterFromRoutes()
 
 
 #### Parameters
 
 * array $routes
 
-### function createRoutesFromConfiguration : array
+#### Return type
+
+Thor\Http\Routing\Router### function createRoutesFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Framework\Configurations\RoutesConfiguration $routes
 
-### function createRoute : array
+#### Return type
+
+array### function createRoute()
 
 
 #### Parameters
@@ -40,7 +46,9 @@ The router from configuration.
 * ?array $parameters = null
 * ?Thor\Security\Authorization\Authorization $authorization = null
 
-### function loadRouteAttr : array
+#### Return type
+
+array### function loadRouteAttr()
 
 
 #### Parameters
@@ -48,31 +56,39 @@ The router from configuration.
 * array $routesObj
 * array $pathsList
 
+#### Return type
 
+array
 ## Public methods
 
-### function createRouterFromConfiguration : Thor\Http\Routing\Router
+### function createRouterFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Framework\Configurations\RoutesConfiguration $routes
 
-### function createRouterFromRoutes : Thor\Http\Routing\Router
+#### Return type
+
+Thor\Http\Routing\Router### function createRouterFromRoutes()
 
 
 #### Parameters
 
 * array $routes
 
-### function createRoutesFromConfiguration : array
+#### Return type
+
+Thor\Http\Routing\Router### function createRoutesFromConfiguration()
 
 
 #### Parameters
 
 * Thor\Framework\Configurations\RoutesConfiguration $routes
 
-### function createRoute : array
+#### Return type
+
+array### function createRoute()
 
 
 #### Parameters
@@ -85,4 +101,6 @@ The router from configuration.
 * ?array $parameters = null
 * ?Thor\Security\Authorization\Authorization $authorization = null
 
+#### Return type
 
+array

@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -14,27 +14,37 @@
 * int $size = 255
 * string $sqlType = "VARCHAR"
 
-### function toPhpValue : string
+#### Return type
+
+### function toPhpValue()
 
 
 #### Parameters
 
 * mixed $sqlValue
 
-### function toSqlValue : string
+#### Return type
+
+string### function toSqlValue()
 
 
 #### Parameters
 
 * mixed $phpValue
 
-### function phpType : string
+#### Return type
+
+string### function phpType()
 
 
-### function sqlType : string
+#### Return type
+
+string### function sqlType()
 
 
+#### Return type
 
+string
 ## Public properties
 
 ### size:int

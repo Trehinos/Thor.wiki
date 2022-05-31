@@ -6,13 +6,15 @@
 
 ## Static methods
 
-### function formDefinition : array
+### function formDefinition()
 
 
+#### Return type
 
+array
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -20,50 +22,70 @@
 * string $action
 * Thor\Http\Request\HttpMethod $method = (not string)
 
-### function getAction : string
+#### Return type
+
+### function getAction()
 
 
-### function getMethod : Thor\Http\Request\HttpMethod
+#### Return type
+
+string### function getMethod()
 
 
-### function getFieldValues : array
+#### Return type
+
+Thor\Http\Request\HttpMethod### function getFieldValues()
 
 
-### function getFieldValue : mixed
+#### Return type
 
-
-#### Parameters
-
-* string $name
-
-### function setFieldsData : void
-
-
-#### Parameters
-
-* array $data
-
-### function setFields : void
-
-
-#### Parameters
-
-* array $data
-
-### function getField : ?Thor\Web\Form\Field\FieldInterface
+array### function getFieldValue()
 
 
 #### Parameters
 
 * string $name
 
-### function getFields : array
+#### Return type
+
+mixed### function setFieldsData()
 
 
-### function getParent : ?Thor\Web\Node
+#### Parameters
+
+* array $data
+
+#### Return type
+
+void### function setFields()
 
 
-### function setAttribute : void
+#### Parameters
+
+* array $data
+
+#### Return type
+
+void### function getField()
+
+
+#### Parameters
+
+* string $name
+
+#### Return type
+
+?Thor\Web\Form\Field\FieldInterface### function getFields()
+
+
+#### Return type
+
+array### function getParent()
+
+
+#### Return type
+
+?Thor\Web\Node### function setAttribute()
 
 
 #### Parameters
@@ -71,50 +93,72 @@
 * string $name
 * string|bool|null $value
 
-### function getAttributes : array
+#### Return type
+
+void### function getAttributes()
 
 
-### function getAttribute : ?string
+#### Return type
+
+array### function getAttribute()
 
 
 #### Parameters
 
 * string $name
 
-### function addChild : void
+#### Return type
+
+?string### function addChild()
 
 
 #### Parameters
 
 * Thor\Web\Node $node
 
-### function getName : string
+#### Return type
+
+void### function getName()
 
 
-### function setName : void
+#### Return type
+
+string### function setName()
 
 
 #### Parameters
 
 * string $name
 
-### function getData : string
+#### Return type
+
+void### function getData()
 
 
-### function getChildren : array
+#### Return type
+
+string### function getChildren()
 
 
-### function getHtml : string
+#### Return type
+
+array### function getHtml()
 
 
-### function setData : void
+#### Return type
+
+string### function setData()
 
 
 #### Parameters
 
 * mixed $data
 
-### function formDefinition : array
+#### Return type
+
+void### function formDefinition()
 
 
+#### Return type
 
+array

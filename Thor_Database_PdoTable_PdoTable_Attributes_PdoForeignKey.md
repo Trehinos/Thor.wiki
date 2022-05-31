@@ -6,7 +6,7 @@ Represents a foreign key between two classes describing SQL tables.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -16,16 +16,26 @@ Represents a foreign key between two classes describing SQL tables.
 * array $localColumns
 * ?string $name = null
 
-### function getName : string
+#### Return type
+
+### function getName()
 Gets the foreign key name.
 
-### function getClassName : string
+#### Return type
+
+string### function getClassName()
 Gets the bound PdoRowInterface implementor class name.
 
-### function getTargetColumns : array
+#### Return type
+
+string### function getTargetColumns()
 Gets a list of target column names.
 
-### function getLocalColumns : array
+#### Return type
+
+array### function getLocalColumns()
 Gets the local columns names of the foreign relation.
 
+#### Return type
 
+array

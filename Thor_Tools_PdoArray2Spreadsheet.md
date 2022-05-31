@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -14,10 +14,14 @@
 * Thor\Structures\Collection\Collection $pdoArray
 * ?Thor\Tools\Spreadsheet\Builder $builder = null
 
-### function toXlsx : PhpOffice\PhpSpreadsheet\Spreadsheet
+#### Return type
+
+### function toXlsx()
 
 
-### function build : void
+#### Return type
+
+PhpOffice\PhpSpreadsheet\Spreadsheet### function build()
 <ul>
 <li>OPTION_NO_HEADERS</li>
 </ul>
@@ -26,4 +30,6 @@
 
 * int $options = 0
 
+#### Return type
 
+void

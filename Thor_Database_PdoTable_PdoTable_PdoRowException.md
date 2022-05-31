@@ -6,7 +6,7 @@ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -15,31 +15,51 @@ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 *  $code = 0
 * ?Throwable $previous = null
 
-### function __wakeup : 
+#### Return type
+
+### function __wakeup()
 
 
-### function getMessage : string
+#### Return type
+
+### function getMessage()
 
 
-### function getCode : 
+#### Return type
+
+string### function getCode()
 
 
-### function getFile : string
+#### Return type
+
+### function getFile()
 
 
-### function getLine : int
+#### Return type
+
+string### function getLine()
 
 
-### function getTrace : array
+#### Return type
+
+int### function getTrace()
 
 
-### function getPrevious : ?Throwable
+#### Return type
+
+array### function getPrevious()
 
 
-### function getTraceAsString : string
+#### Return type
+
+?Throwable### function getTraceAsString()
 
 
-### function __toString : string
+#### Return type
+
+string### function __toString()
 
 
+#### Return type
 
+string

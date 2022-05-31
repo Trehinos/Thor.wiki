@@ -6,14 +6,16 @@ A factory to create the Twig Environment from configuration.
 
 ## Static methods
 
-### function defaultTwigEnvironment : Twig\Environment
+### function defaultTwigEnvironment()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $twig_config
 
-### function createTwigFromConfiguration : Twig\Environment
+#### Return type
+
+Twig\Environment### function createTwigFromConfiguration()
 
 
 #### Parameters
@@ -21,17 +23,21 @@ A factory to create the Twig Environment from configuration.
 * Thor\Web\WebServer $server
 * Thor\Configuration\Configuration $twig_config
 
+#### Return type
 
+Twig\Environment
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * Thor\Configuration\Configuration $twigConfig
 
-### function createTwigFromConfiguration : Twig\Environment
+#### Return type
+
+### function createTwigFromConfiguration()
 
 
 #### Parameters
@@ -39,10 +45,14 @@ A factory to create the Twig Environment from configuration.
 * Thor\Web\WebServer $server
 * Thor\Configuration\Configuration $twig_config
 
-### function produce : Twig\Environment
+#### Return type
+
+Twig\Environment### function produce()
 
 
-### function addDefaults : self
+#### Return type
+
+Twig\Environment### function addDefaults()
 
 
 #### Parameters
@@ -50,4 +60,6 @@ A factory to create the Twig Environment from configuration.
 * Thor\Web\WebServer $server
 * Thor\Http\Routing\Router $router
 
+#### Return type
 
+self

@@ -6,7 +6,7 @@ A utility class to generate and test hashed passwords.
 
 ## Static methods
 
-### function hashPassword : string
+### function hashPassword()
 Hash a password and returns the hash.
 
 #### Parameters
@@ -15,7 +15,9 @@ Hash a password and returns the hash.
 * string $algo = "argon2id"
 * array $options = []
 
-### function verify : bool
+#### Return type
+
+string### function verify()
 Verify if a password correspond a hash.
 
 #### Parameters
@@ -23,10 +25,12 @@ Verify if a password correspond a hash.
 * string $password
 * string $hash
 
+#### Return type
 
+bool
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -34,7 +38,9 @@ Verify if a password correspond a hash.
 * string $algo = "argon2id"
 * array $options = []
 
-### function hashPassword : string
+#### Return type
+
+### function hashPassword()
 Hash a password and returns the hash.
 
 #### Parameters
@@ -43,7 +49,9 @@ Hash a password and returns the hash.
 * string $algo = "argon2id"
 * array $options = []
 
-### function verify : bool
+#### Return type
+
+string### function verify()
 Verify if a password correspond a hash.
 
 #### Parameters
@@ -51,11 +59,15 @@ Verify if a password correspond a hash.
 * string $password
 * string $hash
 
-### function hash : string
+#### Return type
+
+bool### function hash()
 Hash a password and returns it.
 
 #### Parameters
 
 * string $password
 
+#### Return type
 
+string

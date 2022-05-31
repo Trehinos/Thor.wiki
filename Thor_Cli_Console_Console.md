@@ -6,20 +6,26 @@ A class to control Cli output.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 Constructs a new Console with default mode.
 
-### function mode : self
+#### Return type
+
+### function mode()
 Changes Foreground and Background colors.
 
 #### Parameters
 
 * Thor\Cli\Console\Mode $mode = (not string)
 
-### function __destruct : 
+#### Return type
+
+self### function __destruct()
 Reset the cursor
 
-### function color : self
+#### Return type
+
+### function color()
 Change Foreground color.
 
 #### Parameters
@@ -27,7 +33,9 @@ Change Foreground color.
 * Thor\Cli\Console\Color $color = (not string)
 * ?Thor\Cli\Console\Mode $mode = null
 
-### function fColor : self
+#### Return type
+
+self### function fColor()
 Change Foreground color.
 
 #### Parameters
@@ -35,7 +43,9 @@ Change Foreground color.
 * Thor\Cli\Console\Color $fc = (not string)
 * ?Thor\Cli\Console\Mode $mode = null
 
-### function bColor : self
+#### Return type
+
+self### function bColor()
 Change Background color.
 
 #### Parameters
@@ -43,17 +53,23 @@ Change Background color.
 * Thor\Cli\Console\Color $bc = (not string)
 * ?Thor\Cli\Console\Mode $mode = null
 
-### function clear : self
+#### Return type
+
+self### function clear()
 Clear the screen
 
-### function write : self
+#### Return type
+
+self### function write()
 Print a text on the screen.
 
 #### Parameters
 
 * string $text
 
-### function writeFix : self
+#### Return type
+
+self### function writeFix()
 Print a text on the screen.
 
 #### Parameters
@@ -62,25 +78,33 @@ Print a text on the screen.
 * int $minSize
 * int $direction = 1
 
-### function writeInline : self
+#### Return type
+
+self### function writeInline()
 Print a text on the screen. And locate the cursor at the beginning of the same line.
 
 #### Parameters
 
 * string $text
 
-### function writeln : self
+#### Return type
+
+self### function writeln()
 Print a text on the screen. Then, print a new line.
 
 #### Parameters
 
 * string $text = ""
 
-### function echoes : self
+#### Return type
+
+self### function echoes()
 Write all the texts with specified modes/colors.
 
 #### Parameters
 
 * Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string $elements = ""
 
+#### Return type
 
+self

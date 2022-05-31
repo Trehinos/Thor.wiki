@@ -6,7 +6,7 @@ Defines a Thor Kernel.
 
 ## Static methods
 
-### function createFromConfiguration : static
+### function createFromConfiguration()
 This static function MUST return a new KernelInterface with specified configuration.
 
 The implementation is responsible on how the $config array is used.
@@ -15,14 +15,18 @@ The implementation is responsible on how the $config array is used.
 
 * Thor\Configuration\Configuration $config
 
-### function create : static
+#### Return type
+
+static### function create()
 This function return a new KernelInterface with default configuration.
 It SHOULD load a configuration file and use it to instantiate the Kernel.
 
+#### Return type
 
+static
 ## Public methods
 
-### function createFromConfiguration : static
+### function createFromConfiguration()
 This static function MUST return a new KernelInterface with specified configuration.
 
 The implementation is responsible on how the $config array is used.
@@ -31,11 +35,17 @@ The implementation is responsible on how the $config array is used.
 
 * Thor\Configuration\Configuration $config
 
-### function create : static
+#### Return type
+
+static### function create()
 This function return a new KernelInterface with default configuration.
 It SHOULD load a configuration file and use it to instantiate the Kernel.
 
-### function execute : void
+#### Return type
+
+static### function execute()
 Executes the process.
 
+#### Return type
 
+void

@@ -6,14 +6,18 @@
 
 ## Public methods
 
-### function pop : mixed
+### function pop()
 
 
-### function push : int
+#### Return type
+
+mixed### function push()
 
 
 #### Parameters
 
 * mixed $value = ""
 
+#### Return type
 
+int

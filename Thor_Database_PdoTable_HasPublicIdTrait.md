@@ -6,10 +6,14 @@ Adds a "public_id" column to a PdoRowInterface.
 
 ## Public methods
 
-### function getPublicId : ?string
+### function getPublicId()
 Gets the public_id of this class.
 
-### function generatePublicId : void
+#### Return type
+
+?string### function generatePublicId()
 Generates a new GUID formatted public_id..
 
+#### Return type
 
+void

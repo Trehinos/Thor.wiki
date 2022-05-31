@@ -10,7 +10,7 @@ This Command contains user management Thor-Api commands :
 
 ## Static methods
 
-### function getArgs : array
+### function getArgs()
 Get arguments of this command with values from the command line.
 
 #### Parameters
@@ -18,10 +18,12 @@ Get arguments of this command with values from the command line.
 * array $argumentsFromCommandLine
 * array $argsSpec
 
+#### Return type
 
+array
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -30,26 +32,38 @@ Get arguments of this command with values from the command line.
 * array $args
 * Thor\Cli\CliKernel $kernel
 
-### function createUser : void
+#### Return type
+
+### function createUser()
 Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
 
-### function editUser : void
+#### Return type
+
+void### function editUser()
 Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
 
-### function guardPid : 
+#### Return type
+
+void### function guardPid()
 
 
 #### Parameters
 
 * ?string $pid
 
-### function deleteUser : void
+#### Return type
+
+### function deleteUser()
 Thor\Framework user/delete -pid PID
 
-### function listUsers : void
+#### Return type
+
+void### function listUsers()
 Thor\Framework user/list [-search SEARCH_STRING]
 
-### function getArgs : array
+#### Return type
+
+void### function getArgs()
 Get arguments of this command with values from the command line.
 
 #### Parameters
@@ -57,7 +71,9 @@ Get arguments of this command with values from the command line.
 * array $argumentsFromCommandLine
 * array $argsSpec
 
-### function set : void
+#### Return type
+
+array### function set()
 Set an argument of this command.
 
 #### Parameters
@@ -65,14 +81,18 @@ Set an argument of this command.
 * string $arg
 * string|bool $value = true
 
-### function get : string|bool|null
+#### Return type
+
+void### function get()
 Get an argument of this command.
 
 #### Parameters
 
 * string $arg
 
-### function error : never
+#### Return type
+
+string|bool|null### function error()
 Displays an error and stops the execution of the program.
 
 #### Parameters
@@ -82,7 +102,9 @@ Displays an error and stops the execution of the program.
 * bool $displayUsage = false
 * bool $displayHelp = false
 
-### function usage : void
+#### Return type
+
+never### function usage()
 Display this command's usage.
 
 Uses CliKernel->displayCommandUsage().
@@ -91,7 +113,9 @@ Uses CliKernel->displayCommandUsage().
 
 * ?string $name = null
 
-### function help : void
+#### Return type
+
+void### function help()
 Display this command's help.
 
 Uses CliKernel->displayCommandDescription().
@@ -100,4 +124,6 @@ Uses CliKernel->displayCommandDescription().
 
 * ?string $name = null
 
+#### Return type
 
+void

@@ -6,7 +6,7 @@
 
 ## Static methods
 
-### function icon : Thor\Web\Node
+### function icon()
 
 
 #### Parameters
@@ -14,7 +14,9 @@
 * string $iconName
 * string $iconCollection = "fas"
 
-### function node : Thor\Web\Node
+#### Return type
+
+Thor\Web\Node### function node()
 
 
 #### Parameters
@@ -23,7 +25,9 @@
 * array $attrs = []
 * array $content = []
 
-### function button : Thor\Web\Node
+#### Return type
+
+Thor\Web\Node### function button()
 
 
 #### Parameters
@@ -32,7 +36,9 @@
 * string $label
 * array $attrs = []
 
-### function div : Thor\Web\Node
+#### Return type
+
+Thor\Web\Node### function div()
 
 
 #### Parameters
@@ -40,10 +46,12 @@
 * array $attrs = []
 * array $content = [...]
 
+#### Return type
 
+Thor\Web\Node
 ## Public methods
 
-### function icon : Thor\Web\Node
+### function icon()
 
 
 #### Parameters
@@ -51,7 +59,9 @@
 * string $iconName
 * string $iconCollection = "fas"
 
-### function node : Thor\Web\Node
+#### Return type
+
+Thor\Web\Node### function node()
 
 
 #### Parameters
@@ -60,7 +70,9 @@
 * array $attrs = []
 * array $content = []
 
-### function button : Thor\Web\Node
+#### Return type
+
+Thor\Web\Node### function button()
 
 
 #### Parameters
@@ -69,7 +81,9 @@
 * string $label
 * array $attrs = []
 
-### function div : Thor\Web\Node
+#### Return type
+
+Thor\Web\Node### function div()
 
 
 #### Parameters
@@ -77,4 +91,6 @@
 * array $attrs = []
 * array $content = [...]
 
+#### Return type
 
+Thor\Web\Node

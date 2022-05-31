@@ -6,27 +6,37 @@ Authenticator interface of Thor security contexts.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * string $key = "identity"
 
-### function authenticate : void
+#### Return type
+
+### function authenticate()
 
 
 #### Parameters
 
 * Thor\Security\Identity\IdentityInterface $identity
 
-### function quash : void
+#### Return type
+
+void### function quash()
 
 
-### function isAuthenticated : bool
+#### Return type
+
+void### function isAuthenticated()
 
 
-### function current : ?string
+#### Return type
+
+bool### function current()
 
 
+#### Return type
 
+?string

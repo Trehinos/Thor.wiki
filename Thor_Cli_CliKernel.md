@@ -8,7 +8,7 @@ It is made to run the command defined in `thor/res/static/commands.yml` and spec
 
 ## Static methods
 
-### function executeBackgroundProgram : void
+### function executeBackgroundProgram()
 Run the terminal command specified in the background.
 
 An output file can be specified to catch echoes.
@@ -18,23 +18,33 @@ An output file can be specified to catch echoes.
 * string $cmd
 * ?string $outputFile = null
 
-### function isWindows : bool
+#### Return type
+
+void### function isWindows()
 Returns true if PHP is run by q Windows system, false otherwise.
 
-### function create : static
+#### Return type
+
+bool### function create()
 
 
-### function guardCli : void
+#### Return type
+
+static### function guardCli()
 This function exit the program if PHP is not run from Cli context.
 
-### function createFromConfiguration : static
+#### Return type
+
+void### function createFromConfiguration()
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
 * Thor\Configuration\Configuration $config
 
-### function executeCommand : void
+#### Return type
+
+static### function executeCommand()
 Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
@@ -42,27 +52,35 @@ Run the Thor command specified in a terminal with its specified arguments values
 * string $commandName
 * array $args = []
 
-### function executeProgram : void
+#### Return type
+
+void### function executeProgram()
 Run the terminal command specified in a terminal.
 
 #### Parameters
 
 * string $cmd
 
-### function getArgs : array
+#### Return type
+
+void### function getArgs()
 
 
+#### Return type
 
+array
 ## Public methods
 
-### function __construct : 
+### function __construct()
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
 * Thor\Configuration\Configuration $configuration
 
-### function executeBackgroundProgram : void
+#### Return type
+
+### function executeBackgroundProgram()
 Run the terminal command specified in the background.
 
 An output file can be specified to catch echoes.
@@ -72,23 +90,33 @@ An output file can be specified to catch echoes.
 * string $cmd
 * ?string $outputFile = null
 
-### function isWindows : bool
+#### Return type
+
+void### function isWindows()
 Returns true if PHP is run by q Windows system, false otherwise.
 
-### function create : static
+#### Return type
+
+bool### function create()
 
 
-### function guardCli : void
+#### Return type
+
+static### function guardCli()
 This function exit the program if PHP is not run from Cli context.
 
-### function createFromConfiguration : static
+#### Return type
+
+void### function createFromConfiguration()
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
 * Thor\Configuration\Configuration $config
 
-### function executeCommand : void
+#### Return type
+
+static### function executeCommand()
 Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
@@ -96,20 +124,28 @@ Run the Thor command specified in a terminal with its specified arguments values
 * string $commandName
 * array $args = []
 
-### function executeProgram : void
+#### Return type
+
+void### function executeProgram()
 Run the terminal command specified in a terminal.
 
 #### Parameters
 
 * string $cmd
 
-### function execute : void
+#### Return type
+
+void### function execute()
 Executes a command from the command line.
 
-### function getArgs : array
+#### Return type
+
+void### function getArgs()
 
 
-### function displayCommandDescription : self
+#### Return type
+
+array### function displayCommandDescription()
 This method prints a command description in a terminal.
 
 #### Parameters
@@ -118,7 +154,9 @@ This method prints a command description in a terminal.
 * string $description
 * array $args = []
 
-### function displayCommandUsage : self
+#### Return type
+
+self### function displayCommandUsage()
 This method prints a command usage in a terminal.
 
 #### Parameters
@@ -126,7 +164,9 @@ This method prints a command usage in a terminal.
 * string $command
 * array $args = []
 
+#### Return type
 
+self
 ## Public properties
 
 ### pdos:Thor\Database\PdoExtension\PdoCollection

@@ -10,37 +10,55 @@ Use PdoRowTrait, AbstractPdoRow or BasePdoRow to implement easily all methods an
 
 ## Static methods
 
-### function getPdoTable : Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+### function getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-### function getPdoColumnsDefinitions : array
+#### Return type
+
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable### function getPdoColumnsDefinitions()
 
 
-### function getPrimaryKeys : array
+#### Return type
+
+array### function getPrimaryKeys()
 
 
-### function getIndexes : array
+#### Return type
+
+array### function getIndexes()
 
 
+#### Return type
 
+array
 ## Public methods
 
-### function getPdoTable : Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+### function getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-### function getPdoColumnsDefinitions : array
+#### Return type
+
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable### function getPdoColumnsDefinitions()
 
 
-### function getPrimaryKeys : array
+#### Return type
+
+array### function getPrimaryKeys()
 
 
-### function getIndexes : array
+#### Return type
+
+array### function getIndexes()
 
 
-### function toPdoArray : array
+#### Return type
+
+array### function toPdoArray()
 PDOStatement::fetch().
 
-### function fromPdoArray : void
+#### Return type
+
+array### function fromPdoArray()
 This method hydrates the object from the $pdoArray array.
 
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
@@ -50,16 +68,26 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 * array $pdoArray
 * bool $fromDb = false
 
-### function reset : void
+#### Return type
+
+void### function reset()
 Copy formerPrimary on primary array
 
-### function getPrimary : array
+#### Return type
+
+void### function getPrimary()
 
 
-### function getFormerPrimary : array
+#### Return type
+
+array### function getFormerPrimary()
 
 
-### function getPrimaryString : string
+#### Return type
+
+array### function getPrimaryString()
 
 
+#### Return type
 
+string

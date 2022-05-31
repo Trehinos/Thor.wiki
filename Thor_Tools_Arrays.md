@@ -6,7 +6,7 @@
 
 ## Static methods
 
-### function turnOver : array
+### function turnOver()
 Transform an array
 [
 0 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
@@ -26,10 +26,12 @@ into an array
 
 * array $input
 
+#### Return type
 
+array
 ## Public methods
 
-### function turnOver : array
+### function turnOver()
 Transform an array
 [
 0 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
@@ -49,4 +51,6 @@ into an array
 
 * array $input
 
+#### Return type
 
+array

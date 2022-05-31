@@ -6,52 +6,82 @@ A general utility class for Thor.
 
 ## Static methods
 
-### function config : Thor\Configuration\ThorConfiguration
+### function config()
 
 
-### function version : string
+#### Return type
+
+Thor\Configuration\ThorConfiguration### function version()
 
 
-### function versionName : string
+#### Return type
+
+string### function versionName()
 
 
-### function appName : string
+#### Return type
+
+string### function appName()
 
 
-### function vendor : string
+#### Return type
+
+string### function vendor()
 
 
-### function isDev : bool
+#### Return type
+
+string### function isDev()
 Returns true if the current Thor's environment is Env::DEV.
 
-### function isDebug : bool
+#### Return type
+
+bool### function isDebug()
 Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 
-### function getEnv : Thor\Env
+#### Return type
+
+bool### function getEnv()
 Gets the current Thor's environment.
 
+#### Return type
 
+Thor\Env
 ## Public methods
 
-### function version : string
+### function version()
 
 
-### function versionName : string
+#### Return type
+
+string### function versionName()
 
 
-### function appName : string
+#### Return type
+
+string### function appName()
 
 
-### function vendor : string
+#### Return type
+
+string### function vendor()
 
 
-### function isDev : bool
+#### Return type
+
+string### function isDev()
 Returns true if the current Thor's environment is Env::DEV.
 
-### function isDebug : bool
+#### Return type
+
+bool### function isDebug()
 Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 
-### function getEnv : Thor\Env
+#### Return type
+
+bool### function getEnv()
 Gets the current Thor's environment.
 
+#### Return type
 
+Thor\Env

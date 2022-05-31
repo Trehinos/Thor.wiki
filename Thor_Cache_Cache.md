@@ -9,7 +9,7 @@ It can be used as a temporary memory.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 Construct a memory cache.
 
 The container will be named "Memory Cache".
@@ -18,7 +18,9 @@ The container will be named "Memory Cache".
 
 * DateInterval|int|null $defaultTtl = null
 
-### function get : mixed
+#### Return type
+
+### function get()
 
 
 #### Parameters
@@ -26,21 +28,27 @@ The container will be named "Memory Cache".
 * string $key
 * mixed $default = null
 
-### function has : bool
+#### Return type
+
+mixed### function has()
 
 
 #### Parameters
 
 * string $key
 
-### function hasExpired : bool
+#### Return type
+
+bool### function hasExpired()
 Returns true if the cache item has expired.
 
 #### Parameters
 
 * string $key
 
-### function multiple : bool
+#### Return type
+
+bool### function multiple()
 Executes the callable for each element in $items.
 
 #### Parameters
@@ -48,7 +56,9 @@ Executes the callable for each element in $items.
 * iterable $items
 * callable $operation
 
-### function set : bool
+#### Return type
+
+bool### function set()
 
 
 #### Parameters
@@ -57,17 +67,23 @@ Executes the callable for each element in $items.
 * mixed $value
 * DateInterval|int|null $ttl = null
 
-### function delete : bool
+#### Return type
+
+bool### function delete()
 
 
 #### Parameters
 
 * string $key
 
-### function clear : bool
+#### Return type
+
+bool### function clear()
 
 
-### function getMultiple : iterable
+#### Return type
+
+bool### function getMultiple()
 
 
 #### Parameters
@@ -75,7 +91,9 @@ Executes the callable for each element in $items.
 * iterable $keys
 * mixed $default = null
 
-### function setMultiple : bool
+#### Return type
+
+iterable### function setMultiple()
 
 
 #### Parameters
@@ -83,38 +101,50 @@ Executes the callable for each element in $items.
 * iterable $values
 * DateInterval|int|null $ttl = null
 
-### function deleteMultiple : bool
+#### Return type
+
+bool### function deleteMultiple()
 
 
 #### Parameters
 
 * iterable $keys
 
-### function getValue : Thor\Structures\Collection\Collection
+#### Return type
+
+bool### function getValue()
 Gets the container items.
 
-### function setItem : static
+#### Return type
+
+Thor\Structures\Collection\Collection### function setItem()
 
 
 #### Parameters
 
 * Thor\Structures\ItemInterface $child
 
-### function getItem : ?Thor\Structures\ItemInterface
+#### Return type
+
+static### function getItem()
 
 
 #### Parameters
 
 * string $key
 
-### function hasItem : bool
+#### Return type
+
+?Thor\Structures\ItemInterface### function hasItem()
 
 
 #### Parameters
 
 * string $key
 
-### function eachItem : array
+#### Return type
+
+bool### function eachItem()
 
 
 #### Parameters
@@ -122,7 +152,9 @@ Gets the container items.
 * callable $operation
 * ?array $keys = null
 
-### function copyInto : static
+#### Return type
+
+array### function copyInto()
 
 
 #### Parameters
@@ -130,14 +162,20 @@ Gets the container items.
 * Thor\Structures\ContainerInterface $container
 * ?array $keys = null
 
-### function removeItem : bool
+#### Return type
+
+static### function removeItem()
 
 
 #### Parameters
 
 * string $key
 
-### function getKey : string
+#### Return type
+
+bool### function getKey()
 
 
+#### Return type
 
+string

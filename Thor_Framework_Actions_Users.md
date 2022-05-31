@@ -6,81 +6,109 @@ User forms view and action and list WebController.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * Thor\Web\WebServer $webServer
 
-### function usersInterface : Thor\Http\Response\Response
+#### Return type
+
+### function usersInterface()
 
 
-### function usersTable : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function usersTable()
 
 
-### function usersTableActions : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function usersTableActions()
 
 
-### function createForm : Thor\Http\Response\Response
+#### Return type
+
+Thor\Http\Response\Response### function createForm()
 
 
-### function createAction : Thor\Http\Response\ResponseInterface
+#### Return type
+
+Thor\Http\Response\Response### function createAction()
 
 
-### function editForm : Thor\Http\Response\ResponseInterface
+#### Return type
 
-
-#### Parameters
-
-* string $public_id
-
-### function editAction : Thor\Http\Response\ResponseInterface
-
-
-#### Parameters
-
-* string $public_id
-
-### function passwordForm : Thor\Http\Response\ResponseInterface
-
-
-#### Parameters
-
-* string $public_id
-
-### function passwordAction : Thor\Http\Response\ResponseInterface
+Thor\Http\Response\ResponseInterface### function editForm()
 
 
 #### Parameters
 
 * string $public_id
 
-### function deleteAction : Thor\Http\Response\ResponseInterface
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function editAction()
 
 
 #### Parameters
 
 * string $public_id
 
-### function userParametersFrom : Thor\Http\Response\ResponseInterface
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function passwordForm()
 
 
 #### Parameters
 
 * string $public_id
 
-### function userParametersAction : Thor\Http\Response\ResponseInterface
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function passwordAction()
 
 
 #### Parameters
 
 * string $public_id
 
-### function hasMessages : bool
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function deleteAction()
 
 
-### function error : void
+#### Parameters
+
+* string $public_id
+
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function userParametersFrom()
+
+
+#### Parameters
+
+* string $public_id
+
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function userParametersAction()
+
+
+#### Parameters
+
+* string $public_id
+
+#### Return type
+
+Thor\Http\Response\ResponseInterface### function hasMessages()
+
+
+#### Return type
+
+bool### function error()
 
 
 #### Parameters
@@ -88,10 +116,14 @@ User forms view and action and list WebController.
 * string $languageKey
 * string $hint = ""
 
-### function getServer : Thor\Web\WebServer
+#### Return type
+
+void### function getServer()
 
 
-### function addMessage : void
+#### Return type
+
+Thor\Web\WebServer### function addMessage()
 
 
 #### Parameters
@@ -101,10 +133,14 @@ User forms view and action and list WebController.
 * string $type = "info"
 * string $muted = ""
 
-### function getMessages : array
+#### Return type
+
+void### function getMessages()
 
 
-### function twigResponse : Thor\Http\Response\Response
+#### Return type
+
+array### function twigResponse()
 Returns a Response with twig rendering.
 
 #### Parameters
@@ -115,10 +151,14 @@ Returns a Response with twig rendering.
 * array $headers = []
 * bool $retrieveMessages = false
 
-### function getRequest : Thor\Http\Request\ServerRequestInterface
+#### Return type
+
+Thor\Http\Response\Response### function getRequest()
 Gets the request send by the client.
 
-### function attribute : mixed
+#### Return type
+
+Thor\Http\Request\ServerRequestInterface### function attribute()
 Gets an attribute from the request.
 
 #### Parameters
@@ -126,7 +166,9 @@ Gets an attribute from the request.
 * string $name
 * mixed $default = null
 
-### function get : array|string|null
+#### Return type
+
+mixed### function get()
 Gets a query parameter from the request.
 
 #### Parameters
@@ -134,7 +176,9 @@ Gets a query parameter from the request.
 * string $name
 * array|string|null $default = null
 
-### function post : array|string|null
+#### Return type
+
+array|string|null### function post()
 Gets a POST parameter from the request.
 
 #### Parameters
@@ -142,7 +186,9 @@ Gets a POST parameter from the request.
 * string $name
 * array|string|null $default = null
 
-### function server : array|string|null
+#### Return type
+
+array|string|null### function server()
 Gets a SERVER attribute from the request.
 
 #### Parameters
@@ -150,7 +196,9 @@ Gets a SERVER attribute from the request.
 * string $name
 * array|string|null $default = null
 
-### function cookie : array|string|null
+#### Return type
+
+array|string|null### function cookie()
 Gets a cookie value.
 
 #### Parameters
@@ -158,7 +206,9 @@ Gets a cookie value.
 * string $name
 * array|string|null $default = null
 
-### function header : array|string|null
+#### Return type
+
+array|string|null### function header()
 Gets a header from the request.
 
 #### Parameters
@@ -166,14 +216,18 @@ Gets a header from the request.
 * string $name
 * array|string|null $default = null
 
-### function file : ?Thor\Http\Request\UploadedFileInterface
+#### Return type
+
+array|string|null### function file()
 Gets an uploaded file from the request.
 
 #### Parameters
 
 * string $name
 
-### function redirect : Thor\Http\Response\ResponseInterface
+#### Return type
+
+?Thor\Http\Request\UploadedFileInterface### function redirect()
 Sends a redirect response with an Uri corresponding the route name.
 
 #### Parameters
@@ -183,7 +237,9 @@ Sends a redirect response with an Uri corresponding the route name.
 * array $query = []
 * Thor\Http\Response\HttpStatus $status = (not string)
 
+#### Return type
 
+Thor\Http\Response\ResponseInterface
 ## Public properties
 
 ### method:Thor\Http\Request\HttpMethod

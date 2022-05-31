@@ -6,34 +6,44 @@
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * int $size = 10
 
-### function toPhpValue : int
+#### Return type
+
+### function toPhpValue()
 
 
 #### Parameters
 
 * mixed $sqlValue
 
-### function toSqlValue : int
+#### Return type
+
+int### function toSqlValue()
 
 
 #### Parameters
 
 * mixed $phpValue
 
-### function phpType : string
+#### Return type
+
+int### function phpType()
 
 
-### function sqlType : string
+#### Return type
+
+string### function sqlType()
 
 
+#### Return type
 
+string
 ## Public properties
 
 ### size:int

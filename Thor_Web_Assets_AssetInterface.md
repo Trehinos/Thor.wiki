@@ -6,13 +6,19 @@
 
 ## Public methods
 
-### function getContent : string
+### function getContent()
 Gets the file content
 
-### function getFilename : string
+#### Return type
+
+string### function getFilename()
 Gets the file name
 
-### function getType : Thor\Web\Assets\AssetType
+#### Return type
+
+string### function getType()
 
 
+#### Return type
 
+Thor\Web\Assets\AssetType

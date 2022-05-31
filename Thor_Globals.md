@@ -6,7 +6,7 @@ Defines some of Thor's common paths.
 
 ## Static methods
 
-### function path : string
+### function path()
 Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Globals::CONST_NAME_DIR`.
 
 ### Example :
@@ -18,10 +18,12 @@ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/ex
 
 * string $pathString
 
+#### Return type
 
+string
 ## Public methods
 
-### function path : string
+### function path()
 Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Globals::CONST_NAME_DIR`.
 
 ### Example :
@@ -33,4 +35,6 @@ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/ex
 
 * string $pathString
 
+#### Return type
 
+string

@@ -6,15 +6,17 @@ Defines a class which updates current schema with a set of DQL queries.
 
 ## Static methods
 
-### function createFromConfiguration : self
+### function createFromConfiguration()
 Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
 
 The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
 
+#### Return type
 
+self
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -23,7 +25,9 @@ The migration files are loaded from `thor/res/static/{update.migration-folder}/m
 * array $sqlMigrations
 * int $migrationIndex
 
-### function migrate : int
+#### Return type
+
+### function migrate()
 Migrates all databases to the specified migrationIndex.
 
 If $nextIndex is explicitly null, it will migrate to the last index.
@@ -32,9 +36,13 @@ If $nextIndex is explicitly null, it will migrate to the last index.
 
 * ?int $nextIndex
 
-### function createFromConfiguration : self
+#### Return type
+
+int### function createFromConfiguration()
 Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
 
 The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
 
+#### Return type
 
+self

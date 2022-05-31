@@ -7,7 +7,7 @@ and keep their in memory accessible statically.
 
 ## Static methods
 
-### function getDaemonsConfig : Thor\Configuration\Configuration
+### function getDaemonsConfig()
 Gets the configuration of a daemon.
 
 If no filename is given, loads all daemons configurations.
@@ -16,22 +16,32 @@ If no filename is given, loads all daemons configurations.
 
 * ?string $fileName = null
 
-### function getWebConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getWebConfiguration()
 Loads the configuration for Web context (index.php entry point).
 
-### function getHttpConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getHttpConfiguration()
 Loads the configuration for Http context (api.php entry point).
 
-### function getBaseConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getBaseConfiguration()
 
 
-### function getConsoleConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getConsoleConfiguration()
 Loads the configuration for Console context (thor.php entry point).
 
+#### Return type
 
+Thor\Configuration\Configuration
 ## Public methods
 
-### function getDaemonsConfig : Thor\Configuration\Configuration
+### function getDaemonsConfig()
 Gets the configuration of a daemon.
 
 If no filename is given, loads all daemons configurations.
@@ -40,16 +50,26 @@ If no filename is given, loads all daemons configurations.
 
 * ?string $fileName = null
 
-### function getWebConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getWebConfiguration()
 Loads the configuration for Web context (index.php entry point).
 
-### function getHttpConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getHttpConfiguration()
 Loads the configuration for Http context (api.php entry point).
 
-### function getBaseConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getBaseConfiguration()
 
 
-### function getConsoleConfiguration : Thor\Configuration\Configuration
+#### Return type
+
+Thor\Configuration\Configuration### function getConsoleConfiguration()
 Loads the configuration for Console context (thor.php entry point).
 
+#### Return type
 
+Thor\Configuration\Configuration

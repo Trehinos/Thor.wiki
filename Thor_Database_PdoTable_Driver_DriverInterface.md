@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function addColumn : string
+### function addColumn()
 
 
 #### Parameters
@@ -14,14 +14,18 @@
 * Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn $column
 * ?string $autoKey = null
 
-### function addIndex : string
+#### Return type
+
+string### function addIndex()
 
 
 #### Parameters
 
 * Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index
 
-### function primaryKeys : string
+#### Return type
+
+string### function primaryKeys()
 
 
 #### Parameters
@@ -29,18 +33,24 @@
 * Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $table
 * ?string $autoKey = null
 
-### function createTable : string
+#### Return type
+
+string### function createTable()
 
 
 #### Parameters
 
 * string $className
 
-### function createIndexes : array
+#### Return type
+
+string### function createIndexes()
 
 
 #### Parameters
 
 * string $className
 
+#### Return type
 
+array

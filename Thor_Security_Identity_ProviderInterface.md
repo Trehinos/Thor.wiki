@@ -6,7 +6,7 @@ This interface provides a way to retrieve an Identity from its identifier.
 
 ## Public methods
 
-### function getIdentity : ?Thor\Security\Identity\IdentityInterface
+### function getIdentity()
 Gets an Identity.
 
 If no identity is found from the specified identifier, this method MUST return null.
@@ -15,4 +15,6 @@ If no identity is found from the specified identifier, this method MUST return n
 
 * string $identifier
 
+#### Return type
 
+?Thor\Security\Identity\IdentityInterface

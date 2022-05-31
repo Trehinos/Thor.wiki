@@ -6,17 +6,19 @@
 
 ## Static methods
 
-### function readFromDisk : static
+### function readFromDisk()
 
 
 #### Parameters
 
 * string $path
 
+#### Return type
 
+static
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -24,37 +26,53 @@
 * string $filename
 * Thor\Stream\Stream|string|null $content = null
 
-### function readFromDisk : static
+#### Return type
+
+### function readFromDisk()
 
 
 #### Parameters
 
 * string $path
 
-### function isSynced : bool
+#### Return type
+
+static### function isSynced()
 
 
-### function writeToDisk : void
+#### Return type
+
+bool### function writeToDisk()
 
 
-### function size : int
+#### Return type
+
+void### function size()
 
 
-### function append : void
+#### Return type
+
+int### function append()
 
 
 #### Parameters
 
 * string $data
 
-### function read : string
+#### Return type
+
+void### function read()
 
 
 #### Parameters
 
 * int $length = 1
 
-### function readAll : string
+#### Return type
+
+string### function readAll()
 
 
+#### Return type
 
+string

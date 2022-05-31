@@ -6,7 +6,7 @@ Default base implementation of MessageInterface.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -15,41 +15,55 @@ Default base implementation of MessageInterface.
 * array $headers
 * Thor\Stream\StreamInterface $body
 
-### function getProtocolVersion : Thor\Http\ProtocolVersion
+#### Return type
+
+### function getProtocolVersion()
 
 
-### function withProtocolVersion : static
+#### Return type
+
+Thor\Http\ProtocolVersion### function withProtocolVersion()
 
 
 #### Parameters
 
 * Thor\Http\ProtocolVersion $version
 
-### function getHeaders : array
+#### Return type
+
+static### function getHeaders()
 
 
-### function getHeaderLine : string
+#### Return type
 
-
-#### Parameters
-
-* string $name
-
-### function getHeader : array
+array### function getHeaderLine()
 
 
 #### Parameters
 
 * string $name
 
-### function hasHeader : bool
+#### Return type
+
+string### function getHeader()
 
 
 #### Parameters
 
 * string $name
 
-### function withHeader : static
+#### Return type
+
+array### function hasHeader()
+
+
+#### Parameters
+
+* string $name
+
+#### Return type
+
+bool### function withHeader()
 
 
 #### Parameters
@@ -57,7 +71,9 @@ Default base implementation of MessageInterface.
 * string $name
 * array|string $value
 
-### function withAddedHeader : static
+#### Return type
+
+static### function withAddedHeader()
 
 
 #### Parameters
@@ -65,21 +81,29 @@ Default base implementation of MessageInterface.
 * string $name
 * array|string $value
 
-### function withoutHeader : static
+#### Return type
+
+static### function withoutHeader()
 
 
 #### Parameters
 
 * string $name
 
-### function getBody : Thor\Stream\StreamInterface
+#### Return type
+
+static### function getBody()
 
 
-### function withBody : static
+#### Return type
+
+Thor\Stream\StreamInterface### function withBody()
 
 
 #### Parameters
 
 * Thor\Stream\StreamInterface $body
 
+#### Return type
 
+static

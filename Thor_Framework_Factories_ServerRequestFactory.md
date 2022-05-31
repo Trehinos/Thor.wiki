@@ -6,13 +6,17 @@ A factory to create a ServerRequest from globals.
 
 ## Static methods
 
-### function createFromGlobals : Thor\Http\Request\ServerRequestInterface
+### function createFromGlobals()
 
 
+#### Return type
 
+Thor\Http\Request\ServerRequestInterface
 ## Public methods
 
-### function createFromGlobals : Thor\Http\Request\ServerRequestInterface
+### function createFromGlobals()
 
 
+#### Return type
 
+Thor\Http\Request\ServerRequestInterface

@@ -6,51 +6,67 @@
 
 ## Static methods
 
-### function hex : string
+### function hex()
 
 
 #### Parameters
 
 * int $size = 16
 
-### function base64 : string
+#### Return type
+
+string### function base64()
 
 
 #### Parameters
 
 * int $size = 16
 
+#### Return type
 
+string
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
 
 * int $size = 16
 
-### function get : string
+#### Return type
+
+### function get()
 
 
-### function __toString : string
+#### Return type
+
+string### function __toString()
 
 
-### function getBase64 : string
+#### Return type
+
+string### function getBase64()
 
 
-### function hex : string
+#### Return type
+
+string### function hex()
 
 
 #### Parameters
 
 * int $size = 16
 
-### function base64 : string
+#### Return type
+
+string### function base64()
 
 
 #### Parameters
 
 * int $size = 16
 
+#### Return type
 
+string

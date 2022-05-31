@@ -6,7 +6,7 @@ This class represent an element of a Thor\Cache\Cache object.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 Constructs a new CacheItem.
 .
 
@@ -16,16 +16,26 @@ Constructs a new CacheItem.
 * mixed $value
 * DateInterval|int|null $ttl = null
 
-### function expires : DateTimeImmutable|false
+#### Return type
+
+### function expires()
 Returns false if this item can't expire.
 
-### function hasExpired : bool
+#### Return type
+
+DateTimeImmutable|false### function hasExpired()
 Returns true if the item has expired.
 
-### function getKey : string
+#### Return type
+
+bool### function getKey()
 
 
-### function getValue : mixed
+#### Return type
+
+string### function getValue()
 
 
+#### Return type
 
+mixed

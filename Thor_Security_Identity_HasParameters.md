@@ -6,7 +6,7 @@
 
 ## Public methods
 
-### function setParameter : void
+### function setParameter()
 
 
 #### Parameters
@@ -14,14 +14,20 @@
 * string $key
 * mixed $value
 
-### function getParameter : mixed
+#### Return type
+
+void### function getParameter()
 
 
 #### Parameters
 
 * string $key
 
-### function getParameters : array
+#### Return type
+
+mixed### function getParameters()
 
 
+#### Return type
 
+array

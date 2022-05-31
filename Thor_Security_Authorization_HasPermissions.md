@@ -6,11 +6,13 @@
 
 ## Public methods
 
-### function hasPermission : bool
+### function hasPermission()
 
 
 #### Parameters
 
 * string $permission
 
+#### Return type
 
+bool

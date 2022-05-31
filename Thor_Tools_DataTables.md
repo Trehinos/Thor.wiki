@@ -6,7 +6,7 @@ Bridge for DataTables and PdoTable.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -16,24 +16,34 @@ Bridge for DataTables and PdoTable.
 * array $columns = []
 * array $formatters = []
 
-### function process : string
+#### Return type
+
+### function process()
 
 
 #### Parameters
 
 * array $toProcess
 
-### function getDatabase : DataTables\Database
+#### Return type
+
+string### function getDatabase()
 
 
-### function getColumns : array
+#### Return type
+
+DataTables\Database### function getColumns()
 
 
-### function getDataTable : array
+#### Return type
+
+array### function getDataTable()
 
 
 #### Parameters
 
 * array $labels = []
 
+#### Return type
 
+array

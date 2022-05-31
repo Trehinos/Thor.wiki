@@ -7,7 +7,7 @@ to specify the corresponding table name, primary keys and auto-increment.
 
 ## Public methods
 
-### function __construct : 
+### function __construct()
 
 
 #### Parameters
@@ -16,13 +16,21 @@ to specify the corresponding table name, primary keys and auto-increment.
 * array $primary = []
 * ?string $auto = null
 
-### function getTableName : ?string
+#### Return type
+
+### function getTableName()
 Returns the SQL table name.
 
-### function getPrimaryKeys : array
+#### Return type
+
+?string### function getPrimaryKeys()
 Returns the primary keys of the class.
 
-### function getAutoColumnName : ?string
+#### Return type
+
+array### function getAutoColumnName()
 Returns the auto-increment column name. Can be null if none is defined.
 
+#### Return type
 
+?string
