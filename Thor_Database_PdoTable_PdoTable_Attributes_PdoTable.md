@@ -20,17 +20,17 @@ Describe a PdoTable attribute...
 * `?string $auto = null`
 
 ### `getTableName()`
-Returns the SQL table name.  
+Returns the SQL table name.
 
 #### Return type : `?string`
 
 ### `getPrimaryKeys()`
-Returns the primary keys of the class.  
+Returns the primary keys of the class.
 
 #### Return type : `array`
 
 ### `getAutoColumnName()`
-Returns the auto-increment column name. Can be null if none is defined.  
+Returns the auto-increment column name. Can be null if none is defined.
 
 #### Return type : `?string`
 

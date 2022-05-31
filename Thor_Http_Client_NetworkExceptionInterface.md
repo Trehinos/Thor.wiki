@@ -18,8 +18,8 @@ Thrown when the request cannot be completed because of network issues...
 ## Public methods
 
 ### `getRequest()`
-Returns the request.  
-The request object MAY be a different object from the one passed to ClientInterface::sendRequest()  
+Returns the request.
+The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 #### Return type : `Thor\Http\Request\RequestInterface`
 

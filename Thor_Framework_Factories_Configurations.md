@@ -22,8 +22,8 @@ This class loads configuration files from thor/res/{static/config}/*yml fil...
 ## Static methods
 
 ### `getDaemonsConfig()`
-Gets the configuration of a daemon.  
-If no filename is given, loads all daemons configurations.  
+Gets the configuration of a daemon.
+If no filename is given, loads all daemons configurations.
 
 #### Parameters
 
@@ -32,12 +32,12 @@ If no filename is given, loads all daemons configurations.
 #### Return type : `Thor\Configuration\Configuration`
 
 ### `getWebConfiguration()`
-Loads the configuration for Web context (index.php entry point).  
+Loads the configuration for Web context (index.php entry point).
 
 #### Return type : `Thor\Configuration\Configuration`
 
 ### `getHttpConfiguration()`
-Loads the configuration for Http context (api.php entry point).  
+Loads the configuration for Http context (api.php entry point).
 
 #### Return type : `Thor\Configuration\Configuration`
 
@@ -45,7 +45,7 @@ Loads the configuration for Http context (api.php entry point).
 #### Return type : `Thor\Configuration\Configuration`
 
 ### `getConsoleConfiguration()`
-Loads the configuration for Console context (thor.php entry point).  
+Loads the configuration for Console context (thor.php entry point).
 
 #### Return type : `Thor\Configuration\Configuration`
 
@@ -53,8 +53,8 @@ Loads the configuration for Console context (thor.php entry point).
 ## Public methods
 
 ### `getDaemonsConfig()`
-Gets the configuration of a daemon.  
-If no filename is given, loads all daemons configurations.  
+Gets the configuration of a daemon.
+If no filename is given, loads all daemons configurations.
 
 #### Parameters
 
@@ -63,12 +63,12 @@ If no filename is given, loads all daemons configurations.
 #### Return type : `Thor\Configuration\Configuration`
 
 ### `getWebConfiguration()`
-Loads the configuration for Web context (index.php entry point).  
+Loads the configuration for Web context (index.php entry point).
 
 #### Return type : `Thor\Configuration\Configuration`
 
 ### `getHttpConfiguration()`
-Loads the configuration for Http context (api.php entry point).  
+Loads the configuration for Http context (api.php entry point).
 
 #### Return type : `Thor\Configuration\Configuration`
 
@@ -76,7 +76,7 @@ Loads the configuration for Http context (api.php entry point).
 #### Return type : `Thor\Configuration\Configuration`
 
 ### `getConsoleConfiguration()`
-Loads the configuration for Console context (thor.php entry point).  
+Loads the configuration for Console context (thor.php entry point).
 
 #### Return type : `Thor\Configuration\Configuration`
 

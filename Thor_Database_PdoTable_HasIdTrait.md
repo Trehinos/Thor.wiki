@@ -10,7 +10,7 @@ Adds an "id" column to a PdoRowInterface...
 ## Public methods
 
 ### `getId()`
-Gets the public_id of this class.  
+Gets the public_id of this class.
 
 #### Return type : `?int`
 

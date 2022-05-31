@@ -10,7 +10,7 @@ Defines a way to validate data...
 ## Public methods
 
 ### `isValid()`
-Returns true if the value is valid for this Validator.  
+Returns true if the value is valid for this Validator.
 
 #### Parameters
 

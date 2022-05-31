@@ -38,7 +38,7 @@
 * `string $cacheFilePath = ""`
 
 ### `hasExpired()`
-Returns true if the item has expired.  
+Returns true if the item has expired.
 
 #### Return type : `bool`
 

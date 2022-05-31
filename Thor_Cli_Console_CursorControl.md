@@ -24,7 +24,7 @@
 ## Static methods
 
 ### `moveUp()`
-Moves the cursor up.  
+Moves the cursor up.
 
 #### Parameters
 
@@ -33,7 +33,7 @@ Moves the cursor up.
 #### Return type : `self`
 
 ### `moveDown()`
-Moves the cursor down.  
+Moves the cursor down.
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Moves the cursor down.
 #### Return type : `self`
 
 ### `moveLeft()`
-Moves the cursor left.  
+Moves the cursor left.
 
 #### Parameters
 
@@ -51,7 +51,7 @@ Moves the cursor left.
 #### Return type : `self`
 
 ### `moveRight()`
-Moves the cursors right.  
+Moves the cursors right.
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Moves the cursors right.
 #### Return type : `self`
 
 ### `locate()`
-Locate the cursor at the specified row ($y) and column ($x).  
+Locate the cursor at the specified row ($y) and column ($x).
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Locate the cursor at the specified row ($y) and column ($x).
 #### Return type : `self`
 
 ### `home()`
-Locate the cursor at the specified row ($y) and column ($x).  
+Locate the cursor at the specified row ($y) and column ($x).
 
 #### Return type : `self`
 
@@ -79,7 +79,7 @@ Locate the cursor at the specified row ($y) and column ($x).
 
 ### `resolves()`
 ### `moveUp()`
-Moves the cursor up.  
+Moves the cursor up.
 
 #### Parameters
 
@@ -88,7 +88,7 @@ Moves the cursor up.
 #### Return type : `self`
 
 ### `moveDown()`
-Moves the cursor down.  
+Moves the cursor down.
 
 #### Parameters
 
@@ -97,7 +97,7 @@ Moves the cursor down.
 #### Return type : `self`
 
 ### `moveLeft()`
-Moves the cursor left.  
+Moves the cursor left.
 
 #### Parameters
 
@@ -106,7 +106,7 @@ Moves the cursor left.
 #### Return type : `self`
 
 ### `moveRight()`
-Moves the cursors right.  
+Moves the cursors right.
 
 #### Parameters
 
@@ -115,7 +115,7 @@ Moves the cursors right.
 #### Return type : `self`
 
 ### `locate()`
-Locate the cursor at the specified row ($y) and column ($x).  
+Locate the cursor at the specified row ($y) and column ($x).
 
 #### Parameters
 
@@ -125,7 +125,7 @@ Locate the cursor at the specified row ($y) and column ($x).
 #### Return type : `self`
 
 ### `home()`
-Locate the cursor at the specified row ($y) and column ($x).  
+Locate the cursor at the specified row ($y) and column ($x).
 
 #### Return type : `self`
 

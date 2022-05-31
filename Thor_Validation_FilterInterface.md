@@ -10,7 +10,7 @@ Defines a way to filter data...
 ## Public methods
 
 ### `filter()`
-Returns the value if the data passes the filter or `false` if the filter fails.  
+Returns the value if the data passes the filter or `false` if the filter fails.
 
 #### Parameters
 

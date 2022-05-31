@@ -32,8 +32,8 @@ This class is the Kernel launched by the `thor...
 ## Static methods
 
 ### `executeBackgroundProgram()`
-Run the terminal command specified in the background.  
-An output file can be specified to catch echoes.  
+Run the terminal command specified in the background.
+An output file can be specified to catch echoes.
 
 #### Parameters
 
@@ -41,7 +41,7 @@ An output file can be specified to catch echoes.
 * `?string $outputFile = null`
 
 ### `isWindows()`
-Returns true if PHP is run by q Windows system, false otherwise.  
+Returns true if PHP is run by q Windows system, false otherwise.
 
 #### Return type : `bool`
 
@@ -49,10 +49,10 @@ Returns true if PHP is run by q Windows system, false otherwise.
 #### Return type : `static`
 
 ### `guardCli()`
-This function exit the program if PHP is not run from Cli context.  
+This function exit the program if PHP is not run from Cli context.
 
 ### `createFromConfiguration()`
-Construct a CliKernel with database and commands configuration.  
+Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
@@ -61,7 +61,7 @@ Construct a CliKernel with database and commands configuration.
 #### Return type : `static`
 
 ### `executeCommand()`
-Run the Thor command specified in a terminal with its specified arguments values.  
+Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Run the Thor command specified in a terminal with its specified arguments values
 * `array $args = []`
 
 ### `executeProgram()`
-Run the terminal command specified in a terminal.  
+Run the terminal command specified in a terminal.
 
 #### Parameters
 
@@ -82,15 +82,15 @@ Run the terminal command specified in a terminal.
 ## Public methods
 
 ### `__construct()`
-Construct a CliKernel with database and commands configuration.  
+Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
 * `Thor\Configuration\Configuration $configuration`
 
 ### `executeBackgroundProgram()`
-Run the terminal command specified in the background.  
-An output file can be specified to catch echoes.  
+Run the terminal command specified in the background.
+An output file can be specified to catch echoes.
 
 #### Parameters
 
@@ -98,7 +98,7 @@ An output file can be specified to catch echoes.
 * `?string $outputFile = null`
 
 ### `isWindows()`
-Returns true if PHP is run by q Windows system, false otherwise.  
+Returns true if PHP is run by q Windows system, false otherwise.
 
 #### Return type : `bool`
 
@@ -106,10 +106,10 @@ Returns true if PHP is run by q Windows system, false otherwise.
 #### Return type : `static`
 
 ### `guardCli()`
-This function exit the program if PHP is not run from Cli context.  
+This function exit the program if PHP is not run from Cli context.
 
 ### `createFromConfiguration()`
-Construct a CliKernel with database and commands configuration.  
+Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
@@ -118,7 +118,7 @@ Construct a CliKernel with database and commands configuration.
 #### Return type : `static`
 
 ### `executeCommand()`
-Run the Thor command specified in a terminal with its specified arguments values.  
+Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
 
@@ -126,20 +126,20 @@ Run the Thor command specified in a terminal with its specified arguments values
 * `array $args = []`
 
 ### `executeProgram()`
-Run the terminal command specified in a terminal.  
+Run the terminal command specified in a terminal.
 
 #### Parameters
 
 * `string $cmd`
 
 ### `execute()`
-Executes a command from the command line.  
+Executes a command from the command line.
 
 ### `getArgs()`
 #### Return type : `array`
 
 ### `displayCommandDescription()`
-This method prints a command description in a terminal.  
+This method prints a command description in a terminal.
 
 #### Parameters
 
@@ -150,7 +150,7 @@ This method prints a command description in a terminal.
 #### Return type : `self`
 
 ### `displayCommandUsage()`
-This method prints a command usage in a terminal.  
+This method prints a command usage in a terminal.
 
 #### Parameters
 

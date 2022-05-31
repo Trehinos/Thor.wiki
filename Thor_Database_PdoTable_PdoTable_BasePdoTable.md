@@ -34,7 +34,7 @@ Default implementor of PdoRowInterface...
 #### Return type : `array`
 
 ### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.  
+Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
 #### Return type : `array`
 
@@ -45,7 +45,7 @@ Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 #### Return type : `array`
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.  
+Gets the PdoTable representing the table information of this PdoRowInterface.
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
@@ -61,12 +61,12 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `array`
 
 ### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.  
+Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
 #### Return type : `array`
 
 ### `toPdoArray()`
-PDOStatement::fetch().  
+PDOStatement::fetch().
 
 #### Return type : `array`
 
@@ -77,13 +77,13 @@ PDOStatement::fetch().
 #### Return type : `array`
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.  
+Gets the PdoTable representing the table information of this PdoRowInterface.
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 ### `fromPdoArray()`
-This method hydrates the object from the $pdoArray array.  
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.  
+This method hydrates the object from the $pdoArray array.
+If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters
 
@@ -97,20 +97,20 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 #### Return type : `array`
 
 ### `reset()`
-Sets the PdoRowTrait SQL table row primary key  as synced with the DB  
+Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
 ### `getPrimaryString()`
 #### Return type : `string`
 
 ### `setPrimary()`
-Sets primary key(s).  
+Sets primary key(s).
 
 #### Parameters
 
 * `array $primary`
 
 ### `getId()`
-Gets the public_id of this class.  
+Gets the public_id of this class.
 
 #### Return type : `?int`
 

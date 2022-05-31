@@ -25,7 +25,7 @@ Static utilities to perform operations on folders...
 ## Static methods
 
 ### `removeTree()`
-Removes all elements in the corresponding $path and returns an array of all files effectively deleted.  
+Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
 
@@ -45,7 +45,7 @@ Removes all elements in the corresponding $path and returns an array of all file
 #### Return type : `bool`
 
 ### `copyTree()`
-Copies the specified path to $dest.  
+Copies the specified path to $dest.
 
 #### Parameters
 
@@ -53,7 +53,7 @@ Copies the specified path to $dest.
 * `string $dest`
 
 ### `mapFiles()`
-Performs an operation on each file in the $path folder. Recursively.  
+Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
 
@@ -62,7 +62,7 @@ Performs an operation on each file in the $path folder. Recursively.
 * `mixed $functionArguments = ""`
 
 ### `createIfNotExists()`
-Creates (a) folder(s) recursively if the path does not exist.  
+Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
 
@@ -78,8 +78,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `array`
 
 ### `removeIfEmpty()`
-Removes a folder if it is empty.  
-Returns true if the folder is effectively deleted.  
+Removes a folder if it is empty.
+Returns true if the folder is effectively deleted.
 
 #### Parameters
 
@@ -91,7 +91,7 @@ Returns true if the folder is effectively deleted.
 ## Public methods
 
 ### `removeTree()`
-Removes all elements in the corresponding $path and returns an array of all files effectively deleted.  
+Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
 
@@ -104,7 +104,7 @@ Removes all elements in the corresponding $path and returns an array of all file
 #### Return type : `array`
 
 ### `copyTree()`
-Copies the specified path to $dest.  
+Copies the specified path to $dest.
 
 #### Parameters
 
@@ -112,7 +112,7 @@ Copies the specified path to $dest.
 * `string $dest`
 
 ### `mapFiles()`
-Performs an operation on each file in the $path folder. Recursively.  
+Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
 
@@ -121,7 +121,7 @@ Performs an operation on each file in the $path folder. Recursively.
 * `mixed $functionArguments = ""`
 
 ### `createIfNotExists()`
-Creates (a) folder(s) recursively if the path does not exist.  
+Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
 
@@ -137,8 +137,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `array`
 
 ### `removeIfEmpty()`
-Removes a folder if it is empty.  
-Returns true if the folder is effectively deleted.  
+Removes a folder if it is empty.
+Returns true if the folder is effectively deleted.
 
 #### Parameters
 

@@ -11,8 +11,8 @@ Describes a where SQL statement...
 
 ## Public methods
 
-* [__construct](#__construct)() : **An example of criteria** :  
-['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID...
+* [__construct](#__construct)() : **An example of criteria** :
+['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' ...
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria...
 * [getSql](#getSql)() : Get the SQL statement...
 * [compile](#compile)() : Static method to generate SQL without a Criteria instantiation...
@@ -21,7 +21,7 @@ Describes a where SQL statement...
 ## Static methods
 
 ### `getWhere()`
-Returns a WHERE statement for the specified Criteria.  
+Returns a WHERE statement for the specified Criteria.
 
 #### Parameters
 
@@ -30,11 +30,14 @@ Returns a WHERE statement for the specified Criteria.
 #### Return type : `string`
 
 ### `compile()`
-Static method to generate SQL without a Criteria instantiation.  
-'fieldName' =>  ''  -> DIRECT VALUE  
-'fieldName' => []  -> IN  
-'and' => [[], []]  
-'or' => [[], []]  
+Static method to generate SQL without a Criteria instantiation.
+'fieldName' =>  ''  -> DIRECT VALUE
+
+'fieldName' => []  -> IN
+
+'and' => [[], []]
+
+'or' => [[], []]
 
 #### Parameters
 
@@ -54,22 +57,36 @@ Static method to generate SQL without a Criteria instantiation.
 ## Public methods
 
 ### `__construct()`
-**An example of criteria** :  
-['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]  
-'fieldName' => value  -> DIRECT VALUE  
-'fieldName' => []  -> IN  
-'and' => [[], []]  
-'or' => [[], []]  
-value can be prefixed by one of these operators :  
-=, !=, <>, >=, <=, >, <  
-% (LIKE '%value%')  
-!% (NOT LIKE '%value%')  
-%* (LIKE '%value')  
-*% (LIKE 'value%')  
-if value === null, it will be 'IS NULL' in the SQL statement.  
-if value === '!', it will be 'IS NOT NULL' in the SQL statement.  
-if is_array(value), it will generate an IN statement.  
-Write '=operator' to test the equality with one of these special operators.  
+**An example of criteria** :
+['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]
+
+'fieldName' => value  -> DIRECT VALUE
+
+'fieldName' => []  -> IN
+
+'and' => [[], []]
+
+'or' => [[], []]
+
+value can be prefixed by one of these operators :
+
+=, !=, <>, >=, <=, >, <
+
+% (LIKE '%value%')
+
+!% (NOT LIKE '%value%')
+
+%* (LIKE '%value')
+
+*% (LIKE 'value%')
+
+if value === null, it will be 'IS NULL' in the SQL statement.
+
+if value === '!', it will be 'IS NOT NULL' in the SQL statement.
+
+if is_array(value), it will generate an IN statement.
+
+Write '=operator' to test the equality with one of these special operators.
 
 #### Parameters
 
@@ -77,7 +94,7 @@ Write '=operator' to test the equality with one of these special operators.
 * `string $glue = "AND"`
 
 ### `getWhere()`
-Returns a WHERE statement for the specified Criteria.  
+Returns a WHERE statement for the specified Criteria.
 
 #### Parameters
 
@@ -86,16 +103,19 @@ Returns a WHERE statement for the specified Criteria.
 #### Return type : `string`
 
 ### `getSql()`
-Get the SQL statement. Without "WHERE".  
+Get the SQL statement. Without "WHERE".
 
 #### Return type : `string`
 
 ### `compile()`
-Static method to generate SQL without a Criteria instantiation.  
-'fieldName' =>  ''  -> DIRECT VALUE  
-'fieldName' => []  -> IN  
-'and' => [[], []]  
-'or' => [[], []]  
+Static method to generate SQL without a Criteria instantiation.
+'fieldName' =>  ''  -> DIRECT VALUE
+
+'fieldName' => []  -> IN
+
+'and' => [[], []]
+
+'or' => [[], []]
 
 #### Parameters
 
@@ -105,7 +125,7 @@ Static method to generate SQL without a Criteria instantiation.
 #### Return type : `array`
 
 ### `getParams()`
-Returns the parameters of the SQL statement.  
+Returns the parameters of the SQL statement.
 
 #### Return type : `array`
 

@@ -64,12 +64,12 @@ This class is made to convert various forms of data around PdoRowInterface...
 #### Return type : `self`
 
 ### `get()`
-Gets the instantiated PdoRow.  
+Gets the instantiated PdoRow.
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
 ### `toJson()`
-Gets the json string of the current PdoRow.  
+Gets the json string of the current PdoRow.
 
 #### Return type : `string`
 

@@ -22,12 +22,12 @@ Main class of the framework...
 ## Static methods
 
 ### `create()`
-Creates the application with the configuration.  
+Creates the application with the configuration.
 
 #### Return type : `static`
 
 ### `createFromConfiguration()`
-Creates the application with given configuration.  
+Creates the application with given configuration.
 
 #### Parameters
 
@@ -36,7 +36,7 @@ Creates the application with given configuration.
 #### Return type : `static`
 
 ### `setLoggerLevel()`
-Sets the static logger level.  
+Sets the static logger level.
 
 #### Parameters
 
@@ -44,7 +44,7 @@ Sets the static logger level.
 * `string $logPath`
 
 ### `getKernel()`
-Gets the kernel corresponding the $thor_kernel string.  
+Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
 
@@ -61,12 +61,12 @@ Gets the kernel corresponding the $thor_kernel string.
 * `?Thor\KernelInterface $kernel = null`
 
 ### `create()`
-Creates the application with the configuration.  
+Creates the application with the configuration.
 
 #### Return type : `static`
 
 ### `createFromConfiguration()`
-Creates the application with given configuration.  
+Creates the application with given configuration.
 
 #### Parameters
 
@@ -75,7 +75,7 @@ Creates the application with given configuration.
 #### Return type : `static`
 
 ### `setLoggerLevel()`
-Sets the static logger level.  
+Sets the static logger level.
 
 #### Parameters
 
@@ -83,7 +83,7 @@ Sets the static logger level.
 * `string $logPath`
 
 ### `getKernel()`
-Gets the kernel corresponding the $thor_kernel string.  
+Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
 
@@ -92,8 +92,9 @@ Gets the kernel corresponding the $thor_kernel string.
 #### Return type : `?Thor\KernelInterface`
 
 ### `execute()`
-Executes the kernel.  
-This function catches any Throwable not cached by a nested function to log it and displays it if  
-`Thor::isDev() === true`  
+Executes the kernel.
+This function catches any Throwable not cached by a nested function to log it and displays it if
+
+`Thor::isDev() === true`
 
 

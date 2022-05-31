@@ -37,9 +37,10 @@
 #### Return type : `Thor\Http\Request\Request`
 
 ### `http11Request()`
-Performs a Request::create() with some default headers  
-Host: $uri->getHost()  
-Content-length: strlen($data)  
+Performs a Request::create() with some default headers
+Host: $uri->getHost()
+
+Content-length: strlen($data)
 
 #### Parameters
 
@@ -126,9 +127,10 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `http11Request()`
-Performs a Request::create() with some default headers  
-Host: $uri->getHost()  
-Content-length: strlen($data)  
+Performs a Request::create() with some default headers
+Host: $uri->getHost()
+
+Content-length: strlen($data)
 
 #### Parameters
 

@@ -13,7 +13,7 @@ This class offer a PDO wrapper, to differ the database connection from the ...
 ## Public methods
 
 ### `__construct()`
-Constructs a new PdoHandler.  
+Constructs a new PdoHandler.
 
 #### Parameters
 
@@ -27,12 +27,12 @@ Constructs a new PdoHandler.
 #### Return type : `?string`
 
 ### `isConnected()`
-Returns true if PDO object has been constructed, false otherwise.  
+Returns true if PDO object has been constructed, false otherwise.
 
 #### Return type : `bool`
 
 ### `getPdo()`
-Returns the current PDO object or constructs it with the PdoHandler parameters.  
+Returns the current PDO object or constructs it with the PdoHandler parameters.
 
 #### Return type : `PDO`
 

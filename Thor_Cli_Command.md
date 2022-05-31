@@ -20,7 +20,7 @@ Base class for any Thor command...
 ## Static methods
 
 ### `getArgs()`
-Get arguments of this command with values from the command line.  
+Get arguments of this command with values from the command line.
 
 #### Parameters
 
@@ -33,7 +33,7 @@ Get arguments of this command with values from the command line.
 ## Public methods
 
 ### `__construct()`
-Construct a new Command in a CliKernel.  
+Construct a new Command in a CliKernel.
 
 #### Parameters
 
@@ -42,7 +42,7 @@ Construct a new Command in a CliKernel.
 * `Thor\Cli\CliKernel $cli`
 
 ### `getArgs()`
-Get arguments of this command with values from the command line.  
+Get arguments of this command with values from the command line.
 
 #### Parameters
 
@@ -52,7 +52,7 @@ Get arguments of this command with values from the command line.
 #### Return type : `array`
 
 ### `set()`
-Set an argument of this command.  
+Set an argument of this command.
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Set an argument of this command.
 * `string|bool $value = true`
 
 ### `get()`
-Get an argument of this command.  
+Get an argument of this command.
 
 #### Parameters
 
@@ -69,7 +69,7 @@ Get an argument of this command.
 #### Return type : `string|bool|null`
 
 ### `error()`
-Displays an error and stops the execution of the program.  
+Displays an error and stops the execution of the program.
 
 #### Parameters
 
@@ -81,16 +81,16 @@ Displays an error and stops the execution of the program.
 #### Return type : `never`
 
 ### `usage()`
-Display this command's usage.  
-Uses CliKernel->displayCommandUsage().  
+Display this command's usage.
+Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
 * `?string $name = null`
 
 ### `help()`
-Display this command's help.  
-Uses CliKernel->displayCommandDescription().  
+Display this command's help.
+Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 

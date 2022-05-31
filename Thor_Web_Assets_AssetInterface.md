@@ -11,12 +11,12 @@
 ## Public methods
 
 ### `getContent()`
-Gets the file content  
+Gets the file content
 
 #### Return type : `string`
 
 ### `getFilename()`
-Gets the file name  
+Gets the file name
 
 #### Return type : `string`
 

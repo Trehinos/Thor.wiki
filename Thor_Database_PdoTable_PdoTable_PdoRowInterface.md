@@ -26,7 +26,7 @@ Represents a class describing an SQL table...
 ## Static methods
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.  
+Gets the PdoTable representing the table information of this PdoRowInterface.
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
@@ -43,7 +43,7 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 ## Public methods
 
 ### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.  
+Gets the PdoTable representing the table information of this PdoRowInterface.
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
@@ -57,13 +57,13 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `array`
 
 ### `toPdoArray()`
-PDOStatement::fetch().  
+PDOStatement::fetch().
 
 #### Return type : `array`
 
 ### `fromPdoArray()`
-This method hydrates the object from the $pdoArray array.  
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.  
+This method hydrates the object from the $pdoArray array.
+If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters
 
@@ -71,7 +71,7 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 * `bool $fromDb = false`
 
 ### `reset()`
-Copy formerPrimary on primary array  
+Copy formerPrimary on primary array
 
 ### `getPrimary()`
 #### Return type : `array`

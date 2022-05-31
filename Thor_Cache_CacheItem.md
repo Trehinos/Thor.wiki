@@ -14,8 +14,8 @@ This class represent an element of a Thor\Cache\Cache object...
 ## Public methods
 
 ### `__construct()`
-Constructs a new CacheItem.  
-.  
+Constructs a new CacheItem.
+.
 
 #### Parameters
 
@@ -24,12 +24,12 @@ Constructs a new CacheItem.
 * `DateInterval|int|null $ttl = null`
 
 ### `expires()`
-Returns false if this item can't expire.  
+Returns false if this item can't expire.
 
 #### Return type : `DateTimeImmutable|false`
 
 ### `hasExpired()`
-Returns true if the item has expired.  
+Returns true if the item has expired.
 
 #### Return type : `bool`
 

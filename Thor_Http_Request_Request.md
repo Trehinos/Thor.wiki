@@ -33,7 +33,7 @@ Describes a base HTTP Request...
 ## Static methods
 
 ### `create()`
-Creates a new Request with some parameters as optionals.  
+Creates a new Request with some parameters as optionals.
 
 #### Parameters
 
@@ -58,7 +58,7 @@ Creates a new Request with some parameters as optionals.
 * `thor\Http\UriInterface $target`
 
 ### `create()`
-Creates a new Request with some parameters as optionals.  
+Creates a new Request with some parameters as optionals.
 
 #### Parameters
 
@@ -71,7 +71,7 @@ Creates a new Request with some parameters as optionals.
 #### Return type : `self`
 
 ### `getRaw()`
-Gets the string corresponding the current request.  
+Gets the string corresponding the current request.
 
 #### Return type : `string`
 

@@ -33,7 +33,7 @@ Describes a Response of an HTTP Request...
 ## Static methods
 
 ### `create()`
-Creates a new Response with default parameters.  
+Creates a new Response with default parameters.
 
 #### Parameters
 
@@ -45,8 +45,8 @@ Creates a new Response with default parameters.
 #### Return type : `self`
 
 ### `createFromStatus()`
-Creates a Response from its status.  
-The body will be filled with the reason phrase corresponding the status.  
+Creates a Response from its status.
+The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 
@@ -68,7 +68,7 @@ The body will be filled with the reason phrase corresponding the status.
 * `Thor\Http\Response\HttpStatus $status`
 
 ### `create()`
-Creates a new Response with default parameters.  
+Creates a new Response with default parameters.
 
 #### Parameters
 
@@ -80,8 +80,8 @@ Creates a new Response with default parameters.
 #### Return type : `self`
 
 ### `createFromStatus()`
-Creates a Response from its status.  
-The body will be filled with the reason phrase corresponding the status.  
+Creates a Response from its status.
+The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 
@@ -92,7 +92,7 @@ The body will be filled with the reason phrase corresponding the status.
 #### Return type : `self`
 
 ### `getRaw()`
-Gets the string corresponding the current request.  
+Gets the string corresponding the current request.
 
 #### Return type : `string`
 

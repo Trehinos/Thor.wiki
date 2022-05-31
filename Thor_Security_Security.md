@@ -16,7 +16,7 @@ Default abstract implementation of a Thor's Security context...
 ## Public methods
 
 ### `__construct()`
-Security constructor.  
+Security constructor.
 
 #### Parameters
 
@@ -42,8 +42,8 @@ Security constructor.
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
 
 ### `protect()`
-Protect the server from a Request.  
-Returns null or a redirect response.  
+Protect the server from a Request.
+Returns null or a redirect response.
 
 #### Parameters
 

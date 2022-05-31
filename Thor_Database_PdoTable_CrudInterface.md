@@ -19,12 +19,12 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows...
 ## Public methods
 
 ### `listAll()`
-List all rows of the entity managed by this Crud.  
+List all rows of the entity managed by this Crud.
 
 #### Return type : `array`
 
 ### `createOne()`
-Create one row in DB.  
+Create one row in DB.
 
 #### Parameters
 
@@ -33,7 +33,7 @@ Create one row in DB.
 #### Return type : `string`
 
 ### `createMultiple()`
-Creates multiple rows in DB.  
+Creates multiple rows in DB.
 
 #### Parameters
 
@@ -42,13 +42,13 @@ Creates multiple rows in DB.
 #### Return type : `bool`
 
 ### `table()`
-Gets the table name.  
+Gets the table name.
 
 #### Return type : `string`
 
 ### `read()`
-Gets one/some/all column(s) of one row.  
-Returns `null` if the row has not been found.  
+Gets one/some/all column(s) of one row.
+Returns `null` if the row has not been found.
 
 #### Parameters
 
@@ -58,8 +58,8 @@ Returns `null` if the row has not been found.
 #### Return type : `?array`
 
 ### `readOne()`
-Gets one row from its primary keys.  
-Returns `null` if the row has not been found.  
+Gets one row from its primary keys.
+Returns `null` if the row has not been found.
 
 #### Parameters
 
@@ -68,8 +68,8 @@ Returns `null` if the row has not been found.
 #### Return type : `?object`
 
 ### `readOneBy()`
-Gets one row from the specified criteria.  
-Returns `null` if the row has not been found.  
+Gets one row from the specified criteria.
+Returns `null` if the row has not been found.
 
 #### Parameters
 
@@ -78,7 +78,7 @@ Returns `null` if the row has not been found.
 #### Return type : `?object`
 
 ### `readMultipleBy()`
-Gets multiple rows from the specified criteria.  
+Gets multiple rows from the specified criteria.
 
 #### Parameters
 
@@ -87,8 +87,8 @@ Gets multiple rows from the specified criteria.
 #### Return type : `array`
 
 ### `updateOne()`
-Updates all column of the corresponding row in DB.  
-Returns true if the statement has correctly been executed.  
+Updates all column of the corresponding row in DB.
+Returns true if the statement has correctly been executed.
 
 #### Parameters
 
@@ -97,8 +97,8 @@ Returns true if the statement has correctly been executed.
 #### Return type : `bool`
 
 ### `deleteOne()`
-Delete the corresponding row in DB.  
-Returns true if the statement has correctly been executed.  
+Delete the corresponding row in DB.
+Returns true if the statement has correctly been executed.
 
 #### Parameters
 

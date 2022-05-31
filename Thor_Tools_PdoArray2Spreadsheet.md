@@ -20,9 +20,9 @@
 #### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
 
 ### `build()`
-<ul>  
-<li>OPTION_NO_HEADERS</li>  
-</ul>  
+<ul>
+<li>OPTION_NO_HEADERS</li>
+</ul>
 
 #### Parameters
 

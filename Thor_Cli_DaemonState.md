@@ -28,52 +28,52 @@ Represents the current state of a Thor daemon...
 * `Thor\Cli\Daemon $daemon`
 
 ### `getFileName()`
-Gets the configuration filepath of the daemon bound with this state object.  
+Gets the configuration filepath of the daemon bound with this state object.
 
 #### Return type : `string`
 
 ### `getPid()`
-Gets system PID of the daemon. Returns null if the daemon is not running.  
-The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.  
+Gets system PID of the daemon. Returns null if the daemon is not running.
+The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
 
 #### Return type : `?string`
 
 ### `setPid()`
-Sets the system PID. It does not **change** the PID :  
-this method is used to update the daemon state.  
+Sets the system PID. It does not **change** the PID :
+this method is used to update the daemon state.
 
 #### Parameters
 
 * `?string $pid`
 
 ### `load()`
-Loads the current state of the daemon from state file.  
+Loads the current state of the daemon from state file.
 
 ### `write()`
-Writes the state of the daemon in the state file.  
+Writes the state of the daemon in the state file.
 
 ### `error()`
-Sets the error field. Set to null to disable error.  
+Sets the error field. Set to null to disable error.
 
 #### Parameters
 
 * `?string $errorMessage`
 
 ### `getError()`
-Gets the last error of this daemon.  
+Gets the last error of this daemon.
 
 #### Return type : `?string`
 
 ### `setRunning()`
-Sets the running state of the daemon.  
-If set to true, the lastRun field will also be set.  
+Sets the running state of the daemon.
+If set to true, the lastRun field will also be set.
 
 #### Parameters
 
 * `bool $running`
 
 ### `isRunning()`
-Returns true if the daemon is now running.  
+Returns true if the daemon is now running.
 
 #### Return type : `bool`
 
@@ -84,14 +84,14 @@ Returns true if the daemon is now running.
 #### Return type : `?DateTime`
 
 ### `setLastRun()`
-Sets the lastRun field.  
+Sets the lastRun field.
 
 #### Parameters
 
 * `?DateTime $lastRun`
 
 ### `setNextRun()`
-Sets the lastRun field.  
+Sets the lastRun field.
 
 #### Parameters
 

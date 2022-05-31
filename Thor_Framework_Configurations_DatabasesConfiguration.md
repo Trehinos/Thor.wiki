@@ -55,8 +55,8 @@
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-If true, search in the res/static/ folder.  
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 
@@ -97,7 +97,7 @@ If true, search in the res/static/ folder.
 #### Return type : `?Thor\Configuration\Configuration`
 
 ### `createPdoCollection()`
-Creates the PdoCollection from a configuration array.  
+Creates the PdoCollection from a configuration array.
 
 #### Return type : `Thor\Database\PdoExtension\PdoCollection`
 
@@ -109,8 +109,8 @@ Creates the PdoCollection from a configuration array.
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-If true, search in the res/static/ folder.  
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 

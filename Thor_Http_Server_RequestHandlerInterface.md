@@ -10,8 +10,8 @@ Handles a server request and produces a response...
 ## Public methods
 
 ### `handle()`
-Handles a request and produces a response.  
-May call other collaborating code to generate the response.  
+Handles a request and produces a response.
+May call other collaborating code to generate the response.
 
 #### Parameters
 

@@ -15,7 +15,7 @@ HttpKernel of Thor...
 * [create](#create)() : This function return a new kernel...
 * [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context...
 * [createFromConfiguration](#createFromConfiguration)() : This static function returns a new HttpKernel with specified configuration...
-* [execute](#execute)() : This method executes the HttpKernel :  
+* [execute](#execute)() : This method executes the HttpKernel :
 1...
 * [handle](#handle)() : Makes the HttpServer handle the ServerRequestInterface and returns its Resp...
 
@@ -27,16 +27,16 @@ HttpKernel of Thor...
 ## Static methods
 
 ### `create()`
-This function return a new kernel.  
-It loads the configuration files and use it to instantiate the Kernel.  
+This function return a new kernel.
+It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type : `static`
 
 ### `guardHttp()`
-This function exit the program if PHP is run from Cli context.  
+This function exit the program if PHP is run from Cli context.
 
 ### `createFromConfiguration()`
-This static function returns a new HttpKernel with specified configuration.  
+This static function returns a new HttpKernel with specified configuration.
 
 #### Parameters
 
@@ -53,16 +53,16 @@ This static function returns a new HttpKernel with specified configuration.
 * `Thor\Http\Server\HttpServer $server`
 
 ### `create()`
-This function return a new kernel.  
-It loads the configuration files and use it to instantiate the Kernel.  
+This function return a new kernel.
+It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type : `static`
 
 ### `guardHttp()`
-This function exit the program if PHP is run from Cli context.  
+This function exit the program if PHP is run from Cli context.
 
 ### `createFromConfiguration()`
-This static function returns a new HttpKernel with specified configuration.  
+This static function returns a new HttpKernel with specified configuration.
 
 #### Parameters
 
@@ -71,13 +71,13 @@ This static function returns a new HttpKernel with specified configuration.
 #### Return type : `static`
 
 ### `execute()`
-This method executes the HttpKernel :  
-1. Load a ServerRequestInterface from the globals,  
-2. Let the HttpServer handle it (security, controller, etc),  
-3. Uses the returned ResponseInterface to send the response.  
+This method executes the HttpKernel :
+1. Load a ServerRequestInterface from the globals,
+2. Let the HttpServer handle it (security, controller, etc),
+3. Uses the returned ResponseInterface to send the response.
 
 ### `handle()`
-Makes the HttpServer handle the ServerRequestInterface and returns its ResponseInterface.  
+Makes the HttpServer handle the ServerRequestInterface and returns its ResponseInterface.
 
 #### Parameters
 

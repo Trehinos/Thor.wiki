@@ -21,10 +21,10 @@ A class to control Cli output...
 ## Public methods
 
 ### `__construct()`
-Constructs a new Console with default mode.  
+Constructs a new Console with default mode.
 
 ### `mode()`
-Changes Foreground and Background colors.  
+Changes Foreground and Background colors.
 
 #### Parameters
 
@@ -33,10 +33,10 @@ Changes Foreground and Background colors.
 #### Return type : `self`
 
 ### `__destruct()`
-Reset the cursor  
+Reset the cursor
 
 ### `color()`
-Change Foreground color.  
+Change Foreground color.
 
 #### Parameters
 
@@ -46,7 +46,7 @@ Change Foreground color.
 #### Return type : `self`
 
 ### `fColor()`
-Change Foreground color.  
+Change Foreground color.
 
 #### Parameters
 
@@ -56,7 +56,7 @@ Change Foreground color.
 #### Return type : `self`
 
 ### `bColor()`
-Change Background color.  
+Change Background color.
 
 #### Parameters
 
@@ -66,12 +66,12 @@ Change Background color.
 #### Return type : `self`
 
 ### `clear()`
-Clear the screen  
+Clear the screen
 
 #### Return type : `self`
 
 ### `write()`
-Print a text on the screen.  
+Print a text on the screen.
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Print a text on the screen.
 #### Return type : `self`
 
 ### `writeFix()`
-Print a text on the screen.  
+Print a text on the screen.
 
 #### Parameters
 
@@ -91,7 +91,7 @@ Print a text on the screen.
 #### Return type : `self`
 
 ### `writeInline()`
-Print a text on the screen. And locate the cursor at the beginning of the same line.  
+Print a text on the screen. And locate the cursor at the beginning of the same line.
 
 #### Parameters
 
@@ -100,7 +100,7 @@ Print a text on the screen. And locate the cursor at the beginning of the same l
 #### Return type : `self`
 
 ### `writeln()`
-Print a text on the screen. Then, print a new line.  
+Print a text on the screen. Then, print a new line.
 
 #### Parameters
 
@@ -109,7 +109,7 @@ Print a text on the screen. Then, print a new line.
 #### Return type : `self`
 
 ### `echoes()`
-Write all the texts with specified modes/colors.  
+Write all the texts with specified modes/colors.
 
 #### Parameters
 

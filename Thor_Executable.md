@@ -10,6 +10,6 @@ This interface describes a process that can be executed...
 ## Public methods
 
 ### `execute()`
-Executes the process.  
+Executes the process.
 
 

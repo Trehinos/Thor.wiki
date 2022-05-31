@@ -36,12 +36,12 @@ Handles a ServerRequestInterface and send a ResponseInterface...
 * `?Twig\Environment $twig = null`
 
 ### `getTwig()`
-Gets the Twig Environment of the server.  
+Gets the Twig Environment of the server.
 
 #### Return type : `Twig\Environment`
 
 ### `getRequest()`
-Gets the served request.  
+Gets the served request.
 
 #### Return type : `?Thor\Http\Request\ServerRequestInterface`
 
@@ -53,13 +53,13 @@ Gets the served request.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `getRouter()`
-Gets the router of this server.  
+Gets the router of this server.
 
 #### Return type : `Thor\Http\Routing\Router`
 
 ### `getRequester()`
-Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.  
-If no PdoHandler is found, returns `null`.  
+Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
+If no PdoHandler is found, returns `null`.
 
 #### Parameters
 
@@ -68,8 +68,8 @@ If no PdoHandler is found, returns `null`.
 #### Return type : `?Thor\Database\PdoExtension\PdoRequester`
 
 ### `getHandler()`
-Gets the handler from $name in this server's PdoCollection.  
-If no PdoHandler is found, returns `null`.  
+Gets the handler from $name in this server's PdoCollection.
+If no PdoHandler is found, returns `null`.
 
 #### Parameters
 
@@ -78,29 +78,29 @@ If no PdoHandler is found, returns `null`.
 #### Return type : `?Thor\Database\PdoExtension\PdoHandler`
 
 ### `getPdos()`
-Gets the PdoCollection.  
+Gets the PdoCollection.
 
 #### Return type : `Thor\Database\PdoExtension\PdoCollection`
 
 ### `setSecurity()`
-Sets the security context of the server.  
+Sets the security context of the server.
 
 #### Parameters
 
 * `?Thor\Security\SecurityInterface $security`
 
 ### `getSecurity()`
-Returns the security context of the server.  
+Returns the security context of the server.
 
 #### Return type : `?Thor\Security\SecurityInterface`
 
 ### `getLanguage()`
-Gets the dictionary of the server.  
+Gets the dictionary of the server.
 
 #### Return type : `array`
 
 ### `redirect()`
-Returns a redirect Response depending on the routeName.  
+Returns a redirect Response depending on the routeName.
 
 #### Parameters
 
@@ -112,7 +112,7 @@ Returns a redirect Response depending on the routeName.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `redirectTo()`
-Returns a redirect Response to the specified Uri.  
+Returns a redirect Response to the specified Uri.
 
 #### Parameters
 
@@ -122,7 +122,7 @@ Returns a redirect Response to the specified Uri.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `generateUrl()`
-Generates an Uri from the routeName.  
+Generates an Uri from the routeName.
 
 #### Parameters
 

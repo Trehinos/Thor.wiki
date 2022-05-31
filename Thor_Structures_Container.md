@@ -24,7 +24,7 @@ This is NOT the PSR's interface of Container...
 * `Thor\Structures\Collection\Collection $data = (...)`
 
 ### `getValue()`
-Gets the container items.  
+Gets the container items.
 
 #### Return type : `Thor\Structures\Collection\Collection`
 

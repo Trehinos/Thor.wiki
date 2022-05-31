@@ -25,7 +25,7 @@ Describe a PdoColumn attribute...
 * `mixed $defaultValue = null`
 
 ### `toPhp()`
-Transforms the $sqlValue to a PHP value with this object callable.  
+Transforms the $sqlValue to a PHP value with this object callable.
 
 #### Parameters
 
@@ -34,7 +34,7 @@ Transforms the $sqlValue to a PHP value with this object callable.
 #### Return type : `mixed`
 
 ### `toSql()`
-Transforms the $phpValue to an SQL value with this object callable.  
+Transforms the $phpValue to an SQL value with this object callable.
 
 #### Parameters
 
@@ -43,27 +43,27 @@ Transforms the $phpValue to an SQL value with this object callable.
 #### Return type : `mixed`
 
 ### `getPhpType()`
-Gets the defined PHP type.  
+Gets the defined PHP type.
 
 #### Return type : `string`
 
 ### `isNullable()`
-Returns true if this column is nullable.  
+Returns true if this column is nullable.
 
 #### Return type : `bool`
 
 ### `getDefault()`
-The default value of this column.  
+The default value of this column.
 
 #### Return type : `mixed`
 
 ### `getName()`
-Gets the name of the SQL column.  
+Gets the name of the SQL column.
 
 #### Return type : `string`
 
 ### `getSqlType()`
-Gets the defined SQL type.  
+Gets the defined SQL type.
 
 #### Return type : `string`
 

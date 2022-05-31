@@ -41,7 +41,7 @@ Provides an object-oriented style for stream operations...
 ## Static methods
 
 ### `copyToString()`
-Copy the content of the Stream into the returned string.  
+Copy the content of the Stream into the returned string.
 
 #### Parameters
 
@@ -51,7 +51,7 @@ Copy the content of the Stream into the returned string.
 #### Return type : `string`
 
 ### `copyToStream()`
-Copy a Stream into another Stream.  
+Copy a Stream into another Stream.
 
 #### Parameters
 
@@ -61,7 +61,7 @@ Copy a Stream into another Stream.
 * `int $bufferSize = 8192`
 
 ### `createFromResource()`
-Creates a new Stream object from resource.  
+Creates a new Stream object from resource.
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Creates a new Stream object from resource.
 #### Return type : `self`
 
 ### `create()`
-Creates a new readable Stream on `php://temp` with specified data.  
+Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
@@ -79,7 +79,7 @@ Creates a new readable Stream on `php://temp` with specified data.
 #### Return type : `self`
 
 ### `createFromFile()`
-Opens a file and returns the corresponding Stream.  
+Opens a file and returns the corresponding Stream.
 
 #### Parameters
 
@@ -89,8 +89,8 @@ Opens a file and returns the corresponding Stream.
 #### Return type : `self`
 
 ### `openFile()`
-Open a file and returns the resource stream.  
-This is a utility function.  
+Open a file and returns the resource stream.
+This is a utility function.
 
 #### Parameters
 
@@ -107,7 +107,7 @@ This is a utility function.
 * `array $options = []`
 
 ### `copyToString()`
-Copy the content of the Stream into the returned string.  
+Copy the content of the Stream into the returned string.
 
 #### Parameters
 
@@ -137,7 +137,7 @@ Copy the content of the Stream into the returned string.
 #### Return type : `mixed`
 
 ### `copyToStream()`
-Copy a Stream into another Stream.  
+Copy a Stream into another Stream.
 
 #### Parameters
 
@@ -157,7 +157,7 @@ Copy a Stream into another Stream.
 #### Return type : `bool`
 
 ### `createFromResource()`
-Creates a new Stream object from resource.  
+Creates a new Stream object from resource.
 
 #### Parameters
 
@@ -166,7 +166,7 @@ Creates a new Stream object from resource.
 #### Return type : `self`
 
 ### `create()`
-Creates a new readable Stream on `php://temp` with specified data.  
+Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
@@ -175,7 +175,7 @@ Creates a new readable Stream on `php://temp` with specified data.
 #### Return type : `self`
 
 ### `createFromFile()`
-Opens a file and returns the corresponding Stream.  
+Opens a file and returns the corresponding Stream.
 
 #### Parameters
 
@@ -185,8 +185,8 @@ Opens a file and returns the corresponding Stream.
 #### Return type : `self`
 
 ### `openFile()`
-Open a file and returns the resource stream.  
-This is a utility function.  
+Open a file and returns the resource stream.
+This is a utility function.
 
 #### Parameters
 

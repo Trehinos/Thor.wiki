@@ -13,24 +13,25 @@ Authenticator interface of Thor security contexts...
 ## Public methods
 
 ### `authenticate()`
-Authenticate an identity.  
-After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`  
-and `$this->isAuthenticated()` MUST return true.  
+Authenticate an identity.
+After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`
+
+and `$this->isAuthenticated()` MUST return true.
 
 #### Parameters
 
 * `Thor\Security\Identity\IdentityInterface $identity`
 
 ### `current()`
-Returns the identifier of the current authenticated identity.  
+Returns the identifier of the current authenticated identity.
 
 #### Return type : `?string`
 
 ### `quash()`
-De-authenticate the current authenticated identity.  
+De-authenticate the current authenticated identity.
 
 ### `isAuthenticated()`
-Returns true if an identity is currently authenticated.  
+Returns true if an identity is currently authenticated.
 
 #### Return type : `bool`
 

@@ -39,7 +39,7 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface...
 #### Return type : `array`
 
 ### `pdoTableInformation()`
-Returns attributes of the specified class.  
+Returns attributes of the specified class.
 
 #### Parameters
 
@@ -56,12 +56,12 @@ Returns attributes of the specified class.
 * `string $classname`
 
 ### `getAttributes()`
-Returns attributes of the read class.  
+Returns attributes of the read class.
 
 #### Return type : `array`
 
 ### `pdoTableInformation()`
-Returns attributes of the specified class.  
+Returns attributes of the specified class.
 
 #### Parameters
 

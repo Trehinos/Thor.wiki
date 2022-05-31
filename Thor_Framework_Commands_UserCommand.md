@@ -25,7 +25,7 @@
 ## Static methods
 
 ### `getArgs()`
-Get arguments of this command with values from the command line.  
+Get arguments of this command with values from the command line.
 
 #### Parameters
 
@@ -45,10 +45,10 @@ Get arguments of this command with values from the command line.
 * `Thor\Cli\CliKernel $kernel`
 
 ### `createUser()`
-Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD  
+Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
 
 ### `editUser()`
-Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]  
+Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
 
 ### `guardPid()`
 #### Parameters
@@ -56,13 +56,13 @@ Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEA
 * `?string $pid`
 
 ### `deleteUser()`
-Thor\Framework user/delete -pid PID  
+Thor\Framework user/delete -pid PID
 
 ### `listUsers()`
-Thor\Framework user/list [-search SEARCH_STRING]  
+Thor\Framework user/list [-search SEARCH_STRING]
 
 ### `getArgs()`
-Get arguments of this command with values from the command line.  
+Get arguments of this command with values from the command line.
 
 #### Parameters
 
@@ -72,7 +72,7 @@ Get arguments of this command with values from the command line.
 #### Return type : `array`
 
 ### `set()`
-Set an argument of this command.  
+Set an argument of this command.
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Set an argument of this command.
 * `string|bool $value = true`
 
 ### `get()`
-Get an argument of this command.  
+Get an argument of this command.
 
 #### Parameters
 
@@ -89,7 +89,7 @@ Get an argument of this command.
 #### Return type : `string|bool|null`
 
 ### `error()`
-Displays an error and stops the execution of the program.  
+Displays an error and stops the execution of the program.
 
 #### Parameters
 
@@ -101,16 +101,16 @@ Displays an error and stops the execution of the program.
 #### Return type : `never`
 
 ### `usage()`
-Display this command's usage.  
-Uses CliKernel->displayCommandUsage().  
+Display this command's usage.
+Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
 * `?string $name = null`
 
 ### `help()`
-Display this command's help.  
-Uses CliKernel->displayCommandDescription().  
+Display this command's help.
+Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 

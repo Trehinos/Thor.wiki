@@ -22,22 +22,22 @@ Represents a foreign key between two classes describing SQL tables...
 * `?string $name = null`
 
 ### `getName()`
-Gets the foreign key name.  
+Gets the foreign key name.
 
 #### Return type : `string`
 
 ### `getClassName()`
-Gets the bound PdoRowInterface implementor class name.  
+Gets the bound PdoRowInterface implementor class name.
 
 #### Return type : `string`
 
 ### `getTargetColumns()`
-Gets a list of target column names.  
+Gets a list of target column names.
 
 #### Return type : `array`
 
 ### `getLocalColumns()`
-Gets the local columns names of the foreign relation.  
+Gets the local columns names of the foreign relation.
 
 #### Return type : `array`
 

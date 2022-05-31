@@ -38,7 +38,7 @@ This implementation of identity provide a simple User with username as iden...
 * `string $username`
 
 ### `isPassword()`
-Returns true if the specified clear password correspond this user's password.  
+Returns true if the specified clear password correspond this user's password.
 
 #### Parameters
 

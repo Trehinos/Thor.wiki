@@ -20,12 +20,12 @@ This class provides methods to execute DQL statements from a PdoAttributesR...
 * `bool $isDebug = false`
 
 ### `createTable()`
-Create the table in the database.  
+Create the table in the database.
 
 #### Return type : `string|bool`
 
 ### `dropTable()`
-Drop the table in the database.  
+Drop the table in the database.
 
 #### Return type : `string|bool`
 

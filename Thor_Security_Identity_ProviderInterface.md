@@ -10,8 +10,8 @@ This interface provides a way to retrieve an Identity from its identifier...
 ## Public methods
 
 ### `getIdentity()`
-Gets an Identity.  
-If no identity is found from the specified identifier, this method MUST return null.  
+Gets an Identity.
+If no identity is found from the specified identifier, this method MUST return null.
 
 #### Parameters
 

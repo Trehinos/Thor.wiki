@@ -56,8 +56,8 @@
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-If true, search in the res/static/ folder.  
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 
@@ -111,8 +111,8 @@ If true, search in the res/static/ folder.
 #### Return type : `static`
 
 ### `fromFile()`
-Gets the configuration from a file in the resources' folder.  
-If true, search in the res/static/ folder.  
+Gets the configuration from a file in the resources' folder.
+If true, search in the res/static/ folder.
 
 #### Parameters
 

@@ -21,22 +21,22 @@ Represents an table index...
 * `?string $name = null`
 
 ### `getName()`
-Gets the index's name.  
+Gets the index's name.
 
 #### Return type : `string`
 
 ### `getColumnNames()`
-Gets the column names of this index.  
+Gets the column names of this index.
 
 #### Return type : `array`
 
 ### `isUnique()`
-Returns true if the index is an unique index.  
+Returns true if the index is an unique index.
 
 #### Return type : `bool`
 
 ### `getSql()`
-Gets the constraint's SQL.  
+Gets the constraint's SQL.
 
 #### Return type : `string`
 

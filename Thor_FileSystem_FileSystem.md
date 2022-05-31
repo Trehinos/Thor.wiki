@@ -48,7 +48,7 @@ Static utilities to control filesystem...
 #### Return type : `bool`
 
 ### `deleteIfExists()`
-Deletes a file if it exists. Do nothing otherwise.  
+Deletes a file if it exists. Do nothing otherwise.
 
 #### Parameters
 
@@ -71,7 +71,7 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `exists()`
-Returns if a file exists.  
+Returns if a file exists.
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Returns if a file exists.
 #### Return type : `bool`
 
 ### `appendIfExists()`
-Appends in a file if it exists. Do nothing otherwise (no error thrown).  
+Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Parameters
 
@@ -88,7 +88,7 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * `string $data`
 
 ### `write()`
-Writes in a file.  
+Writes in a file.
 
 #### Parameters
 
@@ -97,7 +97,7 @@ Writes in a file.
 * `bool $append = false`
 
 ### `chown()`
-Sets owner (and group) of a file.  
+Sets owner (and group) of a file.
 
 #### Parameters
 
@@ -108,7 +108,7 @@ Sets owner (and group) of a file.
 #### Return type : `bool`
 
 ### `chmod()`
-Sets a file's permissions.  
+Sets a file's permissions.
 
 #### Parameters
 
@@ -118,8 +118,8 @@ Sets a file's permissions.
 #### Return type : `bool`
 
 ### `read()`
-Reads from a file.  
-Returns null if the file doesn't exist.  
+Reads from a file.
+Returns null if the file doesn't exist.
 
 #### Parameters
 
@@ -128,7 +128,7 @@ Returns null if the file doesn't exist.
 #### Return type : `?string`
 
 ### `hasPermission()`
-Returns true if the file as the exact specified permissions.  
+Returns true if the file as the exact specified permissions.
 
 #### Parameters
 
@@ -138,8 +138,8 @@ Returns true if the file as the exact specified permissions.
 #### Return type : `?bool`
 
 ### `getExtension()`
-Returns the last part of a (*.{ext}) string.  
-Returns null if no '.' is found.  
+Returns the last part of a (*.{ext}) string.
+Returns null if no '.' is found.
 
 #### Parameters
 
@@ -148,7 +148,7 @@ Returns null if no '.' is found.
 #### Return type : `?string`
 
 ### `permissions()`
-Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.  
+Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
 #### Parameters
 
@@ -157,7 +157,7 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 #### Return type : `int|false|null`
 
 ### `permissionsString()`
-Returns a permissions string like in a `ls -la` command.  
+Returns a permissions string like in a `ls -la` command.
 
 #### Parameters
 
@@ -189,7 +189,7 @@ Returns a permissions string like in a `ls -la` command.
 #### Return type : `bool`
 
 ### `deleteIfExists()`
-Deletes a file if it exists. Do nothing otherwise.  
+Deletes a file if it exists. Do nothing otherwise.
 
 #### Parameters
 
@@ -212,7 +212,7 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `exists()`
-Returns if a file exists.  
+Returns if a file exists.
 
 #### Parameters
 
@@ -221,7 +221,7 @@ Returns if a file exists.
 #### Return type : `bool`
 
 ### `appendIfExists()`
-Appends in a file if it exists. Do nothing otherwise (no error thrown).  
+Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Parameters
 
@@ -229,7 +229,7 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * `string $data`
 
 ### `write()`
-Writes in a file.  
+Writes in a file.
 
 #### Parameters
 
@@ -238,7 +238,7 @@ Writes in a file.
 * `bool $append = false`
 
 ### `chown()`
-Sets owner (and group) of a file.  
+Sets owner (and group) of a file.
 
 #### Parameters
 
@@ -249,7 +249,7 @@ Sets owner (and group) of a file.
 #### Return type : `bool`
 
 ### `chmod()`
-Sets a file's permissions.  
+Sets a file's permissions.
 
 #### Parameters
 
@@ -259,8 +259,8 @@ Sets a file's permissions.
 #### Return type : `bool`
 
 ### `read()`
-Reads from a file.  
-Returns null if the file doesn't exist.  
+Reads from a file.
+Returns null if the file doesn't exist.
 
 #### Parameters
 
@@ -269,7 +269,7 @@ Returns null if the file doesn't exist.
 #### Return type : `?string`
 
 ### `hasPermission()`
-Returns true if the file as the exact specified permissions.  
+Returns true if the file as the exact specified permissions.
 
 #### Parameters
 
@@ -279,8 +279,8 @@ Returns true if the file as the exact specified permissions.
 #### Return type : `?bool`
 
 ### `getExtension()`
-Returns the last part of a (*.{ext}) string.  
-Returns null if no '.' is found.  
+Returns the last part of a (*.{ext}) string.
+Returns null if no '.' is found.
 
 #### Parameters
 
@@ -289,7 +289,7 @@ Returns null if no '.' is found.
 #### Return type : `?string`
 
 ### `permissions()`
-Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.  
+Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
 #### Parameters
 
@@ -298,7 +298,7 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 #### Return type : `int|false|null`
 
 ### `permissionsString()`
-Returns a permissions string like in a `ls -la` command.  
+Returns a permissions string like in a `ls -la` command.
 
 #### Parameters
 

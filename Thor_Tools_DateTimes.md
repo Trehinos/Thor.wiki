@@ -27,11 +27,11 @@ Provides some Date and Time utilities...
 #### Return type : `string`
 
 ### `getRelativeDateTime()`
-Returns a string from a DateTimeInterface, accordingly to relative time  
-between $relativeTo (default is now) and $date :  
-- `< 24h` and **today** : "H:i"  
-- `< 24h` and **yesterday** : "$yesterday H:i"  
-- `> 24h` : $dateFormat  
+Returns a string from a DateTimeInterface, accordingly to relative time
+between $relativeTo (default is now) and $date :
+- `< 24h` and **today** : "H:i"
+- `< 24h` and **yesterday** : "$yesterday H:i"
+- `> 24h` : $dateFormat
 
 #### Parameters
 
@@ -43,8 +43,8 @@ between $relativeTo (default is now) and $date :
 #### Return type : `string`
 
 ### `period()`
-Returns a DatePeriod between $start and $end with $interval interval.  
-Il $end is not specified, it will be the last day of $start's month.  
+Returns a DatePeriod between $start and $end with $interval interval.
+Il $end is not specified, it will be the last day of $start's month.
 
 #### Parameters
 
@@ -67,11 +67,11 @@ Il $end is not specified, it will be the last day of $start's month.
 #### Return type : `string`
 
 ### `getRelativeDateTime()`
-Returns a string from a DateTimeInterface, accordingly to relative time  
-between $relativeTo (default is now) and $date :  
-- `< 24h` and **today** : "H:i"  
-- `< 24h` and **yesterday** : "$yesterday H:i"  
-- `> 24h` : $dateFormat  
+Returns a string from a DateTimeInterface, accordingly to relative time
+between $relativeTo (default is now) and $date :
+- `< 24h` and **today** : "H:i"
+- `< 24h` and **yesterday** : "$yesterday H:i"
+- `> 24h` : $dateFormat
 
 #### Parameters
 
@@ -83,8 +83,8 @@ between $relativeTo (default is now) and $date :
 #### Return type : `string`
 
 ### `period()`
-Returns a DatePeriod between $start and $end with $interval interval.  
-Il $end is not specified, it will be the last day of $start's month.  
+Returns a DatePeriod between $start and $end with $interval interval.
+Il $end is not specified, it will be the last day of $start's month.
 
 #### Parameters
 

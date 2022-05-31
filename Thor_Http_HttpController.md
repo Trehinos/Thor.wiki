@@ -25,12 +25,12 @@ This abstract class is a base class for every controller of an HttpServer...
 * `Thor\Http\Server\HttpServer $httpServer`
 
 ### `getRequest()`
-Gets the request send by the client.  
+Gets the request send by the client.
 
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
 
 ### `attribute()`
-Gets an attribute from the request.  
+Gets an attribute from the request.
 
 #### Parameters
 
@@ -40,7 +40,7 @@ Gets an attribute from the request.
 #### Return type : `mixed`
 
 ### `get()`
-Gets a query parameter from the request.  
+Gets a query parameter from the request.
 
 #### Parameters
 
@@ -50,7 +50,7 @@ Gets a query parameter from the request.
 #### Return type : `array|string|null`
 
 ### `post()`
-Gets a POST parameter from the request.  
+Gets a POST parameter from the request.
 
 #### Parameters
 
@@ -60,7 +60,7 @@ Gets a POST parameter from the request.
 #### Return type : `array|string|null`
 
 ### `server()`
-Gets a SERVER attribute from the request.  
+Gets a SERVER attribute from the request.
 
 #### Parameters
 
@@ -70,7 +70,7 @@ Gets a SERVER attribute from the request.
 #### Return type : `array|string|null`
 
 ### `cookie()`
-Gets a cookie value.  
+Gets a cookie value.
 
 #### Parameters
 
@@ -80,7 +80,7 @@ Gets a cookie value.
 #### Return type : `array|string|null`
 
 ### `header()`
-Gets a header from the request.  
+Gets a header from the request.
 
 #### Parameters
 
@@ -90,7 +90,7 @@ Gets a header from the request.
 #### Return type : `array|string|null`
 
 ### `file()`
-Gets an uploaded file from the request.  
+Gets an uploaded file from the request.
 
 #### Parameters
 
@@ -99,7 +99,7 @@ Gets an uploaded file from the request.
 #### Return type : `?Thor\Http\Request\UploadedFileInterface`
 
 ### `redirect()`
-Sends a redirect response with an Uri corresponding the route name.  
+Sends a redirect response with an Uri corresponding the route name.
 
 #### Parameters
 
@@ -111,7 +111,7 @@ Sends a redirect response with an Uri corresponding the route name.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `getServer()`
-Gets the server which has executed this Controller.  
+Gets the server which has executed this Controller.
 
 #### Return type : `Thor\Http\Server\HttpServer`
 

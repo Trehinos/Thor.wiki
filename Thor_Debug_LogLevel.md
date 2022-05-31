@@ -2,7 +2,7 @@
 
 **Namespace** : `Thor\Debug\LogLevel`
 
-## INFO (dev)  
+## INFO (dev)
 Interesting events...
 ## Cases
 
