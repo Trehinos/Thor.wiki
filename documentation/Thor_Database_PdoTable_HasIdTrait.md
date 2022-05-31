@@ -1,0 +1,12 @@
+# HasIdTrait `trait`
+
+**Namesepace** : `Thor\Database\PdoTable\HasIdTrait`
+
+Adds an "id" column to a PdoRowInterface.
+
+## Public methods
+
+### function getId : ?int
+Gets the public_id of this class.
+
+

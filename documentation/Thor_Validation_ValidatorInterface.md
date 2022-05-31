@@ -1,0 +1,16 @@
+# ValidatorInterface `interface`
+
+**Namesepace** : `Thor\Validation\ValidatorInterface`
+
+Defines a way to validate data.
+
+## Public methods
+
+### function isValid : bool
+Returns true if the value is valid for this Validator.
+
+#### Parameters
+
+* mixed $value
+
+

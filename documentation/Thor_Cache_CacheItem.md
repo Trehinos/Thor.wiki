@@ -1,0 +1,31 @@
+# CacheItem `class`
+
+**Namesepace** : `Thor\Cache\CacheItem`
+
+This class represent an element of a Thor\Cache\Cache object.
+
+## Public methods
+
+### function __construct : 
+Constructs a new CacheItem.
+.
+
+#### Parameters
+
+* string $key
+* mixed $value
+* DateInterval|int|null $ttl = null
+
+### function expires : DateTimeImmutable|false
+Returns false if this item can't expire.
+
+### function hasExpired : bool
+Returns true if the item has expired.
+
+### function getKey : string
+
+
+### function getValue : mixed
+
+
+
