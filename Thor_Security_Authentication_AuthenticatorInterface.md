@@ -24,8 +24,6 @@ and `$this->isAuthenticated()` MUST return true.
 
 * `Thor\Security\Identity\IdentityInterface $identity`
 
-#### Return type : `void`
-
 ### `current()`
 Returns the identifier of the current authenticated identity.
 
@@ -33,8 +31,6 @@ Returns the identifier of the current authenticated identity.
 
 ### `quash()`
 De-authenticate the current authenticated identity.
-
-#### Return type : `void`
 
 ### `isAuthenticated()`
 Returns true if an identity is currently authenticated.

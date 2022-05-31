@@ -21,8 +21,6 @@ Represents an table index.
 * `bool $isUnique = false`
 * `?string $name = null`
 
-#### Return type : ``
-
 ### `getName()`
 Gets the index's name.
 

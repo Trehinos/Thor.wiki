@@ -81,8 +81,6 @@ Creates a new Request with some parameters as optionals.
 * `array $headers = []`
 * `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type : ``
-
 ### `encode()`
 Encodes specified data to JSON.
 

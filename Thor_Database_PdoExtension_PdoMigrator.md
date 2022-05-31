@@ -35,8 +35,6 @@ Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/data
 * `array $sqlMigrations`
 * `int $migrationIndex`
 
-#### Return type : ``
-
 ### `migrate()`
 Migrates all databases to the specified migrationIndex.  
   If $nextIndex is explicitly null, it will migrate to the last index.

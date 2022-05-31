@@ -19,8 +19,6 @@ Defines a class which performs SQL queries on a PDO connection wrapped in a PdoH
 
 * `Thor\Database\PdoExtension\PdoHandler $handler`
 
-#### Return type : ``
-
 ### `execute()`
 Executes a parameterized SQL-query with the PdoHandler.
 

@@ -18,8 +18,6 @@ Container's item default implementation.
 * `string $key`
 * `mixed $value`
 
-#### Return type : ``
-
 ### `getKey()`
 #### Return type : `string`
 

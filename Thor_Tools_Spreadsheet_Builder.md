@@ -34,8 +34,6 @@
 * `Thor\Tools\Spreadsheet\FileType $type = (...)`
 * `Thor\Tools\Spreadsheet\StyleCollection $styles = (...)`
 
-#### Return type : ``
-
 ### `spreadsheet()`
 #### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
 
@@ -53,8 +51,6 @@
 #### Parameters
 
 * `string $filename`
-
-#### Return type : `void`
 
 ### `read()`
 #### Parameters

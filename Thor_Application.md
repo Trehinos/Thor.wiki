@@ -47,8 +47,6 @@ Sets the static logger level.
 * `Thor\Debug\LogLevel $logLevel`
 * `string $logPath`
 
-#### Return type : `void`
-
 ### `getKernel()`
 Gets the kernel corresponding the $thor_kernel string.
 
@@ -65,8 +63,6 @@ Gets the kernel corresponding the $thor_kernel string.
 #### Parameters
 
 * `?Thor\KernelInterface $kernel = null`
-
-#### Return type : ``
 
 ### `create()`
 Creates the application with the configuration.
@@ -90,8 +86,6 @@ Sets the static logger level.
 * `Thor\Debug\LogLevel $logLevel`
 * `string $logPath`
 
-#### Return type : `void`
-
 ### `getKernel()`
 Gets the kernel corresponding the $thor_kernel string.
 
@@ -105,7 +99,5 @@ Gets the kernel corresponding the $thor_kernel string.
 Executes the kernel.  
   This function catches any Throwable not cached by a nested function to log it and displays it if  
   `Thor::isDev() === true`
-
-#### Return type : `void`
 
 

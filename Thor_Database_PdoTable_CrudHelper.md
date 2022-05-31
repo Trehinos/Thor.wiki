@@ -53,8 +53,6 @@ Creates a new CRUD requester to manage PdoRows
 * `string $className`
 * `Thor\Database\PdoExtension\PdoRequester $requester`
 
-#### Return type : ``
-
 ### `listAll()`
 List all rows of the entity managed by this Crud.
 

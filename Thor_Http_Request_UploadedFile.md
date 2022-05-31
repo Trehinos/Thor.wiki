@@ -61,8 +61,6 @@ to an $array[name] = UploadedFile(...).
 * `?string $clientFilename = null`
 * `?string $clientMediaType = null`
 
-#### Return type : ``
-
 ### `normalizeFiles()`
 Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
@@ -80,8 +78,6 @@ to an $array[name] = UploadedFile(...).
 #### Parameters
 
 * `string $targetPath`
-
-#### Return type : `void`
 
 ### `getSize()`
 #### Return type : `?int`

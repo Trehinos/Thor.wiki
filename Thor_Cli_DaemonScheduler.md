@@ -45,8 +45,6 @@ Creates the DaemonScheduler with the specified configuration.
 
 * `array $daemons`
 
-#### Return type : ``
-
 ### `create()`
 Creates the DaemonScheduler with the daemons' configuration.
 
@@ -64,8 +62,6 @@ Creates the DaemonScheduler with the specified configuration.
 ### `execute()`
 Executed by the entry point `thor/bin/daemons.php`.  
   Usage : php thor/bin/daemons.php [daemonName]
-
-#### Return type : `void`
 
 ### `executeDaemon()`
 Executes the specified daemon.

@@ -78,8 +78,6 @@ Locate the cursor at the specified row ($y) and column ($x).
 ## Public methods
 
 ### `resolves()`
-#### Return type : `void`
-
 ### `moveUp()`
 Moves the cursor up.
 

@@ -48,8 +48,6 @@ Verify if a password correspond a hash.
 * `string $algo = "argon2id"`
 * `array $options = []`
 
-#### Return type : ``
-
 ### `hashPassword()`
 Hash a password and returns the hash.
 

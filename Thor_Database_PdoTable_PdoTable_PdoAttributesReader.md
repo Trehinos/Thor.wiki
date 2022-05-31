@@ -56,8 +56,6 @@ Returns attributes of the specified class.
 
 * `string $classname`
 
-#### Return type : ``
-
 ### `getAttributes()`
 Returns attributes of the read class.
 

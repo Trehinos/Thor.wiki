@@ -39,12 +39,8 @@ Does not invalidate the cookie, so a start() may retrieve the original data.
 ### `abort()`
 Rollbacks changes and terminate the session.
 
-#### Return type : `void`
-
 ### `rollback()`
 Rollbacks changes without terminate the session.
-
-#### Return type : `void`
 
 ### `start()`
 Starts a session if not started. If $regenerateId is true, it creates a new session ID.
@@ -53,24 +49,16 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 
 * `bool $regenerateId = false`
 
-#### Return type : `void`
-
 ### `delete()`
 Deletes all data in session, commit, and delete the session cookie.
 Then start a session with a new ID.
-
-#### Return type : `void`
 
 ### `clear()`
 Clears the current session.
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
-#### Return type : `void`
-
 ### `commit()`
 Writes changes in SESSION and terminate the session.
-
-#### Return type : `void`
 
 ### `remove()`
 Removes and unsets one element in session.
@@ -79,8 +67,6 @@ Removes and unsets one element in session.
 
 * `string $name`
 
-#### Return type : `void`
-
 ### `write()`
 Sets an element in session
 
@@ -88,8 +74,6 @@ Sets an element in session
 
 * `string $name`
 * `mixed $value`
-
-#### Return type : `void`
 
 ### `read()`
 Reads an element from session.  
@@ -108,12 +92,8 @@ Reads an element from session.
 ### `abort()`
 Rollbacks changes and terminate the session.
 
-#### Return type : `void`
-
 ### `rollback()`
 Rollbacks changes without terminate the session.
-
-#### Return type : `void`
 
 ### `start()`
 Starts a session if not started. If $regenerateId is true, it creates a new session ID.
@@ -122,24 +102,16 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 
 * `bool $regenerateId = false`
 
-#### Return type : `void`
-
 ### `delete()`
 Deletes all data in session, commit, and delete the session cookie.
 Then start a session with a new ID.
-
-#### Return type : `void`
 
 ### `clear()`
 Clears the current session.
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
-#### Return type : `void`
-
 ### `commit()`
 Writes changes in SESSION and terminate the session.
-
-#### Return type : `void`
 
 ### `remove()`
 Removes and unsets one element in session.
@@ -148,8 +120,6 @@ Removes and unsets one element in session.
 
 * `string $name`
 
-#### Return type : `void`
-
 ### `write()`
 Sets an element in session
 
@@ -157,8 +127,6 @@ Sets an element in session
 
 * `string $name`
 * `mixed $value`
-
-#### Return type : `void`
 
 ### `read()`
 Reads an element from session.  

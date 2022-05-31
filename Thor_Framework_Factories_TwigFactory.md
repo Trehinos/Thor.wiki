@@ -41,8 +41,6 @@ A factory to create the Twig Environment from configuration.
 
 * `Thor\Configuration\Configuration $twigConfig`
 
-#### Return type : ``
-
 ### `createTwigFromConfiguration()`
 #### Parameters
 

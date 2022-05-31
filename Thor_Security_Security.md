@@ -26,8 +26,6 @@ Security constructor.
 * `Thor\Security\Authentication\AuthenticatorInterface $authenticator`
 * `array $firewalls = []`
 
-#### Return type : ``
-
 ### `getFirewalls()`
 #### Return type : `array`
 
@@ -35,8 +33,6 @@ Security constructor.
 #### Parameters
 
 * `Thor\Security\Firewall $firewall`
-
-#### Return type : `void`
 
 ### `getAuthenticator()`
 #### Return type : `Thor\Security\Authentication\AuthenticatorInterface`

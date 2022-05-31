@@ -27,25 +27,15 @@ commit() is explicitly called.
 * `Thor\Database\PdoExtension\PdoHandler $handler`
 * `bool $autoTransaction = true`
 
-#### Return type : ``
-
 ### `__destruct()`
-#### Return type : ``
-
 ### `begin()`
 Sends a beginTransaction() to PDO.
-
-#### Return type : `void`
 
 ### `commit()`
 Sends a commit() to PDO.
 
-#### Return type : `void`
-
 ### `rollback()`
 Sends a rollBack() to PDO.
-
-#### Return type : `void`
 
 ### `execute()`
 Executes a parameterized SQL-query with the PdoHandler.

@@ -129,8 +129,6 @@
 
 * `array $data = []`
 
-#### Return type : ``
-
 ### `combine()`
 #### Parameters
 
@@ -173,8 +171,6 @@
 
 * `array $data`
 
-#### Return type : `void`
-
 ### `toArray()`
 #### Return type : `array`
 
@@ -198,14 +194,10 @@
 * `mixed $offset`
 * `mixed $value`
 
-#### Return type : `void`
-
 ### `offsetUnset()`
 #### Parameters
 
 * `mixed $offset`
-
-#### Return type : `void`
 
 ### `count()`
 #### Parameters
@@ -218,8 +210,6 @@
 #### Return type : `mixed`
 
 ### `next()`
-#### Return type : `void`
-
 ### `key()`
 #### Return type : `string|int`
 
@@ -227,8 +217,6 @@
 #### Return type : `bool`
 
 ### `rewind()`
-#### Return type : `void`
-
 ### `changeKeyCase()`
 #### Parameters
 
@@ -535,8 +523,6 @@
 
 * `Thor\Structures\Collection\SortOrder $sortOrder = (...)`
 * `Thor\Structures\Collection\SortFlag $sortFlag = (...)`
-
-#### Return type : `void`
 
 ### `pop()`
 #### Return type : `mixed`

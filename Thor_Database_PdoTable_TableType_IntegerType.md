@@ -17,8 +17,6 @@
 
 * `int $size = 10`
 
-#### Return type : ``
-
 ### `toPhpValue()`
 #### Parameters
 

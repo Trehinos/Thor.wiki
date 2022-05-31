@@ -50,8 +50,6 @@ This static function returns a new WebKernel with specified configuration.
 ### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
 
-#### Return type : `void`
-
 
 ## Public methods
 
@@ -59,8 +57,6 @@ This function exit the program if PHP is run from Cli context.
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
-
-#### Return type : ``
 
 ### `create()`
 This function return a new kernel.  
@@ -89,15 +85,11 @@ Makes the WebServer handle the ServerRequestInterface and returns its ResponseIn
 ### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
 
-#### Return type : `void`
-
 ### `execute()`
 This method executes the HttpKernel :
 1. Load a ServerRequestInterface from the globals,
 2. Let the HttpServer handle it (security, controller, etc),
 3. Uses the returned ResponseInterface to send the response.
-
-#### Return type : `void`
 
 
 ## Protected methods

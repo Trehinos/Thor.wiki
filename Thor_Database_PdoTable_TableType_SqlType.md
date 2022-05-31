@@ -17,8 +17,6 @@
 
 * `string $sqlType = "VARCHAR"`
 
-#### Return type : ``
-
 ### `toPhpValue()`
 #### Parameters
 

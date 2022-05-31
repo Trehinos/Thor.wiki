@@ -30,8 +30,6 @@ Base controller for web context.
 
 * `Thor\Web\WebServer $webServer`
 
-#### Return type : ``
-
 ### `hasMessages()`
 #### Return type : `bool`
 
@@ -40,8 +38,6 @@ Base controller for web context.
 
 * `string $languageKey`
 * `string $hint = ""`
-
-#### Return type : `void`
 
 ### `getServer()`
 #### Return type : `Thor\Web\WebServer`
@@ -53,8 +49,6 @@ Base controller for web context.
 * `string $title = ""`
 * `string $type = "info"`
 * `string $muted = ""`
-
-#### Return type : `void`
 
 ### `getMessages()`
 #### Return type : `array`

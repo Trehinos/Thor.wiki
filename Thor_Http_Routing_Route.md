@@ -34,8 +34,6 @@ Describes a route.
 * `?string $controllerMethod = null`
 * `?Thor\Security\Authorization\Authorization $authorization = null`
 
-#### Return type : ``
-
 ### `getRouteName()`
 The name of this route.
 
@@ -48,16 +46,12 @@ Sets the class to instantiate when this route matches the request.
 
 * `?string $controllerClass`
 
-#### Return type : `void`
-
 ### `setControllerMethod()`
 Sets the method to execute when this route matches the request.
 
 #### Parameters
 
 * `?string $controllerMethod`
-
-#### Return type : `void`
 
 ### `matches()`
 Returns true if this route matches the specified path.

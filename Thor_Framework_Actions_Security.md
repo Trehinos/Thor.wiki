@@ -42,8 +42,6 @@ WebController of security routes (login, check and logout).
 
 * `Thor\Web\WebServer $webServer`
 
-#### Return type : ``
-
 ### `hasMessages()`
 #### Return type : `bool`
 
@@ -52,8 +50,6 @@ WebController of security routes (login, check and logout).
 
 * `string $languageKey`
 * `string $hint = ""`
-
-#### Return type : `void`
 
 ### `getServer()`
 #### Return type : `Thor\Web\WebServer`
@@ -65,8 +61,6 @@ WebController of security routes (login, check and logout).
 * `string $title = ""`
 * `string $type = "info"`
 * `string $muted = ""`
-
-#### Return type : `void`
 
 ### `getMessages()`
 #### Return type : `array`

@@ -27,8 +27,6 @@ In this case, `$router->errorRoute` stays null.
 
 * `array $routes`
 
-#### Return type : ``
-
 ### `getUrl()`
 #### Parameters
 

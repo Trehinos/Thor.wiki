@@ -45,8 +45,6 @@ Construct a new Command in a CliKernel.
 * `array $args`
 * `Thor\Cli\CliKernel $cli`
 
-#### Return type : ``
-
 ### `getArgs()`
 Get arguments of this command with values from the command line.
 
@@ -64,8 +62,6 @@ Set an argument of this command.
 
 * `string $arg`
 * `string|bool $value = true`
-
-#### Return type : `void`
 
 ### `get()`
 Get an argument of this command.
@@ -96,8 +92,6 @@ Display this command's usage.
 
 * `?string $name = null`
 
-#### Return type : `void`
-
 ### `help()`
 Display this command's help.  
   Uses CliKernel->displayCommandDescription().
@@ -105,7 +99,5 @@ Display this command's help.
 #### Parameters
 
 * `?string $name = null`
-
-#### Return type : `void`
 
 

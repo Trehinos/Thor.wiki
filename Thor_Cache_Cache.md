@@ -39,8 +39,6 @@ Construct a memory cache.
 
 * `DateInterval|int|null $defaultTtl = null`
 
-#### Return type : ``
-
 ### `get()`
 #### Parameters
 

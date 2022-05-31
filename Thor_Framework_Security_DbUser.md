@@ -78,21 +78,15 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 * `array $parameters = []`
 * `?string $public_id = null`
 
-#### Return type : ``
-
 ### `setUsername()`
 #### Parameters
 
 * `string $username`
 
-#### Return type : `void`
-
 ### `setPwdHashFrom()`
 #### Parameters
 
 * `string $clearPassword`
-
-#### Return type : `void`
 
 ### `getIdentifier()`
 #### Return type : `string`
@@ -121,14 +115,10 @@ Returns true if the specified clear password correspond this user's password.
 
 * `string $permission`
 
-#### Return type : `void`
-
 ### `removePermission()`
 #### Parameters
 
 * `string $permission`
-
-#### Return type : `void`
 
 ### `getPermissions()`
 #### Return type : `array`
@@ -138,15 +128,11 @@ Returns true if the specified clear password correspond this user's password.
 
 * `array $permissions`
 
-#### Return type : `void`
-
 ### `setParameter()`
 #### Parameters
 
 * `string $key`
 * `mixed $value`
-
-#### Return type : `void`
 
 ### `getParameter()`
 #### Parameters
@@ -191,8 +177,6 @@ This method hydrates the object from the $pdoArray array.
 * `array $pdoArray`
 * `bool $fromDb = false`
 
-#### Return type : `void`
-
 ### `getPrimary()`
 #### Return type : `array`
 
@@ -201,8 +185,6 @@ This method hydrates the object from the $pdoArray array.
 
 ### `reset()`
 Sets the PdoRowTrait SQL table row primary key  as synced with the DB
-
-#### Return type : `void`
 
 ### `getPrimaryString()`
 #### Return type : `string`
@@ -214,8 +196,6 @@ Sets primary key(s).
 
 * `array $primary`
 
-#### Return type : `void`
-
 ### `getPublicId()`
 Gets the public_id of this class.
 
@@ -223,7 +203,5 @@ Gets the public_id of this class.
 
 ### `generatePublicId()`
 Generates a new GUID formatted public_id..
-
-#### Return type : `void`
 
 

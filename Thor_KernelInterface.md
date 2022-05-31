@@ -59,6 +59,4 @@ It SHOULD load a configuration file and use it to instantiate the Kernel.
 ### `execute()`
 Executes the process.
 
-#### Return type : `void`
-
 

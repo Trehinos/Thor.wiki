@@ -18,8 +18,6 @@
 * `int $size = 255`
 * `string $sqlType = "VARCHAR"`
 
-#### Return type : ``
-
 ### `toPhpValue()`
 #### Parameters
 

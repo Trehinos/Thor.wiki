@@ -41,8 +41,6 @@ System is unusable.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `alert()`
 Action must be taken immediately.  
   Example: Entire website down, database unavailable, etc. This should
@@ -53,8 +51,6 @@ trigger the SMS alerts and wake you up.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `critical()`
 Critical conditions.  
   Example: Application component unavailable, unexpected exception.
@@ -64,8 +60,6 @@ Critical conditions.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `error()`
 Runtime errors that do not require immediate action but should typically
 be logged and monitored.
@@ -74,8 +68,6 @@ be logged and monitored.
 
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 ### `warning()`
 Exceptional occurrences that are not errors.  
@@ -87,8 +79,6 @@ that are not necessarily wrong.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `notice()`
 Normal but significant events.
 
@@ -96,8 +86,6 @@ Normal but significant events.
 
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 ### `info()`
 Interesting events.  
@@ -108,8 +96,6 @@ Interesting events.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `debug()`
 Detailed debug information.
 
@@ -117,8 +103,6 @@ Detailed debug information.
 
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 ### `log()`
 Logs with an arbitrary level.
@@ -128,7 +112,5 @@ Logs with an arbitrary level.
 * `Thor\Debug\LogLevel $level`
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 

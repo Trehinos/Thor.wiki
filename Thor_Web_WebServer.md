@@ -39,8 +39,6 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 * `Thor\Configuration\Configuration $language`
 * `?Twig\Environment $twig = null`
 
-#### Return type : ``
-
 ### `getTwig()`
 Gets the Twig Environment of the server.
 
@@ -94,8 +92,6 @@ Sets the security context of the server.
 #### Parameters
 
 * `?Thor\Security\SecurityInterface $security`
-
-#### Return type : `void`
 
 ### `getSecurity()`
 Returns the security context of the server.

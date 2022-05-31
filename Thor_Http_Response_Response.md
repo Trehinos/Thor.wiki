@@ -70,8 +70,6 @@ Creates a Response from its status.
 * `Thor\Stream\StreamInterface $body`
 * `Thor\Http\Response\HttpStatus $status`
 
-#### Return type : ``
-
 ### `create()`
 Creates a new Response with default parameters.
 

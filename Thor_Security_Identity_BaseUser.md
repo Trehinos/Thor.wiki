@@ -30,8 +30,6 @@ This implementation of identity provide a simple User with username as identity 
 * `array $permissions = []`
 * `array $parameters = []`
 
-#### Return type : ``
-
 ### `getIdentifier()`
 #### Return type : `string`
 
@@ -39,8 +37,6 @@ This implementation of identity provide a simple User with username as identity 
 #### Parameters
 
 * `string $username`
-
-#### Return type : `void`
 
 ### `isPassword()`
 Returns true if the specified clear password correspond this user's password.
@@ -66,14 +62,10 @@ Returns true if the specified clear password correspond this user's password.
 
 * `string $permission`
 
-#### Return type : `void`
-
 ### `removePermission()`
 #### Parameters
 
 * `string $permission`
-
-#### Return type : `void`
 
 ### `getPermissions()`
 #### Return type : `array`
@@ -83,15 +75,11 @@ Returns true if the specified clear password correspond this user's password.
 
 * `array $permissions`
 
-#### Return type : `void`
-
 ### `setParameter()`
 #### Parameters
 
 * `string $key`
 * `mixed $value`
-
-#### Return type : `void`
 
 ### `getParameter()`
 #### Parameters

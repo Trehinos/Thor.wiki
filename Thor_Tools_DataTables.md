@@ -22,8 +22,6 @@ Bridge for DataTables and PdoTable.
 * `array $columns = []`
 * `array $formatters = []`
 
-#### Return type : ``
-
 ### `process()`
 #### Parameters
 

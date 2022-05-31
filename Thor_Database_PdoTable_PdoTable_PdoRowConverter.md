@@ -49,8 +49,6 @@ This class is made to convert various forms of data around PdoRowInterface.
 
 * `Thor\Database\PdoTable\PdoTable\PdoRowInterface $pdoRow`
 
-#### Return type : ``
-
 ### `fromJson()`
 #### Parameters
 

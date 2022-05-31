@@ -101,8 +101,6 @@ cannot guarantee writing to stream destinations.
 
 * `string $targetPath`
 
-#### Return type : `void`
-
 ### `getSize()`
 Retrieve the file size.  
   Implementations SHOULD return the value stored in the "size" key of

@@ -28,8 +28,6 @@ Default base implementation of MessageInterface.
 * `array $headers`
 * `Thor\Stream\StreamInterface $body`
 
-#### Return type : ``
-
 ### `getProtocolVersion()`
 #### Return type : `Thor\Http\ProtocolVersion`
 

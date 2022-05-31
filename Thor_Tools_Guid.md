@@ -40,8 +40,6 @@
 
 * `int $size = 16`
 
-#### Return type : ``
-
 ### `get()`
 #### Return type : `string`
 

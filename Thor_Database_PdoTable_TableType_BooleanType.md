@@ -19,8 +19,6 @@
 * `string $sqlTrue = "1"`
 * `string $sqlFalse = "0"`
 
-#### Return type : ``
-
 ### `toPhpValue()`
 #### Parameters
 

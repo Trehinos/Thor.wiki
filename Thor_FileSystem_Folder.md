@@ -55,8 +55,6 @@ Copies the specified path to $dest.
 * `string $path`
 * `string $dest`
 
-#### Return type : `void`
-
 ### `mapFiles()`
 Performs an operation on each file in the $path folder. Recursively.
 
@@ -66,8 +64,6 @@ Performs an operation on each file in the $path folder. Recursively.
 * `callable $mappedFunction`
 * `mixed $functionArguments = ""`
 
-#### Return type : `void`
-
 ### `createIfNotExists()`
 Creates (a) folder(s) recursively if the path does not exist.
 
@@ -76,8 +72,6 @@ Creates (a) folder(s) recursively if the path does not exist.
 * `string $name`
 * `int $permissions = 511`
 * `?string $user = null`
-
-#### Return type : `void`
 
 ### `fileList()`
 #### Parameters
@@ -120,8 +114,6 @@ Copies the specified path to $dest.
 * `string $path`
 * `string $dest`
 
-#### Return type : `void`
-
 ### `mapFiles()`
 Performs an operation on each file in the $path folder. Recursively.
 
@@ -131,8 +123,6 @@ Performs an operation on each file in the $path folder. Recursively.
 * `callable $mappedFunction`
 * `mixed $functionArguments = ""`
 
-#### Return type : `void`
-
 ### `createIfNotExists()`
 Creates (a) folder(s) recursively if the path does not exist.
 
@@ -141,8 +131,6 @@ Creates (a) folder(s) recursively if the path does not exist.
 * `string $name`
 * `int $permissions = 511`
 * `?string $user = null`
-
-#### Return type : `void`
 
 ### `fileList()`
 #### Parameters

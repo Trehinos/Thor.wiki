@@ -31,8 +31,6 @@
 * `string $name`
 * `PhpOffice\PhpSpreadsheet\Style\Color $color`
 
-#### Return type : `void`
-
 ### `createStyle()`
 #### Parameters
 
@@ -59,8 +57,6 @@
 * `?PhpOffice\PhpSpreadsheet\Style\Fill $fill = null`
 * `?PhpOffice\PhpSpreadsheet\Style\Borders $borders = null`
 
-#### Return type : ``
-
 ### `color()`
 #### Parameters
 
@@ -74,14 +70,10 @@
 * `string $name`
 * `PhpOffice\PhpSpreadsheet\Style\Color $color`
 
-#### Return type : `void`
-
 ### `apply()`
 #### Parameters
 
 * `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
-
-#### Return type : `void`
 
 ### `createStyle()`
 #### Parameters

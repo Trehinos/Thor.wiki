@@ -42,8 +42,6 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 * `array $primary`
 * `Thor\Database\PdoExtension\PdoRequester $requester`
 
-#### Return type : ``
-
 ### `listAll()`
 #### Return type : `array`
 

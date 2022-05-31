@@ -40,8 +40,6 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 * `Thor\Database\PdoExtension\PdoCollection $pdoCollection`
 * `Thor\Configuration\Configuration $language`
 
-#### Return type : ``
-
 ### `getRequest()`
 Gets the served request.
 
@@ -90,8 +88,6 @@ Sets the security context of the server.
 #### Parameters
 
 * `?Thor\Security\SecurityInterface $security`
-
-#### Return type : `void`
 
 ### `getSecurity()`
 Returns the security context of the server.

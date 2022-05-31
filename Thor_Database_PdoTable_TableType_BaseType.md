@@ -18,8 +18,6 @@
 * `string $sqlType`
 * `string $phpType`
 
-#### Return type : ``
-
 ### `phpType()`
 #### Return type : `string`
 

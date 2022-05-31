@@ -98,8 +98,6 @@ Gets the configuration from a file in the resources' folder.
 
 * `?string $thorKernel = null`
 
-#### Return type : ``
-
 ### `thorKernel()`
 #### Return type : `?string`
 
@@ -174,14 +172,10 @@ Gets the configuration from a file in the resources' folder.
 
 * `mixed $key`
 
-#### Return type : ``
-
 ### `offsetGet()`
 #### Parameters
 
 * `mixed $key`
-
-#### Return type : ``
 
 ### `offsetSet()`
 #### Parameters
@@ -189,113 +183,69 @@ Gets the configuration from a file in the resources' folder.
 * `mixed $key`
 * `mixed $value`
 
-#### Return type : ``
-
 ### `offsetUnset()`
 #### Parameters
 
 * `mixed $key`
-
-#### Return type : ``
 
 ### `append()`
 #### Parameters
 
 * `mixed $value`
 
-#### Return type : ``
-
 ### `getArrayCopy()`
-#### Return type : ``
-
 ### `count()`
-#### Return type : ``
-
 ### `getFlags()`
-#### Return type : ``
-
 ### `setFlags()`
 #### Parameters
 
 * `int $flags`
-
-#### Return type : ``
 
 ### `asort()`
 #### Parameters
 
 * `int $flags = 0`
 
-#### Return type : ``
-
 ### `ksort()`
 #### Parameters
 
 * `int $flags = 0`
-
-#### Return type : ``
 
 ### `uasort()`
 #### Parameters
 
 * `callable $callback`
 
-#### Return type : ``
-
 ### `uksort()`
 #### Parameters
 
 * `callable $callback`
 
-#### Return type : ``
-
 ### `natsort()`
-#### Return type : ``
-
 ### `natcasesort()`
-#### Return type : ``
-
 ### `unserialize()`
 #### Parameters
 
 * `string $data`
 
-#### Return type : ``
-
 ### `serialize()`
-#### Return type : ``
-
 ### `__serialize()`
-#### Return type : ``
-
 ### `__unserialize()`
 #### Parameters
 
 * `array $data`
 
-#### Return type : ``
-
 ### `getIterator()`
-#### Return type : ``
-
 ### `exchangeArray()`
 #### Parameters
 
 * `object|array $array`
-
-#### Return type : ``
 
 ### `setIteratorClass()`
 #### Parameters
 
 * `string $iteratorClass`
 
-#### Return type : ``
-
 ### `getIteratorClass()`
-#### Return type : ``
-
 ### `__debugInfo()`
-#### Return type : ``
-
 

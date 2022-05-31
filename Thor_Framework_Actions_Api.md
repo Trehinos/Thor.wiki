@@ -29,8 +29,6 @@ HttpController to test the api.php entry point.
 
 * `Thor\Http\Server\HttpServer $httpServer`
 
-#### Return type : ``
-
 ### `getRequest()`
 Gets the request send by the client.
 

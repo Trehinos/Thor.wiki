@@ -29,8 +29,6 @@
 
 * `Thor\Web\WebServer $webServer`
 
-#### Return type : ``
-
 ### `asset()`
 #### Parameters
 
@@ -47,8 +45,6 @@
 * `string $languageKey`
 * `string $hint = ""`
 
-#### Return type : `void`
-
 ### `getServer()`
 #### Return type : `Thor\Web\WebServer`
 
@@ -59,8 +55,6 @@
 * `string $title = ""`
 * `string $type = "info"`
 * `string $muted = ""`
-
-#### Return type : `void`
 
 ### `getMessages()`
 #### Return type : `array`

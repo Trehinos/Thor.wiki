@@ -41,8 +41,6 @@ Instantiate a Daemon from an array.
 ## Public methods
 
 ### `execute()`
-#### Return type : `void`
-
 ### `__construct()`
 Construct a new Daemon.
 
@@ -53,8 +51,6 @@ Construct a new Daemon.
 * `string $startHi = "000000"`
 * `string $endHi = "235959"`
 * `bool $enabled = false`
-
-#### Return type : ``
 
 ### `instantiate()`
 Instantiate a Daemon from an array.  
@@ -115,7 +111,5 @@ and throws it again.
 
 * `Thor\Cli\DaemonState $state`
 * `bool $force = false`
-
-#### Return type : `void`
 
 

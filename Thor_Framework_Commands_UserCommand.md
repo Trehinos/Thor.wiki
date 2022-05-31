@@ -51,34 +51,22 @@ Get arguments of this command with values from the command line.
 * `array $args`
 * `Thor\Cli\CliKernel $kernel`
 
-#### Return type : ``
-
 ### `createUser()`
 Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
 
-#### Return type : `void`
-
 ### `editUser()`
 Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
-
-#### Return type : `void`
 
 ### `guardPid()`
 #### Parameters
 
 * `?string $pid`
 
-#### Return type : ``
-
 ### `deleteUser()`
 Thor\Framework user/delete -pid PID
 
-#### Return type : `void`
-
 ### `listUsers()`
 Thor\Framework user/list [-search SEARCH_STRING]
-
-#### Return type : `void`
 
 ### `getArgs()`
 Get arguments of this command with values from the command line.
@@ -97,8 +85,6 @@ Set an argument of this command.
 
 * `string $arg`
 * `string|bool $value = true`
-
-#### Return type : `void`
 
 ### `get()`
 Get an argument of this command.
@@ -129,8 +115,6 @@ Display this command's usage.
 
 * `?string $name = null`
 
-#### Return type : `void`
-
 ### `help()`
 Display this command's help.  
   Uses CliKernel->displayCommandDescription().
@@ -138,7 +122,5 @@ Display this command's help.
 #### Parameters
 
 * `?string $name = null`
-
-#### Return type : `void`
 
 

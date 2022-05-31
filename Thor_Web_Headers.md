@@ -33,8 +33,6 @@
 ## Public methods
 
 ### `__construct()`
-#### Return type : ``
-
 ### `create()`
 #### Parameters
 

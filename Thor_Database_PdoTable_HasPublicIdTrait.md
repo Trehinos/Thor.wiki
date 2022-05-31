@@ -19,6 +19,4 @@ Gets the public_id of this class.
 ### `generatePublicId()`
 Generates a new GUID formatted public_id..
 
-#### Return type : `void`
-
 

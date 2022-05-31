@@ -18,8 +18,6 @@
 * `Thor\Structures\Collection\Collection $pdoArray`
 * `?Thor\Tools\Spreadsheet\Builder $builder = null`
 
-#### Return type : ``
-
 ### `toXlsx()`
 #### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
 
@@ -31,7 +29,5 @@
 #### Parameters
 
 * `int $options = 0`
-
-#### Return type : `void`
 
 

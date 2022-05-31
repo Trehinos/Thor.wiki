@@ -77,8 +77,6 @@ Creates a new Request with some parameters as optionals.
 * `array $serverParams = []`
 * `array $uploadedFiles = []`
 
-#### Return type : ``
-
 ### `getServerParams()`
 #### Return type : `array`
 

@@ -101,8 +101,6 @@ Static method to generate SQL without a Criteria instantiation.
 * `array $criteria = []`
 * `string $glue = "AND"`
 
-#### Return type : ``
-
 ### `getWhere()`
 Returns a WHERE statement for the specified Criteria.
 

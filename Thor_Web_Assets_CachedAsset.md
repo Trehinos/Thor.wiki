@@ -37,8 +37,6 @@
 * `string $cacheHostPath = ""`
 * `string $cacheFilePath = ""`
 
-#### Return type : ``
-
 ### `hasExpired()`
 Returns true if the item has expired.
 
@@ -48,14 +46,10 @@ Returns true if the item has expired.
 #### Return type : `string`
 
 ### `cache()`
-#### Return type : `void`
-
 ### `getFilename()`
 #### Return type : `string`
 
 ### `setNode()`
-#### Return type : `void`
-
 ### `getContent()`
 #### Return type : `string`
 
@@ -70,8 +64,6 @@ Returns true if the item has expired.
 
 * `string $name`
 * `string|bool|null $value`
-
-#### Return type : `void`
 
 ### `getAttributes()`
 #### Return type : `array`
@@ -88,8 +80,6 @@ Returns true if the item has expired.
 
 * `Thor\Web\Node $node`
 
-#### Return type : `void`
-
 ### `getName()`
 #### Return type : `string`
 
@@ -97,8 +87,6 @@ Returns true if the item has expired.
 #### Parameters
 
 * `string $name`
-
-#### Return type : `void`
 
 ### `getData()`
 #### Return type : `string`
@@ -113,8 +101,6 @@ Returns true if the item has expired.
 #### Parameters
 
 * `mixed $data`
-
-#### Return type : `void`
 
 
 ## Public properties

@@ -92,8 +92,6 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * `string $name`
 * `string $data`
 
-#### Return type : `void`
-
 ### `write()`
 Writes in a file.
 
@@ -102,8 +100,6 @@ Writes in a file.
 * `string $name`
 * `string $data`
 * `bool $append = false`
-
-#### Return type : `void`
 
 ### `chown()`
 Sets owner (and group) of a file.
@@ -237,8 +233,6 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * `string $name`
 * `string $data`
 
-#### Return type : `void`
-
 ### `write()`
 Writes in a file.
 
@@ -247,8 +241,6 @@ Writes in a file.
 * `string $name`
 * `string $data`
 * `bool $append = false`
-
-#### Return type : `void`
 
 ### `chown()`
 Sets owner (and group) of a file.

@@ -16,8 +16,6 @@ Filters strings corresponding a regular expression.
 
 * `string $regExp = ".*"`
 
-#### Return type : ``
-
 ### `filter()`
 #### Parameters
 

@@ -24,8 +24,6 @@ A class to control Cli output.
 ### `__construct()`
 Constructs a new Console with default mode.
 
-#### Return type : ``
-
 ### `mode()`
 Changes Foreground and Background colors.
 
@@ -37,8 +35,6 @@ Changes Foreground and Background colors.
 
 ### `__destruct()`
 Reset the cursor
-
-#### Return type : ``
 
 ### `color()`
 Change Foreground color.

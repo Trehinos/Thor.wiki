@@ -22,8 +22,6 @@ Default HTTP security context.
 * `Thor\Database\PdoExtension\PdoRequester $requester`
 * `array $firewalls = []`
 
-#### Return type : ``
-
 ### `getFirewalls()`
 #### Return type : `array`
 
@@ -31,8 +29,6 @@ Default HTTP security context.
 #### Parameters
 
 * `Thor\Security\Firewall $firewall`
-
-#### Return type : `void`
 
 ### `getAuthenticator()`
 #### Return type : `Thor\Security\Authentication\AuthenticatorInterface`

@@ -59,8 +59,6 @@ Creates a new Request with some parameters as optionals.
 * `Thor\Http\Request\HttpMethod $method`
 * `thor\Http\UriInterface $target`
 
-#### Return type : ``
-
 ### `create()`
 Creates a new Request with some parameters as optionals.
 

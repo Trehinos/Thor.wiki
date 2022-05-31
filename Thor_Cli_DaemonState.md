@@ -31,8 +31,6 @@ this method is used to update the daemon state.
 
 * `Thor\Cli\Daemon $daemon`
 
-#### Return type : ``
-
 ### `getFileName()`
 Gets the configuration filepath of the daemon bound with this state object.
 
@@ -52,17 +50,11 @@ this method is used to update the daemon state.
 
 * `?string $pid`
 
-#### Return type : `void`
-
 ### `load()`
 Loads the current state of the daemon from state file.
 
-#### Return type : `void`
-
 ### `write()`
 Writes the state of the daemon in the state file.
-
-#### Return type : `void`
 
 ### `error()`
 Sets the error field. Set to null to disable error.
@@ -70,8 +62,6 @@ Sets the error field. Set to null to disable error.
 #### Parameters
 
 * `?string $errorMessage`
-
-#### Return type : `void`
 
 ### `getError()`
 Gets the last error of this daemon.
@@ -85,8 +75,6 @@ Sets the running state of the daemon.
 #### Parameters
 
 * `bool $running`
-
-#### Return type : `void`
 
 ### `isRunning()`
 Returns true if the daemon is now running.
@@ -106,15 +94,11 @@ Sets the lastRun field.
 
 * `?DateTime $lastRun`
 
-#### Return type : `void`
-
 ### `setNextRun()`
 Sets the lastRun field.
 
 #### Parameters
 
 * `?DateTime $nextRun`
-
-#### Return type : `void`
 
 

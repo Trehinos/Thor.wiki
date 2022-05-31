@@ -27,8 +27,6 @@
 * `string $name`
 * `string|bool|null $value`
 
-#### Return type : `void`
-
 ### `getAttributes()`
 #### Return type : `array`
 
@@ -44,8 +42,6 @@
 
 * `Thor\Web\Node $node`
 
-#### Return type : `void`
-
 ### `getName()`
 #### Return type : `string`
 
@@ -53,8 +49,6 @@
 #### Parameters
 
 * `string $name`
-
-#### Return type : `void`
 
 ### `getData()`
 #### Return type : `string`
@@ -69,7 +63,5 @@
 #### Parameters
 
 * `mixed $data`
-
-#### Return type : `void`
 
 

@@ -16,8 +16,6 @@
 * `string $key`
 * `mixed $value`
 
-#### Return type : `void`
-
 ### `getParameter()`
 #### Parameters
 

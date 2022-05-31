@@ -21,8 +21,6 @@ to specify the corresponding table name, primary keys and auto-increment.
 * `array $primary = []`
 * `?string $auto = null`
 
-#### Return type : ``
-
 ### `getTableName()`
 Returns the SQL table name.
 

@@ -39,8 +39,6 @@ Transforms a ['Header' => value] array to an array :
 ## Public methods
 
 ### `__construct()`
-#### Return type : ``
-
 ### `sendRequest()`
 Sends the specified request and returns the server's response.
 
@@ -81,6 +79,4 @@ Returns the CurlHandle of this client.
 #### Return type : `CurlHandle`
 
 ### `__destruct()`
-#### Return type : ``
-
 

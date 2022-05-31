@@ -54,8 +54,6 @@ Construct a new Daemon.
 * `string $endHi = "235959"`
 * `bool $enabled = false`
 
-#### Return type : ``
-
 ### `instantiate()`
 Instantiate a Daemon from an array.  
   The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
@@ -116,11 +114,7 @@ and throws it again.
 * `Thor\Cli\DaemonState $state`
 * `bool $force = false`
 
-#### Return type : `void`
-
 ### `execute()`
 Executes the process.
-
-#### Return type : `void`
 
 

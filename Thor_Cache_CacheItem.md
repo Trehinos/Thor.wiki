@@ -25,8 +25,6 @@ Constructs a new CacheItem.
 * `mixed $value`
 * `DateInterval|int|null $ttl = null`
 
-#### Return type : ``
-
 ### `expires()`
 Returns false if this item can't expire.
 

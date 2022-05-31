@@ -60,13 +60,9 @@ string casting operations.
 ### `close()`
 Closes the stream and any underlying resources.
 
-#### Return type : `void`
-
 ### `detach()`
 Separates any underlying resources from the stream.  
   After the stream has been detached, the stream is in an unusable state.
-
-#### Return type : ``
 
 ### `getSize()`
 Get the size of the stream if known.
@@ -100,14 +96,10 @@ SEEK_END: Set position to end-of-stream plus offset.
 * `int $offset`
 * `int $whence = 0`
 
-#### Return type : `void`
-
 ### `rewind()`
 Seek to the beginning of the stream.  
   If the stream is not seekable, this method will raise an exception;
 otherwise, it will perform a seek(0).
-
-#### Return type : `void`
 
 ### `isWritable()`
 Returns whether or not the stream is writable.

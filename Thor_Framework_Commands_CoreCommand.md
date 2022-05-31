@@ -59,29 +59,13 @@ Get arguments of this command with values from the command line.
 * `array $args`
 * `Thor\Cli\CliKernel $kernel`
 
-#### Return type : ``
-
 ### `routeSet()`
-#### Return type : `void`
-
 ### `setEnv()`
-#### Return type : `void`
-
 ### `setup()`
-#### Return type : `void`
-
 ### `routeList()`
-#### Return type : `void`
-
 ### `clearCache()`
-#### Return type : `void`
-
 ### `clearLogs()`
-#### Return type : `void`
-
 ### `update()`
-#### Return type : `void`
-
 ### `getArgs()`
 Get arguments of this command with values from the command line.
 
@@ -99,8 +83,6 @@ Set an argument of this command.
 
 * `string $arg`
 * `string|bool $value = true`
-
-#### Return type : `void`
 
 ### `get()`
 Get an argument of this command.
@@ -131,8 +113,6 @@ Display this command's usage.
 
 * `?string $name = null`
 
-#### Return type : `void`
-
 ### `help()`
 Display this command's help.  
   Uses CliKernel->displayCommandDescription().
@@ -140,7 +120,5 @@ Display this command's help.
 #### Parameters
 
 * `?string $name = null`
-
-#### Return type : `void`
 
 

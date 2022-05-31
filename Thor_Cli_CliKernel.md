@@ -44,8 +44,6 @@ Run the terminal command specified in the background.
 * `string $cmd`
 * `?string $outputFile = null`
 
-#### Return type : `void`
-
 ### `isWindows()`
 Returns true if PHP is run by q Windows system, false otherwise.
 
@@ -56,8 +54,6 @@ Returns true if PHP is run by q Windows system, false otherwise.
 
 ### `guardCli()`
 This function exit the program if PHP is not run from Cli context.
-
-#### Return type : `void`
 
 ### `createFromConfiguration()`
 Construct a CliKernel with database and commands configuration.
@@ -76,16 +72,12 @@ Run the Thor command specified in a terminal with its specified arguments values
 * `string $commandName`
 * `array $args = []`
 
-#### Return type : `void`
-
 ### `executeProgram()`
 Run the terminal command specified in a terminal.
 
 #### Parameters
 
 * `string $cmd`
-
-#### Return type : `void`
 
 ### `getArgs()`
 #### Return type : `array`
@@ -100,8 +92,6 @@ Construct a CliKernel with database and commands configuration.
 
 * `Thor\Configuration\Configuration $configuration`
 
-#### Return type : ``
-
 ### `executeBackgroundProgram()`
 Run the terminal command specified in the background.  
   An output file can be specified to catch echoes.
@@ -110,8 +100,6 @@ Run the terminal command specified in the background.
 
 * `string $cmd`
 * `?string $outputFile = null`
-
-#### Return type : `void`
 
 ### `isWindows()`
 Returns true if PHP is run by q Windows system, false otherwise.
@@ -123,8 +111,6 @@ Returns true if PHP is run by q Windows system, false otherwise.
 
 ### `guardCli()`
 This function exit the program if PHP is not run from Cli context.
-
-#### Return type : `void`
 
 ### `createFromConfiguration()`
 Construct a CliKernel with database and commands configuration.
@@ -143,8 +129,6 @@ Run the Thor command specified in a terminal with its specified arguments values
 * `string $commandName`
 * `array $args = []`
 
-#### Return type : `void`
-
 ### `executeProgram()`
 Run the terminal command specified in a terminal.
 
@@ -152,12 +136,8 @@ Run the terminal command specified in a terminal.
 
 * `string $cmd`
 
-#### Return type : `void`
-
 ### `execute()`
 Executes a command from the command line.
-
-#### Return type : `void`
 
 ### `getArgs()`
 #### Return type : `array`

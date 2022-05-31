@@ -47,8 +47,6 @@
 
 * `mixed $value`
 
-#### Return type : ``
-
 ### `left()`
 #### Parameters
 

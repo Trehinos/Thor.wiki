@@ -14,8 +14,6 @@
 
 * `string $permissions = ""`
 
-#### Return type : ``
-
 ### `isAuthorized()`
 #### Parameters
 

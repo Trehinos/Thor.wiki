@@ -27,8 +27,6 @@ Thor firewall.
 * `array $excludedRoutes = []`
 * `array $excludedPaths = []`
 
-#### Return type : ``
-
 ### `redirect()`
 True if the Request will cause a redirection.
 

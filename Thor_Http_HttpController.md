@@ -26,8 +26,6 @@ This abstract class is a base class for every controller of an HttpServer.
 
 * `Thor\Http\Server\HttpServer $httpServer`
 
-#### Return type : ``
-
 ### `getRequest()`
 Gets the request send by the client.
 

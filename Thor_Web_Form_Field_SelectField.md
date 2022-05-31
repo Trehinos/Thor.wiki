@@ -32,8 +32,6 @@
 * `?string $htmlClass = null`
 * `?string $value = null`
 
-#### Return type : ``
-
 ### `getName()`
 #### Return type : `string`
 
@@ -45,8 +43,6 @@
 
 * `mixed $value`
 
-#### Return type : `void`
-
 ### `getParent()`
 #### Return type : `?Thor\Web\Node`
 
@@ -55,8 +51,6 @@
 
 * `string $name`
 * `string|bool|null $value`
-
-#### Return type : `void`
 
 ### `getAttributes()`
 #### Return type : `array`
@@ -73,14 +67,10 @@
 
 * `Thor\Web\Node $node`
 
-#### Return type : `void`
-
 ### `setName()`
 #### Parameters
 
 * `string $name`
-
-#### Return type : `void`
 
 ### `getData()`
 #### Return type : `string`
@@ -95,7 +85,5 @@
 #### Parameters
 
 * `mixed $data`
-
-#### Return type : `void`
 
 

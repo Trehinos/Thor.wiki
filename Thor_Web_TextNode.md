@@ -25,8 +25,6 @@
 * `string $data`
 * `?Thor\Web\Node $parent = null`
 
-#### Return type : ``
-
 ### `getHtml()`
 #### Return type : `string`
 
@@ -38,29 +36,21 @@
 
 * `Thor\Web\Node $node`
 
-#### Return type : `void`
-
 ### `setAttribute()`
 #### Parameters
 
 * `string $name`
 * `string|bool|null $value`
 
-#### Return type : `void`
-
 ### `setName()`
 #### Parameters
 
 * `string $name`
 
-#### Return type : `void`
-
 ### `setData()`
 #### Parameters
 
 * `mixed $data`
-
-#### Return type : `void`
 
 ### `getData()`
 #### Return type : `string`

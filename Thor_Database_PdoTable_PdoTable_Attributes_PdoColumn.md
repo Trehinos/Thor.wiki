@@ -26,8 +26,6 @@ to specify a column from which read and which to write data in the database.
 * `bool $nullable = true`
 * `mixed $defaultValue = null`
 
-#### Return type : ``
-
 ### `toPhp()`
 Transforms the $sqlValue to a PHP value with this object callable.
 

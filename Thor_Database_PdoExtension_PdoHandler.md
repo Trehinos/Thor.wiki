@@ -25,8 +25,6 @@ Constructs a new PdoHandler.
 * `int $defaultCase = 0`
 * `array $customOptions = []`
 
-#### Return type : ``
-
 ### `getDriverName()`
 #### Return type : `?string`
 

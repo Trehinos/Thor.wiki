@@ -13,6 +13,4 @@ This interface describes a process that can be executed.
 ### `execute()`
 Executes the process.
 
-#### Return type : `void`
-
 

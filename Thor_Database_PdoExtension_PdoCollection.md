@@ -143,8 +143,6 @@ Creates the PdoCollection from a configuration array.
 ## Public methods
 
 ### `__construct()`
-#### Return type : ``
-
 ### `add()`
 Adds a new PdoHandler in the collection.  
   Fluent method.
@@ -222,8 +220,6 @@ Creates the PdoCollection from a configuration array.
 
 * `array $data`
 
-#### Return type : `void`
-
 ### `toArray()`
 #### Return type : `array`
 
@@ -247,14 +243,10 @@ Creates the PdoCollection from a configuration array.
 * `mixed $offset`
 * `mixed $value`
 
-#### Return type : `void`
-
 ### `offsetUnset()`
 #### Parameters
 
 * `mixed $offset`
-
-#### Return type : `void`
 
 ### `count()`
 #### Parameters
@@ -267,8 +259,6 @@ Creates the PdoCollection from a configuration array.
 #### Return type : `mixed`
 
 ### `next()`
-#### Return type : `void`
-
 ### `key()`
 #### Return type : `string|int`
 
@@ -276,8 +266,6 @@ Creates the PdoCollection from a configuration array.
 #### Return type : `bool`
 
 ### `rewind()`
-#### Return type : `void`
-
 ### `changeKeyCase()`
 #### Parameters
 
@@ -584,8 +572,6 @@ Creates the PdoCollection from a configuration array.
 
 * `Thor\Structures\Collection\SortOrder $sortOrder = (...)`
 * `Thor\Structures\Collection\SortFlag $sortFlag = (...)`
-
-#### Return type : `void`
 
 ### `pop()`
 #### Return type : `mixed`

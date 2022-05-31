@@ -62,8 +62,6 @@ WebController, this is the main controller to serve Responses for the main route
 
 * `Thor\Web\WebServer $webServer`
 
-#### Return type : ``
-
 ### `hasMessages()`
 #### Return type : `bool`
 
@@ -72,8 +70,6 @@ WebController, this is the main controller to serve Responses for the main route
 
 * `string $languageKey`
 * `string $hint = ""`
-
-#### Return type : `void`
 
 ### `getServer()`
 #### Return type : `Thor\Web\WebServer`
@@ -85,8 +81,6 @@ WebController, this is the main controller to serve Responses for the main route
 * `string $title = ""`
 * `string $type = "info"`
 * `string $muted = ""`
-
-#### Return type : `void`
 
 ### `getMessages()`
 #### Return type : `array`

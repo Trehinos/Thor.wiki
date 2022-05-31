@@ -59,8 +59,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 
 * `?int $id = null`
 
-#### Return type : ``
-
 ### `getIndexes()`
 #### Return type : `array`
 
@@ -94,8 +92,6 @@ This method hydrates the object from the $pdoArray array.
 * `array $pdoArray`
 * `bool $fromDb = false`
 
-#### Return type : `void`
-
 ### `getPrimary()`
 #### Return type : `array`
 
@@ -104,8 +100,6 @@ This method hydrates the object from the $pdoArray array.
 
 ### `reset()`
 Sets the PdoRowTrait SQL table row primary key  as synced with the DB
-
-#### Return type : `void`
 
 ### `getPrimaryString()`
 #### Return type : `string`
@@ -116,8 +110,6 @@ Sets primary key(s).
 #### Parameters
 
 * `array $primary`
-
-#### Return type : `void`
 
 ### `getId()`
 Gets the public_id of this class.

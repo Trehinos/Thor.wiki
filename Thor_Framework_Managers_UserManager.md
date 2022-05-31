@@ -61,8 +61,6 @@ Generates a random password.
 
 * `Thor\Database\PdoTable\CrudHelper $userCrud`
 
-#### Return type : ``
-
 ### `generatePassword()`
 Generates a random password.
 

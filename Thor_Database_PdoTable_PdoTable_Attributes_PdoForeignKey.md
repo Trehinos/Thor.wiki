@@ -22,8 +22,6 @@ Represents a foreign key between two classes describing SQL tables.
 * `array $localColumns`
 * `?string $name = null`
 
-#### Return type : ``
-
 ### `getName()`
 Gets the foreign key name.
 

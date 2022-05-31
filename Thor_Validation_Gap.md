@@ -32,8 +32,6 @@
 * `int|float $min`
 * `int|float $max`
 
-#### Return type : ``
-
 ### `__invoke()`
 #### Parameters
 

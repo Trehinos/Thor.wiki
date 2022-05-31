@@ -21,8 +21,6 @@ Every HTTP client related exception MUST implement this interface.
 #### Return type : `string`
 
 ### `getCode()`
-#### Return type : ``
-
 ### `getFile()`
 #### Return type : `string`
 

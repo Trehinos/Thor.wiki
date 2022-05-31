@@ -33,8 +33,6 @@ User permissions view and action and list WebController.
 
 * `Thor\Web\WebServer $webServer`
 
-#### Return type : ``
-
 ### `permissionsForm()`
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -53,8 +51,6 @@ User permissions view and action and list WebController.
 * `string $languageKey`
 * `string $hint = ""`
 
-#### Return type : `void`
-
 ### `getServer()`
 #### Return type : `Thor\Web\WebServer`
 
@@ -65,8 +61,6 @@ User permissions view and action and list WebController.
 * `string $title = ""`
 * `string $type = "info"`
 * `string $muted = ""`
-
-#### Return type : `void`
 
 ### `getMessages()`
 #### Return type : `array`

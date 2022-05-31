@@ -63,8 +63,6 @@ Copy a Stream into another Stream.
 * `int $maxLen = -1`
 * `int $bufferSize = 8192`
 
-#### Return type : `void`
-
 ### `createFromResource()`
 Creates a new Stream object from resource.
 
@@ -102,8 +100,6 @@ Open a file and returns the resource stream.
 * `string $filename`
 * `string $mode`
 
-#### Return type : ``
-
 
 ## Public methods
 
@@ -112,8 +108,6 @@ Open a file and returns the resource stream.
 
 * ` $stream`
 * `array $options = []`
-
-#### Return type : ``
 
 ### `copyToString()`
 Copy the content of the Stream into the returned string.
@@ -154,8 +148,6 @@ Copy a Stream into another Stream.
 * `Thor\Stream\StreamInterface $dest`
 * `int $maxLen = -1`
 * `int $bufferSize = 8192`
-
-#### Return type : `void`
 
 ### `write()`
 #### Parameters
@@ -204,31 +196,19 @@ Open a file and returns the resource stream.
 * `string $filename`
 * `string $mode`
 
-#### Return type : ``
-
 ### `rewind()`
-#### Return type : `void`
-
 ### `seek()`
 #### Parameters
 
 * `int $offset`
 * `int $whence = 0`
 
-#### Return type : `void`
-
 ### `isSeekable()`
 #### Return type : `bool`
 
 ### `__destruct()`
-#### Return type : ``
-
 ### `close()`
-#### Return type : `void`
-
 ### `detach()`
-#### Return type : ``
-
 ### `__toString()`
 #### Return type : `string`
 

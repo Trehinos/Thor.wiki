@@ -16,8 +16,6 @@ Gives a way to look for an Identity in multiple Providers.
 
 * `array $providers`
 
-#### Return type : ``
-
 ### `getIdentity()`
 #### Parameters
 

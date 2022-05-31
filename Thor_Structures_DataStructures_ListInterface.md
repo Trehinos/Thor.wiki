@@ -41,26 +41,14 @@
 
 * `mixed $value`
 
-#### Return type : `void`
-
 ### `previous()`
 #### Return type : `mixed`
 
 ### `current()`
-#### Return type : ``
-
 ### `next()`
-#### Return type : ``
-
 ### `key()`
-#### Return type : ``
-
 ### `valid()`
-#### Return type : ``
-
 ### `rewind()`
-#### Return type : ``
-
 ### `pop()`
 #### Return type : `mixed`
 

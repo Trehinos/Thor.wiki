@@ -16,8 +16,6 @@
 
 * `mixed $value = null`
 
-#### Return type : ``
-
 ### `getState()`
 #### Return type : `Thor\Structures\Promise\PromiseState`
 
@@ -33,7 +31,5 @@
 #### Parameters
 
 * `bool $unwrap = true`
-
-#### Return type : ``
 
 

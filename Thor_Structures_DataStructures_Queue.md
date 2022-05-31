@@ -17,6 +17,4 @@
 
 * `mixed $value`
 
-#### Return type : `void`
-
 

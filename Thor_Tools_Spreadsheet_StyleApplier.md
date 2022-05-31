@@ -13,6 +13,4 @@
 
 * `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
 
-#### Return type : `void`
-
 

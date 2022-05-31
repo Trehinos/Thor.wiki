@@ -17,8 +17,6 @@ This class provides a way to retrieve a DbUser from DB.
 * `Thor\Database\PdoTable\CrudHelper $userCrud`
 * `string $usernameField`
 
-#### Return type : ``
-
 ### `getIdentity()`
 #### Parameters
 

@@ -17,8 +17,6 @@
 * `Thor\Http\Client\CurlClient $curl`
 * `string $baseUrl`
 
-#### Return type : ``
-
 ### `operation()`
 #### Parameters
 

@@ -32,8 +32,6 @@ Returns the request.
 #### Return type : `string`
 
 ### `getCode()`
-#### Return type : ``
-
 ### `getFile()`
 #### Return type : `string`
 

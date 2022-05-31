@@ -71,8 +71,6 @@ Writes a message with the static Logger.
 * `array $context = []`
 * `bool $print = false`
 
-#### Return type : `void`
-
 ### `get()`
 Gets the current static Logger.
 
@@ -93,8 +91,6 @@ Writes data encoded into JSON with the static Logger.
 * `mixed $data`
 * `Thor\Debug\LogLevel $level = (...)`
 
-#### Return type : `void`
-
 
 ## Public methods
 
@@ -105,8 +101,6 @@ Writes data encoded into JSON with the static Logger.
 * `string $basePath = "/home/seb/thor2/thor/Debug/../"`
 * `string $dateFormat = ""`
 * `?string $filename = null`
-
-#### Return type : ``
 
 ### `setDefaultLogger()`
 Sets the static Logger.
@@ -142,16 +136,12 @@ Writes a message with the static Logger.
 * `array $context = []`
 * `bool $print = false`
 
-#### Return type : `void`
-
 ### `log()`
 #### Parameters
 
 * `Thor\Debug\LogLevel $level`
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 ### `get()`
 Gets the current static Logger.
@@ -173,15 +163,11 @@ Writes data encoded into JSON with the static Logger.
 * `mixed $data`
 * `Thor\Debug\LogLevel $level = (...)`
 
-#### Return type : `void`
-
 ### `emergency()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 ### `alert()`
 #### Parameters
@@ -189,15 +175,11 @@ Writes data encoded into JSON with the static Logger.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `critical()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 ### `error()`
 #### Parameters
@@ -205,15 +187,11 @@ Writes data encoded into JSON with the static Logger.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `warning()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 ### `notice()`
 #### Parameters
@@ -221,22 +199,16 @@ Writes data encoded into JSON with the static Logger.
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `info()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
 
-#### Return type : `void`
-
 ### `debug()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
-
-#### Return type : `void`
 
 

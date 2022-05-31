@@ -20,8 +20,6 @@ This class provides methods to execute DQL statements from a PdoAttributesReader
 * `string $className`
 * `bool $isDebug = false`
 
-#### Return type : ``
-
 ### `createTable()`
 Create the table in the database.
 

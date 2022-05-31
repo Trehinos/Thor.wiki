@@ -35,8 +35,6 @@
 * `string $filename`
 * `Thor\Stream\Stream|string|null $content = null`
 
-#### Return type : ``
-
 ### `readFromDisk()`
 #### Parameters
 
@@ -48,8 +46,6 @@
 #### Return type : `bool`
 
 ### `writeToDisk()`
-#### Return type : `void`
-
 ### `size()`
 #### Return type : `int`
 
@@ -57,8 +53,6 @@
 #### Parameters
 
 * `string $data`
-
-#### Return type : `void`
 
 ### `read()`
 #### Parameters

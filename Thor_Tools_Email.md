@@ -43,8 +43,6 @@
 * `array $headers = []`
 * `int $type = 1`
 
-#### Return type : ``
-
 ### `file()`
 #### Parameters
 

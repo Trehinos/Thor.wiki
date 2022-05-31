@@ -74,12 +74,8 @@ This method hydrates the object from the $pdoArray array.
 * `array $pdoArray`
 * `bool $fromDb = false`
 
-#### Return type : `void`
-
 ### `reset()`
 Copy formerPrimary on primary array
-
-#### Return type : `void`
 
 ### `getPrimary()`
 #### Return type : `array`
