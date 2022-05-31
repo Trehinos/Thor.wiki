@@ -8,7 +8,46 @@ The daemon $name MUST match the filename.
 
 ## Static methods
 
-### function instantiate()
+* [instantiate](#instantiate)() : Instantiate a Daemon from an array.
+
+The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
+
+
+## Public methods
+
+* [__construct](#__construct)() : Construct a new Daemon.
+
+* [instantiate](#instantiate)() : Instantiate a Daemon from an array.
+
+The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
+
+* [getName](#getName)() : Returns the daemon name (MUST match the filename)
+
+* [getPeriodicity](#getPeriodicity)() : Get daemon periodicity.
+
+* [isActive](#isActive)() : Returns true if it is active.
+
+A daemon is active if it is enabled and during it's activation period.
+
+* [isNowRunnable](#isNowRunnable)() : Returns true if it is active and lastTime + periodicity > now.
+
+* [isEnabled](#isEnabled)() : Returns true if the daemon is enabled.
+
+* [getStartToday](#getStartToday)() : Gets the start of the active period of the daemon today.
+
+* [getEndToday](#getEndToday)() : Gets the end of the active period of the daemon today.
+
+* [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable.
+
+In case of a Throwable is caught, it writes it in the state file
+and throws it again.
+
+* [execute](#execute)() : Executes the process.
+
+
+## Static methods
+
+### instantiate()
 Instantiate a Daemon from an array.
 
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
@@ -20,9 +59,11 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 #### Return type
 
 Thor\Cli\Daemon
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 Construct a new Daemon.
 
 #### Parameters
@@ -35,7 +76,9 @@ Construct a new Daemon.
 
 #### Return type
 
-### function instantiate()
+
+
+### instantiate()
 Instantiate a Daemon from an array.
 
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
@@ -46,24 +89,32 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 #### Return type
 
-Thor\Cli\Daemon### function getName()
+Thor\Cli\Daemon
+
+### getName()
 Returns the daemon name (MUST match the filename)
 
 #### Return type
 
-string### function getPeriodicity()
+string
+
+### getPeriodicity()
 Get daemon periodicity.
 
 #### Return type
 
-int### function isActive()
+int
+
+### isActive()
 Returns true if it is active.
 
 A daemon is active if it is enabled and during it's activation period.
 
 #### Return type
 
-bool### function isNowRunnable()
+bool
+
+### isNowRunnable()
 Returns true if it is active and lastTime + periodicity > now.
 
 #### Parameters
@@ -72,22 +123,30 @@ Returns true if it is active and lastTime + periodicity > now.
 
 #### Return type
 
-bool### function isEnabled()
+bool
+
+### isEnabled()
 Returns true if the daemon is enabled.
 
 #### Return type
 
-bool### function getStartToday()
+bool
+
+### getStartToday()
 Gets the start of the active period of the daemon today.
 
 #### Return type
 
-DateTime### function getEndToday()
+DateTime
+
+### getEndToday()
 Gets the end of the active period of the daemon today.
 
 #### Return type
 
-DateTime### function executeIfRunnable()
+DateTime
+
+### executeIfRunnable()
 Execute the daemon if it is runnable.
 
 In case of a Throwable is caught, it writes it in the state file
@@ -100,9 +159,13 @@ and throws it again.
 
 #### Return type
 
-void### function execute()
+void
+
+### execute()
 Executes the process.
 
 #### Return type
 
 void
+
+

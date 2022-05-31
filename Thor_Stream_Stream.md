@@ -6,7 +6,75 @@ Provides an object-oriented style for stream operations.
 
 ## Static methods
 
-### function copyToString()
+* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
+
+* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
+
+* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
+
+* [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
+
+* [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
+
+* [openFile](#openFile)() : Open a file and returns the resource stream.
+
+This is a utility function.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
+
+* [eof](#eof)() : 
+
+* [read](#read)() : 
+
+* [isReadable](#isReadable)() : 
+
+* [getMetadata](#getMetadata)() : 
+
+* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
+
+* [write](#write)() : 
+
+* [isWritable](#isWritable)() : 
+
+* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
+
+* [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
+
+* [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
+
+* [openFile](#openFile)() : Open a file and returns the resource stream.
+
+This is a utility function.
+
+* [rewind](#rewind)() : 
+
+* [seek](#seek)() : 
+
+* [isSeekable](#isSeekable)() : 
+
+* [__destruct](#__destruct)() : 
+
+* [close](#close)() : 
+
+* [detach](#detach)() : 
+
+* [__toString](#__toString)() : 
+
+* [getContents](#getContents)() : 
+
+* [getSize](#getSize)() : 
+
+* [tell](#tell)() : 
+
+
+## Static methods
+
+### copyToString()
 Copy the content of the Stream into the returned string.
 
 #### Parameters
@@ -16,7 +84,9 @@ Copy the content of the Stream into the returned string.
 
 #### Return type
 
-string### function copyToStream()
+string
+
+### copyToStream()
 Copy a Stream into another Stream.
 
 #### Parameters
@@ -28,7 +98,9 @@ Copy a Stream into another Stream.
 
 #### Return type
 
-void### function createFromResource()
+void
+
+### createFromResource()
 Creates a new Stream object from resource.
 
 #### Parameters
@@ -37,7 +109,9 @@ Creates a new Stream object from resource.
 
 #### Return type
 
-self### function create()
+self
+
+### create()
 Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
@@ -46,7 +120,9 @@ Creates a new readable Stream on `php://temp` with specified data.
 
 #### Return type
 
-self### function createFromFile()
+self
+
+### createFromFile()
 Opens a file and returns the corresponding Stream.
 
 #### Parameters
@@ -56,7 +132,9 @@ Opens a file and returns the corresponding Stream.
 
 #### Return type
 
-self### function openFile()
+self
+
+### openFile()
 Open a file and returns the resource stream.
 
 This is a utility function.
@@ -69,9 +147,11 @@ This is a utility function.
 #### Return type
 
 
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -81,7 +161,9 @@ This is a utility function.
 
 #### Return type
 
-### function copyToString()
+
+
+### copyToString()
 Copy the content of the Stream into the returned string.
 
 #### Parameters
@@ -91,12 +173,16 @@ Copy the content of the Stream into the returned string.
 
 #### Return type
 
-string### function eof()
+string
+
+### eof()
 
 
 #### Return type
 
-bool### function read()
+bool
+
+### read()
 
 
 #### Parameters
@@ -105,12 +191,16 @@ bool### function read()
 
 #### Return type
 
-string### function isReadable()
+string
+
+### isReadable()
 
 
 #### Return type
 
-bool### function getMetadata()
+bool
+
+### getMetadata()
 
 
 #### Parameters
@@ -119,7 +209,9 @@ bool### function getMetadata()
 
 #### Return type
 
-mixed### function copyToStream()
+mixed
+
+### copyToStream()
 Copy a Stream into another Stream.
 
 #### Parameters
@@ -131,7 +223,9 @@ Copy a Stream into another Stream.
 
 #### Return type
 
-void### function write()
+void
+
+### write()
 
 
 #### Parameters
@@ -140,12 +234,16 @@ void### function write()
 
 #### Return type
 
-int### function isWritable()
+int
+
+### isWritable()
 
 
 #### Return type
 
-bool### function createFromResource()
+bool
+
+### createFromResource()
 Creates a new Stream object from resource.
 
 #### Parameters
@@ -154,7 +252,9 @@ Creates a new Stream object from resource.
 
 #### Return type
 
-self### function create()
+self
+
+### create()
 Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
@@ -163,7 +263,9 @@ Creates a new readable Stream on `php://temp` with specified data.
 
 #### Return type
 
-self### function createFromFile()
+self
+
+### createFromFile()
 Opens a file and returns the corresponding Stream.
 
 #### Parameters
@@ -173,7 +275,9 @@ Opens a file and returns the corresponding Stream.
 
 #### Return type
 
-self### function openFile()
+self
+
+### openFile()
 Open a file and returns the resource stream.
 
 This is a utility function.
@@ -185,12 +289,16 @@ This is a utility function.
 
 #### Return type
 
-### function rewind()
+
+
+### rewind()
 
 
 #### Return type
 
-void### function seek()
+void
+
+### seek()
 
 
 #### Parameters
@@ -200,44 +308,62 @@ void### function seek()
 
 #### Return type
 
-void### function isSeekable()
+void
+
+### isSeekable()
 
 
 #### Return type
 
-bool### function __destruct()
+bool
+
+### __destruct()
 
 
 #### Return type
 
-### function close()
+
+
+### close()
 
 
 #### Return type
 
-void### function detach()
+void
+
+### detach()
 
 
 #### Return type
 
-### function __toString()
+
+
+### __toString()
 
 
 #### Return type
 
-string### function getContents()
+string
+
+### getContents()
 
 
 #### Return type
 
-string### function getSize()
+string
+
+### getSize()
 
 
 #### Return type
 
-?int### function tell()
+?int
+
+### tell()
 
 
 #### Return type
 
 int
+
+

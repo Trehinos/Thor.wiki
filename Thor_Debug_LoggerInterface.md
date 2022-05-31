@@ -18,7 +18,39 @@ for the full interface specification.
 
 ## Public methods
 
-### function emergency()
+* [emergency](#emergency)() : System is unusable.
+
+* [alert](#alert)() : Action must be taken immediately.
+
+Example: Entire website down, database unavailable, etc. This should
+trigger the SMS alerts and wake you up.
+
+* [critical](#critical)() : Critical conditions.
+
+Example: Application component unavailable, unexpected exception.
+
+* [error](#error)() : Runtime errors that do not require immediate action but should typically
+be logged and monitored.
+
+* [warning](#warning)() : Exceptional occurrences that are not errors.
+
+Example: Use of deprecated APIs, poor use of an API, undesirable things
+that are not necessarily wrong.
+
+* [notice](#notice)() : Normal but significant events.
+
+* [info](#info)() : Interesting events.
+
+Example: User logs in, SQL logs.
+
+* [debug](#debug)() : Detailed debug information.
+
+* [log](#log)() : Logs with an arbitrary level.
+
+
+## Public methods
+
+### emergency()
 System is unusable.
 
 #### Parameters
@@ -28,7 +60,9 @@ System is unusable.
 
 #### Return type
 
-void### function alert()
+void
+
+### alert()
 Action must be taken immediately.
 
 Example: Entire website down, database unavailable, etc. This should
@@ -41,7 +75,9 @@ trigger the SMS alerts and wake you up.
 
 #### Return type
 
-void### function critical()
+void
+
+### critical()
 Critical conditions.
 
 Example: Application component unavailable, unexpected exception.
@@ -53,7 +89,9 @@ Example: Application component unavailable, unexpected exception.
 
 #### Return type
 
-void### function error()
+void
+
+### error()
 Runtime errors that do not require immediate action but should typically
 be logged and monitored.
 
@@ -64,7 +102,9 @@ be logged and monitored.
 
 #### Return type
 
-void### function warning()
+void
+
+### warning()
 Exceptional occurrences that are not errors.
 
 Example: Use of deprecated APIs, poor use of an API, undesirable things
@@ -77,7 +117,9 @@ that are not necessarily wrong.
 
 #### Return type
 
-void### function notice()
+void
+
+### notice()
 Normal but significant events.
 
 #### Parameters
@@ -87,7 +129,9 @@ Normal but significant events.
 
 #### Return type
 
-void### function info()
+void
+
+### info()
 Interesting events.
 
 Example: User logs in, SQL logs.
@@ -99,7 +143,9 @@ Example: User logs in, SQL logs.
 
 #### Return type
 
-void### function debug()
+void
+
+### debug()
 Detailed debug information.
 
 #### Parameters
@@ -109,7 +155,9 @@ Detailed debug information.
 
 #### Return type
 
-void### function log()
+void
+
+### log()
 Logs with an arbitrary level.
 
 #### Parameters
@@ -121,3 +169,5 @@ Logs with an arbitrary level.
 #### Return type
 
 void
+
+

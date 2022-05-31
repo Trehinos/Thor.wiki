@@ -6,7 +6,14 @@ Handles a request by instantiating a controller and sending its response.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [handle](#handle)() : Instantiate the controller class from the Route given in the constructor and returns its response.
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,7 +23,9 @@ Handles a request by instantiating a controller and sending its response.
 
 #### Return type
 
-### function handle()
+
+
+### handle()
 Instantiate the controller class from the Route given in the constructor and returns its response.
 
 #### Parameters
@@ -26,3 +35,5 @@ Instantiate the controller class from the Route given in the constructor and ret
 #### Return type
 
 Thor\Http\Response\ResponseInterface
+
+

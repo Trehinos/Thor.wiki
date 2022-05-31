@@ -6,7 +6,65 @@ A class too create Json APIs.
 
 ## Static methods
 
-### function encode()
+* [encode](#encode)() : Encodes specified data to JSON.
+
+* [decode](#decode)() : Decodes the specified JSON string to a scalar or an array.
+
+* [create](#create)() : Creates a new Request with some parameters as optionals.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [encode](#encode)() : Encodes specified data to JSON.
+
+* [getData](#getData)() : Get data as a decoded JSON (it can be any scalar or array).
+
+* [decode](#decode)() : Decodes the specified JSON string to a scalar or an array.
+
+* [create](#create)() : Creates a new Request with some parameters as optionals.
+
+* [getRaw](#getRaw)() : Gets the string corresponding the current request.
+
+* [getRequestTarget](#getRequestTarget)() : 
+
+* [withRequestTarget](#withRequestTarget)() : 
+
+* [getMethod](#getMethod)() : 
+
+* [withMethod](#withMethod)() : 
+
+* [getUri](#getUri)() : 
+
+* [withUri](#withUri)() : 
+
+* [getProtocolVersion](#getProtocolVersion)() : 
+
+* [withProtocolVersion](#withProtocolVersion)() : 
+
+* [getHeaders](#getHeaders)() : 
+
+* [getHeaderLine](#getHeaderLine)() : 
+
+* [getHeader](#getHeader)() : 
+
+* [hasHeader](#hasHeader)() : 
+
+* [withHeader](#withHeader)() : 
+
+* [withAddedHeader](#withAddedHeader)() : 
+
+* [withoutHeader](#withoutHeader)() : 
+
+* [getBody](#getBody)() : 
+
+* [withBody](#withBody)() : 
+
+
+## Static methods
+
+### encode()
 Encodes specified data to JSON.
 
 #### Parameters
@@ -15,7 +73,9 @@ Encodes specified data to JSON.
 
 #### Return type
 
-string### function decode()
+string
+
+### decode()
 Decodes the specified JSON string to a scalar or an array.
 
 #### Parameters
@@ -24,7 +84,9 @@ Decodes the specified JSON string to a scalar or an array.
 
 #### Return type
 
-array|string|int|float|bool|null### function create()
+array|string|int|float|bool|null
+
+### create()
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
@@ -33,14 +95,16 @@ Creates a new Request with some parameters as optionals.
 * thor\Http\UriInterface $target
 * string $data = ""
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -49,11 +113,13 @@ self
 * string $target
 * mixed $data = null
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
-### function encode()
+
+
+### encode()
 Encodes specified data to JSON.
 
 #### Parameters
@@ -62,12 +128,16 @@ Encodes specified data to JSON.
 
 #### Return type
 
-string### function getData()
+string
+
+### getData()
 Get data as a decoded JSON (it can be any scalar or array).
 
 #### Return type
 
-array|string|int|float|bool|null### function decode()
+array|string|int|float|bool|null
+
+### decode()
 Decodes the specified JSON string to a scalar or an array.
 
 #### Parameters
@@ -76,7 +146,9 @@ Decodes the specified JSON string to a scalar or an array.
 
 #### Return type
 
-array|string|int|float|bool|null### function create()
+array|string|int|float|bool|null
+
+### create()
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
@@ -85,21 +157,27 @@ Creates a new Request with some parameters as optionals.
 * thor\Http\UriInterface $target
 * string $data = ""
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
-self### function getRaw()
+self
+
+### getRaw()
 Gets the string corresponding the current request.
 
 #### Return type
 
-string### function getRequestTarget()
+string
+
+### getRequestTarget()
 
 
 #### Return type
 
-string### function withRequestTarget()
+string
+
+### withRequestTarget()
 
 
 #### Parameters
@@ -108,12 +186,16 @@ string### function withRequestTarget()
 
 #### Return type
 
-static### function getMethod()
+static
+
+### getMethod()
 
 
 #### Return type
 
-Thor\Http\Request\HttpMethod### function withMethod()
+Thor\Http\Request\HttpMethod
+
+### withMethod()
 
 
 #### Parameters
@@ -122,12 +204,16 @@ Thor\Http\Request\HttpMethod### function withMethod()
 
 #### Return type
 
-static### function getUri()
+static
+
+### getUri()
 
 
 #### Return type
 
-thor\Http\UriInterface### function withUri()
+thor\Http\UriInterface
+
+### withUri()
 
 
 #### Parameters
@@ -137,12 +223,16 @@ thor\Http\UriInterface### function withUri()
 
 #### Return type
 
-static### function getProtocolVersion()
+static
+
+### getProtocolVersion()
 
 
 #### Return type
 
-Thor\Http\ProtocolVersion### function withProtocolVersion()
+Thor\Http\ProtocolVersion
+
+### withProtocolVersion()
 
 
 #### Parameters
@@ -151,12 +241,16 @@ Thor\Http\ProtocolVersion### function withProtocolVersion()
 
 #### Return type
 
-static### function getHeaders()
+static
+
+### getHeaders()
 
 
 #### Return type
 
-array### function getHeaderLine()
+array
+
+### getHeaderLine()
 
 
 #### Parameters
@@ -165,7 +259,9 @@ array### function getHeaderLine()
 
 #### Return type
 
-string### function getHeader()
+string
+
+### getHeader()
 
 
 #### Parameters
@@ -174,7 +270,9 @@ string### function getHeader()
 
 #### Return type
 
-array### function hasHeader()
+array
+
+### hasHeader()
 
 
 #### Parameters
@@ -183,7 +281,9 @@ array### function hasHeader()
 
 #### Return type
 
-bool### function withHeader()
+bool
+
+### withHeader()
 
 
 #### Parameters
@@ -193,7 +293,9 @@ bool### function withHeader()
 
 #### Return type
 
-static### function withAddedHeader()
+static
+
+### withAddedHeader()
 
 
 #### Parameters
@@ -203,7 +305,9 @@ static### function withAddedHeader()
 
 #### Return type
 
-static### function withoutHeader()
+static
+
+### withoutHeader()
 
 
 #### Parameters
@@ -212,12 +316,16 @@ static### function withoutHeader()
 
 #### Return type
 
-static### function getBody()
+static
+
+### getBody()
 
 
 #### Return type
 
-Thor\Stream\StreamInterface### function withBody()
+Thor\Stream\StreamInterface
+
+### withBody()
 
 
 #### Parameters
@@ -227,3 +335,5 @@ Thor\Stream\StreamInterface### function withBody()
 #### Return type
 
 static
+
+

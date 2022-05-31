@@ -6,7 +6,37 @@
 
 ## Static methods
 
-### function create()
+* [create](#create)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [create](#create)() : 
+
+* [clear](#clear)() : 
+
+* [get](#get)() : 
+
+* [host](#host)() : 
+
+* [merge](#merge)() : 
+
+* [date](#date)() : 
+
+* [userAgent](#userAgent)() : 
+
+* [contentType](#contentType)() : 
+
+* [contentLength](#contentLength)() : 
+
+* [authorization](#authorization)() : 
+
+
+## Static methods
+
+### create()
 
 
 #### Parameters
@@ -16,14 +46,18 @@
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Return type
 
-### function create()
+
+
+### create()
 
 
 #### Parameters
@@ -32,17 +66,23 @@ self
 
 #### Return type
 
-self### function clear()
+self
+
+### clear()
 
 
 #### Return type
 
-self### function get()
+self
+
+### get()
 
 
 #### Return type
 
-array### function host()
+array
+
+### host()
 
 
 #### Parameters
@@ -51,7 +91,9 @@ array### function host()
 
 #### Return type
 
-self### function merge()
+self
+
+### merge()
 
 
 #### Parameters
@@ -60,16 +102,20 @@ self### function merge()
 
 #### Return type
 
-self### function date()
+self
+
+### date()
 
 
 #### Parameters
 
-* DateTimeInterface $dateTime = (not string)
+* DateTimeInterface $dateTime = (...)
 
 #### Return type
 
-self### function userAgent()
+self
+
+### userAgent()
 
 
 #### Parameters
@@ -78,7 +124,9 @@ self### function userAgent()
 
 #### Return type
 
-self### function contentType()
+self
+
+### contentType()
 
 
 #### Parameters
@@ -87,7 +135,9 @@ self### function contentType()
 
 #### Return type
 
-self### function contentLength()
+self
+
+### contentLength()
 
 
 #### Parameters
@@ -96,7 +146,9 @@ self### function contentLength()
 
 #### Return type
 
-self### function authorization()
+self
+
+### authorization()
 
 
 #### Parameters
@@ -107,3 +159,5 @@ self### function authorization()
 #### Return type
 
 self
+
+

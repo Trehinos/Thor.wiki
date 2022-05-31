@@ -6,7 +6,181 @@ Holds a collection of PdoHandlers.
 
 ## Static methods
 
-### function createFromConfiguration()
+* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration array.
+
+* [combine](#combine)() : 
+
+* [fillKeys](#fillKeys)() : 
+
+* [fill](#fill)() : 
+
+* [range](#range)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [add](#add)() : Adds a new PdoHandler in the collection.
+
+Fluent method.
+
+* [get](#get)() : Gets a PdoHandler from its name.
+
+If the PdoHandler is not found in the collection, this method returns null.
+
+* [all](#all)() : Gets all PdoHandlers in this collection.
+
+* [createFromConfiguration](#createFromConfiguration)() : Creates the PdoCollection from a configuration array.
+
+* [combine](#combine)() : 
+
+* [fillKeys](#fillKeys)() : 
+
+* [fill](#fill)() : 
+
+* [range](#range)() : 
+
+* [__serialize](#__serialize)() : 
+
+* [__unserialize](#__unserialize)() : 
+
+* [toArray](#toArray)() : 
+
+* [offsetExists](#offsetExists)() : 
+
+* [offsetGet](#offsetGet)() : 
+
+* [offsetSet](#offsetSet)() : 
+
+* [offsetUnset](#offsetUnset)() : 
+
+* [count](#count)() : 
+
+* [current](#current)() : 
+
+* [next](#next)() : 
+
+* [key](#key)() : 
+
+* [valid](#valid)() : 
+
+* [rewind](#rewind)() : 
+
+* [changeKeyCase](#changeKeyCase)() : 
+
+* [chunk](#chunk)() : 
+
+* [column](#column)() : 
+
+* [countValues](#countValues)() : 
+
+* [filter](#filter)() : 
+
+* [flip](#flip)() : 
+
+* [keys](#keys)() : 
+
+* [map](#map)() : 
+
+* [merge](#merge)() : 
+
+* [mergeRecursive](#mergeRecursive)() : 
+
+* [pad](#pad)() : 
+
+* [replace](#replace)() : 
+
+* [replaceRecursive](#replaceRecursive)() : 
+
+* [reverse](#reverse)() : 
+
+* [slice](#slice)() : 
+
+* [splice](#splice)() : 
+
+* [unique](#unique)() : 
+
+* [values](#values)() : 
+
+* [diff](#diff)() : 
+
+* [uDiff](#uDiff)() : 
+
+* [diffAssoc](#diffAssoc)() : 
+
+* [diffUAssoc](#diffUAssoc)() : 
+
+* [uDiffAssoc](#uDiffAssoc)() : 
+
+* [uDiffUAssoc](#uDiffUAssoc)() : 
+
+* [diffKey](#diffKey)() : 
+
+* [diffUKey](#diffUKey)() : 
+
+* [intersect](#intersect)() : 
+
+* [uIntersect](#uIntersect)() : 
+
+* [intersectAssoc](#intersectAssoc)() : 
+
+* [uIntersectAssoc](#uIntersectAssoc)() : 
+
+* [intersectKey](#intersectKey)() : 
+
+* [intersectUAssoc](#intersectUAssoc)() : 
+
+* [uIntersectUAssoc](#uIntersectUAssoc)() : 
+
+* [intersectUKey](#intersectUKey)() : 
+
+* [rand](#rand)() : 
+
+* [search](#search)() : 
+
+* [isList](#isList)() : 
+
+* [keyExists](#keyExists)() : 
+
+* [keyFirst](#keyFirst)() : 
+
+* [keyLast](#keyLast)() : 
+
+* [product](#product)() : 
+
+* [sum](#sum)() : 
+
+* [reduce](#reduce)() : 
+
+* [in](#in)() : 
+
+* [multiSort](#multiSort)() : 
+
+* [pop](#pop)() : 
+
+* [push](#push)() : 
+
+* [shift](#shift)() : 
+
+* [unshift](#unshift)() : 
+
+* [walk](#walk)() : 
+
+* [shuffle](#shuffle)() : 
+
+* [sort](#sort)() : 
+
+* [kSort](#kSort)() : 
+
+* [natSort](#natSort)() : 
+
+* [uSort](#uSort)() : 
+
+
+## Static methods
+
+### createFromConfiguration()
 Creates the PdoCollection from a configuration array.
 
 #### Parameters
@@ -15,7 +189,9 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type
 
-self### function combine()
+self
+
+### combine()
 
 
 #### Parameters
@@ -25,7 +201,9 @@ self### function combine()
 
 #### Return type
 
-static### function fillKeys()
+static
+
+### fillKeys()
 
 
 #### Parameters
@@ -35,7 +213,9 @@ static### function fillKeys()
 
 #### Return type
 
-static### function fill()
+static
+
+### fill()
 
 
 #### Parameters
@@ -46,7 +226,9 @@ static### function fill()
 
 #### Return type
 
-static### function range()
+static
+
+### range()
 
 
 #### Parameters
@@ -58,14 +240,18 @@ static### function range()
 #### Return type
 
 static
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Return type
 
-### function add()
+
+
+### add()
 Adds a new PdoHandler in the collection.
 
 Fluent method.
@@ -77,7 +263,9 @@ Fluent method.
 
 #### Return type
 
-self### function get()
+self
+
+### get()
 Gets a PdoHandler from its name.
 
 If the PdoHandler is not found in the collection, this method returns null.
@@ -88,12 +276,16 @@ If the PdoHandler is not found in the collection, this method returns null.
 
 #### Return type
 
-?Thor\Database\PdoExtension\PdoHandler### function all()
+?Thor\Database\PdoExtension\PdoHandler
+
+### all()
 Gets all PdoHandlers in this collection.
 
 #### Return type
 
-array### function createFromConfiguration()
+array
+
+### createFromConfiguration()
 Creates the PdoCollection from a configuration array.
 
 #### Parameters
@@ -102,7 +294,9 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type
 
-self### function combine()
+self
+
+### combine()
 
 
 #### Parameters
@@ -112,7 +306,9 @@ self### function combine()
 
 #### Return type
 
-static### function fillKeys()
+static
+
+### fillKeys()
 
 
 #### Parameters
@@ -122,7 +318,9 @@ static### function fillKeys()
 
 #### Return type
 
-static### function fill()
+static
+
+### fill()
 
 
 #### Parameters
@@ -133,7 +331,9 @@ static### function fill()
 
 #### Return type
 
-static### function range()
+static
+
+### range()
 
 
 #### Parameters
@@ -144,12 +344,16 @@ static### function range()
 
 #### Return type
 
-static### function __serialize()
+static
+
+### __serialize()
 
 
 #### Return type
 
-array### function __unserialize()
+array
+
+### __unserialize()
 
 
 #### Parameters
@@ -158,12 +362,16 @@ array### function __unserialize()
 
 #### Return type
 
-void### function toArray()
+void
+
+### toArray()
 
 
 #### Return type
 
-array### function offsetExists()
+array
+
+### offsetExists()
 
 
 #### Parameters
@@ -172,7 +380,9 @@ array### function offsetExists()
 
 #### Return type
 
-bool### function offsetGet()
+bool
+
+### offsetGet()
 
 
 #### Parameters
@@ -181,7 +391,9 @@ bool### function offsetGet()
 
 #### Return type
 
-mixed### function offsetSet()
+mixed
+
+### offsetSet()
 
 
 #### Parameters
@@ -191,7 +403,9 @@ mixed### function offsetSet()
 
 #### Return type
 
-void### function offsetUnset()
+void
+
+### offsetUnset()
 
 
 #### Parameters
@@ -200,7 +414,9 @@ void### function offsetUnset()
 
 #### Return type
 
-void### function count()
+void
+
+### count()
 
 
 #### Parameters
@@ -209,32 +425,44 @@ void### function count()
 
 #### Return type
 
-int### function current()
+int
+
+### current()
 
 
 #### Return type
 
-mixed### function next()
+mixed
+
+### next()
 
 
 #### Return type
 
-void### function key()
+void
+
+### key()
 
 
 #### Return type
 
-string|int### function valid()
+string|int
+
+### valid()
 
 
 #### Return type
 
-bool### function rewind()
+bool
+
+### rewind()
 
 
 #### Return type
 
-void### function changeKeyCase()
+void
+
+### changeKeyCase()
 
 
 #### Parameters
@@ -243,7 +471,9 @@ void### function changeKeyCase()
 
 #### Return type
 
-static### function chunk()
+static
+
+### chunk()
 
 
 #### Parameters
@@ -253,7 +483,9 @@ static### function chunk()
 
 #### Return type
 
-static### function column()
+static
+
+### column()
 
 
 #### Parameters
@@ -263,27 +495,35 @@ static### function column()
 
 #### Return type
 
-static### function countValues()
+static
+
+### countValues()
 
 
 #### Return type
 
-static### function filter()
+static
+
+### filter()
 
 
 #### Parameters
 
 * ?callable $filterFunction = null
-* Thor\Structures\Collection\FilterMode $mode = (not string)
+* Thor\Structures\Collection\FilterMode $mode = (...)
 
 #### Return type
 
-static### function flip()
+static
+
+### flip()
 
 
 #### Return type
 
-static### function keys()
+static
+
+### keys()
 
 
 #### Parameters
@@ -293,7 +533,9 @@ static### function keys()
 
 #### Return type
 
-static### function map()
+static
+
+### map()
 
 
 #### Parameters
@@ -303,7 +545,9 @@ static### function map()
 
 #### Return type
 
-static### function merge()
+static
+
+### merge()
 
 
 #### Parameters
@@ -312,7 +556,9 @@ static### function merge()
 
 #### Return type
 
-static### function mergeRecursive()
+static
+
+### mergeRecursive()
 
 
 #### Parameters
@@ -321,7 +567,9 @@ static### function mergeRecursive()
 
 #### Return type
 
-static### function pad()
+static
+
+### pad()
 
 
 #### Parameters
@@ -331,7 +579,9 @@ static### function pad()
 
 #### Return type
 
-static### function replace()
+static
+
+### replace()
 
 
 #### Parameters
@@ -340,7 +590,9 @@ static### function replace()
 
 #### Return type
 
-static### function replaceRecursive()
+static
+
+### replaceRecursive()
 
 
 #### Parameters
@@ -349,7 +601,9 @@ static### function replaceRecursive()
 
 #### Return type
 
-static### function reverse()
+static
+
+### reverse()
 
 
 #### Parameters
@@ -358,7 +612,9 @@ static### function reverse()
 
 #### Return type
 
-static### function slice()
+static
+
+### slice()
 
 
 #### Parameters
@@ -369,32 +625,40 @@ static### function slice()
 
 #### Return type
 
-static### function splice()
+static
+
+### splice()
 
 
 #### Parameters
 
 * int $offset
 * ?int $length = null
-* self $replacement = (not string)
+* self $replacement = (...)
 
 #### Return type
 
-static### function unique()
+static
+
+### unique()
 
 
 #### Parameters
 
-* Thor\Structures\Collection\UniqueSortFlag $sortFlag = (not string)
+* Thor\Structures\Collection\UniqueSortFlag $sortFlag = (...)
 
 #### Return type
 
-static### function values()
+static
+
+### values()
 
 
 #### Return type
 
-static### function diff()
+static
+
+### diff()
 
 
 #### Parameters
@@ -403,7 +667,9 @@ static### function diff()
 
 #### Return type
 
-static### function uDiff()
+static
+
+### uDiff()
 
 
 #### Parameters
@@ -413,7 +679,9 @@ static### function uDiff()
 
 #### Return type
 
-static### function diffAssoc()
+static
+
+### diffAssoc()
 
 
 #### Parameters
@@ -422,17 +690,9 @@ static### function diffAssoc()
 
 #### Return type
 
-static### function diffUAssoc()
+static
 
-
-#### Parameters
-
-* callable $compare
-* self $arrays = ""
-
-#### Return type
-
-static### function uDiffAssoc()
+### diffUAssoc()
 
 
 #### Parameters
@@ -442,7 +702,21 @@ static### function uDiffAssoc()
 
 #### Return type
 
-static### function uDiffUAssoc()
+static
+
+### uDiffAssoc()
+
+
+#### Parameters
+
+* callable $compare
+* self $arrays = ""
+
+#### Return type
+
+static
+
+### uDiffUAssoc()
 
 
 #### Parameters
@@ -453,7 +727,9 @@ static### function uDiffUAssoc()
 
 #### Return type
 
-static### function diffKey()
+static
+
+### diffKey()
 
 
 #### Parameters
@@ -462,26 +738,9 @@ static### function diffKey()
 
 #### Return type
 
-static### function diffUKey()
+static
 
-
-#### Parameters
-
-* callable $compare
-* self $arrays = ""
-
-#### Return type
-
-static### function intersect()
-
-
-#### Parameters
-
-* self $arrays = ""
-
-#### Return type
-
-static### function uIntersect()
+### diffUKey()
 
 
 #### Parameters
@@ -491,7 +750,9 @@ static### function uIntersect()
 
 #### Return type
 
-static### function intersectAssoc()
+static
+
+### intersect()
 
 
 #### Parameters
@@ -500,26 +761,9 @@ static### function intersectAssoc()
 
 #### Return type
 
-static### function uIntersectAssoc()
+static
 
-
-#### Parameters
-
-* callable $compare
-* self $arrays = ""
-
-#### Return type
-
-static### function intersectKey()
-
-
-#### Parameters
-
-* self $arrays = ""
-
-#### Return type
-
-static### function intersectUAssoc()
+### uIntersect()
 
 
 #### Parameters
@@ -529,7 +773,55 @@ static### function intersectUAssoc()
 
 #### Return type
 
-static### function uIntersectUAssoc()
+static
+
+### intersectAssoc()
+
+
+#### Parameters
+
+* self $arrays = ""
+
+#### Return type
+
+static
+
+### uIntersectAssoc()
+
+
+#### Parameters
+
+* callable $compare
+* self $arrays = ""
+
+#### Return type
+
+static
+
+### intersectKey()
+
+
+#### Parameters
+
+* self $arrays = ""
+
+#### Return type
+
+static
+
+### intersectUAssoc()
+
+
+#### Parameters
+
+* callable $compare
+* self $arrays = ""
+
+#### Return type
+
+static
+
+### uIntersectUAssoc()
 
 
 #### Parameters
@@ -540,7 +832,9 @@ static### function uIntersectUAssoc()
 
 #### Return type
 
-static### function intersectUKey()
+static
+
+### intersectUKey()
 
 
 #### Parameters
@@ -550,7 +844,9 @@ static### function intersectUKey()
 
 #### Return type
 
-static### function rand()
+static
+
+### rand()
 
 
 #### Parameters
@@ -559,7 +855,9 @@ static### function rand()
 
 #### Return type
 
-static|string|int### function search()
+static|string|int
+
+### search()
 
 
 #### Parameters
@@ -569,12 +867,16 @@ static|string|int### function search()
 
 #### Return type
 
-string|int|false### function isList()
+string|int|false
+
+### isList()
 
 
 #### Return type
 
-bool### function keyExists()
+bool
+
+### keyExists()
 
 
 #### Parameters
@@ -583,27 +885,37 @@ bool### function keyExists()
 
 #### Return type
 
-bool### function keyFirst()
+bool
+
+### keyFirst()
 
 
 #### Return type
 
-string|int|null### function keyLast()
+string|int|null
+
+### keyLast()
 
 
 #### Return type
 
-string|int|null### function product()
+string|int|null
+
+### product()
 
 
 #### Return type
 
-int|float### function sum()
+int|float
+
+### sum()
 
 
 #### Return type
 
-int|float### function reduce()
+int|float
+
+### reduce()
 
 
 #### Parameters
@@ -613,7 +925,9 @@ int|float### function reduce()
 
 #### Return type
 
-mixed### function in()
+mixed
+
+### in()
 
 
 #### Parameters
@@ -623,36 +937,28 @@ mixed### function in()
 
 #### Return type
 
-bool### function multiSort()
+bool
+
+### multiSort()
 
 
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder $sortOrder = (not string)
-* Thor\Structures\Collection\SortFlag $sortFlag = (not string)
+* Thor\Structures\Collection\SortOrder $sortOrder = (...)
+* Thor\Structures\Collection\SortFlag $sortFlag = (...)
 
 #### Return type
 
-void### function pop()
+void
 
-
-#### Return type
-
-mixed### function push()
-
-
-#### Parameters
-
-* mixed $values = ""
-
-#### Return type
-
-int### function shift()
+### pop()
 
 
 #### Return type
 
-mixed### function unshift()
+mixed
+
+### push()
 
 
 #### Parameters
@@ -661,7 +967,27 @@ mixed### function unshift()
 
 #### Return type
 
-int### function walk()
+int
+
+### shift()
+
+
+#### Return type
+
+mixed
+
+### unshift()
+
+
+#### Parameters
+
+* mixed $values = ""
+
+#### Return type
+
+int
+
+### walk()
 
 
 #### Parameters
@@ -671,33 +997,41 @@ int### function walk()
 
 #### Return type
 
-bool### function shuffle()
+bool
+
+### shuffle()
 
 
 #### Return type
 
-bool### function sort()
+bool
+
+### sort()
 
 
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder $order = (not string)
-* Thor\Structures\Collection\SortFlag $flag = (not string)
+* Thor\Structures\Collection\SortOrder $order = (...)
+* Thor\Structures\Collection\SortFlag $flag = (...)
 * bool $preserveKeys = false
 
 #### Return type
 
-bool### function kSort()
+bool
+
+### kSort()
 
 
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder $order = (not string)
-* Thor\Structures\Collection\SortFlag $flag = (not string)
+* Thor\Structures\Collection\SortOrder $order = (...)
+* Thor\Structures\Collection\SortFlag $flag = (...)
 
 #### Return type
 
-bool### function natSort()
+bool
+
+### natSort()
 
 
 #### Parameters
@@ -706,7 +1040,9 @@ bool### function natSort()
 
 #### Return type
 
-bool### function uSort()
+bool
+
+### uSort()
 
 
 #### Parameters
@@ -718,3 +1054,5 @@ bool### function uSort()
 #### Return type
 
 bool
+
+

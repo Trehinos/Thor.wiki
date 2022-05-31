@@ -6,87 +6,71 @@ Common operations on session with an autostart.
 
 ## Static methods
 
-### function abort()
-Rollbacks changes and terminate the session.
+* [abort](#abort)() : Rollbacks changes and terminate the session.
 
-#### Return type
+* [rollback](#rollback)() : Rollbacks changes without terminate the session.
 
-void### function rollback()
-Rollbacks changes without terminate the session.
+* [start](#start)() : Starts a session if not started. If $regenerateId is true, it creates a new session ID.
 
-#### Return type
-
-void### function start()
-Starts a session if not started. If $regenerateId is true, it creates a new session ID.
-
-#### Parameters
-
-* bool $regenerateId = false
-
-#### Return type
-
-void### function delete()
-Deletes all data in session, commit, and delete the session cookie.
+* [delete](#delete)() : Deletes all data in session, commit, and delete the session cookie.
 Then start a session with a new ID.
 
-#### Return type
-
-void### function clear()
-Clears the current session.
+* [clear](#clear)() : Clears the current session.
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
-#### Return type
+* [commit](#commit)() : Writes changes in SESSION and terminate the session.
 
-void### function commit()
-Writes changes in SESSION and terminate the session.
+* [remove](#remove)() : Removes and unsets one element in session.
 
-#### Return type
+* [write](#write)() : Sets an element in session
 
-void### function remove()
-Removes and unsets one element in session.
-
-#### Parameters
-
-* string $name
-
-#### Return type
-
-void### function write()
-Sets an element in session
-
-#### Parameters
-
-* string $name
-* mixed $value
-
-#### Return type
-
-void### function read()
-Reads an element from session.
+* [read](#read)() : Reads an element from session.
 
 Returns $default if the element is not found.
 
-#### Parameters
 
-* string $name
-* mixed $default = null
-
-#### Return type
-
-mixed
 ## Public methods
 
-### function abort()
+* [abort](#abort)() : Rollbacks changes and terminate the session.
+
+* [rollback](#rollback)() : Rollbacks changes without terminate the session.
+
+* [start](#start)() : Starts a session if not started. If $regenerateId is true, it creates a new session ID.
+
+* [delete](#delete)() : Deletes all data in session, commit, and delete the session cookie.
+Then start a session with a new ID.
+
+* [clear](#clear)() : Clears the current session.
+Does not invalidate the cookie, so a start() may retrieve the original data.
+
+* [commit](#commit)() : Writes changes in SESSION and terminate the session.
+
+* [remove](#remove)() : Removes and unsets one element in session.
+
+* [write](#write)() : Sets an element in session
+
+* [read](#read)() : Reads an element from session.
+
+Returns $default if the element is not found.
+
+
+## Static methods
+
+### abort()
 Rollbacks changes and terminate the session.
 
 #### Return type
 
-void### function rollback()
+void
+
+### rollback()
 Rollbacks changes without terminate the session.
 
 #### Return type
 
-void### function start()
+void
+
+### start()
 Starts a session if not started. If $regenerateId is true, it creates a new session ID.
 
 #### Parameters
@@ -95,24 +79,32 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 
 #### Return type
 
-void### function delete()
+void
+
+### delete()
 Deletes all data in session, commit, and delete the session cookie.
 Then start a session with a new ID.
 
 #### Return type
 
-void### function clear()
+void
+
+### clear()
 Clears the current session.
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
 #### Return type
 
-void### function commit()
+void
+
+### commit()
 Writes changes in SESSION and terminate the session.
 
 #### Return type
 
-void### function remove()
+void
+
+### remove()
 Removes and unsets one element in session.
 
 #### Parameters
@@ -121,7 +113,9 @@ Removes and unsets one element in session.
 
 #### Return type
 
-void### function write()
+void
+
+### write()
 Sets an element in session
 
 #### Parameters
@@ -131,7 +125,9 @@ Sets an element in session
 
 #### Return type
 
-void### function read()
+void
+
+### read()
 Reads an element from session.
 
 Returns $default if the element is not found.
@@ -144,3 +140,93 @@ Returns $default if the element is not found.
 #### Return type
 
 mixed
+
+
+## Public methods
+
+### abort()
+Rollbacks changes and terminate the session.
+
+#### Return type
+
+void
+
+### rollback()
+Rollbacks changes without terminate the session.
+
+#### Return type
+
+void
+
+### start()
+Starts a session if not started. If $regenerateId is true, it creates a new session ID.
+
+#### Parameters
+
+* bool $regenerateId = false
+
+#### Return type
+
+void
+
+### delete()
+Deletes all data in session, commit, and delete the session cookie.
+Then start a session with a new ID.
+
+#### Return type
+
+void
+
+### clear()
+Clears the current session.
+Does not invalidate the cookie, so a start() may retrieve the original data.
+
+#### Return type
+
+void
+
+### commit()
+Writes changes in SESSION and terminate the session.
+
+#### Return type
+
+void
+
+### remove()
+Removes and unsets one element in session.
+
+#### Parameters
+
+* string $name
+
+#### Return type
+
+void
+
+### write()
+Sets an element in session
+
+#### Parameters
+
+* string $name
+* mixed $value
+
+#### Return type
+
+void
+
+### read()
+Reads an element from session.
+
+Returns $default if the element is not found.
+
+#### Parameters
+
+* string $name
+* mixed $default = null
+
+#### Return type
+
+mixed
+
+

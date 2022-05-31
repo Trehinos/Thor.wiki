@@ -6,32 +6,21 @@ A factory to create the WebServer.
 
 ## Static methods
 
-### function creatWebServerFromConfiguration()
+* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)() : 
+
+* [produce](#produce)() : 
 
 
-#### Parameters
-
-* Thor\Configuration\Configuration $config
-
-#### Return type
-
-Thor\Web\WebServer### function produce()
-
-
-#### Parameters
-
-* Thor\Http\Routing\Router $router
-* ?Thor\Security\SecurityInterface $security
-* Thor\Database\PdoExtension\PdoCollection $pdoCollection
-* Thor\Configuration\Configuration $language
-* ?Thor\Configuration\Configuration $twig_config = null
-
-#### Return type
-
-Thor\Web\WebServer
 ## Public methods
 
-### function creatWebServerFromConfiguration()
+* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)() : 
+
+* [produce](#produce)() : 
+
+
+## Static methods
+
+### creatWebServerFromConfiguration()
 
 
 #### Parameters
@@ -40,7 +29,9 @@ Thor\Web\WebServer
 
 #### Return type
 
-Thor\Web\WebServer### function produce()
+Thor\Web\WebServer
+
+### produce()
 
 
 #### Parameters
@@ -54,3 +45,34 @@ Thor\Web\WebServer### function produce()
 #### Return type
 
 Thor\Web\WebServer
+
+
+## Public methods
+
+### creatWebServerFromConfiguration()
+
+
+#### Parameters
+
+* Thor\Configuration\Configuration $config
+
+#### Return type
+
+Thor\Web\WebServer
+
+### produce()
+
+
+#### Parameters
+
+* Thor\Http\Routing\Router $router
+* ?Thor\Security\SecurityInterface $security
+* Thor\Database\PdoExtension\PdoCollection $pdoCollection
+* Thor\Configuration\Configuration $language
+* ?Thor\Configuration\Configuration $twig_config = null
+
+#### Return type
+
+Thor\Web\WebServer
+
+

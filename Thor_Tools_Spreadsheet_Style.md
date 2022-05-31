@@ -6,7 +6,29 @@
 
 ## Static methods
 
-### function color()
+* [color](#color)() : 
+
+* [setColor](#setColor)() : 
+
+* [createStyle](#createStyle)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [color](#color)() : 
+
+* [setColor](#setColor)() : 
+
+* [apply](#apply)() : 
+
+* [createStyle](#createStyle)() : 
+
+
+## Static methods
+
+### color()
 
 
 #### Parameters
@@ -15,7 +37,9 @@
 
 #### Return type
 
-PhpOffice\PhpSpreadsheet\Style\Color### function setColor()
+PhpOffice\PhpSpreadsheet\Style\Color
+
+### setColor()
 
 
 #### Parameters
@@ -25,7 +49,9 @@ PhpOffice\PhpSpreadsheet\Style\Color### function setColor()
 
 #### Return type
 
-void### function createStyle()
+void
+
+### createStyle()
 
 
 #### Parameters
@@ -44,9 +70,11 @@ void### function createStyle()
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -57,7 +85,9 @@ self
 
 #### Return type
 
-### function color()
+
+
+### color()
 
 
 #### Parameters
@@ -66,7 +96,9 @@ self
 
 #### Return type
 
-PhpOffice\PhpSpreadsheet\Style\Color### function setColor()
+PhpOffice\PhpSpreadsheet\Style\Color
+
+### setColor()
 
 
 #### Parameters
@@ -76,7 +108,9 @@ PhpOffice\PhpSpreadsheet\Style\Color### function setColor()
 
 #### Return type
 
-void### function apply()
+void
+
+### apply()
 
 
 #### Parameters
@@ -85,7 +119,9 @@ void### function apply()
 
 #### Return type
 
-void### function createStyle()
+void
+
+### createStyle()
 
 
 #### Parameters
@@ -104,6 +140,8 @@ void### function createStyle()
 #### Return type
 
 self
+
+
 ## Public properties
 
 ### font:?PhpOffice\PhpSpreadsheet\Style\Font

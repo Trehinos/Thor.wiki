@@ -6,7 +6,20 @@ Authenticator interface of Thor security contexts.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [authenticate](#authenticate)() : 
+
+* [quash](#quash)() : 
+
+* [isAuthenticated](#isAuthenticated)() : 
+
+* [current](#current)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -15,7 +28,9 @@ Authenticator interface of Thor security contexts.
 
 #### Return type
 
-### function authenticate()
+
+
+### authenticate()
 
 
 #### Parameters
@@ -24,19 +39,27 @@ Authenticator interface of Thor security contexts.
 
 #### Return type
 
-void### function quash()
+void
+
+### quash()
 
 
 #### Return type
 
-void### function isAuthenticated()
+void
+
+### isAuthenticated()
 
 
 #### Return type
 
-bool### function current()
+bool
+
+### current()
 
 
 #### Return type
 
 ?string
+
+

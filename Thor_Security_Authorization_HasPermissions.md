@@ -6,7 +6,12 @@
 
 ## Public methods
 
-### function hasPermission()
+* [hasPermission](#hasPermission)() : 
+
+
+## Public methods
+
+### hasPermission()
 
 
 #### Parameters
@@ -16,3 +21,5 @@
 #### Return type
 
 bool
+
+

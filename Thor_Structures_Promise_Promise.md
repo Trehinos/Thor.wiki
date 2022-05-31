@@ -6,7 +6,18 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getState](#getState)() : 
+
+* [then](#then)() : 
+
+* [wait](#wait)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -15,12 +26,16 @@
 
 #### Return type
 
-### function getState()
+
+
+### getState()
 
 
 #### Return type
 
-Thor\Structures\Promise\PromiseState### function then()
+Thor\Structures\Promise\PromiseState
+
+### then()
 
 
 #### Parameters
@@ -30,7 +45,9 @@ Thor\Structures\Promise\PromiseState### function then()
 
 #### Return type
 
-static### function wait()
+static
+
+### wait()
 
 
 #### Parameters
@@ -38,5 +55,7 @@ static### function wait()
 * bool $unwrap = true
 
 #### Return type
+
+
 
 

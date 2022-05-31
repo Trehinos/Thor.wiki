@@ -6,14 +6,25 @@ Interface for a Container Item.
 
 ## Public methods
 
-### function getKey()
+* [getKey](#getKey)() : Gets the key of the Item.
+
+* [getValue](#getValue)() : Gets the item's value.
+
+
+## Public methods
+
+### getKey()
 Gets the key of the Item.
 
 #### Return type
 
-string### function getValue()
+string
+
+### getValue()
 Gets the item's value.
 
 #### Return type
 
 mixed
+
+

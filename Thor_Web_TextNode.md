@@ -6,7 +6,34 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getHtml](#getHtml)() : 
+
+* [getChildren](#getChildren)() : 
+
+* [addChild](#addChild)() : 
+
+* [setAttribute](#setAttribute)() : 
+
+* [setName](#setName)() : 
+
+* [setData](#setData)() : 
+
+* [getData](#getData)() : 
+
+* [getParent](#getParent)() : 
+
+* [getAttributes](#getAttributes)() : 
+
+* [getAttribute](#getAttribute)() : 
+
+* [getName](#getName)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,17 +43,23 @@
 
 #### Return type
 
-### function getHtml()
+
+
+### getHtml()
 
 
 #### Return type
 
-string### function getChildren()
+string
+
+### getChildren()
 
 
 #### Return type
 
-array### function addChild()
+array
+
+### addChild()
 
 
 #### Parameters
@@ -35,7 +68,9 @@ array### function addChild()
 
 #### Return type
 
-void### function setAttribute()
+void
+
+### setAttribute()
 
 
 #### Parameters
@@ -45,7 +80,9 @@ void### function setAttribute()
 
 #### Return type
 
-void### function setName()
+void
+
+### setName()
 
 
 #### Parameters
@@ -54,7 +91,9 @@ void### function setName()
 
 #### Return type
 
-void### function setData()
+void
+
+### setData()
 
 
 #### Parameters
@@ -63,22 +102,30 @@ void### function setData()
 
 #### Return type
 
-void### function getData()
+void
+
+### getData()
 
 
 #### Return type
 
-string### function getParent()
+string
+
+### getParent()
 
 
 #### Return type
 
-?Thor\Web\Node### function getAttributes()
+?Thor\Web\Node
+
+### getAttributes()
 
 
 #### Return type
 
-array### function getAttribute()
+array
+
+### getAttribute()
 
 
 #### Parameters
@@ -87,9 +134,13 @@ array### function getAttribute()
 
 #### Return type
 
-?string### function getName()
+?string
+
+### getName()
 
 
 #### Return type
 
 string
+
+

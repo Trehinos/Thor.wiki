@@ -6,12 +6,21 @@
 
 ## Public methods
 
-### function pop()
+* [pop](#pop)() : 
+
+* [push](#push)() : 
+
+
+## Public methods
+
+### pop()
 
 
 #### Return type
 
-mixed### function push()
+mixed
+
+### push()
 
 
 #### Parameters
@@ -21,3 +30,5 @@ mixed### function push()
 #### Return type
 
 int
+
+

@@ -6,7 +6,69 @@
 
 ## Static methods
 
-### function get()
+* [get](#get)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [merge](#merge)() : 
+
+* [get](#get)() : 
+
+* [offsetExists](#offsetExists)() : 
+
+* [offsetGet](#offsetGet)() : 
+
+* [offsetSet](#offsetSet)() : 
+
+* [offsetUnset](#offsetUnset)() : 
+
+* [append](#append)() : 
+
+* [getArrayCopy](#getArrayCopy)() : 
+
+* [count](#count)() : 
+
+* [getFlags](#getFlags)() : 
+
+* [setFlags](#setFlags)() : 
+
+* [asort](#asort)() : 
+
+* [ksort](#ksort)() : 
+
+* [uasort](#uasort)() : 
+
+* [uksort](#uksort)() : 
+
+* [natsort](#natsort)() : 
+
+* [natcasesort](#natcasesort)() : 
+
+* [unserialize](#unserialize)() : 
+
+* [serialize](#serialize)() : 
+
+* [__serialize](#__serialize)() : 
+
+* [__unserialize](#__unserialize)() : 
+
+* [getIterator](#getIterator)() : 
+
+* [exchangeArray](#exchangeArray)() : 
+
+* [setIteratorClass](#setIteratorClass)() : 
+
+* [getIteratorClass](#getIteratorClass)() : 
+
+* [__debugInfo](#__debugInfo)() : 
+
+
+## Static methods
+
+### get()
 
 
 #### Parameters
@@ -16,9 +78,11 @@
 #### Return type
 
 static
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -27,7 +91,9 @@ static
 
 #### Return type
 
-### function merge()
+
+
+### merge()
 
 
 #### Parameters
@@ -36,7 +102,9 @@ static
 
 #### Return type
 
-static### function get()
+static
+
+### get()
 
 
 #### Parameters
@@ -45,7 +113,9 @@ static### function get()
 
 #### Return type
 
-static### function offsetExists()
+static
+
+### offsetExists()
 
 
 #### Parameters
@@ -54,7 +124,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function offsetGet()
+
+
+### offsetGet()
 
 
 #### Parameters
@@ -63,7 +135,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function offsetSet()
+
+
+### offsetSet()
 
 
 #### Parameters
@@ -73,7 +147,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function offsetUnset()
+
+
+### offsetUnset()
 
 
 #### Parameters
@@ -82,7 +158,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function append()
+
+
+### append()
 
 
 #### Parameters
@@ -91,22 +169,30 @@ static### function offsetExists()
 
 #### Return type
 
-### function getArrayCopy()
+
+
+### getArrayCopy()
 
 
 #### Return type
 
-### function count()
+
+
+### count()
 
 
 #### Return type
 
-### function getFlags()
+
+
+### getFlags()
 
 
 #### Return type
 
-### function setFlags()
+
+
+### setFlags()
 
 
 #### Parameters
@@ -115,7 +201,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function asort()
+
+
+### asort()
 
 
 #### Parameters
@@ -124,7 +212,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function ksort()
+
+
+### ksort()
 
 
 #### Parameters
@@ -133,7 +223,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function uasort()
+
+
+### uasort()
 
 
 #### Parameters
@@ -142,7 +234,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function uksort()
+
+
+### uksort()
 
 
 #### Parameters
@@ -151,17 +245,23 @@ static### function offsetExists()
 
 #### Return type
 
-### function natsort()
+
+
+### natsort()
 
 
 #### Return type
 
-### function natcasesort()
+
+
+### natcasesort()
 
 
 #### Return type
 
-### function unserialize()
+
+
+### unserialize()
 
 
 #### Parameters
@@ -170,17 +270,23 @@ static### function offsetExists()
 
 #### Return type
 
-### function serialize()
+
+
+### serialize()
 
 
 #### Return type
 
-### function __serialize()
+
+
+### __serialize()
 
 
 #### Return type
 
-### function __unserialize()
+
+
+### __unserialize()
 
 
 #### Parameters
@@ -189,12 +295,16 @@ static### function offsetExists()
 
 #### Return type
 
-### function getIterator()
+
+
+### getIterator()
 
 
 #### Return type
 
-### function exchangeArray()
+
+
+### exchangeArray()
 
 
 #### Parameters
@@ -203,7 +313,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function setIteratorClass()
+
+
+### setIteratorClass()
 
 
 #### Parameters
@@ -212,14 +324,20 @@ static### function offsetExists()
 
 #### Return type
 
-### function getIteratorClass()
+
+
+### getIteratorClass()
 
 
 #### Return type
 
-### function __debugInfo()
+
+
+### __debugInfo()
 
 
 #### Return type
+
+
 
 

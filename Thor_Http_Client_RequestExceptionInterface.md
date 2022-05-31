@@ -10,51 +10,92 @@ Examples:
 
 ## Public methods
 
-### function getRequest()
+* [getRequest](#getRequest)() : Returns the request.
+
+The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
+
+* [getMessage](#getMessage)() : 
+
+* [getCode](#getCode)() : 
+
+* [getFile](#getFile)() : 
+
+* [getLine](#getLine)() : 
+
+* [getTrace](#getTrace)() : 
+
+* [getPrevious](#getPrevious)() : 
+
+* [getTraceAsString](#getTraceAsString)() : 
+
+* [__toString](#__toString)() : 
+
+
+## Public methods
+
+### getRequest()
 Returns the request.
 
 The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 #### Return type
 
-Thor\Http\Request\RequestInterface### function getMessage()
+Thor\Http\Request\RequestInterface
 
-
-#### Return type
-
-string### function getCode()
-
-
-#### Return type
-
-### function getFile()
-
-
-#### Return type
-
-string### function getLine()
-
-
-#### Return type
-
-int### function getTrace()
-
-
-#### Return type
-
-array### function getPrevious()
-
-
-#### Return type
-
-?Throwable### function getTraceAsString()
-
-
-#### Return type
-
-string### function __toString()
+### getMessage()
 
 
 #### Return type
 
 string
+
+### getCode()
+
+
+#### Return type
+
+
+
+### getFile()
+
+
+#### Return type
+
+string
+
+### getLine()
+
+
+#### Return type
+
+int
+
+### getTrace()
+
+
+#### Return type
+
+array
+
+### getPrevious()
+
+
+#### Return type
+
+?Throwable
+
+### getTraceAsString()
+
+
+#### Return type
+
+string
+
+### __toString()
+
+
+#### Return type
+
+string
+
+

@@ -6,7 +6,38 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getName](#getName)() : 
+
+* [getValue](#getValue)() : 
+
+* [setValue](#setValue)() : 
+
+* [getParent](#getParent)() : 
+
+* [setAttribute](#setAttribute)() : 
+
+* [getAttributes](#getAttributes)() : 
+
+* [getAttribute](#getAttribute)() : 
+
+* [addChild](#addChild)() : 
+
+* [setName](#setName)() : 
+
+* [getData](#getData)() : 
+
+* [getChildren](#getChildren)() : 
+
+* [getHtml](#getHtml)() : 
+
+* [setData](#setData)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -19,17 +50,23 @@
 
 #### Return type
 
-### function getName()
+
+
+### getName()
 
 
 #### Return type
 
-string### function getValue()
+string
+
+### getValue()
 
 
 #### Return type
 
-?string### function setValue()
+?string
+
+### setValue()
 
 
 #### Parameters
@@ -38,12 +75,16 @@ string### function getValue()
 
 #### Return type
 
-void### function getParent()
+void
+
+### getParent()
 
 
 #### Return type
 
-?Thor\Web\Node### function setAttribute()
+?Thor\Web\Node
+
+### setAttribute()
 
 
 #### Parameters
@@ -53,12 +94,16 @@ void### function getParent()
 
 #### Return type
 
-void### function getAttributes()
+void
+
+### getAttributes()
 
 
 #### Return type
 
-array### function getAttribute()
+array
+
+### getAttribute()
 
 
 #### Parameters
@@ -67,7 +112,9 @@ array### function getAttribute()
 
 #### Return type
 
-?string### function addChild()
+?string
+
+### addChild()
 
 
 #### Parameters
@@ -76,7 +123,9 @@ array### function getAttribute()
 
 #### Return type
 
-void### function setName()
+void
+
+### setName()
 
 
 #### Parameters
@@ -85,22 +134,30 @@ void### function setName()
 
 #### Return type
 
-void### function getData()
+void
+
+### getData()
 
 
 #### Return type
 
-string### function getChildren()
+string
+
+### getChildren()
 
 
 #### Return type
 
-array### function getHtml()
+array
+
+### getHtml()
 
 
 #### Return type
 
-string### function setData()
+string
+
+### setData()
 
 
 #### Parameters
@@ -110,3 +167,5 @@ string### function setData()
 #### Return type
 
 void
+
+

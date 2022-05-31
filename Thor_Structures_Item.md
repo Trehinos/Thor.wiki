@@ -6,7 +6,16 @@ Container's item default implementation.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getKey](#getKey)() : 
+
+* [getValue](#getValue)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,14 +25,20 @@ Container's item default implementation.
 
 #### Return type
 
-### function getKey()
+
+
+### getKey()
 
 
 #### Return type
 
-string### function getValue()
+string
+
+### getValue()
 
 
 #### Return type
 
 mixed
+
+

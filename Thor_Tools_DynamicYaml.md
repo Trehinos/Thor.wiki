@@ -6,7 +6,25 @@
 
 ## Static methods
 
-### function withAutoContext()
+* [withAutoContext](#withAutoContext)() : 
+
+* [fromFile](#fromFile)() : 
+
+* [interpolateData](#interpolateData)() : 
+
+* [interpolate](#interpolate)() : 
+
+
+## Public methods
+
+* [withAutoContext](#withAutoContext)() : 
+
+* [fromFile](#fromFile)() : 
+
+
+## Static methods
+
+### withAutoContext()
 
 
 #### Parameters
@@ -14,22 +32,26 @@
 * string $filename
 * ?string $key = null
 * ?callable $selector = null
-* Thor\Tools\PlaceholderFormat $format = (not string)
+* Thor\Tools\PlaceholderFormat $format = (...)
 
 #### Return type
 
-array### function fromFile()
+array
+
+### fromFile()
 
 
 #### Parameters
 
 * string $filename
 * callable|array $context = []
-* Thor\Tools\PlaceholderFormat $format = (not string)
+* Thor\Tools\PlaceholderFormat $format = (...)
 
 #### Return type
 
-array### function interpolateData()
+array
+
+### interpolateData()
 
 
 #### Parameters
@@ -40,7 +62,9 @@ array### function interpolateData()
 
 #### Return type
 
-array### function interpolate()
+array
+
+### interpolate()
 
 
 #### Parameters
@@ -52,9 +76,11 @@ array### function interpolate()
 #### Return type
 
 array|string
+
+
 ## Public methods
 
-### function withAutoContext()
+### withAutoContext()
 
 
 #### Parameters
@@ -62,19 +88,23 @@ array|string
 * string $filename
 * ?string $key = null
 * ?callable $selector = null
-* Thor\Tools\PlaceholderFormat $format = (not string)
+* Thor\Tools\PlaceholderFormat $format = (...)
 
 #### Return type
 
-array### function fromFile()
+array
+
+### fromFile()
 
 
 #### Parameters
 
 * string $filename
 * callable|array $context = []
-* Thor\Tools\PlaceholderFormat $format = (not string)
+* Thor\Tools\PlaceholderFormat $format = (...)
 
 #### Return type
 
 array
+
+

@@ -6,7 +6,43 @@ Static utilities to perform operations on folders.
 
 ## Static methods
 
-### function removeTree()
+* [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+
+* [isSpecial](#isSpecial)() : 
+
+* [copyTree](#copyTree)() : Copies the specified path to $dest.
+
+* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder. Recursively.
+
+* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
+
+* [fileList](#fileList)() : 
+
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
+
+Returns true if the folder is effectively deleted.
+
+
+## Public methods
+
+* [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+
+* [copyTree](#copyTree)() : Copies the specified path to $dest.
+
+* [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder. Recursively.
+
+* [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
+
+* [fileList](#fileList)() : 
+
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
+
+Returns true if the folder is effectively deleted.
+
+
+## Static methods
+
+### removeTree()
 Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
@@ -19,7 +55,9 @@ Removes all elements in the corresponding $path and returns an array of all file
 
 #### Return type
 
-array### function isSpecial()
+array
+
+### isSpecial()
 
 
 #### Parameters
@@ -28,7 +66,9 @@ array### function isSpecial()
 
 #### Return type
 
-bool### function copyTree()
+bool
+
+### copyTree()
 Copies the specified path to $dest.
 
 #### Parameters
@@ -38,7 +78,9 @@ Copies the specified path to $dest.
 
 #### Return type
 
-void### function mapFiles()
+void
+
+### mapFiles()
 Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
@@ -49,7 +91,9 @@ Performs an operation on each file in the $path folder. Recursively.
 
 #### Return type
 
-void### function createIfNotExists()
+void
+
+### createIfNotExists()
 Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
@@ -60,7 +104,9 @@ Creates (a) folder(s) recursively if the path does not exist.
 
 #### Return type
 
-void### function fileList()
+void
+
+### fileList()
 
 
 #### Parameters
@@ -69,7 +115,9 @@ void### function fileList()
 
 #### Return type
 
-array### function removeIfEmpty()
+array
+
+### removeIfEmpty()
 Removes a folder if it is empty.
 
 Returns true if the folder is effectively deleted.
@@ -81,9 +129,11 @@ Returns true if the folder is effectively deleted.
 #### Return type
 
 bool
+
+
 ## Public methods
 
-### function removeTree()
+### removeTree()
 Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
@@ -96,7 +146,9 @@ Removes all elements in the corresponding $path and returns an array of all file
 
 #### Return type
 
-array### function copyTree()
+array
+
+### copyTree()
 Copies the specified path to $dest.
 
 #### Parameters
@@ -106,7 +158,9 @@ Copies the specified path to $dest.
 
 #### Return type
 
-void### function mapFiles()
+void
+
+### mapFiles()
 Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
@@ -117,7 +171,9 @@ Performs an operation on each file in the $path folder. Recursively.
 
 #### Return type
 
-void### function createIfNotExists()
+void
+
+### createIfNotExists()
 Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
@@ -128,7 +184,9 @@ Creates (a) folder(s) recursively if the path does not exist.
 
 #### Return type
 
-void### function fileList()
+void
+
+### fileList()
 
 
 #### Parameters
@@ -137,7 +195,9 @@ void### function fileList()
 
 #### Return type
 
-array### function removeIfEmpty()
+array
+
+### removeIfEmpty()
 Removes a folder if it is empty.
 
 Returns true if the folder is effectively deleted.
@@ -149,3 +209,5 @@ Returns true if the folder is effectively deleted.
 #### Return type
 
 bool
+
+

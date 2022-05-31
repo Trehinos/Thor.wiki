@@ -6,12 +6,47 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Public methods
 
-### function listAll()
+* [listAll](#listAll)() : List all rows of the entity managed by this Crud.
+
+* [createOne](#createOne)() : Create one row in DB.
+
+* [createMultiple](#createMultiple)() : Creates multiple rows in DB.
+
+* [table](#table)() : Gets the table name.
+
+* [read](#read)() : Gets one/some/all column(s) of one row.
+
+Returns `null` if the row has not been found.
+
+* [readOne](#readOne)() : Gets one row from its primary keys.
+
+Returns `null` if the row has not been found.
+
+* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.
+
+Returns `null` if the row has not been found.
+
+* [readMultipleBy](#readMultipleBy)() : Gets multiple rows from the specified criteria.
+
+* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.
+
+Returns true if the statement has correctly been executed.
+
+* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.
+
+Returns true if the statement has correctly been executed.
+
+
+## Public methods
+
+### listAll()
 List all rows of the entity managed by this Crud.
 
 #### Return type
 
-array### function createOne()
+array
+
+### createOne()
 Create one row in DB.
 
 #### Parameters
@@ -20,7 +55,9 @@ Create one row in DB.
 
 #### Return type
 
-string### function createMultiple()
+string
+
+### createMultiple()
 Creates multiple rows in DB.
 
 #### Parameters
@@ -29,12 +66,16 @@ Creates multiple rows in DB.
 
 #### Return type
 
-bool### function table()
+bool
+
+### table()
 Gets the table name.
 
 #### Return type
 
-string### function read()
+string
+
+### read()
 Gets one/some/all column(s) of one row.
 
 Returns `null` if the row has not been found.
@@ -46,7 +87,9 @@ Returns `null` if the row has not been found.
 
 #### Return type
 
-?array### function readOne()
+?array
+
+### readOne()
 Gets one row from its primary keys.
 
 Returns `null` if the row has not been found.
@@ -57,7 +100,9 @@ Returns `null` if the row has not been found.
 
 #### Return type
 
-?object### function readOneBy()
+?object
+
+### readOneBy()
 Gets one row from the specified criteria.
 
 Returns `null` if the row has not been found.
@@ -68,7 +113,9 @@ Returns `null` if the row has not been found.
 
 #### Return type
 
-?object### function readMultipleBy()
+?object
+
+### readMultipleBy()
 Gets multiple rows from the specified criteria.
 
 #### Parameters
@@ -77,7 +124,9 @@ Gets multiple rows from the specified criteria.
 
 #### Return type
 
-array### function updateOne()
+array
+
+### updateOne()
 Updates all column of the corresponding row in DB.
 
 Returns true if the statement has correctly been executed.
@@ -88,7 +137,9 @@ Returns true if the statement has correctly been executed.
 
 #### Return type
 
-bool### function deleteOne()
+bool
+
+### deleteOne()
 Delete the corresponding row in DB.
 
 Returns true if the statement has correctly been executed.
@@ -100,3 +151,5 @@ Returns true if the statement has correctly been executed.
 #### Return type
 
 bool
+
+

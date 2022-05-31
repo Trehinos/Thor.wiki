@@ -7,12 +7,44 @@ and executes the kernel corresponding the calling entry point.
 
 ## Static methods
 
-### function create()
+* [create](#create)() : Creates the application with the configuration.
+
+* [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
+
+* [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level.
+
+* [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [create](#create)() : Creates the application with the configuration.
+
+* [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
+
+* [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level.
+
+* [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
+
+* [execute](#execute)() : Executes the kernel.
+
+This function catches any Throwable not cached by a nested function to log it and displays it if
+
+`Thor::isDev() === true`
+
+
+## Static methods
+
+### create()
 Creates the application with the configuration.
 
 #### Return type
 
-static### function createFromConfiguration()
+static
+
+### createFromConfiguration()
 Creates the application with given configuration.
 
 #### Parameters
@@ -21,7 +53,9 @@ Creates the application with given configuration.
 
 #### Return type
 
-static### function setLoggerLevel()
+static
+
+### setLoggerLevel()
 Sets the static logger level.
 
 #### Parameters
@@ -31,7 +65,9 @@ Sets the static logger level.
 
 #### Return type
 
-void### function getKernel()
+void
+
+### getKernel()
 Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
@@ -41,9 +77,11 @@ Gets the kernel corresponding the $thor_kernel string.
 #### Return type
 
 ?Thor\KernelInterface
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -52,12 +90,16 @@ Gets the kernel corresponding the $thor_kernel string.
 
 #### Return type
 
-### function create()
+
+
+### create()
 Creates the application with the configuration.
 
 #### Return type
 
-static### function createFromConfiguration()
+static
+
+### createFromConfiguration()
 Creates the application with given configuration.
 
 #### Parameters
@@ -66,7 +108,9 @@ Creates the application with given configuration.
 
 #### Return type
 
-static### function setLoggerLevel()
+static
+
+### setLoggerLevel()
 Sets the static logger level.
 
 #### Parameters
@@ -76,7 +120,9 @@ Sets the static logger level.
 
 #### Return type
 
-void### function getKernel()
+void
+
+### getKernel()
 Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
@@ -85,7 +131,9 @@ Gets the kernel corresponding the $thor_kernel string.
 
 #### Return type
 
-?Thor\KernelInterface### function execute()
+?Thor\KernelInterface
+
+### execute()
 Executes the kernel.
 
 This function catches any Throwable not cached by a nested function to log it and displays it if
@@ -95,3 +143,5 @@ This function catches any Throwable not cached by a nested function to log it an
 #### Return type
 
 void
+
+

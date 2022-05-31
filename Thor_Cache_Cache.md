@@ -9,7 +9,50 @@ It can be used as a temporary memory.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : Construct a memory cache.
+
+The container will be named "Memory Cache".
+
+* [get](#get)() : 
+
+* [has](#has)() : 
+
+* [hasExpired](#hasExpired)() : Returns true if the cache item has expired.
+
+* [multiple](#multiple)() : Executes the callable for each element in $items.
+
+* [set](#set)() : 
+
+* [delete](#delete)() : 
+
+* [clear](#clear)() : 
+
+* [getMultiple](#getMultiple)() : 
+
+* [setMultiple](#setMultiple)() : 
+
+* [deleteMultiple](#deleteMultiple)() : 
+
+* [getValue](#getValue)() : Gets the container items.
+
+* [setItem](#setItem)() : 
+
+* [getItem](#getItem)() : 
+
+* [hasItem](#hasItem)() : 
+
+* [eachItem](#eachItem)() : 
+
+* [copyInto](#copyInto)() : 
+
+* [removeItem](#removeItem)() : 
+
+* [getKey](#getKey)() : 
+
+
+## Public methods
+
+### __construct()
 Construct a memory cache.
 
 The container will be named "Memory Cache".
@@ -20,7 +63,9 @@ The container will be named "Memory Cache".
 
 #### Return type
 
-### function get()
+
+
+### get()
 
 
 #### Parameters
@@ -30,7 +75,9 @@ The container will be named "Memory Cache".
 
 #### Return type
 
-mixed### function has()
+mixed
+
+### has()
 
 
 #### Parameters
@@ -39,7 +86,9 @@ mixed### function has()
 
 #### Return type
 
-bool### function hasExpired()
+bool
+
+### hasExpired()
 Returns true if the cache item has expired.
 
 #### Parameters
@@ -48,7 +97,9 @@ Returns true if the cache item has expired.
 
 #### Return type
 
-bool### function multiple()
+bool
+
+### multiple()
 Executes the callable for each element in $items.
 
 #### Parameters
@@ -58,7 +109,9 @@ Executes the callable for each element in $items.
 
 #### Return type
 
-bool### function set()
+bool
+
+### set()
 
 
 #### Parameters
@@ -69,7 +122,9 @@ bool### function set()
 
 #### Return type
 
-bool### function delete()
+bool
+
+### delete()
 
 
 #### Parameters
@@ -78,12 +133,16 @@ bool### function delete()
 
 #### Return type
 
-bool### function clear()
+bool
+
+### clear()
 
 
 #### Return type
 
-bool### function getMultiple()
+bool
+
+### getMultiple()
 
 
 #### Parameters
@@ -93,7 +152,9 @@ bool### function getMultiple()
 
 #### Return type
 
-iterable### function setMultiple()
+iterable
+
+### setMultiple()
 
 
 #### Parameters
@@ -103,7 +164,9 @@ iterable### function setMultiple()
 
 #### Return type
 
-bool### function deleteMultiple()
+bool
+
+### deleteMultiple()
 
 
 #### Parameters
@@ -112,12 +175,16 @@ bool### function deleteMultiple()
 
 #### Return type
 
-bool### function getValue()
+bool
+
+### getValue()
 Gets the container items.
 
 #### Return type
 
-Thor\Structures\Collection\Collection### function setItem()
+Thor\Structures\Collection\Collection
+
+### setItem()
 
 
 #### Parameters
@@ -126,7 +193,9 @@ Thor\Structures\Collection\Collection### function setItem()
 
 #### Return type
 
-static### function getItem()
+static
+
+### getItem()
 
 
 #### Parameters
@@ -135,7 +204,9 @@ static### function getItem()
 
 #### Return type
 
-?Thor\Structures\ItemInterface### function hasItem()
+?Thor\Structures\ItemInterface
+
+### hasItem()
 
 
 #### Parameters
@@ -144,7 +215,9 @@ static### function getItem()
 
 #### Return type
 
-bool### function eachItem()
+bool
+
+### eachItem()
 
 
 #### Parameters
@@ -154,7 +227,9 @@ bool### function eachItem()
 
 #### Return type
 
-array### function copyInto()
+array
+
+### copyInto()
 
 
 #### Parameters
@@ -164,7 +239,9 @@ array### function copyInto()
 
 #### Return type
 
-static### function removeItem()
+static
+
+### removeItem()
 
 
 #### Parameters
@@ -173,9 +250,13 @@ static### function removeItem()
 
 #### Return type
 
-bool### function getKey()
+bool
+
+### getKey()
 
 
 #### Return type
 
 string
+
+

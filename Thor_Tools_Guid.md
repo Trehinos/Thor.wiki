@@ -6,61 +6,29 @@
 
 ## Static methods
 
-### function hex()
+* [hex](#hex)() : 
+
+* [base64](#base64)() : 
 
 
-#### Parameters
-
-* int $size = 16
-
-#### Return type
-
-string### function base64()
-
-
-#### Parameters
-
-* int $size = 16
-
-#### Return type
-
-string
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [get](#get)() : 
+
+* [__toString](#__toString)() : 
+
+* [getBase64](#getBase64)() : 
+
+* [hex](#hex)() : 
+
+* [base64](#base64)() : 
 
 
-#### Parameters
+## Static methods
 
-* int $size = 16
-
-#### Return type
-
-### function get()
-
-
-#### Return type
-
-string### function __toString()
-
-
-#### Return type
-
-string### function getBase64()
-
-
-#### Return type
-
-string### function hex()
-
-
-#### Parameters
-
-* int $size = 16
-
-#### Return type
-
-string### function base64()
+### hex()
 
 
 #### Parameters
@@ -70,3 +38,73 @@ string### function base64()
 #### Return type
 
 string
+
+### base64()
+
+
+#### Parameters
+
+* int $size = 16
+
+#### Return type
+
+string
+
+
+## Public methods
+
+### __construct()
+
+
+#### Parameters
+
+* int $size = 16
+
+#### Return type
+
+
+
+### get()
+
+
+#### Return type
+
+string
+
+### __toString()
+
+
+#### Return type
+
+string
+
+### getBase64()
+
+
+#### Return type
+
+string
+
+### hex()
+
+
+#### Parameters
+
+* int $size = 16
+
+#### Return type
+
+string
+
+### base64()
+
+
+#### Parameters
+
+* int $size = 16
+
+#### Return type
+
+string
+
+

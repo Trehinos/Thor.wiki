@@ -6,7 +6,30 @@ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [__wakeup](#__wakeup)() : 
+
+* [getMessage](#getMessage)() : 
+
+* [getCode](#getCode)() : 
+
+* [getFile](#getFile)() : 
+
+* [getLine](#getLine)() : 
+
+* [getTrace](#getTrace)() : 
+
+* [getPrevious](#getPrevious)() : 
+
+* [getTraceAsString](#getTraceAsString)() : 
+
+* [__toString](#__toString)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -17,49 +40,69 @@ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 
 #### Return type
 
-### function __wakeup()
+
+
+### __wakeup()
 
 
 #### Return type
 
-### function getMessage()
 
 
-#### Return type
-
-string### function getCode()
-
-
-#### Return type
-
-### function getFile()
-
-
-#### Return type
-
-string### function getLine()
-
-
-#### Return type
-
-int### function getTrace()
-
-
-#### Return type
-
-array### function getPrevious()
-
-
-#### Return type
-
-?Throwable### function getTraceAsString()
-
-
-#### Return type
-
-string### function __toString()
+### getMessage()
 
 
 #### Return type
 
 string
+
+### getCode()
+
+
+#### Return type
+
+
+
+### getFile()
+
+
+#### Return type
+
+string
+
+### getLine()
+
+
+#### Return type
+
+int
+
+### getTrace()
+
+
+#### Return type
+
+array
+
+### getPrevious()
+
+
+#### Return type
+
+?Throwable
+
+### getTraceAsString()
+
+
+#### Return type
+
+string
+
+### __toString()
+
+
+#### Return type
+
+string
+
+

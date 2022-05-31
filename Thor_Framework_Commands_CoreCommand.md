@@ -12,12 +12,56 @@ This Command class Contains main commands of Thor-Api commands :
 
 ## Static methods
 
-### function loadDaemons()
+* [loadDaemons](#loadDaemons)() : 
+
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [routeSet](#routeSet)() : 
+
+* [setEnv](#setEnv)() : 
+
+* [setup](#setup)() : 
+
+* [routeList](#routeList)() : 
+
+* [clearCache](#clearCache)() : 
+
+* [clearLogs](#clearLogs)() : 
+
+* [update](#update)() : 
+
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+
+* [set](#set)() : Set an argument of this command.
+
+* [get](#get)() : Get an argument of this command.
+
+* [error](#error)() : Displays an error and stops the execution of the program.
+
+* [usage](#usage)() : Display this command's usage.
+
+Uses CliKernel->displayCommandUsage().
+
+* [help](#help)() : Display this command's help.
+
+Uses CliKernel->displayCommandDescription().
+
+
+## Static methods
+
+### loadDaemons()
 
 
 #### Return type
 
-array### function getArgs()
+array
+
+### getArgs()
 Get arguments of this command with values from the command line.
 
 #### Parameters
@@ -28,9 +72,11 @@ Get arguments of this command with values from the command line.
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -41,42 +87,58 @@ array
 
 #### Return type
 
-### function routeSet()
+
+
+### routeSet()
 
 
 #### Return type
 
-void### function setEnv()
+void
+
+### setEnv()
 
 
 #### Return type
 
-void### function setup()
+void
+
+### setup()
 
 
 #### Return type
 
-void### function routeList()
+void
+
+### routeList()
 
 
 #### Return type
 
-void### function clearCache()
+void
+
+### clearCache()
 
 
 #### Return type
 
-void### function clearLogs()
+void
+
+### clearLogs()
 
 
 #### Return type
 
-void### function update()
+void
+
+### update()
 
 
 #### Return type
 
-void### function getArgs()
+void
+
+### getArgs()
 Get arguments of this command with values from the command line.
 
 #### Parameters
@@ -86,7 +148,9 @@ Get arguments of this command with values from the command line.
 
 #### Return type
 
-array### function set()
+array
+
+### set()
 Set an argument of this command.
 
 #### Parameters
@@ -96,7 +160,9 @@ Set an argument of this command.
 
 #### Return type
 
-void### function get()
+void
+
+### get()
 Get an argument of this command.
 
 #### Parameters
@@ -105,7 +171,9 @@ Get an argument of this command.
 
 #### Return type
 
-string|bool|null### function error()
+string|bool|null
+
+### error()
 Displays an error and stops the execution of the program.
 
 #### Parameters
@@ -117,7 +185,9 @@ Displays an error and stops the execution of the program.
 
 #### Return type
 
-never### function usage()
+never
+
+### usage()
 Display this command's usage.
 
 Uses CliKernel->displayCommandUsage().
@@ -128,7 +198,9 @@ Uses CliKernel->displayCommandUsage().
 
 #### Return type
 
-void### function help()
+void
+
+### help()
 Display this command's help.
 
 Uses CliKernel->displayCommandDescription().
@@ -140,3 +212,5 @@ Uses CliKernel->displayCommandDescription().
 #### Return type
 
 void
+
+

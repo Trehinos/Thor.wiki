@@ -6,12 +6,23 @@
 
 ## Public methods
 
-### function hasPassword()
+* [hasPassword](#hasPassword)() : Return true if this identity has a password.
+
+* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this identity's password.
+
+If hasPassword() === false, this method MUST return true.
+
+
+## Public methods
+
+### hasPassword()
 Return true if this identity has a password.
 
 #### Return type
 
-bool### function isPassword()
+bool
+
+### isPassword()
 Returns true if the specified clear password correspond this identity's password.
 
 If hasPassword() === false, this method MUST return true.
@@ -23,3 +34,5 @@ If hasPassword() === false, this method MUST return true.
 #### Return type
 
 bool
+
+

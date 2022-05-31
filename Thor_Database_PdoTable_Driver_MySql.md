@@ -6,7 +6,20 @@
 
 ## Public methods
 
-### function createTable()
+* [createTable](#createTable)() : 
+
+* [addColumn](#addColumn)() : 
+
+* [addIndex](#addIndex)() : 
+
+* [primaryKeys](#primaryKeys)() : 
+
+* [createIndexes](#createIndexes)() : 
+
+
+## Public methods
+
+### createTable()
 
 
 #### Parameters
@@ -15,7 +28,9 @@
 
 #### Return type
 
-string### function addColumn()
+string
+
+### addColumn()
 
 
 #### Parameters
@@ -25,7 +40,9 @@ string### function addColumn()
 
 #### Return type
 
-string### function addIndex()
+string
+
+### addIndex()
 
 
 #### Parameters
@@ -34,7 +51,9 @@ string### function addIndex()
 
 #### Return type
 
-string### function primaryKeys()
+string
+
+### primaryKeys()
 
 
 #### Parameters
@@ -44,7 +63,9 @@ string### function primaryKeys()
 
 #### Return type
 
-string### function createIndexes()
+string
+
+### createIndexes()
 
 
 #### Parameters
@@ -54,3 +75,5 @@ string### function createIndexes()
 #### Return type
 
 array
+
+

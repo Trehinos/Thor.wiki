@@ -6,7 +6,23 @@
 
 ## Static methods
 
-### function produce()
+* [produce](#produce)() : 
+
+* [getAsset](#getAsset)() : 
+
+* [listFromConfiguration](#listFromConfiguration)() : 
+
+
+## Public methods
+
+* [produce](#produce)() : 
+
+* [listFromConfiguration](#listFromConfiguration)() : 
+
+
+## Static methods
+
+### produce()
 
 
 #### Parameters
@@ -15,7 +31,9 @@
 
 #### Return type
 
-array### function getAsset()
+array
+
+### getAsset()
 
 
 #### Parameters
@@ -28,15 +46,19 @@ array### function getAsset()
 
 #### Return type
 
-Thor\Web\Assets\AssetInterface### function listFromConfiguration()
+Thor\Web\Assets\AssetInterface
+
+### listFromConfiguration()
 
 
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function produce()
+### produce()
 
 
 #### Parameters
@@ -45,9 +67,13 @@ array
 
 #### Return type
 
-array### function listFromConfiguration()
+array
+
+### listFromConfiguration()
 
 
 #### Return type
 
 array
+
+

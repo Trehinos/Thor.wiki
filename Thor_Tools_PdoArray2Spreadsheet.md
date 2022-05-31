@@ -6,7 +6,18 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [toXlsx](#toXlsx)() : 
+
+* [build](#build)() : <ul>
+<li>OPTION_NO_HEADERS</li>
+</ul>
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,12 +27,16 @@
 
 #### Return type
 
-### function toXlsx()
+
+
+### toXlsx()
 
 
 #### Return type
 
-PhpOffice\PhpSpreadsheet\Spreadsheet### function build()
+PhpOffice\PhpSpreadsheet\Spreadsheet
+
+### build()
 <ul>
 <li>OPTION_NO_HEADERS</li>
 </ul>
@@ -33,3 +48,5 @@ PhpOffice\PhpSpreadsheet\Spreadsheet### function build()
 #### Return type
 
 void
+
+

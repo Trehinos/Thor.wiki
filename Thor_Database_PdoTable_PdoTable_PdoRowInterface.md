@@ -10,55 +10,109 @@ Use PdoRowTrait, AbstractPdoRow or BasePdoRow to implement easily all methods an
 
 ## Static methods
 
-### function getPdoTable()
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
+
+* [getPrimaryKeys](#getPrimaryKeys)() : 
+
+* [getIndexes](#getIndexes)() : 
+
+
+## Public methods
+
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
+
+* [getPrimaryKeys](#getPrimaryKeys)() : 
+
+* [getIndexes](#getIndexes)() : 
+
+* [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
+
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.
+
+If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+
+* [reset](#reset)() : Copy formerPrimary on primary array
+
+* [getPrimary](#getPrimary)() : 
+
+* [getFormerPrimary](#getFormerPrimary)() : 
+
+* [getPrimaryString](#getPrimaryString)() : 
+
+
+## Static methods
+
+### getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
 #### Return type
 
-Thor\Database\PdoTable\PdoTable\Attributes\PdoTable### function getPdoColumnsDefinitions()
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
 
-
-#### Return type
-
-array### function getPrimaryKeys()
-
-
-#### Return type
-
-array### function getIndexes()
+### getPdoColumnsDefinitions()
 
 
 #### Return type
 
 array
+
+### getPrimaryKeys()
+
+
+#### Return type
+
+array
+
+### getIndexes()
+
+
+#### Return type
+
+array
+
+
 ## Public methods
 
-### function getPdoTable()
+### getPdoTable()
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
 #### Return type
 
-Thor\Database\PdoTable\PdoTable\Attributes\PdoTable### function getPdoColumnsDefinitions()
+Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+
+### getPdoColumnsDefinitions()
 
 
 #### Return type
 
-array### function getPrimaryKeys()
+array
+
+### getPrimaryKeys()
 
 
 #### Return type
 
-array### function getIndexes()
+array
+
+### getIndexes()
 
 
 #### Return type
 
-array### function toPdoArray()
+array
+
+### toPdoArray()
 PDOStatement::fetch().
 
 #### Return type
 
-array### function fromPdoArray()
+array
+
+### fromPdoArray()
 This method hydrates the object from the $pdoArray array.
 
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
@@ -70,24 +124,34 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 
 #### Return type
 
-void### function reset()
+void
+
+### reset()
 Copy formerPrimary on primary array
 
 #### Return type
 
-void### function getPrimary()
+void
+
+### getPrimary()
 
 
 #### Return type
 
-array### function getFormerPrimary()
+array
+
+### getFormerPrimary()
 
 
 #### Return type
 
-array### function getPrimaryString()
+array
+
+### getPrimaryString()
 
 
 #### Return type
 
 string
+
+

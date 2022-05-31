@@ -6,34 +6,61 @@
 
 ## Public methods
 
-### function previous()
+* [previous](#previous)() : 
+
+* [current](#current)() : 
+
+* [next](#next)() : 
+
+* [key](#key)() : 
+
+* [valid](#valid)() : 
+
+* [rewind](#rewind)() : 
+
+
+## Public methods
+
+### previous()
 
 
 #### Return type
 
-mixed### function current()
+mixed
+
+### current()
 
 
 #### Return type
 
-### function next()
+
+
+### next()
 
 
 #### Return type
 
-### function key()
+
+
+### key()
 
 
 #### Return type
 
-### function valid()
+
+
+### valid()
 
 
 #### Return type
 
-### function rewind()
+
+
+### rewind()
 
 
 #### Return type
+
+
 
 

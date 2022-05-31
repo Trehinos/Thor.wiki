@@ -6,52 +6,29 @@
 
 ## Static methods
 
-### function icon()
+* [icon](#icon)() : 
+
+* [node](#node)() : 
+
+* [button](#button)() : 
+
+* [div](#div)() : 
 
 
-#### Parameters
-
-* string $iconName
-* string $iconCollection = "fas"
-
-#### Return type
-
-Thor\Web\Node### function node()
-
-
-#### Parameters
-
-* string $tag
-* array $attrs = []
-* array $content = []
-
-#### Return type
-
-Thor\Web\Node### function button()
-
-
-#### Parameters
-
-* ?Thor\Web\Node $icon
-* string $label
-* array $attrs = []
-
-#### Return type
-
-Thor\Web\Node### function div()
-
-
-#### Parameters
-
-* array $attrs = []
-* array $content = [...]
-
-#### Return type
-
-Thor\Web\Node
 ## Public methods
 
-### function icon()
+* [icon](#icon)() : 
+
+* [node](#node)() : 
+
+* [button](#button)() : 
+
+* [div](#div)() : 
+
+
+## Static methods
+
+### icon()
 
 
 #### Parameters
@@ -61,7 +38,9 @@ Thor\Web\Node
 
 #### Return type
 
-Thor\Web\Node### function node()
+Thor\Web\Node
+
+### node()
 
 
 #### Parameters
@@ -72,7 +51,9 @@ Thor\Web\Node### function node()
 
 #### Return type
 
-Thor\Web\Node### function button()
+Thor\Web\Node
+
+### button()
 
 
 #### Parameters
@@ -83,7 +64,9 @@ Thor\Web\Node### function button()
 
 #### Return type
 
-Thor\Web\Node### function div()
+Thor\Web\Node
+
+### div()
 
 
 #### Parameters
@@ -94,3 +77,58 @@ Thor\Web\Node### function div()
 #### Return type
 
 Thor\Web\Node
+
+
+## Public methods
+
+### icon()
+
+
+#### Parameters
+
+* string $iconName
+* string $iconCollection = "fas"
+
+#### Return type
+
+Thor\Web\Node
+
+### node()
+
+
+#### Parameters
+
+* string $tag
+* array $attrs = []
+* array $content = []
+
+#### Return type
+
+Thor\Web\Node
+
+### button()
+
+
+#### Parameters
+
+* ?Thor\Web\Node $icon
+* string $label
+* array $attrs = []
+
+#### Return type
+
+Thor\Web\Node
+
+### div()
+
+
+#### Parameters
+
+* array $attrs = []
+* array $content = [...]
+
+#### Return type
+
+Thor\Web\Node
+
+

@@ -11,7 +11,45 @@ This Command contains all daemons related Thor-Api commands :
 
 ## Static methods
 
-### function getArgs()
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [daemonStart](#daemonStart)() : 
+
+* [daemonReset](#daemonReset)() : 
+
+* [daemonRun](#daemonRun)() : 
+
+* [daemonStop](#daemonStop)() : 
+
+* [daemonStatus](#daemonStatus)() : 
+
+* [daemonKill](#daemonKill)() : 
+
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+
+* [set](#set)() : Set an argument of this command.
+
+* [get](#get)() : Get an argument of this command.
+
+* [error](#error)() : Displays an error and stops the execution of the program.
+
+* [usage](#usage)() : Display this command's usage.
+
+Uses CliKernel->displayCommandUsage().
+
+* [help](#help)() : Display this command's help.
+
+Uses CliKernel->displayCommandDescription().
+
+
+## Static methods
+
+### getArgs()
 Get arguments of this command with values from the command line.
 
 #### Parameters
@@ -22,9 +60,11 @@ Get arguments of this command with values from the command line.
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -35,37 +75,51 @@ array
 
 #### Return type
 
-### function daemonStart()
+
+
+### daemonStart()
 
 
 #### Return type
 
-### function daemonReset()
+
+
+### daemonReset()
 
 
 #### Return type
 
-### function daemonRun()
+
+
+### daemonRun()
 
 
 #### Return type
 
-### function daemonStop()
+
+
+### daemonStop()
 
 
 #### Return type
 
-### function daemonStatus()
+
+
+### daemonStatus()
 
 
 #### Return type
 
-### function daemonKill()
+
+
+### daemonKill()
 
 
 #### Return type
 
-### function getArgs()
+
+
+### getArgs()
 Get arguments of this command with values from the command line.
 
 #### Parameters
@@ -75,7 +129,9 @@ Get arguments of this command with values from the command line.
 
 #### Return type
 
-array### function set()
+array
+
+### set()
 Set an argument of this command.
 
 #### Parameters
@@ -85,7 +141,9 @@ Set an argument of this command.
 
 #### Return type
 
-void### function get()
+void
+
+### get()
 Get an argument of this command.
 
 #### Parameters
@@ -94,7 +152,9 @@ Get an argument of this command.
 
 #### Return type
 
-string|bool|null### function error()
+string|bool|null
+
+### error()
 Displays an error and stops the execution of the program.
 
 #### Parameters
@@ -106,7 +166,9 @@ Displays an error and stops the execution of the program.
 
 #### Return type
 
-never### function usage()
+never
+
+### usage()
 Display this command's usage.
 
 Uses CliKernel->displayCommandUsage().
@@ -117,7 +179,9 @@ Uses CliKernel->displayCommandUsage().
 
 #### Return type
 
-void### function help()
+void
+
+### help()
 Display this command's help.
 
 Uses CliKernel->displayCommandDescription().
@@ -129,3 +193,5 @@ Uses CliKernel->displayCommandDescription().
 #### Return type
 
 void
+
+

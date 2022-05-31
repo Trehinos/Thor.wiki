@@ -6,7 +6,20 @@ Represents an table index.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getName](#getName)() : Gets the index's name.
+
+* [getColumnNames](#getColumnNames)() : Gets the column names of this index.
+
+* [isUnique](#isUnique)() : Returns true if the index is an unique index.
+
+* [getSql](#getSql)() : Gets the constraint's SQL.
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -17,24 +30,34 @@ Represents an table index.
 
 #### Return type
 
-### function getName()
+
+
+### getName()
 Gets the index's name.
 
 #### Return type
 
-string### function getColumnNames()
+string
+
+### getColumnNames()
 Gets the column names of this index.
 
 #### Return type
 
-array### function isUnique()
+array
+
+### isUnique()
 Returns true if the index is an unique index.
 
 #### Return type
 
-bool### function getSql()
+bool
+
+### getSql()
 Gets the constraint's SQL.
 
 #### Return type
 
 string
+
+

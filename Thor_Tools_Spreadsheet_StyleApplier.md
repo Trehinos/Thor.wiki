@@ -6,7 +6,12 @@
 
 ## Public methods
 
-### function apply()
+* [apply](#apply)() : 
+
+
+## Public methods
+
+### apply()
 
 
 #### Parameters
@@ -16,3 +21,5 @@
 #### Return type
 
 void
+
+

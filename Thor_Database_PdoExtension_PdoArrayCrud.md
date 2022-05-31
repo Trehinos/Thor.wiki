@@ -6,7 +6,39 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Static methods
 
-### function compileRowValues()
+* [compileRowValues](#compileRowValues)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [listAll](#listAll)() : 
+
+* [table](#table)() : 
+
+* [createOne](#createOne)() : 
+
+* [createMultiple](#createMultiple)() : 
+
+* [readOne](#readOne)() : 
+
+* [read](#read)() : 
+
+* [readOneBy](#readOneBy)() : 
+
+* [readOneFromPid](#readOneFromPid)() : 
+
+* [readMultipleBy](#readMultipleBy)() : 
+
+* [updateOne](#updateOne)() : 
+
+* [deleteOne](#deleteOne)() : 
+
+
+## Static methods
+
+### compileRowValues()
 
 
 #### Parameters
@@ -16,9 +48,11 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -29,17 +63,23 @@ array
 
 #### Return type
 
-### function listAll()
+
+
+### listAll()
 
 
 #### Return type
 
-array### function table()
+array
+
+### table()
 
 
 #### Return type
 
-string### function createOne()
+string
+
+### createOne()
 
 
 #### Parameters
@@ -48,7 +88,9 @@ string### function createOne()
 
 #### Return type
 
-string### function createMultiple()
+string
+
+### createMultiple()
 
 
 #### Parameters
@@ -57,7 +99,9 @@ string### function createMultiple()
 
 #### Return type
 
-bool### function readOne()
+bool
+
+### readOne()
 
 
 #### Parameters
@@ -66,7 +110,9 @@ bool### function readOne()
 
 #### Return type
 
-?array### function read()
+?array
+
+### read()
 
 
 #### Parameters
@@ -76,7 +122,9 @@ bool### function readOne()
 
 #### Return type
 
-?array### function readOneBy()
+?array
+
+### readOneBy()
 
 
 #### Parameters
@@ -85,7 +133,9 @@ bool### function readOne()
 
 #### Return type
 
-?array### function readOneFromPid()
+?array
+
+### readOneFromPid()
 
 
 #### Parameters
@@ -94,7 +144,9 @@ bool### function readOne()
 
 #### Return type
 
-?array### function readMultipleBy()
+?array
+
+### readMultipleBy()
 
 
 #### Parameters
@@ -103,16 +155,9 @@ bool### function readOne()
 
 #### Return type
 
-array### function updateOne()
+array
 
-
-#### Parameters
-
-* array $row
-
-#### Return type
-
-bool### function deleteOne()
+### updateOne()
 
 
 #### Parameters
@@ -122,3 +167,16 @@ bool### function deleteOne()
 #### Return type
 
 bool
+
+### deleteOne()
+
+
+#### Parameters
+
+* array $row
+
+#### Return type
+
+bool
+
+

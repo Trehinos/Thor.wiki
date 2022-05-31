@@ -6,7 +6,91 @@
 
 ## Static methods
 
-### function get()
+* [get](#get)() : 
+
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.
+
+If true, search in the res/static/ folder.
+
+* [loadYml](#loadYml)() : 
+
+* [writeTo](#writeTo)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [getDefault](#getDefault)() : 
+
+* [getConfigurationOf](#getConfigurationOf)() : 
+
+* [createPdoCollection](#createPdoCollection)() : Creates the PdoCollection from a configuration array.
+
+* [get](#get)() : 
+
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.
+
+If true, search in the res/static/ folder.
+
+* [loadYml](#loadYml)() : 
+
+* [writeTo](#writeTo)() : 
+
+* [merge](#merge)() : 
+
+* [offsetExists](#offsetExists)() : 
+
+* [offsetGet](#offsetGet)() : 
+
+* [offsetSet](#offsetSet)() : 
+
+* [offsetUnset](#offsetUnset)() : 
+
+* [append](#append)() : 
+
+* [getArrayCopy](#getArrayCopy)() : 
+
+* [count](#count)() : 
+
+* [getFlags](#getFlags)() : 
+
+* [setFlags](#setFlags)() : 
+
+* [asort](#asort)() : 
+
+* [ksort](#ksort)() : 
+
+* [uasort](#uasort)() : 
+
+* [uksort](#uksort)() : 
+
+* [natsort](#natsort)() : 
+
+* [natcasesort](#natcasesort)() : 
+
+* [unserialize](#unserialize)() : 
+
+* [serialize](#serialize)() : 
+
+* [__serialize](#__serialize)() : 
+
+* [__unserialize](#__unserialize)() : 
+
+* [getIterator](#getIterator)() : 
+
+* [exchangeArray](#exchangeArray)() : 
+
+* [setIteratorClass](#setIteratorClass)() : 
+
+* [getIteratorClass](#getIteratorClass)() : 
+
+* [__debugInfo](#__debugInfo)() : 
+
+
+## Static methods
+
+### get()
 
 
 #### Parameters
@@ -15,7 +99,9 @@
 
 #### Return type
 
-static### function fromFile()
+static
+
+### fromFile()
 Gets the configuration from a file in the resources' folder.
 
 If true, search in the res/static/ folder.
@@ -27,7 +113,9 @@ If true, search in the res/static/ folder.
 
 #### Return type
 
-static### function loadYml()
+static
+
+### loadYml()
 
 
 #### Parameters
@@ -37,7 +125,9 @@ static### function loadYml()
 
 #### Return type
 
-array### function writeTo()
+array
+
+### writeTo()
 
 
 #### Parameters
@@ -49,19 +139,25 @@ array### function writeTo()
 #### Return type
 
 bool
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Return type
 
-### function getDefault()
+
+
+### getDefault()
 
 
 #### Return type
 
-Thor\Configuration\Configuration### function getConfigurationOf()
+Thor\Configuration\Configuration
+
+### getConfigurationOf()
 
 
 #### Parameters
@@ -70,12 +166,16 @@ Thor\Configuration\Configuration### function getConfigurationOf()
 
 #### Return type
 
-?Thor\Configuration\Configuration### function createPdoCollection()
+?Thor\Configuration\Configuration
+
+### createPdoCollection()
 Creates the PdoCollection from a configuration array.
 
 #### Return type
 
-Thor\Database\PdoExtension\PdoCollection### function get()
+Thor\Database\PdoExtension\PdoCollection
+
+### get()
 
 
 #### Parameters
@@ -84,7 +184,9 @@ Thor\Database\PdoExtension\PdoCollection### function get()
 
 #### Return type
 
-static### function fromFile()
+static
+
+### fromFile()
 Gets the configuration from a file in the resources' folder.
 
 If true, search in the res/static/ folder.
@@ -96,7 +198,9 @@ If true, search in the res/static/ folder.
 
 #### Return type
 
-static### function loadYml()
+static
+
+### loadYml()
 
 
 #### Parameters
@@ -106,7 +210,9 @@ static### function loadYml()
 
 #### Return type
 
-array### function writeTo()
+array
+
+### writeTo()
 
 
 #### Parameters
@@ -117,7 +223,9 @@ array### function writeTo()
 
 #### Return type
 
-bool### function merge()
+bool
+
+### merge()
 
 
 #### Parameters
@@ -126,7 +234,9 @@ bool### function merge()
 
 #### Return type
 
-static### function offsetExists()
+static
+
+### offsetExists()
 
 
 #### Parameters
@@ -135,7 +245,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function offsetGet()
+
+
+### offsetGet()
 
 
 #### Parameters
@@ -144,7 +256,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function offsetSet()
+
+
+### offsetSet()
 
 
 #### Parameters
@@ -154,7 +268,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function offsetUnset()
+
+
+### offsetUnset()
 
 
 #### Parameters
@@ -163,7 +279,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function append()
+
+
+### append()
 
 
 #### Parameters
@@ -172,22 +290,30 @@ static### function offsetExists()
 
 #### Return type
 
-### function getArrayCopy()
+
+
+### getArrayCopy()
 
 
 #### Return type
 
-### function count()
+
+
+### count()
 
 
 #### Return type
 
-### function getFlags()
+
+
+### getFlags()
 
 
 #### Return type
 
-### function setFlags()
+
+
+### setFlags()
 
 
 #### Parameters
@@ -196,7 +322,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function asort()
+
+
+### asort()
 
 
 #### Parameters
@@ -205,7 +333,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function ksort()
+
+
+### ksort()
 
 
 #### Parameters
@@ -214,7 +344,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function uasort()
+
+
+### uasort()
 
 
 #### Parameters
@@ -223,7 +355,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function uksort()
+
+
+### uksort()
 
 
 #### Parameters
@@ -232,17 +366,23 @@ static### function offsetExists()
 
 #### Return type
 
-### function natsort()
+
+
+### natsort()
 
 
 #### Return type
 
-### function natcasesort()
+
+
+### natcasesort()
 
 
 #### Return type
 
-### function unserialize()
+
+
+### unserialize()
 
 
 #### Parameters
@@ -251,17 +391,23 @@ static### function offsetExists()
 
 #### Return type
 
-### function serialize()
+
+
+### serialize()
 
 
 #### Return type
 
-### function __serialize()
+
+
+### __serialize()
 
 
 #### Return type
 
-### function __unserialize()
+
+
+### __unserialize()
 
 
 #### Parameters
@@ -270,12 +416,16 @@ static### function offsetExists()
 
 #### Return type
 
-### function getIterator()
+
+
+### getIterator()
 
 
 #### Return type
 
-### function exchangeArray()
+
+
+### exchangeArray()
 
 
 #### Parameters
@@ -284,7 +434,9 @@ static### function offsetExists()
 
 #### Return type
 
-### function setIteratorClass()
+
+
+### setIteratorClass()
 
 
 #### Parameters
@@ -293,14 +445,20 @@ static### function offsetExists()
 
 #### Return type
 
-### function getIteratorClass()
+
+
+### getIteratorClass()
 
 
 #### Return type
 
-### function __debugInfo()
+
+
+### __debugInfo()
 
 
 #### Return type
+
+
 
 

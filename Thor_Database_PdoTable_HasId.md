@@ -6,9 +6,16 @@ Adds an "id" column to a PdoRowInterface.
 
 ## Public methods
 
-### function getId()
+* [getId](#getId)() : 
+
+
+## Public methods
+
+### getId()
 
 
 #### Return type
 
 ?int
+
+

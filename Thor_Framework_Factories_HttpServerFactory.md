@@ -6,41 +6,25 @@ A factory to create HttpServers.
 
 ## Static methods
 
-### function createHttpServerFromConfiguration()
+* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)() : 
+
+* [produceSecurity](#produceSecurity)() : 
+
+* [produce](#produce)() : 
 
 
-#### Parameters
-
-* Thor\Configuration\Configuration $config
-
-#### Return type
-
-Thor\Http\Server\HttpServer### function produceSecurity()
-
-
-#### Parameters
-
-* Thor\Http\Server\HttpServer $server
-* Thor\Framework\Configurations\SecurityConfiguration $config
-
-#### Return type
-
-?Thor\Security\SecurityInterface### function produce()
-
-
-#### Parameters
-
-* Thor\Http\Routing\Router $router
-* ?Thor\Security\SecurityInterface $security
-* Thor\Database\PdoExtension\PdoCollection $pdoCollection
-* Thor\Configuration\Configuration $language
-
-#### Return type
-
-Thor\Http\Server\HttpServer
 ## Public methods
 
-### function createHttpServerFromConfiguration()
+* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)() : 
+
+* [produceSecurity](#produceSecurity)() : 
+
+* [produce](#produce)() : 
+
+
+## Static methods
+
+### createHttpServerFromConfiguration()
 
 
 #### Parameters
@@ -49,7 +33,9 @@ Thor\Http\Server\HttpServer
 
 #### Return type
 
-Thor\Http\Server\HttpServer### function produceSecurity()
+Thor\Http\Server\HttpServer
+
+### produceSecurity()
 
 
 #### Parameters
@@ -59,7 +45,9 @@ Thor\Http\Server\HttpServer### function produceSecurity()
 
 #### Return type
 
-?Thor\Security\SecurityInterface### function produce()
+?Thor\Security\SecurityInterface
+
+### produce()
 
 
 #### Parameters
@@ -72,3 +60,45 @@ Thor\Http\Server\HttpServer### function produceSecurity()
 #### Return type
 
 Thor\Http\Server\HttpServer
+
+
+## Public methods
+
+### createHttpServerFromConfiguration()
+
+
+#### Parameters
+
+* Thor\Configuration\Configuration $config
+
+#### Return type
+
+Thor\Http\Server\HttpServer
+
+### produceSecurity()
+
+
+#### Parameters
+
+* Thor\Http\Server\HttpServer $server
+* Thor\Framework\Configurations\SecurityConfiguration $config
+
+#### Return type
+
+?Thor\Security\SecurityInterface
+
+### produce()
+
+
+#### Parameters
+
+* Thor\Http\Routing\Router $router
+* ?Thor\Security\SecurityInterface $security
+* Thor\Database\PdoExtension\PdoCollection $pdoCollection
+* Thor\Configuration\Configuration $language
+
+#### Return type
+
+Thor\Http\Server\HttpServer
+
+

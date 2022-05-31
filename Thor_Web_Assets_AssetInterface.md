@@ -6,19 +6,34 @@
 
 ## Public methods
 
-### function getContent()
+* [getContent](#getContent)() : Gets the file content
+
+* [getFilename](#getFilename)() : Gets the file name
+
+* [getType](#getType)() : 
+
+
+## Public methods
+
+### getContent()
 Gets the file content
 
 #### Return type
 
-string### function getFilename()
+string
+
+### getFilename()
 Gets the file name
 
 #### Return type
 
-string### function getType()
+string
+
+### getType()
 
 
 #### Return type
 
 Thor\Web\Assets\AssetType
+
+

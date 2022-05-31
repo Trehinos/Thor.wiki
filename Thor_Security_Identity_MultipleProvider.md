@@ -6,7 +6,14 @@ Gives a way to look for an Identity in multiple Providers.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getIdentity](#getIdentity)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -15,7 +22,9 @@ Gives a way to look for an Identity in multiple Providers.
 
 #### Return type
 
-### function getIdentity()
+
+
+### getIdentity()
 
 
 #### Parameters
@@ -25,3 +34,5 @@ Gives a way to look for an Identity in multiple Providers.
 #### Return type
 
 ?Thor\Security\Identity\IdentityInterface
+
+

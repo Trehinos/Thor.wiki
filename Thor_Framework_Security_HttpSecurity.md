@@ -6,7 +6,24 @@ Default HTTP security context.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getFirewalls](#getFirewalls)() : 
+
+* [addFirewall](#addFirewall)() : 
+
+* [getAuthenticator](#getAuthenticator)() : 
+
+* [getProvider](#getProvider)() : 
+
+* [getCurrentIdentity](#getCurrentIdentity)() : 
+
+* [protect](#protect)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,12 +33,16 @@ Default HTTP security context.
 
 #### Return type
 
-### function getFirewalls()
+
+
+### getFirewalls()
 
 
 #### Return type
 
-array### function addFirewall()
+array
+
+### addFirewall()
 
 
 #### Parameters
@@ -30,22 +51,30 @@ array### function addFirewall()
 
 #### Return type
 
-void### function getAuthenticator()
+void
+
+### getAuthenticator()
 
 
 #### Return type
 
-Thor\Security\Authentication\AuthenticatorInterface### function getProvider()
+Thor\Security\Authentication\AuthenticatorInterface
+
+### getProvider()
 
 
 #### Return type
 
-Thor\Security\Identity\ProviderInterface### function getCurrentIdentity()
+Thor\Security\Identity\ProviderInterface
+
+### getCurrentIdentity()
 
 
 #### Return type
 
-?Thor\Security\Identity\IdentityInterface### function protect()
+?Thor\Security\Identity\IdentityInterface
+
+### protect()
 
 
 #### Parameters
@@ -55,3 +84,5 @@ Thor\Security\Identity\ProviderInterface### function getCurrentIdentity()
 #### Return type
 
 ?Thor\Http\Response\ResponseInterface
+
+

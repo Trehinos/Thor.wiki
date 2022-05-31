@@ -10,7 +10,29 @@ Converts :
 
 ## Static methods
 
-### function fromJson()
+* [fromJson](#fromJson)() : 
+
+* [fromArray](#fromArray)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [fromJson](#fromJson)() : 
+
+* [fromArray](#fromArray)() : 
+
+* [get](#get)() : Gets the instantiated PdoRow.
+
+* [toJson](#toJson)() : Gets the json string of the current PdoRow.
+
+* [toArray](#toArray)() : 
+
+
+## Static methods
+
+### fromJson()
 
 
 #### Parameters
@@ -21,7 +43,9 @@ Converts :
 
 #### Return type
 
-self### function fromArray()
+self
+
+### fromArray()
 
 
 #### Parameters
@@ -33,9 +57,11 @@ self### function fromArray()
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -44,7 +70,9 @@ self
 
 #### Return type
 
-### function fromJson()
+
+
+### fromJson()
 
 
 #### Parameters
@@ -55,7 +83,9 @@ self
 
 #### Return type
 
-self### function fromArray()
+self
+
+### fromArray()
 
 
 #### Parameters
@@ -66,19 +96,27 @@ self### function fromArray()
 
 #### Return type
 
-self### function get()
+self
+
+### get()
 Gets the instantiated PdoRow.
 
 #### Return type
 
-Thor\Database\PdoTable\PdoTable\PdoRowInterface### function toJson()
+Thor\Database\PdoTable\PdoTable\PdoRowInterface
+
+### toJson()
 Gets the json string of the current PdoRow.
 
 #### Return type
 
-string### function toArray()
+string
+
+### toArray()
 
 
 #### Return type
 
 array
+
+

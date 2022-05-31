@@ -6,40 +6,100 @@
 
 ## Static methods
 
-### function formDefinition()
+* [formDefinition](#formDefinition)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [getAction](#getAction)() : 
+
+* [getMethod](#getMethod)() : 
+
+* [getFieldValues](#getFieldValues)() : 
+
+* [getFieldValue](#getFieldValue)() : 
+
+* [setFieldsData](#setFieldsData)() : 
+
+* [setFields](#setFields)() : 
+
+* [getField](#getField)() : 
+
+* [getFields](#getFields)() : 
+
+* [getParent](#getParent)() : 
+
+* [setAttribute](#setAttribute)() : 
+
+* [getAttributes](#getAttributes)() : 
+
+* [getAttribute](#getAttribute)() : 
+
+* [addChild](#addChild)() : 
+
+* [getName](#getName)() : 
+
+* [setName](#setName)() : 
+
+* [getData](#getData)() : 
+
+* [getChildren](#getChildren)() : 
+
+* [getHtml](#getHtml)() : 
+
+* [setData](#setData)() : 
+
+* [formDefinition](#formDefinition)() : 
+
+
+## Static methods
+
+### formDefinition()
 
 
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
 
 * string $action
-* Thor\Http\Request\HttpMethod $method = (not string)
+* Thor\Http\Request\HttpMethod $method = (...)
 
 #### Return type
 
-### function getAction()
 
 
-#### Return type
-
-string### function getMethod()
+### getAction()
 
 
 #### Return type
 
-Thor\Http\Request\HttpMethod### function getFieldValues()
+string
+
+### getMethod()
 
 
 #### Return type
 
-array### function getFieldValue()
+Thor\Http\Request\HttpMethod
+
+### getFieldValues()
+
+
+#### Return type
+
+array
+
+### getFieldValue()
 
 
 #### Parameters
@@ -48,7 +108,9 @@ array### function getFieldValue()
 
 #### Return type
 
-mixed### function setFieldsData()
+mixed
+
+### setFieldsData()
 
 
 #### Parameters
@@ -57,7 +119,9 @@ mixed### function setFieldsData()
 
 #### Return type
 
-void### function setFields()
+void
+
+### setFields()
 
 
 #### Parameters
@@ -66,7 +130,9 @@ void### function setFields()
 
 #### Return type
 
-void### function getField()
+void
+
+### getField()
 
 
 #### Parameters
@@ -75,17 +141,23 @@ void### function getField()
 
 #### Return type
 
-?Thor\Web\Form\Field\FieldInterface### function getFields()
+?Thor\Web\Form\Field\FieldInterface
+
+### getFields()
 
 
 #### Return type
 
-array### function getParent()
+array
+
+### getParent()
 
 
 #### Return type
 
-?Thor\Web\Node### function setAttribute()
+?Thor\Web\Node
+
+### setAttribute()
 
 
 #### Parameters
@@ -95,12 +167,16 @@ array### function getParent()
 
 #### Return type
 
-void### function getAttributes()
+void
+
+### getAttributes()
 
 
 #### Return type
 
-array### function getAttribute()
+array
+
+### getAttribute()
 
 
 #### Parameters
@@ -109,7 +185,9 @@ array### function getAttribute()
 
 #### Return type
 
-?string### function addChild()
+?string
+
+### addChild()
 
 
 #### Parameters
@@ -118,12 +196,16 @@ array### function getAttribute()
 
 #### Return type
 
-void### function getName()
+void
+
+### getName()
 
 
 #### Return type
 
-string### function setName()
+string
+
+### setName()
 
 
 #### Parameters
@@ -132,22 +214,30 @@ string### function setName()
 
 #### Return type
 
-void### function getData()
+void
+
+### getData()
 
 
 #### Return type
 
-string### function getChildren()
+string
+
+### getChildren()
 
 
 #### Return type
 
-array### function getHtml()
+array
+
+### getHtml()
 
 
 #### Return type
 
-string### function setData()
+string
+
+### setData()
 
 
 #### Parameters
@@ -156,9 +246,13 @@ string### function setData()
 
 #### Return type
 
-void### function formDefinition()
+void
+
+### formDefinition()
 
 
 #### Return type
 
 array
+
+

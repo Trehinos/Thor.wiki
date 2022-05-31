@@ -8,14 +8,54 @@ Works like the HttpKernel but with a WebServer instead of HttpServer.
 
 ## Static methods
 
-### function create()
+* [create](#create)() : This function return a new kernel.
+
+It loads the configuration files and use it to instantiate the Kernel.
+
+* [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
+
+* [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [create](#create)() : This function return a new kernel.
+
+It loads the configuration files and use it to instantiate the Kernel.
+
+* [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
+
+* [handle](#handle)() : Makes the WebServer handle the ServerRequestInterface and returns its ResponseInterface.
+
+* [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context.
+
+* [execute](#execute)() : This method executes the HttpKernel :
+1. Load a ServerRequestInterface from the globals,
+2. Let the HttpServer handle it (security, controller, etc),
+3. Uses the returned ResponseInterface to send the response.
+
+
+## Protected methods
+
+* [alterResponse](#alterResponse)() : 
+
+* [alterRequest](#alterRequest)() : 
+
+
+## Static methods
+
+### create()
 This function return a new kernel.
 
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type
 
-static### function createFromConfiguration()
+static
+
+### createFromConfiguration()
 This static function returns a new WebKernel with specified configuration.
 
 #### Parameters
@@ -24,15 +64,19 @@ This static function returns a new WebKernel with specified configuration.
 
 #### Return type
 
-static### function guardHttp()
+static
+
+### guardHttp()
 This function exit the program if PHP is run from Cli context.
 
 #### Return type
 
 void
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -41,14 +85,18 @@ void
 
 #### Return type
 
-### function create()
+
+
+### create()
 This function return a new kernel.
 
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type
 
-static### function createFromConfiguration()
+static
+
+### createFromConfiguration()
 This static function returns a new WebKernel with specified configuration.
 
 #### Parameters
@@ -57,7 +105,9 @@ This static function returns a new WebKernel with specified configuration.
 
 #### Return type
 
-static### function handle()
+static
+
+### handle()
 Makes the WebServer handle the ServerRequestInterface and returns its ResponseInterface.
 
 #### Parameters
@@ -66,12 +116,16 @@ Makes the WebServer handle the ServerRequestInterface and returns its ResponseIn
 
 #### Return type
 
-Thor\Http\Response\ResponseInterface### function guardHttp()
+Thor\Http\Response\ResponseInterface
+
+### guardHttp()
 This function exit the program if PHP is run from Cli context.
 
 #### Return type
 
-void### function execute()
+void
+
+### execute()
 This method executes the HttpKernel :
 1. Load a ServerRequestInterface from the globals,
 2. Let the HttpServer handle it (security, controller, etc),
@@ -80,9 +134,11 @@ This method executes the HttpKernel :
 #### Return type
 
 void
+
+
 ## Protected methods
 
-### function alterResponse()
+### alterResponse()
 
 
 #### Parameters
@@ -91,7 +147,9 @@ void
 
 #### Return type
 
-Thor\Http\Response\ResponseInterface### function alterRequest()
+Thor\Http\Response\ResponseInterface
+
+### alterRequest()
 
 
 #### Parameters
@@ -101,3 +159,5 @@ Thor\Http\Response\ResponseInterface### function alterRequest()
 #### Return type
 
 Thor\Http\Request\ServerRequestInterface
+
+

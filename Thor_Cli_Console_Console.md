@@ -6,61 +6,102 @@ A class to control Cli output.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : Constructs a new Console with default mode.
+
+* [mode](#mode)() : Changes Foreground and Background colors.
+
+* [__destruct](#__destruct)() : Reset the cursor
+
+* [color](#color)() : Change Foreground color.
+
+* [fColor](#fColor)() : Change Foreground color.
+
+* [bColor](#bColor)() : Change Background color.
+
+* [clear](#clear)() : Clear the screen
+
+* [write](#write)() : Print a text on the screen.
+
+* [writeFix](#writeFix)() : Print a text on the screen.
+
+* [writeInline](#writeInline)() : Print a text on the screen. And locate the cursor at the beginning of the same line.
+
+* [writeln](#writeln)() : Print a text on the screen. Then, print a new line.
+
+* [echoes](#echoes)() : Write all the texts with specified modes/colors.
+
+
+## Public methods
+
+### __construct()
 Constructs a new Console with default mode.
 
 #### Return type
 
-### function mode()
+
+
+### mode()
 Changes Foreground and Background colors.
 
 #### Parameters
 
-* Thor\Cli\Console\Mode $mode = (not string)
+* Thor\Cli\Console\Mode $mode = (...)
 
 #### Return type
 
-self### function __destruct()
+self
+
+### __destruct()
 Reset the cursor
 
 #### Return type
 
-### function color()
+
+
+### color()
 Change Foreground color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color $color = (not string)
+* Thor\Cli\Console\Color $color = (...)
 * ?Thor\Cli\Console\Mode $mode = null
 
 #### Return type
 
-self### function fColor()
+self
+
+### fColor()
 Change Foreground color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color $fc = (not string)
+* Thor\Cli\Console\Color $fc = (...)
 * ?Thor\Cli\Console\Mode $mode = null
 
 #### Return type
 
-self### function bColor()
+self
+
+### bColor()
 Change Background color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color $bc = (not string)
+* Thor\Cli\Console\Color $bc = (...)
 * ?Thor\Cli\Console\Mode $mode = null
 
 #### Return type
 
-self### function clear()
+self
+
+### clear()
 Clear the screen
 
 #### Return type
 
-self### function write()
+self
+
+### write()
 Print a text on the screen.
 
 #### Parameters
@@ -69,7 +110,9 @@ Print a text on the screen.
 
 #### Return type
 
-self### function writeFix()
+self
+
+### writeFix()
 Print a text on the screen.
 
 #### Parameters
@@ -80,7 +123,9 @@ Print a text on the screen.
 
 #### Return type
 
-self### function writeInline()
+self
+
+### writeInline()
 Print a text on the screen. And locate the cursor at the beginning of the same line.
 
 #### Parameters
@@ -89,7 +134,9 @@ Print a text on the screen. And locate the cursor at the beginning of the same l
 
 #### Return type
 
-self### function writeln()
+self
+
+### writeln()
 Print a text on the screen. Then, print a new line.
 
 #### Parameters
@@ -98,7 +145,9 @@ Print a text on the screen. Then, print a new line.
 
 #### Return type
 
-self### function echoes()
+self
+
+### echoes()
 Write all the texts with specified modes/colors.
 
 #### Parameters
@@ -108,3 +157,5 @@ Write all the texts with specified modes/colors.
 #### Return type
 
 self
+
+

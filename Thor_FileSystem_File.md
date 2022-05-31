@@ -6,7 +6,31 @@
 
 ## Static methods
 
-### function readFromDisk()
+* [readFromDisk](#readFromDisk)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [readFromDisk](#readFromDisk)() : 
+
+* [isSynced](#isSynced)() : 
+
+* [writeToDisk](#writeToDisk)() : 
+
+* [size](#size)() : 
+
+* [append](#append)() : 
+
+* [read](#read)() : 
+
+* [readAll](#readAll)() : 
+
+
+## Static methods
+
+### readFromDisk()
 
 
 #### Parameters
@@ -16,9 +40,11 @@
 #### Return type
 
 static
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -28,7 +54,9 @@ static
 
 #### Return type
 
-### function readFromDisk()
+
+
+### readFromDisk()
 
 
 #### Parameters
@@ -37,22 +65,30 @@ static
 
 #### Return type
 
-static### function isSynced()
+static
+
+### isSynced()
 
 
 #### Return type
 
-bool### function writeToDisk()
+bool
+
+### writeToDisk()
 
 
 #### Return type
 
-void### function size()
+void
+
+### size()
 
 
 #### Return type
 
-int### function append()
+int
+
+### append()
 
 
 #### Parameters
@@ -61,7 +97,9 @@ int### function append()
 
 #### Return type
 
-void### function read()
+void
+
+### read()
 
 
 #### Parameters
@@ -70,9 +108,13 @@ void### function read()
 
 #### Return type
 
-string### function readAll()
+string
+
+### readAll()
 
 
 #### Return type
 
 string
+
+

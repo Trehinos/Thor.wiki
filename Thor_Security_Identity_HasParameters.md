@@ -6,7 +6,16 @@
 
 ## Public methods
 
-### function setParameter()
+* [setParameter](#setParameter)() : 
+
+* [getParameter](#getParameter)() : 
+
+* [getParameters](#getParameters)() : 
+
+
+## Public methods
+
+### setParameter()
 
 
 #### Parameters
@@ -16,7 +25,9 @@
 
 #### Return type
 
-void### function getParameter()
+void
+
+### getParameter()
 
 
 #### Parameters
@@ -25,9 +36,13 @@ void### function getParameter()
 
 #### Return type
 
-mixed### function getParameters()
+mixed
+
+### getParameters()
 
 
 #### Return type
 
 array
+
+

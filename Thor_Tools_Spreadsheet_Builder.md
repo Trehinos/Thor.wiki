@@ -6,7 +6,25 @@
 
 ## Static methods
 
-### function read()
+* [read](#read)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [spreadsheet](#spreadsheet)() : 
+
+* [cell](#cell)() : 
+
+* [write](#write)() : 
+
+* [read](#read)() : 
+
+
+## Static methods
+
+### read()
 
 
 #### Parameters
@@ -17,25 +35,31 @@
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
 
 * ?PhpOffice\PhpSpreadsheet\Spreadsheet $spreadsheet = null
-* Thor\Tools\Spreadsheet\FileType $type = (not string)
-* Thor\Tools\Spreadsheet\StyleCollection $styles = (not string)
+* Thor\Tools\Spreadsheet\FileType $type = (...)
+* Thor\Tools\Spreadsheet\StyleCollection $styles = (...)
 
 #### Return type
 
-### function spreadsheet()
+
+
+### spreadsheet()
 
 
 #### Return type
 
-PhpOffice\PhpSpreadsheet\Spreadsheet### function cell()
+PhpOffice\PhpSpreadsheet\Spreadsheet
+
+### cell()
 
 
 #### Parameters
@@ -47,7 +71,9 @@ PhpOffice\PhpSpreadsheet\Spreadsheet### function cell()
 
 #### Return type
 
-self### function write()
+self
+
+### write()
 
 
 #### Parameters
@@ -56,7 +82,9 @@ self### function write()
 
 #### Return type
 
-void### function read()
+void
+
+### read()
 
 
 #### Parameters
@@ -67,6 +95,8 @@ void### function read()
 #### Return type
 
 self
+
+
 ## Public properties
 
 ### type:Thor\Tools\Spreadsheet\FileType

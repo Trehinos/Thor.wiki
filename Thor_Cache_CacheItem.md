@@ -6,7 +6,21 @@ This class represent an element of a Thor\Cache\Cache object.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : Constructs a new CacheItem.
+.
+
+* [expires](#expires)() : Returns false if this item can't expire.
+
+* [hasExpired](#hasExpired)() : Returns true if the item has expired.
+
+* [getKey](#getKey)() : 
+
+* [getValue](#getValue)() : 
+
+
+## Public methods
+
+### __construct()
 Constructs a new CacheItem.
 .
 
@@ -18,24 +32,34 @@ Constructs a new CacheItem.
 
 #### Return type
 
-### function expires()
+
+
+### expires()
 Returns false if this item can't expire.
 
 #### Return type
 
-DateTimeImmutable|false### function hasExpired()
+DateTimeImmutable|false
+
+### hasExpired()
 Returns true if the item has expired.
 
 #### Return type
 
-bool### function getKey()
+bool
+
+### getKey()
 
 
 #### Return type
 
-string### function getValue()
+string
+
+### getValue()
 
 
 #### Return type
 
 mixed
+
+

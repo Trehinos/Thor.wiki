@@ -6,40 +6,21 @@
 
 ## Static methods
 
-### function guard()
+* [guard](#guard)() : 
 
 
-#### Parameters
-
-* int|float $value
-* int|float $min
-* int|float $max
-
-#### Return type
-
-int|float
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [__invoke](#__invoke)() : 
+
+* [guard](#guard)() : 
 
 
-#### Parameters
+## Static methods
 
-* int|float $min
-* int|float $max
-
-#### Return type
-
-### function __invoke()
-
-
-#### Parameters
-
-* int|float $value
-
-#### Return type
-
-int|float### function guard()
+### guard()
 
 
 #### Parameters
@@ -51,6 +32,47 @@ int|float### function guard()
 #### Return type
 
 int|float
+
+
+## Public methods
+
+### __construct()
+
+
+#### Parameters
+
+* int|float $min
+* int|float $max
+
+#### Return type
+
+
+
+### __invoke()
+
+
+#### Parameters
+
+* int|float $value
+
+#### Return type
+
+int|float
+
+### guard()
+
+
+#### Parameters
+
+* int|float $value
+* int|float $min
+* int|float $max
+
+#### Return type
+
+int|float
+
+
 ## Public properties
 
 ### min:int|float

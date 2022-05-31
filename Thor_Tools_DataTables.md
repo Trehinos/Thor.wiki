@@ -6,7 +6,20 @@ Bridge for DataTables and PdoTable.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [process](#process)() : 
+
+* [getDatabase](#getDatabase)() : 
+
+* [getColumns](#getColumns)() : 
+
+* [getDataTable](#getDataTable)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -18,7 +31,9 @@ Bridge for DataTables and PdoTable.
 
 #### Return type
 
-### function process()
+
+
+### process()
 
 
 #### Parameters
@@ -27,17 +42,23 @@ Bridge for DataTables and PdoTable.
 
 #### Return type
 
-string### function getDatabase()
+string
+
+### getDatabase()
 
 
 #### Return type
 
-DataTables\Database### function getColumns()
+DataTables\Database
+
+### getColumns()
 
 
 #### Return type
 
-array### function getDataTable()
+array
+
+### getDataTable()
 
 
 #### Parameters
@@ -47,3 +68,5 @@ array### function getDataTable()
 #### Return type
 
 array
+
+

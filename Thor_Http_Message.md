@@ -6,7 +6,34 @@ Default base implementation of MessageInterface.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getProtocolVersion](#getProtocolVersion)() : 
+
+* [withProtocolVersion](#withProtocolVersion)() : 
+
+* [getHeaders](#getHeaders)() : 
+
+* [getHeaderLine](#getHeaderLine)() : 
+
+* [getHeader](#getHeader)() : 
+
+* [hasHeader](#hasHeader)() : 
+
+* [withHeader](#withHeader)() : 
+
+* [withAddedHeader](#withAddedHeader)() : 
+
+* [withoutHeader](#withoutHeader)() : 
+
+* [getBody](#getBody)() : 
+
+* [withBody](#withBody)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -17,12 +44,16 @@ Default base implementation of MessageInterface.
 
 #### Return type
 
-### function getProtocolVersion()
+
+
+### getProtocolVersion()
 
 
 #### Return type
 
-Thor\Http\ProtocolVersion### function withProtocolVersion()
+Thor\Http\ProtocolVersion
+
+### withProtocolVersion()
 
 
 #### Parameters
@@ -31,12 +62,16 @@ Thor\Http\ProtocolVersion### function withProtocolVersion()
 
 #### Return type
 
-static### function getHeaders()
+static
+
+### getHeaders()
 
 
 #### Return type
 
-array### function getHeaderLine()
+array
+
+### getHeaderLine()
 
 
 #### Parameters
@@ -45,7 +80,9 @@ array### function getHeaderLine()
 
 #### Return type
 
-string### function getHeader()
+string
+
+### getHeader()
 
 
 #### Parameters
@@ -54,7 +91,9 @@ string### function getHeader()
 
 #### Return type
 
-array### function hasHeader()
+array
+
+### hasHeader()
 
 
 #### Parameters
@@ -63,7 +102,9 @@ array### function hasHeader()
 
 #### Return type
 
-bool### function withHeader()
+bool
+
+### withHeader()
 
 
 #### Parameters
@@ -73,7 +114,9 @@ bool### function withHeader()
 
 #### Return type
 
-static### function withAddedHeader()
+static
+
+### withAddedHeader()
 
 
 #### Parameters
@@ -83,7 +126,9 @@ static### function withAddedHeader()
 
 #### Return type
 
-static### function withoutHeader()
+static
+
+### withoutHeader()
 
 
 #### Parameters
@@ -92,12 +137,16 @@ static### function withoutHeader()
 
 #### Return type
 
-static### function getBody()
+static
+
+### getBody()
 
 
 #### Return type
 
-Thor\Stream\StreamInterface### function withBody()
+Thor\Stream\StreamInterface
+
+### withBody()
 
 
 #### Parameters
@@ -107,3 +156,5 @@ Thor\Stream\StreamInterface### function withBody()
 #### Return type
 
 static
+
+

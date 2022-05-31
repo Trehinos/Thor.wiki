@@ -6,7 +6,14 @@ Filters strings corresponding a regular expression.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [filter](#filter)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -15,7 +22,9 @@ Filters strings corresponding a regular expression.
 
 #### Return type
 
-### function filter()
+
+
+### filter()
 
 
 #### Parameters
@@ -25,3 +34,5 @@ Filters strings corresponding a regular expression.
 #### Return type
 
 array|string|null
+
+

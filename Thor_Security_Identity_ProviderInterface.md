@@ -6,7 +6,14 @@ This interface provides a way to retrieve an Identity from its identifier.
 
 ## Public methods
 
-### function getIdentity()
+* [getIdentity](#getIdentity)() : Gets an Identity.
+
+If no identity is found from the specified identifier, this method MUST return null.
+
+
+## Public methods
+
+### getIdentity()
 Gets an Identity.
 
 If no identity is found from the specified identifier, this method MUST return null.
@@ -18,3 +25,5 @@ If no identity is found from the specified identifier, this method MUST return n
 #### Return type
 
 ?Thor\Security\Identity\IdentityInterface
+
+

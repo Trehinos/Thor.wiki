@@ -10,22 +10,47 @@ A composite can contains Items and other composites (as a composite IS an item).
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getValue](#getValue)() : Gets the container items.
+
+* [setItem](#setItem)() : 
+
+* [getItem](#getItem)() : 
+
+* [hasItem](#hasItem)() : 
+
+* [eachItem](#eachItem)() : 
+
+* [copyInto](#copyInto)() : 
+
+* [removeItem](#removeItem)() : 
+
+* [getKey](#getKey)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
 
 * string $key
-* Thor\Structures\Collection\Collection $data = (not string)
+* Thor\Structures\Collection\Collection $data = (...)
 
 #### Return type
 
-### function getValue()
+
+
+### getValue()
 Gets the container items.
 
 #### Return type
 
-Thor\Structures\Collection\Collection### function setItem()
+Thor\Structures\Collection\Collection
+
+### setItem()
 
 
 #### Parameters
@@ -34,7 +59,9 @@ Thor\Structures\Collection\Collection### function setItem()
 
 #### Return type
 
-static### function getItem()
+static
+
+### getItem()
 
 
 #### Parameters
@@ -43,7 +70,9 @@ static### function getItem()
 
 #### Return type
 
-?Thor\Structures\ItemInterface### function hasItem()
+?Thor\Structures\ItemInterface
+
+### hasItem()
 
 
 #### Parameters
@@ -52,7 +81,9 @@ static### function getItem()
 
 #### Return type
 
-bool### function eachItem()
+bool
+
+### eachItem()
 
 
 #### Parameters
@@ -62,7 +93,9 @@ bool### function eachItem()
 
 #### Return type
 
-array### function copyInto()
+array
+
+### copyInto()
 
 
 #### Parameters
@@ -72,7 +105,9 @@ array### function copyInto()
 
 #### Return type
 
-static### function removeItem()
+static
+
+### removeItem()
 
 
 #### Parameters
@@ -81,9 +116,13 @@ static### function removeItem()
 
 #### Return type
 
-bool### function getKey()
+bool
+
+### getKey()
 
 
 #### Return type
 
 string
+
+

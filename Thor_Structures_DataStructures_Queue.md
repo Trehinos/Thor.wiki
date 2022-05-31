@@ -6,12 +6,21 @@
 
 ## Public methods
 
-### function dequeue()
+* [dequeue](#dequeue)() : 
+
+* [queue](#queue)() : 
+
+
+## Public methods
+
+### dequeue()
 
 
 #### Return type
 
-mixed### function queue()
+mixed
+
+### queue()
 
 
 #### Parameters
@@ -21,3 +30,5 @@ mixed### function queue()
 #### Return type
 
 void
+
+

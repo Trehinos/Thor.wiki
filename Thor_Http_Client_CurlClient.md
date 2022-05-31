@@ -6,7 +6,33 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 ## Static methods
 
-### function toHeadersLines()
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
+* ['Header: value'] if value is a string,
+* ['Header: value1, value2...'] if value is an array.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response.
+
+* [execute](#execute)() : Sends the request to the server.
+
+* [prepare](#prepare)() : Prepares a request to be sent with `execute()`.
+
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
+* ['Header: value'] if value is a string,
+* ['Header: value1, value2...'] if value is an array.
+
+* [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client.
+
+* [__destruct](#__destruct)() : 
+
+
+## Static methods
+
+### toHeadersLines()
 Transforms a ['Header' => value] array to an array :
 * ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
@@ -18,14 +44,18 @@ Transforms a ['Header' => value] array to an array :
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Return type
 
-### function sendRequest()
+
+
+### sendRequest()
 Sends the specified request and returns the server's response.
 
 #### Parameters
@@ -34,12 +64,16 @@ Sends the specified request and returns the server's response.
 
 #### Return type
 
-Thor\Http\Response\ResponseInterface### function execute()
+Thor\Http\Response\ResponseInterface
+
+### execute()
 Sends the request to the server.
 
 #### Return type
 
-?Thor\Http\Response\ResponseInterface### function prepare()
+?Thor\Http\Response\ResponseInterface
+
+### prepare()
 Prepares a request to be sent with `execute()`.
 
 #### Parameters
@@ -48,7 +82,9 @@ Prepares a request to be sent with `execute()`.
 
 #### Return type
 
-self### function toHeadersLines()
+self
+
+### toHeadersLines()
 Transforms a ['Header' => value] array to an array :
 * ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
@@ -59,14 +95,20 @@ Transforms a ['Header' => value] array to an array :
 
 #### Return type
 
-array### function getCurlHandle()
+array
+
+### getCurlHandle()
 Returns the CurlHandle of this client.
 
 #### Return type
 
-CurlHandle### function __destruct()
+CurlHandle
+
+### __destruct()
 
 
 #### Return type
+
+
 
 

@@ -6,30 +6,80 @@
 
 ## Static methods
 
-### function formDefinition()
+* [formDefinition](#formDefinition)() : 
+
+
+## Public methods
+
+* [formDefinition](#formDefinition)() : 
+
+* [getAction](#getAction)() : 
+
+* [getMethod](#getMethod)() : 
+
+* [setFields](#setFields)() : 
+
+* [setData](#setData)() : 
+
+* [getFields](#getFields)() : 
+
+* [getField](#getField)() : 
+
+* [getParent](#getParent)() : 
+
+* [setAttribute](#setAttribute)() : 
+
+* [getAttributes](#getAttributes)() : 
+
+* [getAttribute](#getAttribute)() : 
+
+* [addChild](#addChild)() : 
+
+* [getName](#getName)() : 
+
+* [setName](#setName)() : 
+
+* [getData](#getData)() : 
+
+* [getChildren](#getChildren)() : 
+
+* [getHtml](#getHtml)() : 
+
+
+## Static methods
+
+### formDefinition()
 
 
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function formDefinition()
+### formDefinition()
 
 
 #### Return type
 
-array### function getAction()
+array
+
+### getAction()
 
 
 #### Return type
 
-string### function getMethod()
+string
+
+### getMethod()
 
 
 #### Return type
 
-Thor\Http\Request\HttpMethod### function setFields()
+Thor\Http\Request\HttpMethod
+
+### setFields()
 
 
 #### Parameters
@@ -38,7 +88,9 @@ Thor\Http\Request\HttpMethod### function setFields()
 
 #### Return type
 
-void### function setData()
+void
+
+### setData()
 
 
 #### Parameters
@@ -47,12 +99,16 @@ void### function setData()
 
 #### Return type
 
-void### function getFields()
+void
+
+### getFields()
 
 
 #### Return type
 
-array### function getField()
+array
+
+### getField()
 
 
 #### Parameters
@@ -61,12 +117,16 @@ array### function getField()
 
 #### Return type
 
-?Thor\Web\Form\Field\FieldInterface### function getParent()
+?Thor\Web\Form\Field\FieldInterface
+
+### getParent()
 
 
 #### Return type
 
-?Thor\Web\Node### function setAttribute()
+?Thor\Web\Node
+
+### setAttribute()
 
 
 #### Parameters
@@ -76,12 +136,16 @@ array### function getField()
 
 #### Return type
 
-void### function getAttributes()
+void
+
+### getAttributes()
 
 
 #### Return type
 
-array### function getAttribute()
+array
+
+### getAttribute()
 
 
 #### Parameters
@@ -90,7 +154,9 @@ array### function getAttribute()
 
 #### Return type
 
-?string### function addChild()
+?string
+
+### addChild()
 
 
 #### Parameters
@@ -99,12 +165,16 @@ array### function getAttribute()
 
 #### Return type
 
-void### function getName()
+void
+
+### getName()
 
 
 #### Return type
 
-string### function setName()
+string
+
+### setName()
 
 
 #### Parameters
@@ -113,19 +183,27 @@ string### function setName()
 
 #### Return type
 
-void### function getData()
+void
 
-
-#### Return type
-
-string### function getChildren()
-
-
-#### Return type
-
-array### function getHtml()
+### getData()
 
 
 #### Return type
 
 string
+
+### getChildren()
+
+
+#### Return type
+
+array
+
+### getHtml()
+
+
+#### Return type
+
+string
+
+

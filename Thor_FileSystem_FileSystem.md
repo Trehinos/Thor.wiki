@@ -6,7 +6,75 @@ Static utilities to control filesystem.
 
 ## Static methods
 
-### function isDir()
+* [isDir](#isDir)() : 
+
+* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
+
+* [readable](#readable)() : 
+
+* [writable](#writable)() : 
+
+* [exists](#exists)() : Returns if a file exists.
+
+* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
+
+* [write](#write)() : Writes in a file.
+
+* [chown](#chown)() : Sets owner (and group) of a file.
+
+* [chmod](#chmod)() : Sets a file's permissions.
+
+* [read](#read)() : Reads from a file.
+Returns null if the file doesn't exist.
+
+* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
+
+* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
+Returns null if no '.' is found.
+
+* [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
+
+* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
+
+* [permissionsStringFor](#permissionsStringFor)() : 
+
+
+## Public methods
+
+* [isDir](#isDir)() : 
+
+* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
+
+* [readable](#readable)() : 
+
+* [writable](#writable)() : 
+
+* [exists](#exists)() : Returns if a file exists.
+
+* [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
+
+* [write](#write)() : Writes in a file.
+
+* [chown](#chown)() : Sets owner (and group) of a file.
+
+* [chmod](#chmod)() : Sets a file's permissions.
+
+* [read](#read)() : Reads from a file.
+Returns null if the file doesn't exist.
+
+* [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
+
+* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
+Returns null if no '.' is found.
+
+* [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
+
+* [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
+
+
+## Static methods
+
+### isDir()
 
 
 #### Parameters
@@ -15,7 +83,9 @@ Static utilities to control filesystem.
 
 #### Return type
 
-bool### function deleteIfExists()
+bool
+
+### deleteIfExists()
 Deletes a file if it exists. Do nothing otherwise.
 
 #### Parameters
@@ -24,7 +94,9 @@ Deletes a file if it exists. Do nothing otherwise.
 
 #### Return type
 
-bool### function readable()
+bool
+
+### readable()
 
 
 #### Parameters
@@ -33,7 +105,9 @@ bool### function readable()
 
 #### Return type
 
-bool### function writable()
+bool
+
+### writable()
 
 
 #### Parameters
@@ -42,7 +116,9 @@ bool### function writable()
 
 #### Return type
 
-bool### function exists()
+bool
+
+### exists()
 Returns if a file exists.
 
 #### Parameters
@@ -51,7 +127,9 @@ Returns if a file exists.
 
 #### Return type
 
-bool### function appendIfExists()
+bool
+
+### appendIfExists()
 Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Parameters
@@ -61,7 +139,9 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Return type
 
-void### function write()
+void
+
+### write()
 Writes in a file.
 
 #### Parameters
@@ -72,7 +152,9 @@ Writes in a file.
 
 #### Return type
 
-void### function chown()
+void
+
+### chown()
 Sets owner (and group) of a file.
 
 #### Parameters
@@ -83,7 +165,9 @@ Sets owner (and group) of a file.
 
 #### Return type
 
-bool### function chmod()
+bool
+
+### chmod()
 Sets a file's permissions.
 
 #### Parameters
@@ -93,7 +177,9 @@ Sets a file's permissions.
 
 #### Return type
 
-bool### function read()
+bool
+
+### read()
 Reads from a file.
 Returns null if the file doesn't exist.
 
@@ -103,7 +189,9 @@ Returns null if the file doesn't exist.
 
 #### Return type
 
-?string### function hasPermission()
+?string
+
+### hasPermission()
 Returns true if the file as the exact specified permissions.
 
 #### Parameters
@@ -113,7 +201,9 @@ Returns true if the file as the exact specified permissions.
 
 #### Return type
 
-?bool### function getExtension()
+?bool
+
+### getExtension()
 Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
 
@@ -123,7 +213,9 @@ Returns null if no '.' is found.
 
 #### Return type
 
-?string### function permissions()
+?string
+
+### permissions()
 Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
 #### Parameters
@@ -132,7 +224,9 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 
 #### Return type
 
-int|false|null### function permissionsString()
+int|false|null
+
+### permissionsString()
 Returns a permissions string like in a `ls -la` command.
 
 #### Parameters
@@ -141,7 +235,9 @@ Returns a permissions string like in a `ls -la` command.
 
 #### Return type
 
-?string### function permissionsStringFor()
+?string
+
+### permissionsStringFor()
 
 
 #### Parameters
@@ -157,9 +253,11 @@ Returns a permissions string like in a `ls -la` command.
 #### Return type
 
 string
+
+
 ## Public methods
 
-### function isDir()
+### isDir()
 
 
 #### Parameters
@@ -168,7 +266,9 @@ string
 
 #### Return type
 
-bool### function deleteIfExists()
+bool
+
+### deleteIfExists()
 Deletes a file if it exists. Do nothing otherwise.
 
 #### Parameters
@@ -177,7 +277,9 @@ Deletes a file if it exists. Do nothing otherwise.
 
 #### Return type
 
-bool### function readable()
+bool
+
+### readable()
 
 
 #### Parameters
@@ -186,7 +288,9 @@ bool### function readable()
 
 #### Return type
 
-bool### function writable()
+bool
+
+### writable()
 
 
 #### Parameters
@@ -195,7 +299,9 @@ bool### function writable()
 
 #### Return type
 
-bool### function exists()
+bool
+
+### exists()
 Returns if a file exists.
 
 #### Parameters
@@ -204,7 +310,9 @@ Returns if a file exists.
 
 #### Return type
 
-bool### function appendIfExists()
+bool
+
+### appendIfExists()
 Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Parameters
@@ -214,7 +322,9 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Return type
 
-void### function write()
+void
+
+### write()
 Writes in a file.
 
 #### Parameters
@@ -225,7 +335,9 @@ Writes in a file.
 
 #### Return type
 
-void### function chown()
+void
+
+### chown()
 Sets owner (and group) of a file.
 
 #### Parameters
@@ -236,7 +348,9 @@ Sets owner (and group) of a file.
 
 #### Return type
 
-bool### function chmod()
+bool
+
+### chmod()
 Sets a file's permissions.
 
 #### Parameters
@@ -246,7 +360,9 @@ Sets a file's permissions.
 
 #### Return type
 
-bool### function read()
+bool
+
+### read()
 Reads from a file.
 Returns null if the file doesn't exist.
 
@@ -256,7 +372,9 @@ Returns null if the file doesn't exist.
 
 #### Return type
 
-?string### function hasPermission()
+?string
+
+### hasPermission()
 Returns true if the file as the exact specified permissions.
 
 #### Parameters
@@ -266,7 +384,9 @@ Returns true if the file as the exact specified permissions.
 
 #### Return type
 
-?bool### function getExtension()
+?bool
+
+### getExtension()
 Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
 
@@ -276,7 +396,9 @@ Returns null if no '.' is found.
 
 #### Return type
 
-?string### function permissions()
+?string
+
+### permissions()
 Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
 #### Parameters
@@ -285,7 +407,9 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 
 #### Return type
 
-int|false|null### function permissionsString()
+int|false|null
+
+### permissionsString()
 Returns a permissions string like in a `ls -la` command.
 
 #### Parameters
@@ -295,3 +419,5 @@ Returns a permissions string like in a `ls -la` command.
 #### Return type
 
 ?string
+
+

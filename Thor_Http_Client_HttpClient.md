@@ -6,7 +6,18 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [operation](#operation)() : 
+
+* [getAuthenticationToken](#getAuthenticationToken)() : 
+
+* [sendRequest](#sendRequest)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,7 +27,9 @@
 
 #### Return type
 
-### function operation()
+
+
+### operation()
 
 
 #### Parameters
@@ -25,18 +38,22 @@
 * string $operation
 * array $queryParameters = []
 * array|string|null $data = null
-* Thor\Web\Headers $headers = (not string)
+* Thor\Web\Headers $headers = (...)
 * bool $isJson = true
 * bool $isAuthenticated = false
 
 #### Return type
 
-Thor\Http\Response\ResponseInterface### function getAuthenticationToken()
+Thor\Http\Response\ResponseInterface
+
+### getAuthenticationToken()
 
 
 #### Return type
 
-?string### function sendRequest()
+?string
+
+### sendRequest()
 
 
 #### Parameters
@@ -46,3 +63,5 @@ Thor\Http\Response\ResponseInterface### function getAuthenticationToken()
 #### Return type
 
 Thor\Http\Response\ResponseInterface
+
+

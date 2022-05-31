@@ -6,7 +6,81 @@ Describes an HTTP Request send to a Server.
 
 ## Static methods
 
-### function create()
+* [create](#create)() : Creates a new Request with some parameters as optionals.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [getServerParams](#getServerParams)() : 
+
+* [getCookieParams](#getCookieParams)() : 
+
+* [withCookieParams](#withCookieParams)() : 
+
+* [getQueryParams](#getQueryParams)() : 
+
+* [withQueryParams](#withQueryParams)() : 
+
+* [getUploadedFiles](#getUploadedFiles)() : 
+
+* [withUploadedFiles](#withUploadedFiles)() : 
+
+* [getParsedBody](#getParsedBody)() : 
+
+* [withParsedBody](#withParsedBody)() : 
+
+* [getAttributes](#getAttributes)() : 
+
+* [getAttribute](#getAttribute)() : 
+
+* [withAttribute](#withAttribute)() : 
+
+* [withoutAttribute](#withoutAttribute)() : 
+
+* [create](#create)() : Creates a new Request with some parameters as optionals.
+
+* [getRaw](#getRaw)() : Gets the string corresponding the current request.
+
+* [getRequestTarget](#getRequestTarget)() : 
+
+* [withRequestTarget](#withRequestTarget)() : 
+
+* [getMethod](#getMethod)() : 
+
+* [withMethod](#withMethod)() : 
+
+* [getUri](#getUri)() : 
+
+* [withUri](#withUri)() : 
+
+* [getProtocolVersion](#getProtocolVersion)() : 
+
+* [withProtocolVersion](#withProtocolVersion)() : 
+
+* [getHeaders](#getHeaders)() : 
+
+* [getHeaderLine](#getHeaderLine)() : 
+
+* [getHeader](#getHeader)() : 
+
+* [hasHeader](#hasHeader)() : 
+
+* [withHeader](#withHeader)() : 
+
+* [withAddedHeader](#withAddedHeader)() : 
+
+* [withoutHeader](#withoutHeader)() : 
+
+* [getBody](#getBody)() : 
+
+* [withBody](#withBody)() : 
+
+
+## Static methods
+
+### create()
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
@@ -15,14 +89,16 @@ Creates a new Request with some parameters as optionals.
 * thor\Http\UriInterface $target
 * string $data = ""
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -41,17 +117,23 @@ self
 
 #### Return type
 
-### function getServerParams()
+
+
+### getServerParams()
 
 
 #### Return type
 
-array### function getCookieParams()
+array
+
+### getCookieParams()
 
 
 #### Return type
 
-array### function withCookieParams()
+array
+
+### withCookieParams()
 
 
 #### Parameters
@@ -60,12 +142,16 @@ array### function withCookieParams()
 
 #### Return type
 
-static### function getQueryParams()
+static
+
+### getQueryParams()
 
 
 #### Return type
 
-array### function withQueryParams()
+array
+
+### withQueryParams()
 
 
 #### Parameters
@@ -74,12 +160,16 @@ array### function withQueryParams()
 
 #### Return type
 
-static### function getUploadedFiles()
+static
+
+### getUploadedFiles()
 
 
 #### Return type
 
-array### function withUploadedFiles()
+array
+
+### withUploadedFiles()
 
 
 #### Parameters
@@ -88,12 +178,16 @@ array### function withUploadedFiles()
 
 #### Return type
 
-static### function getParsedBody()
+static
+
+### getParsedBody()
 
 
 #### Return type
 
-object|array|null### function withParsedBody()
+object|array|null
+
+### withParsedBody()
 
 
 #### Parameters
@@ -102,12 +196,16 @@ object|array|null### function withParsedBody()
 
 #### Return type
 
-static### function getAttributes()
+static
+
+### getAttributes()
 
 
 #### Return type
 
-array### function getAttribute()
+array
+
+### getAttribute()
 
 
 #### Parameters
@@ -117,7 +215,9 @@ array### function getAttribute()
 
 #### Return type
 
-mixed### function withAttribute()
+mixed
+
+### withAttribute()
 
 
 #### Parameters
@@ -127,7 +227,9 @@ mixed### function withAttribute()
 
 #### Return type
 
-static### function withoutAttribute()
+static
+
+### withoutAttribute()
 
 
 #### Parameters
@@ -136,7 +238,9 @@ static### function withoutAttribute()
 
 #### Return type
 
-static### function create()
+static
+
+### create()
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
@@ -145,21 +249,27 @@ Creates a new Request with some parameters as optionals.
 * thor\Http\UriInterface $target
 * string $data = ""
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
-self### function getRaw()
+self
+
+### getRaw()
 Gets the string corresponding the current request.
 
 #### Return type
 
-string### function getRequestTarget()
+string
+
+### getRequestTarget()
 
 
 #### Return type
 
-string### function withRequestTarget()
+string
+
+### withRequestTarget()
 
 
 #### Parameters
@@ -168,12 +278,16 @@ string### function withRequestTarget()
 
 #### Return type
 
-static### function getMethod()
+static
+
+### getMethod()
 
 
 #### Return type
 
-Thor\Http\Request\HttpMethod### function withMethod()
+Thor\Http\Request\HttpMethod
+
+### withMethod()
 
 
 #### Parameters
@@ -182,12 +296,16 @@ Thor\Http\Request\HttpMethod### function withMethod()
 
 #### Return type
 
-static### function getUri()
+static
+
+### getUri()
 
 
 #### Return type
 
-thor\Http\UriInterface### function withUri()
+thor\Http\UriInterface
+
+### withUri()
 
 
 #### Parameters
@@ -197,12 +315,16 @@ thor\Http\UriInterface### function withUri()
 
 #### Return type
 
-static### function getProtocolVersion()
+static
+
+### getProtocolVersion()
 
 
 #### Return type
 
-Thor\Http\ProtocolVersion### function withProtocolVersion()
+Thor\Http\ProtocolVersion
+
+### withProtocolVersion()
 
 
 #### Parameters
@@ -211,12 +333,16 @@ Thor\Http\ProtocolVersion### function withProtocolVersion()
 
 #### Return type
 
-static### function getHeaders()
+static
+
+### getHeaders()
 
 
 #### Return type
 
-array### function getHeaderLine()
+array
+
+### getHeaderLine()
 
 
 #### Parameters
@@ -225,7 +351,9 @@ array### function getHeaderLine()
 
 #### Return type
 
-string### function getHeader()
+string
+
+### getHeader()
 
 
 #### Parameters
@@ -234,7 +362,9 @@ string### function getHeader()
 
 #### Return type
 
-array### function hasHeader()
+array
+
+### hasHeader()
 
 
 #### Parameters
@@ -243,7 +373,9 @@ array### function hasHeader()
 
 #### Return type
 
-bool### function withHeader()
+bool
+
+### withHeader()
 
 
 #### Parameters
@@ -253,7 +385,9 @@ bool### function withHeader()
 
 #### Return type
 
-static### function withAddedHeader()
+static
+
+### withAddedHeader()
 
 
 #### Parameters
@@ -263,7 +397,9 @@ static### function withAddedHeader()
 
 #### Return type
 
-static### function withoutHeader()
+static
+
+### withoutHeader()
 
 
 #### Parameters
@@ -272,12 +408,16 @@ static### function withoutHeader()
 
 #### Return type
 
-static### function getBody()
+static
+
+### getBody()
 
 
 #### Return type
 
-Thor\Stream\StreamInterface### function withBody()
+Thor\Stream\StreamInterface
+
+### withBody()
 
 
 #### Parameters
@@ -287,3 +427,5 @@ Thor\Stream\StreamInterface### function withBody()
 #### Return type
 
 static
+
+

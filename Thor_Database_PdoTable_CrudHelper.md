@@ -6,7 +6,50 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Static methods
 
-### function instantiateFromRow()
+* [instantiateFromRow](#instantiateFromRow)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : CrudHelper constructor.
+Creates a new CRUD requester to manage PdoRows
+
+* [listAll](#listAll)() : List all rows of the entity managed by this Crud.
+
+* [table](#table)() : 
+
+* [createOne](#createOne)() : Create one row in DB.
+
+* [createMultiple](#createMultiple)() : Creates multiple rows in DB.
+
+* [readOne](#readOne)() : Gets one row from its primary keys.
+
+Returns `null` if the row has not been found.
+
+* [read](#read)() : Gets one/some/all column(s) of one row.
+
+Returns `null` if the row has not been found.
+
+* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.
+
+Returns `null` if the row has not been found.
+
+* [readMultipleBy](#readMultipleBy)() : Gets multiple rows from the specified criteria.
+
+* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.
+
+Returns true if the statement has correctly been executed.
+
+* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.
+
+Returns true if the statement has correctly been executed.
+
+* [instantiateFromRow](#instantiateFromRow)() : 
+
+
+## Static methods
+
+### instantiateFromRow()
 
 
 #### Parameters
@@ -19,9 +62,11 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 #### Return type
 
 object
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 CrudHelper constructor.
 Creates a new CRUD requester to manage PdoRows
 
@@ -32,17 +77,23 @@ Creates a new CRUD requester to manage PdoRows
 
 #### Return type
 
-### function listAll()
+
+
+### listAll()
 List all rows of the entity managed by this Crud.
 
 #### Return type
 
-array### function table()
+array
+
+### table()
 
 
 #### Return type
 
-string### function createOne()
+string
+
+### createOne()
 Create one row in DB.
 
 #### Parameters
@@ -51,7 +102,9 @@ Create one row in DB.
 
 #### Return type
 
-string### function createMultiple()
+string
+
+### createMultiple()
 Creates multiple rows in DB.
 
 #### Parameters
@@ -60,7 +113,9 @@ Creates multiple rows in DB.
 
 #### Return type
 
-bool### function readOne()
+bool
+
+### readOne()
 Gets one row from its primary keys.
 
 Returns `null` if the row has not been found.
@@ -71,7 +126,9 @@ Returns `null` if the row has not been found.
 
 #### Return type
 
-?object### function read()
+?object
+
+### read()
 Gets one/some/all column(s) of one row.
 
 Returns `null` if the row has not been found.
@@ -83,7 +140,9 @@ Returns `null` if the row has not been found.
 
 #### Return type
 
-?array### function readOneBy()
+?array
+
+### readOneBy()
 Gets one row from the specified criteria.
 
 Returns `null` if the row has not been found.
@@ -94,7 +153,9 @@ Returns `null` if the row has not been found.
 
 #### Return type
 
-?object### function readMultipleBy()
+?object
+
+### readMultipleBy()
 Gets multiple rows from the specified criteria.
 
 #### Parameters
@@ -103,7 +164,9 @@ Gets multiple rows from the specified criteria.
 
 #### Return type
 
-array### function updateOne()
+array
+
+### updateOne()
 Updates all column of the corresponding row in DB.
 
 Returns true if the statement has correctly been executed.
@@ -114,7 +177,9 @@ Returns true if the statement has correctly been executed.
 
 #### Return type
 
-bool### function deleteOne()
+bool
+
+### deleteOne()
 Delete the corresponding row in DB.
 
 Returns true if the statement has correctly been executed.
@@ -125,7 +190,9 @@ Returns true if the statement has correctly been executed.
 
 #### Return type
 
-bool### function instantiateFromRow()
+bool
+
+### instantiateFromRow()
 
 
 #### Parameters
@@ -138,3 +205,5 @@ bool### function instantiateFromRow()
 #### Return type
 
 object
+
+

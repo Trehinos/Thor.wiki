@@ -6,7 +6,20 @@ Defines a class which performs SQL queries on a PDO connection wrapped in a PdoH
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHandler.
+
+* [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
+
+* [request](#request)() : Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
+
+* [getPdoHandler](#getPdoHandler)() : Gets the PdoHandler of this requester.
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -15,7 +28,9 @@ Defines a class which performs SQL queries on a PDO connection wrapped in a PdoH
 
 #### Return type
 
-### function execute()
+
+
+### execute()
 Executes a parameterized SQL-query with the PdoHandler.
 
 #### Parameters
@@ -25,7 +40,9 @@ Executes a parameterized SQL-query with the PdoHandler.
 
 #### Return type
 
-bool### function executeMultiple()
+bool
+
+### executeMultiple()
 Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
 
 #### Parameters
@@ -36,7 +53,9 @@ Executes a parameterized SQL-query with the PdoHandler multiple times (one time 
 
 #### Return type
 
-bool### function request()
+bool
+
+### request()
 Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
 
 #### Parameters
@@ -46,9 +65,13 @@ Executes a parameterized SQL-query with the PdoHandler and returns the result as
 
 #### Return type
 
-PDOStatement### function getPdoHandler()
+PDOStatement
+
+### getPdoHandler()
 Gets the PdoHandler of this requester.
 
 #### Return type
 
 Thor\Database\PdoExtension\PdoHandler
+
+

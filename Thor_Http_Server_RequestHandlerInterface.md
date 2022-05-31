@@ -9,7 +9,14 @@ HTTP response.
 
 ## Public methods
 
-### function handle()
+* [handle](#handle)() : Handles a request and produces a response.
+
+May call other collaborating code to generate the response.
+
+
+## Public methods
+
+### handle()
 Handles a request and produces a response.
 
 May call other collaborating code to generate the response.
@@ -21,3 +28,5 @@ May call other collaborating code to generate the response.
 #### Return type
 
 Thor\Http\Response\ResponseInterface
+
+

@@ -6,7 +6,36 @@ This implementation of identity provide a simple User with username as identity 
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getIdentifier](#getIdentifier)() : 
+
+* [setUsername](#setUsername)() : 
+
+* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
+
+* [hasPassword](#hasPassword)() : 
+
+* [hasPermission](#hasPermission)() : 
+
+* [addPermission](#addPermission)() : 
+
+* [removePermission](#removePermission)() : 
+
+* [getPermissions](#getPermissions)() : 
+
+* [setPermissions](#setPermissions)() : 
+
+* [setParameter](#setParameter)() : 
+
+* [getParameter](#getParameter)() : 
+
+* [getParameters](#getParameters)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -18,12 +47,16 @@ This implementation of identity provide a simple User with username as identity 
 
 #### Return type
 
-### function getIdentifier()
+
+
+### getIdentifier()
 
 
 #### Return type
 
-string### function setUsername()
+string
+
+### setUsername()
 
 
 #### Parameters
@@ -32,7 +65,9 @@ string### function setUsername()
 
 #### Return type
 
-void### function isPassword()
+void
+
+### isPassword()
 Returns true if the specified clear password correspond this user's password.
 
 #### Parameters
@@ -41,12 +76,16 @@ Returns true if the specified clear password correspond this user's password.
 
 #### Return type
 
-bool### function hasPassword()
+bool
+
+### hasPassword()
 
 
 #### Return type
 
-bool### function hasPermission()
+bool
+
+### hasPermission()
 
 
 #### Parameters
@@ -55,7 +94,9 @@ bool### function hasPermission()
 
 #### Return type
 
-bool### function addPermission()
+bool
+
+### addPermission()
 
 
 #### Parameters
@@ -64,7 +105,9 @@ bool### function addPermission()
 
 #### Return type
 
-void### function removePermission()
+void
+
+### removePermission()
 
 
 #### Parameters
@@ -73,12 +116,16 @@ void### function removePermission()
 
 #### Return type
 
-void### function getPermissions()
+void
+
+### getPermissions()
 
 
 #### Return type
 
-array### function setPermissions()
+array
+
+### setPermissions()
 
 
 #### Parameters
@@ -87,7 +134,9 @@ array### function setPermissions()
 
 #### Return type
 
-void### function setParameter()
+void
+
+### setParameter()
 
 
 #### Parameters
@@ -97,7 +146,9 @@ void### function setParameter()
 
 #### Return type
 
-void### function getParameter()
+void
+
+### getParameter()
 
 
 #### Parameters
@@ -106,9 +157,13 @@ void### function getParameter()
 
 #### Return type
 
-mixed### function getParameters()
+mixed
+
+### getParameters()
 
 
 #### Return type
 
 array
+
+

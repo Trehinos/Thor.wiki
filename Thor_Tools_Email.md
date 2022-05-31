@@ -6,7 +6,39 @@
 
 ## Static methods
 
-### function normalize()
+* [normalize](#normalize)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [file](#file)() : 
+
+* [from](#from)() : 
+
+* [subject](#subject)() : 
+
+* [rawMessage](#rawMessage)() : 
+
+* [set](#set)() : 
+
+* [header](#header)() : 
+
+* [to](#to)() : 
+
+* [getMessage](#getMessage)() : 
+
+* [normalize](#normalize)() : 
+
+* [send](#send)() : 
+
+* [addPart](#addPart)() : 
+
+
+## Static methods
+
+### normalize()
 
 
 #### Parameters
@@ -16,9 +48,11 @@
 #### Return type
 
 string
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -32,7 +66,9 @@ string
 
 #### Return type
 
-### function file()
+
+
+### file()
 
 
 #### Parameters
@@ -42,7 +78,9 @@ string
 
 #### Return type
 
-array### function from()
+array
+
+### from()
 
 
 #### Parameters
@@ -51,7 +89,9 @@ array### function from()
 
 #### Return type
 
-string### function subject()
+string
+
+### subject()
 
 
 #### Parameters
@@ -60,7 +100,9 @@ string### function subject()
 
 #### Return type
 
-string### function rawMessage()
+string
+
+### rawMessage()
 
 
 #### Parameters
@@ -69,7 +111,9 @@ string### function rawMessage()
 
 #### Return type
 
-string### function set()
+string
+
+### set()
 
 
 #### Parameters
@@ -79,7 +123,9 @@ string### function set()
 
 #### Return type
 
-static### function header()
+static
+
+### header()
 
 
 #### Parameters
@@ -89,7 +135,9 @@ static### function header()
 
 #### Return type
 
-array### function to()
+array
+
+### to()
 
 
 #### Parameters
@@ -98,12 +146,16 @@ array### function to()
 
 #### Return type
 
-array### function getMessage()
+array
+
+### getMessage()
 
 
 #### Return type
 
-string### function normalize()
+string
+
+### normalize()
 
 
 #### Parameters
@@ -112,12 +164,16 @@ string### function normalize()
 
 #### Return type
 
-string### function send()
+string
+
+### send()
 
 
 #### Return type
 
-bool### function addPart()
+bool
+
+### addPart()
 
 
 #### Parameters
@@ -128,3 +184,5 @@ bool### function addPart()
 #### Return type
 
 string
+
+

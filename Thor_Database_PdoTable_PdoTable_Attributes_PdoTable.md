@@ -7,7 +7,18 @@ to specify the corresponding table name, primary keys and auto-increment.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getTableName](#getTableName)() : Returns the SQL table name.
+
+* [getPrimaryKeys](#getPrimaryKeys)() : Returns the primary keys of the class.
+
+* [getAutoColumnName](#getAutoColumnName)() : Returns the auto-increment column name. Can be null if none is defined.
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -18,19 +29,27 @@ to specify the corresponding table name, primary keys and auto-increment.
 
 #### Return type
 
-### function getTableName()
+
+
+### getTableName()
 Returns the SQL table name.
 
 #### Return type
 
-?string### function getPrimaryKeys()
+?string
+
+### getPrimaryKeys()
 Returns the primary keys of the class.
 
 #### Return type
 
-array### function getAutoColumnName()
+array
+
+### getAutoColumnName()
 Returns the auto-increment column name. Can be null if none is defined.
 
 #### Return type
 
 ?string
+
+

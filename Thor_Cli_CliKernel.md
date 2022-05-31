@@ -8,7 +8,57 @@ It is made to run the command defined in `thor/res/static/commands.yml` and spec
 
 ## Static methods
 
-### function executeBackgroundProgram()
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.
+
+An output file can be specified to catch echoes.
+
+* [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
+
+* [create](#create)() : 
+
+* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
+
+* [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
+
+* [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with its specified arguments values.
+
+* [executeProgram](#executeProgram)() : Run the terminal command specified in a terminal.
+
+* [getArgs](#getArgs)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : Construct a CliKernel with database and commands configuration.
+
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.
+
+An output file can be specified to catch echoes.
+
+* [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
+
+* [create](#create)() : 
+
+* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
+
+* [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
+
+* [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with its specified arguments values.
+
+* [executeProgram](#executeProgram)() : Run the terminal command specified in a terminal.
+
+* [execute](#execute)() : Executes a command from the command line.
+
+* [getArgs](#getArgs)() : 
+
+* [displayCommandDescription](#displayCommandDescription)() : This method prints a command description in a terminal.
+
+* [displayCommandUsage](#displayCommandUsage)() : This method prints a command usage in a terminal.
+
+
+## Static methods
+
+### executeBackgroundProgram()
 Run the terminal command specified in the background.
 
 An output file can be specified to catch echoes.
@@ -20,22 +70,30 @@ An output file can be specified to catch echoes.
 
 #### Return type
 
-void### function isWindows()
+void
+
+### isWindows()
 Returns true if PHP is run by q Windows system, false otherwise.
 
 #### Return type
 
-bool### function create()
+bool
+
+### create()
 
 
 #### Return type
 
-static### function guardCli()
+static
+
+### guardCli()
 This function exit the program if PHP is not run from Cli context.
 
 #### Return type
 
-void### function createFromConfiguration()
+void
+
+### createFromConfiguration()
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
@@ -44,7 +102,9 @@ Construct a CliKernel with database and commands configuration.
 
 #### Return type
 
-static### function executeCommand()
+static
+
+### executeCommand()
 Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
@@ -54,7 +114,9 @@ Run the Thor command specified in a terminal with its specified arguments values
 
 #### Return type
 
-void### function executeProgram()
+void
+
+### executeProgram()
 Run the terminal command specified in a terminal.
 
 #### Parameters
@@ -63,15 +125,19 @@ Run the terminal command specified in a terminal.
 
 #### Return type
 
-void### function getArgs()
+void
+
+### getArgs()
 
 
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
@@ -80,7 +146,9 @@ Construct a CliKernel with database and commands configuration.
 
 #### Return type
 
-### function executeBackgroundProgram()
+
+
+### executeBackgroundProgram()
 Run the terminal command specified in the background.
 
 An output file can be specified to catch echoes.
@@ -92,22 +160,30 @@ An output file can be specified to catch echoes.
 
 #### Return type
 
-void### function isWindows()
+void
+
+### isWindows()
 Returns true if PHP is run by q Windows system, false otherwise.
 
 #### Return type
 
-bool### function create()
+bool
+
+### create()
 
 
 #### Return type
 
-static### function guardCli()
+static
+
+### guardCli()
 This function exit the program if PHP is not run from Cli context.
 
 #### Return type
 
-void### function createFromConfiguration()
+void
+
+### createFromConfiguration()
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
@@ -116,7 +192,9 @@ Construct a CliKernel with database and commands configuration.
 
 #### Return type
 
-static### function executeCommand()
+static
+
+### executeCommand()
 Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
@@ -126,7 +204,9 @@ Run the Thor command specified in a terminal with its specified arguments values
 
 #### Return type
 
-void### function executeProgram()
+void
+
+### executeProgram()
 Run the terminal command specified in a terminal.
 
 #### Parameters
@@ -135,17 +215,23 @@ Run the terminal command specified in a terminal.
 
 #### Return type
 
-void### function execute()
+void
+
+### execute()
 Executes a command from the command line.
 
 #### Return type
 
-void### function getArgs()
+void
+
+### getArgs()
 
 
 #### Return type
 
-array### function displayCommandDescription()
+array
+
+### displayCommandDescription()
 This method prints a command description in a terminal.
 
 #### Parameters
@@ -156,7 +242,9 @@ This method prints a command description in a terminal.
 
 #### Return type
 
-self### function displayCommandUsage()
+self
+
+### displayCommandUsage()
 This method prints a command usage in a terminal.
 
 #### Parameters
@@ -167,6 +255,8 @@ This method prints a command usage in a terminal.
 #### Return type
 
 self
+
+
 ## Public properties
 
 ### pdos:Thor\Database\PdoExtension\PdoCollection

@@ -6,7 +6,12 @@ Defines a way to filter data.
 
 ## Public methods
 
-### function filter()
+* [filter](#filter)() : Returns the value if the data passes the filter or `false` if the filter fails.
+
+
+## Public methods
+
+### filter()
 Returns the value if the data passes the filter or `false` if the filter fails.
 
 #### Parameters
@@ -16,3 +21,5 @@ Returns the value if the data passes the filter or `false` if the filter fails.
 #### Return type
 
 mixed
+
+

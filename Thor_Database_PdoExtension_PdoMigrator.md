@@ -6,7 +6,27 @@ Defines a class which updates current schema with a set of DQL queries.
 
 ## Static methods
 
-### function createFromConfiguration()
+* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
+
+The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [migrate](#migrate)() : Migrates all databases to the specified migrationIndex.
+
+If $nextIndex is explicitly null, it will migrate to the last index.
+
+* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
+
+The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
+
+
+## Static methods
+
+### createFromConfiguration()
 Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
 
 The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
@@ -14,9 +34,11 @@ The migration files are loaded from `thor/res/static/{update.migration-folder}/m
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -27,7 +49,9 @@ self
 
 #### Return type
 
-### function migrate()
+
+
+### migrate()
 Migrates all databases to the specified migrationIndex.
 
 If $nextIndex is explicitly null, it will migrate to the last index.
@@ -38,7 +62,9 @@ If $nextIndex is explicitly null, it will migrate to the last index.
 
 #### Return type
 
-int### function createFromConfiguration()
+int
+
+### createFromConfiguration()
 Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
 
 The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
@@ -46,3 +72,5 @@ The migration files are loaded from `thor/res/static/{update.migration-folder}/m
 #### Return type
 
 self
+
+

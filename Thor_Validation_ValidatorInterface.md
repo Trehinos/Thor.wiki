@@ -6,7 +6,12 @@ Defines a way to validate data.
 
 ## Public methods
 
-### function isValid()
+* [isValid](#isValid)() : Returns true if the value is valid for this Validator.
+
+
+## Public methods
+
+### isValid()
 Returns true if the value is valid for this Validator.
 
 #### Parameters
@@ -16,3 +21,5 @@ Returns true if the value is valid for this Validator.
 #### Return type
 
 bool
+
+

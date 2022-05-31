@@ -6,7 +6,37 @@ This class can be used to manage files uploaded by an HTML form.
 
 ## Static methods
 
-### function normalizeFiles()
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
+to an $array[name] = UploadedFile(...).
+
+* [createUploadedFileFromSpec](#createUploadedFileFromSpec)() : 
+
+* [normalizeNestedFileSpec](#normalizeNestedFileSpec)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
+to an $array[name] = UploadedFile(...).
+
+* [getStream](#getStream)() : 
+
+* [moveTo](#moveTo)() : 
+
+* [getSize](#getSize)() : 
+
+* [getError](#getError)() : 
+
+* [getClientFilename](#getClientFilename)() : 
+
+* [getClientMediaType](#getClientMediaType)() : 
+
+
+## Static methods
+
+### normalizeFiles()
 Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
@@ -16,7 +46,9 @@ to an $array[name] = UploadedFile(...).
 
 #### Return type
 
-array### function createUploadedFileFromSpec()
+array
+
+### createUploadedFileFromSpec()
 
 
 #### Parameters
@@ -25,7 +57,9 @@ array### function createUploadedFileFromSpec()
 
 #### Return type
 
-Thor\Http\Request\UploadedFile|array### function normalizeNestedFileSpec()
+Thor\Http\Request\UploadedFile|array
+
+### normalizeNestedFileSpec()
 
 
 #### Parameters
@@ -35,9 +69,11 @@ Thor\Http\Request\UploadedFile|array### function normalizeNestedFileSpec()
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -50,7 +86,9 @@ array
 
 #### Return type
 
-### function normalizeFiles()
+
+
+### normalizeFiles()
 Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
@@ -60,12 +98,16 @@ to an $array[name] = UploadedFile(...).
 
 #### Return type
 
-array### function getStream()
+array
+
+### getStream()
 
 
 #### Return type
 
-Thor\Stream\StreamInterface### function moveTo()
+Thor\Stream\StreamInterface
+
+### moveTo()
 
 
 #### Parameters
@@ -74,24 +116,34 @@ Thor\Stream\StreamInterface### function moveTo()
 
 #### Return type
 
-void### function getSize()
+void
+
+### getSize()
 
 
 #### Return type
 
-?int### function getError()
+?int
+
+### getError()
 
 
 #### Return type
 
-Thor\Http\Request\UploadError### function getClientFilename()
+Thor\Http\Request\UploadError
 
-
-#### Return type
-
-?string### function getClientMediaType()
+### getClientFilename()
 
 
 #### Return type
 
 ?string
+
+### getClientMediaType()
+
+
+#### Return type
+
+?string
+
+

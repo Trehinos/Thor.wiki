@@ -6,54 +6,33 @@ Provides static methods to operate on strings.
 
 ## Static methods
 
-### function split()
-Split a first element (head) and the rest of the string (tail) against a specified delimiter.
+* [split](#split)() : Split a first element (head) and the rest of the string (tail) against a specified delimiter.
 
-#### Parameters
+* [interpolate](#interpolate)() : 
 
-* string $stringToSplit
-* string $delimiter
-* string $head
-
-#### Return type
-
-string### function interpolate()
-
-
-#### Parameters
-
-* string $string
-* array $context = []
-* Thor\Tools\PlaceholderFormat $placeholder = (not string)
-
-#### Return type
-
-string### function prefix()
-- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
 - otherwise : returns `''`.
 
-#### Parameters
-
-* string $prefix
-* ?string $str
-
-#### Return type
-
-string### function suffix()
-- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
 - otherwise : returns `''`.
 
-#### Parameters
 
-* ?string $str
-* string $suffix
-
-#### Return type
-
-string
 ## Public methods
 
-### function split()
+* [split](#split)() : Split a first element (head) and the rest of the string (tail) against a specified delimiter.
+
+* [interpolate](#interpolate)() : 
+
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
+- otherwise : returns `''`.
+
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
+- otherwise : returns `''`.
+
+
+## Static methods
+
+### split()
 Split a first element (head) and the rest of the string (tail) against a specified delimiter.
 
 #### Parameters
@@ -64,18 +43,22 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Return type
 
-string### function interpolate()
+string
+
+### interpolate()
 
 
 #### Parameters
 
 * string $string
 * array $context = []
-* Thor\Tools\PlaceholderFormat $placeholder = (not string)
+* Thor\Tools\PlaceholderFormat $placeholder = (...)
 
 #### Return type
 
-string### function prefix()
+string
+
+### prefix()
 - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
 - otherwise : returns `''`.
 
@@ -86,7 +69,9 @@ string### function prefix()
 
 #### Return type
 
-string### function suffix()
+string
+
+### suffix()
 - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
 - otherwise : returns `''`.
 
@@ -98,3 +83,60 @@ string### function suffix()
 #### Return type
 
 string
+
+
+## Public methods
+
+### split()
+Split a first element (head) and the rest of the string (tail) against a specified delimiter.
+
+#### Parameters
+
+* string $stringToSplit
+* string $delimiter
+* string $head
+
+#### Return type
+
+string
+
+### interpolate()
+
+
+#### Parameters
+
+* string $string
+* array $context = []
+* Thor\Tools\PlaceholderFormat $placeholder = (...)
+
+#### Return type
+
+string
+
+### prefix()
+- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
+- otherwise : returns `''`.
+
+#### Parameters
+
+* string $prefix
+* ?string $str
+
+#### Return type
+
+string
+
+### suffix()
+- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
+- otherwise : returns `''`.
+
+#### Parameters
+
+* ?string $str
+* string $suffix
+
+#### Return type
+
+string
+
+

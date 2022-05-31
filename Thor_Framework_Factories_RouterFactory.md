@@ -6,7 +6,31 @@ The router from configuration.
 
 ## Static methods
 
-### function createRouterFromConfiguration()
+* [createRouterFromConfiguration](#createRouterFromConfiguration)() : 
+
+* [createRouterFromRoutes](#createRouterFromRoutes)() : 
+
+* [createRoutesFromConfiguration](#createRoutesFromConfiguration)() : 
+
+* [createRoute](#createRoute)() : 
+
+* [loadRouteAttr](#loadRouteAttr)() : 
+
+
+## Public methods
+
+* [createRouterFromConfiguration](#createRouterFromConfiguration)() : 
+
+* [createRouterFromRoutes](#createRouterFromRoutes)() : 
+
+* [createRoutesFromConfiguration](#createRoutesFromConfiguration)() : 
+
+* [createRoute](#createRoute)() : 
+
+
+## Static methods
+
+### createRouterFromConfiguration()
 
 
 #### Parameters
@@ -15,7 +39,9 @@ The router from configuration.
 
 #### Return type
 
-Thor\Http\Routing\Router### function createRouterFromRoutes()
+Thor\Http\Routing\Router
+
+### createRouterFromRoutes()
 
 
 #### Parameters
@@ -24,7 +50,9 @@ Thor\Http\Routing\Router### function createRouterFromRoutes()
 
 #### Return type
 
-Thor\Http\Routing\Router### function createRoutesFromConfiguration()
+Thor\Http\Routing\Router
+
+### createRoutesFromConfiguration()
 
 
 #### Parameters
@@ -33,7 +61,9 @@ Thor\Http\Routing\Router### function createRoutesFromConfiguration()
 
 #### Return type
 
-array### function createRoute()
+array
+
+### createRoute()
 
 
 #### Parameters
@@ -48,7 +78,9 @@ array### function createRoute()
 
 #### Return type
 
-array### function loadRouteAttr()
+array
+
+### loadRouteAttr()
 
 
 #### Parameters
@@ -59,9 +91,11 @@ array### function loadRouteAttr()
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function createRouterFromConfiguration()
+### createRouterFromConfiguration()
 
 
 #### Parameters
@@ -70,7 +104,9 @@ array
 
 #### Return type
 
-Thor\Http\Routing\Router### function createRouterFromRoutes()
+Thor\Http\Routing\Router
+
+### createRouterFromRoutes()
 
 
 #### Parameters
@@ -79,7 +115,9 @@ Thor\Http\Routing\Router### function createRouterFromRoutes()
 
 #### Return type
 
-Thor\Http\Routing\Router### function createRoutesFromConfiguration()
+Thor\Http\Routing\Router
+
+### createRoutesFromConfiguration()
 
 
 #### Parameters
@@ -88,7 +126,9 @@ Thor\Http\Routing\Router### function createRoutesFromConfiguration()
 
 #### Return type
 
-array### function createRoute()
+array
+
+### createRoute()
 
 
 #### Parameters
@@ -104,3 +144,5 @@ array### function createRoute()
 #### Return type
 
 array
+
+

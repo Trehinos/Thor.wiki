@@ -6,7 +6,25 @@ A factory to create the Twig Environment from configuration.
 
 ## Static methods
 
-### function defaultTwigEnvironment()
+* [defaultTwigEnvironment](#defaultTwigEnvironment)() : 
+
+* [createTwigFromConfiguration](#createTwigFromConfiguration)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [createTwigFromConfiguration](#createTwigFromConfiguration)() : 
+
+* [produce](#produce)() : 
+
+* [addDefaults](#addDefaults)() : 
+
+
+## Static methods
+
+### defaultTwigEnvironment()
 
 
 #### Parameters
@@ -15,7 +33,9 @@ A factory to create the Twig Environment from configuration.
 
 #### Return type
 
-Twig\Environment### function createTwigFromConfiguration()
+Twig\Environment
+
+### createTwigFromConfiguration()
 
 
 #### Parameters
@@ -26,9 +46,11 @@ Twig\Environment### function createTwigFromConfiguration()
 #### Return type
 
 Twig\Environment
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -37,7 +59,9 @@ Twig\Environment
 
 #### Return type
 
-### function createTwigFromConfiguration()
+
+
+### createTwigFromConfiguration()
 
 
 #### Parameters
@@ -47,12 +71,16 @@ Twig\Environment
 
 #### Return type
 
-Twig\Environment### function produce()
+Twig\Environment
+
+### produce()
 
 
 #### Return type
 
-Twig\Environment### function addDefaults()
+Twig\Environment
+
+### addDefaults()
 
 
 #### Parameters
@@ -63,3 +91,5 @@ Twig\Environment### function addDefaults()
 #### Return type
 
 self
+
+

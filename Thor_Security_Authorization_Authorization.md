@@ -6,7 +6,14 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [isAuthorized](#isAuthorized)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -15,7 +22,9 @@
 
 #### Return type
 
-### function isAuthorized()
+
+
+### isAuthorized()
 
 
 #### Parameters
@@ -25,3 +34,5 @@
 #### Return type
 
 bool
+
+

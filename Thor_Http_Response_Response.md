@@ -6,19 +6,73 @@ Describes a Response of an HTTP Request.
 
 ## Static methods
 
-### function create()
+* [create](#create)() : Creates a new Response with default parameters.
+
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
+
+The body will be filled with the reason phrase corresponding the status.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [create](#create)() : Creates a new Response with default parameters.
+
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
+
+The body will be filled with the reason phrase corresponding the status.
+
+* [getRaw](#getRaw)() : Gets the string corresponding the current request.
+
+* [getStatusCode](#getStatusCode)() : 
+
+* [withStatus](#withStatus)() : 
+
+* [getReasonPhrase](#getReasonPhrase)() : 
+
+* [getStatus](#getStatus)() : 
+
+* [getProtocolVersion](#getProtocolVersion)() : 
+
+* [withProtocolVersion](#withProtocolVersion)() : 
+
+* [getHeaders](#getHeaders)() : 
+
+* [getHeaderLine](#getHeaderLine)() : 
+
+* [getHeader](#getHeader)() : 
+
+* [hasHeader](#hasHeader)() : 
+
+* [withHeader](#withHeader)() : 
+
+* [withAddedHeader](#withAddedHeader)() : 
+
+* [withoutHeader](#withoutHeader)() : 
+
+* [getBody](#getBody)() : 
+
+* [withBody](#withBody)() : 
+
+
+## Static methods
+
+### create()
 Creates a new Response with default parameters.
 
 #### Parameters
 
 * string $body
-* Thor\Http\Response\HttpStatus $status = (not string)
+* Thor\Http\Response\HttpStatus $status = (...)
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
-self### function createFromStatus()
+self
+
+### createFromStatus()
 Creates a Response from its status.
 
 The body will be filled with the reason phrase corresponding the status.
@@ -27,14 +81,16 @@ The body will be filled with the reason phrase corresponding the status.
 
 * Thor\Http\Response\HttpStatus $status
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
 self
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -46,19 +102,23 @@ self
 
 #### Return type
 
-### function create()
+
+
+### create()
 Creates a new Response with default parameters.
 
 #### Parameters
 
 * string $body
-* Thor\Http\Response\HttpStatus $status = (not string)
+* Thor\Http\Response\HttpStatus $status = (...)
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
-self### function createFromStatus()
+self
+
+### createFromStatus()
 Creates a Response from its status.
 
 The body will be filled with the reason phrase corresponding the status.
@@ -67,21 +127,27 @@ The body will be filled with the reason phrase corresponding the status.
 
 * Thor\Http\Response\HttpStatus $status
 * array $headers = []
-* Thor\Http\ProtocolVersion $version = (not string)
+* Thor\Http\ProtocolVersion $version = (...)
 
 #### Return type
 
-self### function getRaw()
+self
+
+### getRaw()
 Gets the string corresponding the current request.
 
 #### Return type
 
-string### function getStatusCode()
+string
+
+### getStatusCode()
 
 
 #### Return type
 
-int### function withStatus()
+int
+
+### withStatus()
 
 
 #### Parameters
@@ -90,22 +156,30 @@ int### function withStatus()
 
 #### Return type
 
-static### function getReasonPhrase()
+static
+
+### getReasonPhrase()
 
 
 #### Return type
 
-string### function getStatus()
+string
+
+### getStatus()
 
 
 #### Return type
 
-Thor\Http\Response\HttpStatus### function getProtocolVersion()
+Thor\Http\Response\HttpStatus
+
+### getProtocolVersion()
 
 
 #### Return type
 
-Thor\Http\ProtocolVersion### function withProtocolVersion()
+Thor\Http\ProtocolVersion
+
+### withProtocolVersion()
 
 
 #### Parameters
@@ -114,12 +188,16 @@ Thor\Http\ProtocolVersion### function withProtocolVersion()
 
 #### Return type
 
-static### function getHeaders()
+static
+
+### getHeaders()
 
 
 #### Return type
 
-array### function getHeaderLine()
+array
+
+### getHeaderLine()
 
 
 #### Parameters
@@ -128,7 +206,9 @@ array### function getHeaderLine()
 
 #### Return type
 
-string### function getHeader()
+string
+
+### getHeader()
 
 
 #### Parameters
@@ -137,7 +217,9 @@ string### function getHeader()
 
 #### Return type
 
-array### function hasHeader()
+array
+
+### hasHeader()
 
 
 #### Parameters
@@ -146,7 +228,9 @@ array### function hasHeader()
 
 #### Return type
 
-bool### function withHeader()
+bool
+
+### withHeader()
 
 
 #### Parameters
@@ -156,7 +240,9 @@ bool### function withHeader()
 
 #### Return type
 
-static### function withAddedHeader()
+static
+
+### withAddedHeader()
 
 
 #### Parameters
@@ -166,7 +252,9 @@ static### function withAddedHeader()
 
 #### Return type
 
-static### function withoutHeader()
+static
+
+### withoutHeader()
 
 
 #### Parameters
@@ -175,12 +263,16 @@ static### function withoutHeader()
 
 #### Return type
 
-static### function getBody()
+static
+
+### getBody()
 
 
 #### Return type
 
-Thor\Stream\StreamInterface### function withBody()
+Thor\Stream\StreamInterface
+
+### withBody()
 
 
 #### Parameters
@@ -190,3 +282,5 @@ Thor\Stream\StreamInterface### function withBody()
 #### Return type
 
 static
+
+

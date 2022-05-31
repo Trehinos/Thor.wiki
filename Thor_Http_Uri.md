@@ -6,12 +6,62 @@ Holds and manages an URI.
 
 ## Static methods
 
-### function fromGlobals()
+* [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals.
+
+* [extractHostAndPortFromAuthority](#extractHostAndPortFromAuthority)() : 
+
+* [create](#create)() : Creates an URI from the specified string.
+
+
+## Public methods
+
+* [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals.
+
+* [create](#create)() : Creates an URI from the specified string.
+
+* [withScheme](#withScheme)() : 
+
+* [withHost](#withHost)() : 
+
+* [withPort](#withPort)() : 
+
+* [withPath](#withPath)() : 
+
+* [withQuery](#withQuery)() : 
+
+* [withUserInfo](#withUserInfo)() : 
+
+* [withFragment](#withFragment)() : 
+
+* [__toString](#__toString)() : 
+
+* [getQuery](#getQuery)() : 
+
+* [getFragment](#getFragment)() : 
+
+* [getPath](#getPath)() : 
+
+* [getAuthority](#getAuthority)() : 
+
+* [getScheme](#getScheme)() : 
+
+* [getPort](#getPort)() : 
+
+* [getUserInfo](#getUserInfo)() : 
+
+* [getHost](#getHost)() : 
+
+
+## Static methods
+
+### fromGlobals()
 Creates and returns an URI from $_SERVER globals.
 
 #### Return type
 
-Thor\Http\UriInterface### function extractHostAndPortFromAuthority()
+Thor\Http\UriInterface
+
+### extractHostAndPortFromAuthority()
 
 
 #### Parameters
@@ -20,7 +70,9 @@ Thor\Http\UriInterface### function extractHostAndPortFromAuthority()
 
 #### Return type
 
-array### function create()
+array
+
+### create()
 Creates an URI from the specified string.
 
 #### Parameters
@@ -30,14 +82,18 @@ Creates an URI from the specified string.
 #### Return type
 
 self|false
+
+
 ## Public methods
 
-### function fromGlobals()
+### fromGlobals()
 Creates and returns an URI from $_SERVER globals.
 
 #### Return type
 
-Thor\Http\UriInterface### function create()
+Thor\Http\UriInterface
+
+### create()
 Creates an URI from the specified string.
 
 #### Parameters
@@ -46,7 +102,9 @@ Creates an URI from the specified string.
 
 #### Return type
 
-self|false### function withScheme()
+self|false
+
+### withScheme()
 
 
 #### Parameters
@@ -55,7 +113,9 @@ self|false### function withScheme()
 
 #### Return type
 
-static### function withHost()
+static
+
+### withHost()
 
 
 #### Parameters
@@ -64,7 +124,9 @@ static### function withHost()
 
 #### Return type
 
-static### function withPort()
+static
+
+### withPort()
 
 
 #### Parameters
@@ -73,7 +135,9 @@ static### function withPort()
 
 #### Return type
 
-static### function withPath()
+static
+
+### withPath()
 
 
 #### Parameters
@@ -82,7 +146,9 @@ static### function withPath()
 
 #### Return type
 
-static### function withQuery()
+static
+
+### withQuery()
 
 
 #### Parameters
@@ -91,7 +157,9 @@ static### function withQuery()
 
 #### Return type
 
-static### function withUserInfo()
+static
+
+### withUserInfo()
 
 
 #### Parameters
@@ -101,7 +169,9 @@ static### function withUserInfo()
 
 #### Return type
 
-static### function withFragment()
+static
+
+### withFragment()
 
 
 #### Parameters
@@ -110,49 +180,69 @@ static### function withFragment()
 
 #### Return type
 
-static### function __toString()
+static
 
-
-#### Return type
-
-string### function getQuery()
-
-
-#### Return type
-
-string### function getFragment()
-
-
-#### Return type
-
-string### function getPath()
-
-
-#### Return type
-
-string### function getAuthority()
-
-
-#### Return type
-
-string### function getScheme()
-
-
-#### Return type
-
-string### function getPort()
-
-
-#### Return type
-
-?int### function getUserInfo()
-
-
-#### Return type
-
-string### function getHost()
+### __toString()
 
 
 #### Return type
 
 string
+
+### getQuery()
+
+
+#### Return type
+
+string
+
+### getFragment()
+
+
+#### Return type
+
+string
+
+### getPath()
+
+
+#### Return type
+
+string
+
+### getAuthority()
+
+
+#### Return type
+
+string
+
+### getScheme()
+
+
+#### Return type
+
+string
+
+### getPort()
+
+
+#### Return type
+
+?int
+
+### getUserInfo()
+
+
+#### Return type
+
+string
+
+### getHost()
+
+
+#### Return type
+
+string
+
+

@@ -6,7 +6,16 @@ This class provides methods to execute DQL statements from a PdoAttributesReader
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [createTable](#createTable)() : Create the table in the database.
+
+* [dropTable](#dropTable)() : Drop the table in the database.
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -18,14 +27,20 @@ This class provides methods to execute DQL statements from a PdoAttributesReader
 
 #### Return type
 
-### function createTable()
+
+
+### createTable()
 Create the table in the database.
 
 #### Return type
 
-string|bool### function dropTable()
+string|bool
+
+### dropTable()
 Drop the table in the database.
 
 #### Return type
 
 string|bool
+
+

@@ -6,7 +6,14 @@ This class provides a way to retrieve a DbUser from DB.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getIdentity](#getIdentity)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,7 +23,9 @@ This class provides a way to retrieve a DbUser from DB.
 
 #### Return type
 
-### function getIdentity()
+
+
+### getIdentity()
 
 
 #### Parameters
@@ -26,3 +35,5 @@ This class provides a way to retrieve a DbUser from DB.
 #### Return type
 
 ?Thor\Framework\Security\DbUser
+
+

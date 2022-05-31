@@ -1,4 +1,4 @@
-# Documentation des classes de Thor
+# Thor's classes documentation
 
 * [Thor\Application](Thor_Application) `final class`
 * [Thor\Env](Thor_Env) `enum`

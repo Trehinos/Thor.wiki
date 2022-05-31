@@ -6,7 +6,14 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [__toString](#__toString)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -17,9 +24,13 @@
 
 #### Return type
 
-### function __toString()
+
+
+### __toString()
 
 
 #### Return type
 
 string
+
+

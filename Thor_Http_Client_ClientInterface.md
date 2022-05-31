@@ -6,7 +6,12 @@
 
 ## Public methods
 
-### function sendRequest()
+* [sendRequest](#sendRequest)() : Sends a PSR-7 request and returns a PSR-7 response.
+
+
+## Public methods
+
+### sendRequest()
 Sends a PSR-7 request and returns a PSR-7 response.
 
 #### Parameters
@@ -16,3 +21,5 @@ Sends a PSR-7 request and returns a PSR-7 response.
 #### Return type
 
 Thor\Http\Response\ResponseInterface
+
+

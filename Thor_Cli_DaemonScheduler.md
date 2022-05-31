@@ -8,12 +8,40 @@ Its entry point is `thor/bin/daemon.php`.
 
 ## Static methods
 
-### function create()
+* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration.
+
+* [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration.
+
+* [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration.
+
+* [execute](#execute)() : Executed by the entry point `thor/bin/daemons.php`.
+
+Usage : php thor/bin/daemons.php [daemonName]
+
+* [executeDaemon](#executeDaemon)() : Executes the specified daemon.
+
+* [getDaemons](#getDaemons)() : Gets daemons of this DaemonScheduler.
+
+* [getDaemon](#getDaemon)() : 
+
+
+## Static methods
+
+### create()
 Creates the DaemonScheduler with the daemons' configuration.
 
 #### Return type
 
-static### function createFromConfiguration()
+static
+
+### createFromConfiguration()
 Creates the DaemonScheduler with the specified configuration.
 
 #### Parameters
@@ -23,9 +51,11 @@ Creates the DaemonScheduler with the specified configuration.
 #### Return type
 
 static
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -34,12 +64,16 @@ static
 
 #### Return type
 
-### function create()
+
+
+### create()
 Creates the DaemonScheduler with the daemons' configuration.
 
 #### Return type
 
-static### function createFromConfiguration()
+static
+
+### createFromConfiguration()
 Creates the DaemonScheduler with the specified configuration.
 
 #### Parameters
@@ -48,14 +82,18 @@ Creates the DaemonScheduler with the specified configuration.
 
 #### Return type
 
-static### function execute()
+static
+
+### execute()
 Executed by the entry point `thor/bin/daemons.php`.
 
 Usage : php thor/bin/daemons.php [daemonName]
 
 #### Return type
 
-void### function executeDaemon()
+void
+
+### executeDaemon()
 Executes the specified daemon.
 
 #### Parameters
@@ -65,12 +103,16 @@ Executes the specified daemon.
 
 #### Return type
 
-bool### function getDaemons()
+bool
+
+### getDaemons()
 Gets daemons of this DaemonScheduler.
 
 #### Return type
 
-array### function getDaemon()
+array
+
+### getDaemon()
 
 
 #### Parameters
@@ -80,3 +122,5 @@ array### function getDaemon()
 #### Return type
 
 ?Thor\Cli\Daemon
+
+

@@ -6,7 +6,20 @@
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [toPhpValue](#toPhpValue)() : 
+
+* [toSqlValue](#toSqlValue)() : 
+
+* [phpType](#phpType)() : 
+
+* [sqlType](#sqlType)() : 
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -16,7 +29,9 @@
 
 #### Return type
 
-### function toPhpValue()
+
+
+### toPhpValue()
 
 
 #### Parameters
@@ -25,7 +40,9 @@
 
 #### Return type
 
-array### function toSqlValue()
+array
+
+### toSqlValue()
 
 
 #### Parameters
@@ -34,14 +51,20 @@ array### function toSqlValue()
 
 #### Return type
 
-string### function phpType()
+string
 
-
-#### Return type
-
-string### function sqlType()
+### phpType()
 
 
 #### Return type
 
 string
+
+### sqlType()
+
+
+#### Return type
+
+string
+
+

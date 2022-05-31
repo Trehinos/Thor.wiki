@@ -8,7 +8,18 @@ Use PdoHandler->getPdo() to get the PDO object and connect to the database.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : Constructs a new PdoHandler.
+
+* [getDriverName](#getDriverName)() : 
+
+* [isConnected](#isConnected)() : Returns true if PDO object has been constructed, false otherwise.
+
+* [getPdo](#getPdo)() : Returns the current PDO object or constructs it with the PdoHandler parameters.
+
+
+## Public methods
+
+### __construct()
 Constructs a new PdoHandler.
 
 #### Parameters
@@ -21,22 +32,30 @@ Constructs a new PdoHandler.
 
 #### Return type
 
-### function getDriverName()
+
+
+### getDriverName()
 
 
 #### Return type
 
-?string### function isConnected()
+?string
+
+### isConnected()
 Returns true if PDO object has been constructed, false otherwise.
 
 #### Return type
 
-bool### function getPdo()
+bool
+
+### getPdo()
 Returns the current PDO object or constructs it with the PdoHandler parameters.
 
 #### Return type
 
 PDO
+
+
 ## Public properties
 
 ### dsn:string

@@ -8,7 +8,32 @@ This class hold an array of routes which can match a Request.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [getUrl](#getUrl)() : 
+
+* [getRoute](#getRoute)() : Gets a route from its name.
+
+* [match](#match)() : Returns the route corresponding the specified RequestInterface.
+
+Returns `false` if the HttpMethod is invalid.
+The route will be retrievable from outside context with `$router->errorRoute`.
+
+Returns `null` if no Route was found for this request.
+In this case, `$router->errorRoute` stays null.
+
+* [getMatchedRouteName](#getMatchedRouteName)() : To be called after `$router->matches(...)`.
+
+Returns the matched route name or null if none matched.
+
+* [getErrorRoute](#getErrorRoute)() : Returns the route which matches the request if the HttpMethod is invalid. Null otherwise.
+
+* [getRoutes](#getRoutes)() : Gets all the routes of this Router.
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -17,7 +42,9 @@ This class hold an array of routes which can match a Request.
 
 #### Return type
 
-### function getUrl()
+
+
+### getUrl()
 
 
 #### Parameters
@@ -28,7 +55,9 @@ This class hold an array of routes which can match a Request.
 
 #### Return type
 
-Thor\Http\UriInterface### function getRoute()
+Thor\Http\UriInterface
+
+### getRoute()
 Gets a route from its name.
 
 #### Parameters
@@ -37,7 +66,9 @@ Gets a route from its name.
 
 #### Return type
 
-?Thor\Http\Routing\Route### function match()
+?Thor\Http\Routing\Route
+
+### match()
 Returns the route corresponding the specified RequestInterface.
 
 Returns `false` if the HttpMethod is invalid.
@@ -53,21 +84,29 @@ In this case, `$router->errorRoute` stays null.
 
 #### Return type
 
-Thor\Http\Routing\Route|false|null### function getMatchedRouteName()
+Thor\Http\Routing\Route|false|null
+
+### getMatchedRouteName()
 To be called after `$router->matches(...)`.
 
 Returns the matched route name or null if none matched.
 
 #### Return type
 
-?string### function getErrorRoute()
+?string
+
+### getErrorRoute()
 Returns the route which matches the request if the HttpMethod is invalid. Null otherwise.
 
 #### Return type
 
-?Thor\Http\Routing\Route### function getRoutes()
+?Thor\Http\Routing\Route
+
+### getRoutes()
 Gets all the routes of this Router.
 
 #### Return type
 
 array
+
+

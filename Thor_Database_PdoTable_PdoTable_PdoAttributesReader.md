@@ -6,7 +6,25 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 
 ## Static methods
 
-### function parseAttributes()
+* [parseAttributes](#parseAttributes)() : 
+
+* [_merge](#_merge)() : 
+
+* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [getAttributes](#getAttributes)() : Returns attributes of the read class.
+
+* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
+
+
+## Static methods
+
+### parseAttributes()
 
 
 #### Parameters
@@ -15,7 +33,9 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 
 #### Return type
 
-array### function _merge()
+array
+
+### _merge()
 
 
 #### Parameters
@@ -31,7 +51,9 @@ array### function _merge()
 
 #### Return type
 
-array### function pdoTableInformation()
+array
+
+### pdoTableInformation()
 Returns attributes of the specified class.
 
 #### Parameters
@@ -41,9 +63,11 @@ Returns attributes of the specified class.
 #### Return type
 
 array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -52,12 +76,16 @@ array
 
 #### Return type
 
-### function getAttributes()
+
+
+### getAttributes()
 Returns attributes of the read class.
 
 #### Return type
 
-array### function pdoTableInformation()
+array
+
+### pdoTableInformation()
 Returns attributes of the specified class.
 
 #### Parameters
@@ -67,3 +95,5 @@ Returns attributes of the specified class.
 #### Return type
 
 array
+
+

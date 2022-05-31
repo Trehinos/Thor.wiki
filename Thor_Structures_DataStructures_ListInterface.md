@@ -6,32 +6,73 @@
 
 ## Public methods
 
-### function penultimate()
+* [penultimate](#penultimate)() : 
+
+* [second](#second)() : 
+
+* [first](#first)() : 
+
+* [last](#last)() : 
+
+* [dequeue](#dequeue)() : 
+
+* [queue](#queue)() : 
+
+* [previous](#previous)() : 
+
+* [current](#current)() : 
+
+* [next](#next)() : 
+
+* [key](#key)() : 
+
+* [valid](#valid)() : 
+
+* [rewind](#rewind)() : 
+
+* [pop](#pop)() : 
+
+* [push](#push)() : 
+
+
+## Public methods
+
+### penultimate()
 
 
 #### Return type
 
-mixed### function second()
+mixed
+
+### second()
 
 
 #### Return type
 
-mixed### function first()
+mixed
+
+### first()
 
 
 #### Return type
 
-mixed### function last()
+mixed
+
+### last()
 
 
 #### Return type
 
-mixed### function dequeue()
+mixed
+
+### dequeue()
 
 
 #### Return type
 
-mixed### function queue()
+mixed
+
+### queue()
 
 
 #### Parameters
@@ -40,42 +81,58 @@ mixed### function queue()
 
 #### Return type
 
-void### function previous()
+void
+
+### previous()
 
 
 #### Return type
 
-mixed### function current()
+mixed
+
+### current()
 
 
 #### Return type
 
-### function next()
+
+
+### next()
 
 
 #### Return type
 
-### function key()
+
+
+### key()
 
 
 #### Return type
 
-### function valid()
+
+
+### valid()
 
 
 #### Return type
 
-### function rewind()
+
+
+### rewind()
 
 
 #### Return type
 
-### function pop()
+
+
+### pop()
 
 
 #### Return type
 
-mixed### function push()
+mixed
+
+### push()
 
 
 #### Parameters
@@ -85,3 +142,5 @@ mixed### function push()
 #### Return type
 
 int
+
+

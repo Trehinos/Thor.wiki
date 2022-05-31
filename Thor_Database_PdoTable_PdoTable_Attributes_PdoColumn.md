@@ -7,7 +7,26 @@ to specify a column from which read and which to write data in the database.
 
 ## Public methods
 
-### function __construct()
+* [__construct](#__construct)() : 
+
+* [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this object callable.
+
+* [toSql](#toSql)() : Transforms the $phpValue to an SQL value with this object callable.
+
+* [getPhpType](#getPhpType)() : Gets the defined PHP type.
+
+* [isNullable](#isNullable)() : Returns true if this column is nullable.
+
+* [getDefault](#getDefault)() : The default value of this column.
+
+* [getName](#getName)() : Gets the name of the SQL column.
+
+* [getSqlType](#getSqlType)() : Gets the defined SQL type.
+
+
+## Public methods
+
+### __construct()
 
 
 #### Parameters
@@ -19,7 +38,9 @@ to specify a column from which read and which to write data in the database.
 
 #### Return type
 
-### function toPhp()
+
+
+### toPhp()
 Transforms the $sqlValue to a PHP value with this object callable.
 
 #### Parameters
@@ -28,7 +49,9 @@ Transforms the $sqlValue to a PHP value with this object callable.
 
 #### Return type
 
-mixed### function toSql()
+mixed
+
+### toSql()
 Transforms the $phpValue to an SQL value with this object callable.
 
 #### Parameters
@@ -37,29 +60,41 @@ Transforms the $phpValue to an SQL value with this object callable.
 
 #### Return type
 
-mixed### function getPhpType()
+mixed
+
+### getPhpType()
 Gets the defined PHP type.
 
 #### Return type
 
-string### function isNullable()
+string
+
+### isNullable()
 Returns true if this column is nullable.
 
 #### Return type
 
-bool### function getDefault()
+bool
+
+### getDefault()
 The default value of this column.
 
 #### Return type
 
-mixed### function getName()
+mixed
+
+### getName()
 Gets the name of the SQL column.
 
 #### Return type
 
-string### function getSqlType()
+string
+
+### getSqlType()
 Gets the defined SQL type.
 
 #### Return type
 
 string
+
+

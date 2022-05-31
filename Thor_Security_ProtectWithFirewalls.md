@@ -6,7 +6,12 @@ Default implementation of SecurityInterface::protect().
 
 ## Public methods
 
-### function protect()
+* [protect](#protect)() : 
+
+
+## Public methods
+
+### protect()
 
 
 #### Parameters
@@ -16,3 +21,5 @@ Default implementation of SecurityInterface::protect().
 #### Return type
 
 ?Thor\Http\Response\ResponseInterface
+
+

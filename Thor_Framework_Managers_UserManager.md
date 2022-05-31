@@ -6,7 +6,59 @@ User manager class.
 
 ## Static methods
 
-### function generatePassword()
+* [generatePassword](#generatePassword)() : Generates a random password.
+
+* [getPermissions](#getPermissions)() : 
+
+* [getPermissionLabelsFunction](#getPermissionLabelsFunction)() : 
+
+* [getLanguages](#getLanguages)() : 
+
+
+## Public methods
+
+* [__construct](#__construct)() : 
+
+* [generatePassword](#generatePassword)() : Generates a random password.
+
+* [getPermissions](#getPermissions)() : 
+
+* [getPermissionLabelsFunction](#getPermissionLabelsFunction)() : 
+
+* [getLanguages](#getLanguages)() : 
+
+* [createUser](#createUser)() : Creates a user with specified username and password and returns public ID.
+
+* [updateUser](#updateUser)() : Updates a user in the database from its public ID.
+
+Returns `false` if the query fail or the user has not been persisted yet.
+
+* [setPassword](#setPassword)() : Sets the password of an existing user identified by the specified public ID.
+
+Returns `false` if the query fail or the user has not been persisted yet.
+
+* [deleteOne](#deleteOne)() : Deletes a user from its public ID.
+
+Returns `false` if the query fail or the user has not been persisted yet.
+
+* [getFromUsername](#getFromUsername)() : Gets a user from Database from its username.
+
+Returns `null` if the user is not found.
+
+* [verifyUserPassword](#verifyUserPassword)() : Verify if the clear password specified corresponds the user found with the specified public ID.
+
+Returns true if it corresponds, false if not and null if the user is not found.
+
+* [getFromPublicId](#getFromPublicId)() : Gets a user from Database from its public ID.
+
+Returns `null` if the user is not found.
+
+* [getUserCrud](#getUserCrud)() : Gets the CrudHelper of this manager.
+
+
+## Static methods
+
+### generatePassword()
 Generates a random password.
 
 #### Parameters
@@ -15,25 +67,33 @@ Generates a random password.
 
 #### Return type
 
-string### function getPermissions()
+string
 
-
-#### Return type
-
-array### function getPermissionLabelsFunction()
-
-
-#### Return type
-
-callable### function getLanguages()
+### getPermissions()
 
 
 #### Return type
 
 array
+
+### getPermissionLabelsFunction()
+
+
+#### Return type
+
+callable
+
+### getLanguages()
+
+
+#### Return type
+
+array
+
+
 ## Public methods
 
-### function __construct()
+### __construct()
 
 
 #### Parameters
@@ -42,7 +102,9 @@ array
 
 #### Return type
 
-### function generatePassword()
+
+
+### generatePassword()
 Generates a random password.
 
 #### Parameters
@@ -51,22 +113,30 @@ Generates a random password.
 
 #### Return type
 
-string### function getPermissions()
+string
+
+### getPermissions()
 
 
 #### Return type
 
-array### function getPermissionLabelsFunction()
+array
+
+### getPermissionLabelsFunction()
 
 
 #### Return type
 
-callable### function getLanguages()
+callable
+
+### getLanguages()
 
 
 #### Return type
 
-array### function createUser()
+array
+
+### createUser()
 Creates a user with specified username and password and returns public ID.
 
 #### Parameters
@@ -77,7 +147,9 @@ Creates a user with specified username and password and returns public ID.
 
 #### Return type
 
-string### function updateUser()
+string
+
+### updateUser()
 Updates a user in the database from its public ID.
 
 Returns `false` if the query fail or the user has not been persisted yet.
@@ -90,7 +162,9 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Return type
 
-bool### function setPassword()
+bool
+
+### setPassword()
 Sets the password of an existing user identified by the specified public ID.
 
 Returns `false` if the query fail or the user has not been persisted yet.
@@ -102,7 +176,9 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Return type
 
-bool### function deleteOne()
+bool
+
+### deleteOne()
 Deletes a user from its public ID.
 
 Returns `false` if the query fail or the user has not been persisted yet.
@@ -113,7 +189,9 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Return type
 
-bool### function getFromUsername()
+bool
+
+### getFromUsername()
 Gets a user from Database from its username.
 
 Returns `null` if the user is not found.
@@ -124,7 +202,9 @@ Returns `null` if the user is not found.
 
 #### Return type
 
-?Thor\Framework\Security\DbUser### function verifyUserPassword()
+?Thor\Framework\Security\DbUser
+
+### verifyUserPassword()
 Verify if the clear password specified corresponds the user found with the specified public ID.
 
 Returns true if it corresponds, false if not and null if the user is not found.
@@ -136,7 +216,9 @@ Returns true if it corresponds, false if not and null if the user is not found.
 
 #### Return type
 
-?bool### function getFromPublicId()
+?bool
+
+### getFromPublicId()
 Gets a user from Database from its public ID.
 
 Returns `null` if the user is not found.
@@ -147,9 +229,13 @@ Returns `null` if the user is not found.
 
 #### Return type
 
-?Thor\Framework\Security\DbUser### function getUserCrud()
+?Thor\Framework\Security\DbUser
+
+### getUserCrud()
 Gets the CrudHelper of this manager.
 
 #### Return type
 
 Thor\Database\PdoTable\CrudHelper
+
+
