@@ -8,7 +8,6 @@ Defines a way to filter data.
 
 * [filter](#filter)() : Returns the value if the data passes the filter or `false` if the filter fails.
 
-
 ## Public methods
 
 ### `filter()`

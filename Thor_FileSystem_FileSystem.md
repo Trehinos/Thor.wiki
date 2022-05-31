@@ -6,57 +6,42 @@ Static utilities to control filesystem.
 
 ## Static methods
 
-* [isDir](#isDir)()1* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
-
-* [readable](#readable)()1* [writable](#writable)()1* [exists](#exists)() : Returns if a file exists.
-
+* [isDir](#isDir)()1
+* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
+* [readable](#readable)()1
+* [writable](#writable)()1
+* [exists](#exists)() : Returns if a file exists.
 * [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
-
 * [write](#write)() : Writes in a file.
-
 * [chown](#chown)() : Sets owner (and group) of a file.
-
 * [chmod](#chmod)() : Sets a file's permissions.
-
 * [read](#read)() : Reads from a file.
 Returns null if the file doesn't exist.
-
 * [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
-
 * [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
-
 * [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
-
 * [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
-
 * [permissionsStringFor](#permissionsStringFor)()1
+
 ## Public methods
 
-* [isDir](#isDir)()1* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
-
-* [readable](#readable)()1* [writable](#writable)()1* [exists](#exists)() : Returns if a file exists.
-
+* [isDir](#isDir)()1
+* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
+* [readable](#readable)()1
+* [writable](#writable)()1
+* [exists](#exists)() : Returns if a file exists.
 * [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
-
 * [write](#write)() : Writes in a file.
-
 * [chown](#chown)() : Sets owner (and group) of a file.
-
 * [chmod](#chmod)() : Sets a file's permissions.
-
 * [read](#read)() : Reads from a file.
 Returns null if the file doesn't exist.
-
 * [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
-
 * [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
-
 * [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
-
 * [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
-
 
 ## Static methods
 

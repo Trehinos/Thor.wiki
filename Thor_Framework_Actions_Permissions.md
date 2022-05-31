@@ -6,26 +6,25 @@ User permissions view and action and list WebController.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [permissionsForm](#permissionsForm)()1* [permissionsAction](#permissionsAction)()1* [addPermissionLine](#addPermissionLine)()1* [hasMessages](#hasMessages)()1* [error](#error)()1* [getServer](#getServer)()1* [addMessage](#addMessage)()1* [getMessages](#getMessages)()1* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
-
+* [__construct](#__construct)()1
+* [permissionsForm](#permissionsForm)()1
+* [permissionsAction](#permissionsAction)()1
+* [addPermissionLine](#addPermissionLine)()1
+* [hasMessages](#hasMessages)()1
+* [error](#error)()1
+* [getServer](#getServer)()1
+* [addMessage](#addMessage)()1
+* [getMessages](#getMessages)()1
+* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 * [getRequest](#getRequest)() : Gets the request send by the client.
-
 * [attribute](#attribute)() : Gets an attribute from the request.
-
 * [get](#get)() : Gets a query parameter from the request.
-
 * [post](#post)() : Gets a POST parameter from the request.
-
 * [server](#server)() : Gets a SERVER attribute from the request.
-
 * [cookie](#cookie)() : Gets a cookie value.
-
 * [header](#header)() : Gets a header from the request.
-
 * [file](#file)() : Gets an uploaded file from the request.
-
 * [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name.
-
 
 ## Public methods
 

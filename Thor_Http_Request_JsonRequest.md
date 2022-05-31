@@ -7,25 +7,35 @@ A class too create Json APIs.
 ## Static methods
 
 * [encode](#encode)() : Encodes specified data to JSON.
-
 * [decode](#decode)() : Decodes the specified JSON string to a scalar or an array.
-
 * [create](#create)() : Creates a new Request with some parameters as optionals.
-
 
 ## Public methods
 
-* [__construct](#__construct)()1* [encode](#encode)() : Encodes specified data to JSON.
-
+* [__construct](#__construct)()1
+* [encode](#encode)() : Encodes specified data to JSON.
 * [getData](#getData)() : Get data as a decoded JSON (it can be any scalar or array).
-
 * [decode](#decode)() : Decodes the specified JSON string to a scalar or an array.
-
 * [create](#create)() : Creates a new Request with some parameters as optionals.
-
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
+* [getRequestTarget](#getRequestTarget)()1
+* [withRequestTarget](#withRequestTarget)()1
+* [getMethod](#getMethod)()1
+* [withMethod](#withMethod)()1
+* [getUri](#getUri)()1
+* [withUri](#withUri)()1
+* [getProtocolVersion](#getProtocolVersion)()1
+* [withProtocolVersion](#withProtocolVersion)()1
+* [getHeaders](#getHeaders)()1
+* [getHeaderLine](#getHeaderLine)()1
+* [getHeader](#getHeader)()1
+* [hasHeader](#hasHeader)()1
+* [withHeader](#withHeader)()1
+* [withAddedHeader](#withAddedHeader)()1
+* [withoutHeader](#withoutHeader)()1
+* [getBody](#getBody)()1
+* [withBody](#withBody)()1
 
-* [getRequestTarget](#getRequestTarget)()1* [withRequestTarget](#withRequestTarget)()1* [getMethod](#getMethod)()1* [withMethod](#withMethod)()1* [getUri](#getUri)()1* [withUri](#withUri)()1* [getProtocolVersion](#getProtocolVersion)()1* [withProtocolVersion](#withProtocolVersion)()1* [getHeaders](#getHeaders)()1* [getHeaderLine](#getHeaderLine)()1* [getHeader](#getHeader)()1* [hasHeader](#hasHeader)()1* [withHeader](#withHeader)()1* [withAddedHeader](#withAddedHeader)()1* [withoutHeader](#withoutHeader)()1* [getBody](#getBody)()1* [withBody](#withBody)()1
 ## Static methods
 
 ### `encode()`

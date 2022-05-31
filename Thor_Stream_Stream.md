@@ -7,35 +7,40 @@ Provides an object-oriented style for stream operations.
 ## Static methods
 
 * [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
-
 * [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
-
 * [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
-
 * [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
-
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
-
 * [openFile](#openFile)() : Open a file and returns the resource stream.  
   This is a utility function.
-
 
 ## Public methods
 
-* [__construct](#__construct)()1* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
-
-* [eof](#eof)()1* [read](#read)()1* [isReadable](#isReadable)()1* [getMetadata](#getMetadata)()1* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
-
-* [write](#write)()1* [isWritable](#isWritable)()1* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
-
+* [__construct](#__construct)()1
+* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
+* [eof](#eof)()1
+* [read](#read)()1
+* [isReadable](#isReadable)()1
+* [getMetadata](#getMetadata)()1
+* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
+* [write](#write)()1
+* [isWritable](#isWritable)()1
+* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
 * [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
-
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
-
 * [openFile](#openFile)() : Open a file and returns the resource stream.  
   This is a utility function.
+* [rewind](#rewind)()1
+* [seek](#seek)()1
+* [isSeekable](#isSeekable)()1
+* [__destruct](#__destruct)()1
+* [close](#close)()1
+* [detach](#detach)()1
+* [__toString](#__toString)()1
+* [getContents](#getContents)()1
+* [getSize](#getSize)()1
+* [tell](#tell)()1
 
-* [rewind](#rewind)()1* [seek](#seek)()1* [isSeekable](#isSeekable)()1* [__destruct](#__destruct)()1* [close](#close)()1* [detach](#detach)()1* [__toString](#__toString)()1* [getContents](#getContents)()1* [getSize](#getSize)()1* [tell](#tell)()1
 ## Static methods
 
 ### `copyToString()`

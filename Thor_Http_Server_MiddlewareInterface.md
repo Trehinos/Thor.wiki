@@ -14,7 +14,6 @@ request to a subsequent middleware and possibly acting on its response.
 If unable to produce the response itself, it may delegate to the provided
 request handler to do so.
 
-
 ## Public methods
 
 ### `process()`

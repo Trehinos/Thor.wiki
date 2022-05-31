@@ -7,21 +7,18 @@ Describes a router.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [getUrl](#getUrl)()1* [getRoute](#getRoute)() : Gets a route from its name.
-
+* [__construct](#__construct)()1
+* [getUrl](#getUrl)()1
+* [getRoute](#getRoute)() : Gets a route from its name.
 * [match](#match)() : Returns the route corresponding the specified RequestInterface.  
   Returns `false` if the HttpMethod is invalid.
 The route will be retrievable from outside context with `$router->errorRoute`.  
   Returns `null` if no Route was found for this request.
 In this case, `$router->errorRoute` stays null.
-
 * [getMatchedRouteName](#getMatchedRouteName)() : To be called after `$router->matches(...)`.  
   Returns the matched route name or null if none matched.
-
 * [getErrorRoute](#getErrorRoute)() : Returns the route which matches the request if the HttpMethod is invalid. Null otherwise.
-
 * [getRoutes](#getRoutes)() : Gets all the routes of this Router.
-
 
 ## Public methods
 

@@ -4,7 +4,9 @@
 
 ## Public methods
 
-* [dequeue](#dequeue)()1* [queue](#queue)()1
+* [dequeue](#dequeue)()1
+* [queue](#queue)()1
+
 ## Public methods
 
 ### `dequeue()`

@@ -7,9 +7,22 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 ## Static methods
 
 * [compileRowValues](#compileRowValues)()1
+
 ## Public methods
 
-* [__construct](#__construct)()1* [listAll](#listAll)()1* [table](#table)()1* [createOne](#createOne)()1* [createMultiple](#createMultiple)()1* [readOne](#readOne)()1* [read](#read)()1* [readOneBy](#readOneBy)()1* [readOneFromPid](#readOneFromPid)()1* [readMultipleBy](#readMultipleBy)()1* [updateOne](#updateOne)()1* [deleteOne](#deleteOne)()1
+* [__construct](#__construct)()1
+* [listAll](#listAll)()1
+* [table](#table)()1
+* [createOne](#createOne)()1
+* [createMultiple](#createMultiple)()1
+* [readOne](#readOne)()1
+* [read](#read)()1
+* [readOneBy](#readOneBy)()1
+* [readOneFromPid](#readOneFromPid)()1
+* [readMultipleBy](#readMultipleBy)()1
+* [updateOne](#updateOne)()1
+* [deleteOne](#deleteOne)()1
+
 ## Static methods
 
 ### `compileRowValues()`

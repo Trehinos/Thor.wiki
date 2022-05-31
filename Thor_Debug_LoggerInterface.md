@@ -15,30 +15,21 @@ for the full interface specification.
 ## Public methods
 
 * [emergency](#emergency)() : System is unusable.
-
 * [alert](#alert)() : Action must be taken immediately.  
   Example: Entire website down, database unavailable, etc. This should
 trigger the SMS alerts and wake you up.
-
 * [critical](#critical)() : Critical conditions.  
   Example: Application component unavailable, unexpected exception.
-
 * [error](#error)() : Runtime errors that do not require immediate action but should typically
 be logged and monitored.
-
 * [warning](#warning)() : Exceptional occurrences that are not errors.  
   Example: Use of deprecated APIs, poor use of an API, undesirable things
 that are not necessarily wrong.
-
 * [notice](#notice)() : Normal but significant events.
-
 * [info](#info)() : Interesting events.  
   Example: User logs in, SQL logs.
-
 * [debug](#debug)() : Detailed debug information.
-
 * [log](#log)() : Logs with an arbitrary level.
-
 
 ## Public methods
 

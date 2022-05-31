@@ -5,10 +5,8 @@
 ## Public methods
 
 * [hasPassword](#hasPassword)() : Return true if this identity has a password.
-
 * [isPassword](#isPassword)() : Returns true if the specified clear password correspond this identity's password.  
   If hasPassword() === false, this method MUST return true.
-
 
 ## Public methods
 

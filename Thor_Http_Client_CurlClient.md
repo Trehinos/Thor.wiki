@@ -10,22 +10,18 @@ Provides an implementation of ClientInterface to send requests with Curl.
 * ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
 
-
 ## Public methods
 
-* [__construct](#__construct)()1* [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response.
-
+* [__construct](#__construct)()1
+* [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response.
 * [execute](#execute)() : Sends the request to the server.
-
 * [prepare](#prepare)() : Prepares a request to be sent with `execute()`.
-
 * [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
 * ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
-
 * [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client.
-
 * [__destruct](#__destruct)()1
+
 ## Static methods
 
 ### `toHeadersLines()`

@@ -8,7 +8,6 @@ Adds an "id" column to a PdoRowInterface.
 
 * [getId](#getId)() : Gets the public_id of this class.
 
-
 ## Public methods
 
 ### `getId()`

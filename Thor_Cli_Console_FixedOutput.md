@@ -4,7 +4,9 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1* [__toString](#__toString)()1
+* [__construct](#__construct)()1
+* [__toString](#__toString)()1
+
 ## Public methods
 
 ### `__construct()`

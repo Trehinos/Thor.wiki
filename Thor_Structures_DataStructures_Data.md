@@ -4,10 +4,94 @@
 
 ## Static methods
 
-* [combine](#combine)()1* [fillKeys](#fillKeys)()1* [fill](#fill)()1* [range](#range)()1
+* [combine](#combine)()1
+* [fillKeys](#fillKeys)()1
+* [fill](#fill)()1
+* [range](#range)()1
+
 ## Public methods
 
-* [last](#last)()1* [first](#first)()1* [dequeue](#dequeue)()1* [second](#second)()1* [penultimate](#penultimate)()1* [queue](#queue)()1* [previous](#previous)()1* [__construct](#__construct)()1* [combine](#combine)()1* [fillKeys](#fillKeys)()1* [fill](#fill)()1* [range](#range)()1* [__serialize](#__serialize)()1* [__unserialize](#__unserialize)()1* [toArray](#toArray)()1* [offsetExists](#offsetExists)()1* [offsetGet](#offsetGet)()1* [offsetSet](#offsetSet)()1* [offsetUnset](#offsetUnset)()1* [count](#count)()1* [current](#current)()1* [next](#next)()1* [key](#key)()1* [valid](#valid)()1* [rewind](#rewind)()1* [changeKeyCase](#changeKeyCase)()1* [chunk](#chunk)()1* [column](#column)()1* [countValues](#countValues)()1* [filter](#filter)()1* [flip](#flip)()1* [keys](#keys)()1* [map](#map)()1* [merge](#merge)()1* [mergeRecursive](#mergeRecursive)()1* [pad](#pad)()1* [replace](#replace)()1* [replaceRecursive](#replaceRecursive)()1* [reverse](#reverse)()1* [slice](#slice)()1* [splice](#splice)()1* [unique](#unique)()1* [values](#values)()1* [diff](#diff)()1* [uDiff](#uDiff)()1* [diffAssoc](#diffAssoc)()1* [diffUAssoc](#diffUAssoc)()1* [uDiffAssoc](#uDiffAssoc)()1* [uDiffUAssoc](#uDiffUAssoc)()1* [diffKey](#diffKey)()1* [diffUKey](#diffUKey)()1* [intersect](#intersect)()1* [uIntersect](#uIntersect)()1* [intersectAssoc](#intersectAssoc)()1* [uIntersectAssoc](#uIntersectAssoc)()1* [intersectKey](#intersectKey)()1* [intersectUAssoc](#intersectUAssoc)()1* [uIntersectUAssoc](#uIntersectUAssoc)()1* [intersectUKey](#intersectUKey)()1* [rand](#rand)()1* [search](#search)()1* [isList](#isList)()1* [keyExists](#keyExists)()1* [keyFirst](#keyFirst)()1* [keyLast](#keyLast)()1* [product](#product)()1* [sum](#sum)()1* [reduce](#reduce)()1* [in](#in)()1* [multiSort](#multiSort)()1* [pop](#pop)()1* [push](#push)()1* [shift](#shift)()1* [unshift](#unshift)()1* [walk](#walk)()1* [shuffle](#shuffle)()1* [sort](#sort)()1* [kSort](#kSort)()1* [natSort](#natSort)()1* [uSort](#uSort)()1
+* [last](#last)()1
+* [first](#first)()1
+* [dequeue](#dequeue)()1
+* [second](#second)()1
+* [penultimate](#penultimate)()1
+* [queue](#queue)()1
+* [previous](#previous)()1
+* [__construct](#__construct)()1
+* [combine](#combine)()1
+* [fillKeys](#fillKeys)()1
+* [fill](#fill)()1
+* [range](#range)()1
+* [__serialize](#__serialize)()1
+* [__unserialize](#__unserialize)()1
+* [toArray](#toArray)()1
+* [offsetExists](#offsetExists)()1
+* [offsetGet](#offsetGet)()1
+* [offsetSet](#offsetSet)()1
+* [offsetUnset](#offsetUnset)()1
+* [count](#count)()1
+* [current](#current)()1
+* [next](#next)()1
+* [key](#key)()1
+* [valid](#valid)()1
+* [rewind](#rewind)()1
+* [changeKeyCase](#changeKeyCase)()1
+* [chunk](#chunk)()1
+* [column](#column)()1
+* [countValues](#countValues)()1
+* [filter](#filter)()1
+* [flip](#flip)()1
+* [keys](#keys)()1
+* [map](#map)()1
+* [merge](#merge)()1
+* [mergeRecursive](#mergeRecursive)()1
+* [pad](#pad)()1
+* [replace](#replace)()1
+* [replaceRecursive](#replaceRecursive)()1
+* [reverse](#reverse)()1
+* [slice](#slice)()1
+* [splice](#splice)()1
+* [unique](#unique)()1
+* [values](#values)()1
+* [diff](#diff)()1
+* [uDiff](#uDiff)()1
+* [diffAssoc](#diffAssoc)()1
+* [diffUAssoc](#diffUAssoc)()1
+* [uDiffAssoc](#uDiffAssoc)()1
+* [uDiffUAssoc](#uDiffUAssoc)()1
+* [diffKey](#diffKey)()1
+* [diffUKey](#diffUKey)()1
+* [intersect](#intersect)()1
+* [uIntersect](#uIntersect)()1
+* [intersectAssoc](#intersectAssoc)()1
+* [uIntersectAssoc](#uIntersectAssoc)()1
+* [intersectKey](#intersectKey)()1
+* [intersectUAssoc](#intersectUAssoc)()1
+* [uIntersectUAssoc](#uIntersectUAssoc)()1
+* [intersectUKey](#intersectUKey)()1
+* [rand](#rand)()1
+* [search](#search)()1
+* [isList](#isList)()1
+* [keyExists](#keyExists)()1
+* [keyFirst](#keyFirst)()1
+* [keyLast](#keyLast)()1
+* [product](#product)()1
+* [sum](#sum)()1
+* [reduce](#reduce)()1
+* [in](#in)()1
+* [multiSort](#multiSort)()1
+* [pop](#pop)()1
+* [push](#push)()1
+* [shift](#shift)()1
+* [unshift](#unshift)()1
+* [walk](#walk)()1
+* [shuffle](#shuffle)()1
+* [sort](#sort)()1
+* [kSort](#kSort)()1
+* [natSort](#natSort)()1
+* [uSort](#uSort)()1
+
 ## Static methods
 
 ### `combine()`

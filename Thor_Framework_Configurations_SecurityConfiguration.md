@@ -4,16 +4,50 @@
 
 ## Static methods
 
-* [get](#get)()1* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
+* [get](#get)()1
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
   If true, search in the res/static/ folder.
+* [loadYml](#loadYml)()1
+* [writeTo](#writeTo)()1
 
-* [loadYml](#loadYml)()1* [writeTo](#writeTo)()1
 ## Public methods
 
-* [__construct](#__construct)()1* [security](#security)()1* [pdoHandler](#pdoHandler)()1* [securityFactoryName](#securityFactoryName)()1* [getSecurityFromFactory](#getSecurityFromFactory)()1* [get](#get)()1* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
+* [__construct](#__construct)()1
+* [security](#security)()1
+* [pdoHandler](#pdoHandler)()1
+* [securityFactoryName](#securityFactoryName)()1
+* [getSecurityFromFactory](#getSecurityFromFactory)()1
+* [get](#get)()1
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
   If true, search in the res/static/ folder.
+* [loadYml](#loadYml)()1
+* [writeTo](#writeTo)()1
+* [merge](#merge)()1
+* [offsetExists](#offsetExists)()1
+* [offsetGet](#offsetGet)()1
+* [offsetSet](#offsetSet)()1
+* [offsetUnset](#offsetUnset)()1
+* [append](#append)()1
+* [getArrayCopy](#getArrayCopy)()1
+* [count](#count)()1
+* [getFlags](#getFlags)()1
+* [setFlags](#setFlags)()1
+* [asort](#asort)()1
+* [ksort](#ksort)()1
+* [uasort](#uasort)()1
+* [uksort](#uksort)()1
+* [natsort](#natsort)()1
+* [natcasesort](#natcasesort)()1
+* [unserialize](#unserialize)()1
+* [serialize](#serialize)()1
+* [__serialize](#__serialize)()1
+* [__unserialize](#__unserialize)()1
+* [getIterator](#getIterator)()1
+* [exchangeArray](#exchangeArray)()1
+* [setIteratorClass](#setIteratorClass)()1
+* [getIteratorClass](#getIteratorClass)()1
+* [__debugInfo](#__debugInfo)()1
 
-* [loadYml](#loadYml)()1* [writeTo](#writeTo)()1* [merge](#merge)()1* [offsetExists](#offsetExists)()1* [offsetGet](#offsetGet)()1* [offsetSet](#offsetSet)()1* [offsetUnset](#offsetUnset)()1* [append](#append)()1* [getArrayCopy](#getArrayCopy)()1* [count](#count)()1* [getFlags](#getFlags)()1* [setFlags](#setFlags)()1* [asort](#asort)()1* [ksort](#ksort)()1* [uasort](#uasort)()1* [uksort](#uksort)()1* [natsort](#natsort)()1* [natcasesort](#natcasesort)()1* [unserialize](#unserialize)()1* [serialize](#serialize)()1* [__serialize](#__serialize)()1* [__unserialize](#__unserialize)()1* [getIterator](#getIterator)()1* [exchangeArray](#exchangeArray)()1* [setIteratorClass](#setIteratorClass)()1* [getIteratorClass](#getIteratorClass)()1* [__debugInfo](#__debugInfo)()1
 ## Static methods
 
 ### `get()`

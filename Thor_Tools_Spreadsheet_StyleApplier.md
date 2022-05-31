@@ -5,6 +5,7 @@
 ## Public methods
 
 * [apply](#apply)()1
+
 ## Public methods
 
 ### `apply()`

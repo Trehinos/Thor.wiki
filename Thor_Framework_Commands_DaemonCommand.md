@@ -13,23 +13,23 @@ This Command contains all daemons related Thor-Api commands :
 
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 
-
 ## Public methods
 
-* [__construct](#__construct)()1* [daemonStart](#daemonStart)()1* [daemonReset](#daemonReset)()1* [daemonRun](#daemonRun)()1* [daemonStop](#daemonStop)()1* [daemonStatus](#daemonStatus)()1* [daemonKill](#daemonKill)()1* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
-
+* [__construct](#__construct)()1
+* [daemonStart](#daemonStart)()1
+* [daemonReset](#daemonReset)()1
+* [daemonRun](#daemonRun)()1
+* [daemonStop](#daemonStop)()1
+* [daemonStatus](#daemonStatus)()1
+* [daemonKill](#daemonKill)()1
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 * [set](#set)() : Set an argument of this command.
-
 * [get](#get)() : Get an argument of this command.
-
 * [error](#error)() : Displays an error and stops the execution of the program.
-
 * [usage](#usage)() : Display this command's usage.  
   Uses CliKernel->displayCommandUsage().
-
 * [help](#help)() : Display this command's help.  
   Uses CliKernel->displayCommandDescription().
-
 
 ## Static methods
 

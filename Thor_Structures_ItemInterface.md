@@ -7,9 +7,7 @@ Interface for a Container Item.
 ## Public methods
 
 * [getKey](#getKey)() : Gets the key of the Item.
-
 * [getValue](#getValue)() : Gets the item's value.
-
 
 ## Public methods
 

@@ -7,21 +7,32 @@ Describes a Response of an HTTP Request.
 ## Static methods
 
 * [create](#create)() : Creates a new Response with default parameters.
-
 * [createFromStatus](#createFromStatus)() : Creates a Response from its status.  
   The body will be filled with the reason phrase corresponding the status.
-
 
 ## Public methods
 
-* [__construct](#__construct)()1* [create](#create)() : Creates a new Response with default parameters.
-
+* [__construct](#__construct)()1
+* [create](#create)() : Creates a new Response with default parameters.
 * [createFromStatus](#createFromStatus)() : Creates a Response from its status.  
   The body will be filled with the reason phrase corresponding the status.
-
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
+* [getStatusCode](#getStatusCode)()1
+* [withStatus](#withStatus)()1
+* [getReasonPhrase](#getReasonPhrase)()1
+* [getStatus](#getStatus)()1
+* [getProtocolVersion](#getProtocolVersion)()1
+* [withProtocolVersion](#withProtocolVersion)()1
+* [getHeaders](#getHeaders)()1
+* [getHeaderLine](#getHeaderLine)()1
+* [getHeader](#getHeader)()1
+* [hasHeader](#hasHeader)()1
+* [withHeader](#withHeader)()1
+* [withAddedHeader](#withAddedHeader)()1
+* [withoutHeader](#withoutHeader)()1
+* [getBody](#getBody)()1
+* [withBody](#withBody)()1
 
-* [getStatusCode](#getStatusCode)()1* [withStatus](#withStatus)()1* [getReasonPhrase](#getReasonPhrase)()1* [getStatus](#getStatus)()1* [getProtocolVersion](#getProtocolVersion)()1* [withProtocolVersion](#withProtocolVersion)()1* [getHeaders](#getHeaders)()1* [getHeaderLine](#getHeaderLine)()1* [getHeader](#getHeader)()1* [hasHeader](#hasHeader)()1* [withHeader](#withHeader)()1* [withAddedHeader](#withAddedHeader)()1* [withoutHeader](#withoutHeader)()1* [getBody](#getBody)()1* [withBody](#withBody)()1
 ## Static methods
 
 ### `create()`

@@ -8,12 +8,11 @@ This class represent an element of a Thor\Cache\Cache object.
 
 * [__construct](#__construct)() : Constructs a new CacheItem.
 .
-
 * [expires](#expires)() : Returns false if this item can't expire.
-
 * [hasExpired](#hasExpired)() : Returns true if the item has expired.
+* [getKey](#getKey)()1
+* [getValue](#getValue)()1
 
-* [getKey](#getKey)()1* [getValue](#getValue)()1
 ## Public methods
 
 ### `__construct()`

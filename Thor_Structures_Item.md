@@ -6,7 +6,10 @@ Container's item default implementation.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [getKey](#getKey)()1* [getValue](#getValue)()1
+* [__construct](#__construct)()1
+* [getKey](#getKey)()1
+* [getValue](#getValue)()1
+
 ## Public methods
 
 ### `__construct()`

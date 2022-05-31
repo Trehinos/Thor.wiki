@@ -6,10 +6,14 @@ A factory to create the security context and firewalls from configuration.
 
 ## Static methods
 
-* [produceSecurity](#produceSecurity)()1* [produceFirewall](#produceFirewall)()1
+* [produceSecurity](#produceSecurity)()1
+* [produceFirewall](#produceFirewall)()1
+
 ## Public methods
 
-* [produceSecurity](#produceSecurity)()1* [produceFirewall](#produceFirewall)()1
+* [produceSecurity](#produceSecurity)()1
+* [produceFirewall](#produceFirewall)()1
+
 ## Static methods
 
 ### `produceSecurity()`

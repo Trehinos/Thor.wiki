@@ -7,9 +7,11 @@ A factory to create a ServerRequest from globals.
 ## Static methods
 
 * [createFromGlobals](#createFromGlobals)()1
+
 ## Public methods
 
 * [createFromGlobals](#createFromGlobals)()1
+
 ## Static methods
 
 ### `createFromGlobals()`

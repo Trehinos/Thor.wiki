@@ -4,10 +4,16 @@
 
 ## Static methods
 
-* [withAutoContext](#withAutoContext)()1* [fromFile](#fromFile)()1* [interpolateData](#interpolateData)()1* [interpolate](#interpolate)()1
+* [withAutoContext](#withAutoContext)()1
+* [fromFile](#fromFile)()1
+* [interpolateData](#interpolateData)()1
+* [interpolate](#interpolate)()1
+
 ## Public methods
 
-* [withAutoContext](#withAutoContext)()1* [fromFile](#fromFile)()1
+* [withAutoContext](#withAutoContext)()1
+* [fromFile](#fromFile)()1
+
 ## Static methods
 
 ### `withAutoContext()`

@@ -6,23 +6,19 @@
 
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 
-
 ## Public methods
 
-* [__construct](#__construct)()1* [repl](#repl)()1* [read](#read)()1* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
-
+* [__construct](#__construct)()1
+* [repl](#repl)()1
+* [read](#read)()1
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 * [set](#set)() : Set an argument of this command.
-
 * [get](#get)() : Get an argument of this command.
-
 * [error](#error)() : Displays an error and stops the execution of the program.
-
 * [usage](#usage)() : Display this command's usage.  
   Uses CliKernel->displayCommandUsage().
-
 * [help](#help)() : Display this command's help.  
   Uses CliKernel->displayCommandDescription().
-
 
 ## Static methods
 

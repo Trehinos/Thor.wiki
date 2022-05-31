@@ -7,20 +7,14 @@ to specify a column from which read and which to write data in the database.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this object callable.
-
+* [__construct](#__construct)()1
+* [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this object callable.
 * [toSql](#toSql)() : Transforms the $phpValue to an SQL value with this object callable.
-
 * [getPhpType](#getPhpType)() : Gets the defined PHP type.
-
 * [isNullable](#isNullable)() : Returns true if this column is nullable.
-
 * [getDefault](#getDefault)() : The default value of this column.
-
 * [getName](#getName)() : Gets the name of the SQL column.
-
 * [getSqlType](#getSqlType)() : Gets the defined SQL type.
-
 
 ## Public methods
 

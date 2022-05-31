@@ -6,10 +6,19 @@ The router from configuration.
 
 ## Static methods
 
-* [createRouterFromConfiguration](#createRouterFromConfiguration)()1* [createRouterFromRoutes](#createRouterFromRoutes)()1* [createRoutesFromConfiguration](#createRoutesFromConfiguration)()1* [createRoute](#createRoute)()1* [loadRouteAttr](#loadRouteAttr)()1
+* [createRouterFromConfiguration](#createRouterFromConfiguration)()1
+* [createRouterFromRoutes](#createRouterFromRoutes)()1
+* [createRoutesFromConfiguration](#createRoutesFromConfiguration)()1
+* [createRoute](#createRoute)()1
+* [loadRouteAttr](#loadRouteAttr)()1
+
 ## Public methods
 
-* [createRouterFromConfiguration](#createRouterFromConfiguration)()1* [createRouterFromRoutes](#createRouterFromRoutes)()1* [createRoutesFromConfiguration](#createRoutesFromConfiguration)()1* [createRoute](#createRoute)()1
+* [createRouterFromConfiguration](#createRouterFromConfiguration)()1
+* [createRouterFromRoutes](#createRouterFromRoutes)()1
+* [createRoutesFromConfiguration](#createRoutesFromConfiguration)()1
+* [createRoute](#createRoute)()1
+
 ## Static methods
 
 ### `createRouterFromConfiguration()`

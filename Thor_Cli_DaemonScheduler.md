@@ -8,24 +8,19 @@ This class is the Kernel of thor daemons.
 ## Static methods
 
 * [create](#create)() : Creates the DaemonScheduler with the daemons' configuration.
-
 * [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration.
-
 
 ## Public methods
 
-* [__construct](#__construct)()1* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration.
-
+* [__construct](#__construct)()1
+* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration.
 * [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration.
-
 * [execute](#execute)() : Executed by the entry point `thor/bin/daemons.php`.  
   Usage : php thor/bin/daemons.php [daemonName]
-
 * [executeDaemon](#executeDaemon)() : Executes the specified daemon.
-
 * [getDaemons](#getDaemons)() : Gets daemons of this DaemonScheduler.
-
 * [getDaemon](#getDaemon)()1
+
 ## Static methods
 
 ### `create()`

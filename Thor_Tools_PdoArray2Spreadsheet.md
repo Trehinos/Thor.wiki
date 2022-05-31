@@ -4,10 +4,11 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1* [toXlsx](#toXlsx)()1* [build](#build)() : <ul>
+* [__construct](#__construct)()1
+* [toXlsx](#toXlsx)()1
+* [build](#build)() : <ul>
 <li>OPTION_NO_HEADERS</li>
 </ul>
-
 
 ## Public methods
 

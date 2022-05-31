@@ -12,7 +12,6 @@ Defines some of Thor's common paths.
 Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/export.xlsx'
 ```
 
-
 ## Public methods
 
 * [path](#path)() : Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Globals::CONST_NAME_DIR`.  
@@ -20,7 +19,6 @@ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/ex
 ```php
 Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/export.xlsx'
 ```
-
 
 ## Static methods
 

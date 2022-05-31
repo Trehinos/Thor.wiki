@@ -4,20 +4,34 @@
 
 ## Static methods
 
-* [get](#get)()1* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
+* [get](#get)()1
+* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
   
 Host: $uri->getHost()
 Content-length: strlen($data)
+* [head](#head)()1
+* [post](#post)()1
+* [formPost](#formPost)()1
+* [multipart](#multipart)()1
+* [jsonPost](#jsonPost)()1
+* [put](#put)()1
+* [jsonPut](#jsonPut)()1
 
-* [head](#head)()1* [post](#post)()1* [formPost](#formPost)()1* [multipart](#multipart)()1* [jsonPost](#jsonPost)()1* [put](#put)()1* [jsonPut](#jsonPut)()1
 ## Public methods
 
-* [get](#get)()1* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
+* [get](#get)()1
+* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
   
 Host: $uri->getHost()
 Content-length: strlen($data)
+* [head](#head)()1
+* [post](#post)()1
+* [formPost](#formPost)()1
+* [multipart](#multipart)()1
+* [jsonPost](#jsonPost)()1
+* [put](#put)()1
+* [jsonPut](#jsonPut)()1
 
-* [head](#head)()1* [post](#post)()1* [formPost](#formPost)()1* [multipart](#multipart)()1* [jsonPost](#jsonPost)()1* [put](#put)()1* [jsonPut](#jsonPut)()1
 ## Static methods
 
 ### `get()`

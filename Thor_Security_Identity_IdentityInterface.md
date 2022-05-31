@@ -8,7 +8,6 @@ This interface provides a way to identify a user.
 
 * [getIdentifier](#getIdentifier)() : Gets this identity identifier (a unique string identifying this identity).
 
-
 ## Public methods
 
 ### `getIdentifier()`

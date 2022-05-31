@@ -5,9 +5,13 @@
 ## Static methods
 
 * [guard](#guard)()1
+
 ## Public methods
 
-* [__construct](#__construct)()1* [__invoke](#__invoke)()1* [guard](#guard)()1
+* [__construct](#__construct)()1
+* [__invoke](#__invoke)()1
+* [guard](#guard)()1
+
 ## Static methods
 
 ### `guard()`

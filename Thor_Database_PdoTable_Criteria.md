@@ -7,14 +7,13 @@ Describes a where SQL statement.
 ## Static methods
 
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria.
-
 * [compile](#compile)() : Static method to generate SQL without a Criteria instantiation.  
   'fieldName' =>  ''  -> DIRECT VALUE  
   'fieldName' => []  -> IN  
   'and' => [[], []]  
   'or' => [[], []]
-
 * [parseValue](#parseValue)()1
+
 ## Public methods
 
 * [__construct](#__construct)() : **An example of criteria** :  
@@ -34,19 +33,14 @@ Describes a where SQL statement.
   if value === '!', it will be 'IS NOT NULL' in the SQL statement.  
   if is_array(value), it will generate an IN statement.  
   Write '=operator' to test the equality with one of these special operators.
-
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria.
-
 * [getSql](#getSql)() : Get the SQL statement. Without "WHERE".
-
 * [compile](#compile)() : Static method to generate SQL without a Criteria instantiation.  
   'fieldName' =>  ''  -> DIRECT VALUE  
   'fieldName' => []  -> IN  
   'and' => [[], []]  
   'or' => [[], []]
-
 * [getParams](#getParams)() : Returns the parameters of the SQL statement.
-
 
 ## Static methods
 

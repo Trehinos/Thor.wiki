@@ -4,10 +4,18 @@
 
 ## Static methods
 
-* [color](#color)()1* [setColor](#setColor)()1* [createStyle](#createStyle)()1
+* [color](#color)()1
+* [setColor](#setColor)()1
+* [createStyle](#createStyle)()1
+
 ## Public methods
 
-* [__construct](#__construct)()1* [color](#color)()1* [setColor](#setColor)()1* [apply](#apply)()1* [createStyle](#createStyle)()1
+* [__construct](#__construct)()1
+* [color](#color)()1
+* [setColor](#setColor)()1
+* [apply](#apply)()1
+* [createStyle](#createStyle)()1
+
 ## Static methods
 
 ### `color()`

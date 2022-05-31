@@ -6,30 +6,21 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [getRequest](#getRequest)() : Gets the served request.
-
-* [handle](#handle)()1* [getRouter](#getRouter)() : Gets the router of this server.
-
+* [__construct](#__construct)()1
+* [getRequest](#getRequest)() : Gets the served request.
+* [handle](#handle)()1
+* [getRouter](#getRouter)() : Gets the router of this server.
 * [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.  
   If no PdoHandler is found, returns `null`.
-
 * [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.  
   If no PdoHandler is found, returns `null`.
-
 * [getPdos](#getPdos)() : Gets the PdoCollection.
-
 * [setSecurity](#setSecurity)() : Sets the security context of the server.
-
 * [getSecurity](#getSecurity)() : Returns the security context of the server.
-
 * [getLanguage](#getLanguage)() : Gets the dictionary of the server.
-
 * [redirect](#redirect)() : Returns a redirect Response depending on the routeName.
-
 * [redirectTo](#redirectTo)() : Returns a redirect Response to the specified Uri.
-
 * [generateUrl](#generateUrl)() : Generates an Uri from the routeName.
-
 
 ## Protected methods
 
@@ -38,7 +29,6 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 The route will be retrievable from outside context with `$server->getRouter()->errorRoute`.  
   Returns `null` if no Route was found for this request.
 In this case, `$server->getRouter()->errorRoute` stays null.
-
 
 ## Public methods
 

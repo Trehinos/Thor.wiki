@@ -7,18 +7,14 @@ A utility class to generate and test hashed passwords.
 ## Static methods
 
 * [hashPassword](#hashPassword)() : Hash a password and returns the hash.
-
 * [verify](#verify)() : Verify if a password correspond a hash.
-
 
 ## Public methods
 
-* [__construct](#__construct)()1* [hashPassword](#hashPassword)() : Hash a password and returns the hash.
-
+* [__construct](#__construct)()1
+* [hashPassword](#hashPassword)() : Hash a password and returns the hash.
 * [verify](#verify)() : Verify if a password correspond a hash.
-
 * [hash](#hash)() : Hash a password and returns it.
-
 
 ## Static methods
 

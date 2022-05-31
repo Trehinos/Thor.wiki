@@ -8,7 +8,6 @@ Defines a way to validate data.
 
 * [isValid](#isValid)() : Returns true if the value is valid for this Validator.
 
-
 ## Public methods
 
 ### `isValid()`

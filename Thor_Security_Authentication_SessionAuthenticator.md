@@ -6,7 +6,12 @@ Authenticator interface of Thor security contexts.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [authenticate](#authenticate)()1* [quash](#quash)()1* [isAuthenticated](#isAuthenticated)()1* [current](#current)()1
+* [__construct](#__construct)()1
+* [authenticate](#authenticate)()1
+* [quash](#quash)()1
+* [isAuthenticated](#isAuthenticated)()1
+* [current](#current)()1
+
 ## Public methods
 
 ### `__construct()`

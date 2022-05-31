@@ -9,14 +9,18 @@ This class is made to convert various forms of data around PdoRowInterface.
 
 ## Static methods
 
-* [fromJson](#fromJson)()1* [fromArray](#fromArray)()1
+* [fromJson](#fromJson)()1
+* [fromArray](#fromArray)()1
+
 ## Public methods
 
-* [__construct](#__construct)()1* [fromJson](#fromJson)()1* [fromArray](#fromArray)()1* [get](#get)() : Gets the instantiated PdoRow.
-
+* [__construct](#__construct)()1
+* [fromJson](#fromJson)()1
+* [fromArray](#fromArray)()1
+* [get](#get)() : Gets the instantiated PdoRow.
 * [toJson](#toJson)() : Gets the json string of the current PdoRow.
-
 * [toArray](#toArray)()1
+
 ## Static methods
 
 ### `fromJson()`

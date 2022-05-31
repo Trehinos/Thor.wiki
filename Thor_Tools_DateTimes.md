@@ -6,27 +6,25 @@ Provides some Date and Time utilities.
 
 ## Static methods
 
-* [format](#format)()1* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
+* [format](#format)()1
+* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"
 - `< 24h` and **yesterday** : "$yesterday H:i"
 - `> 24h` : $dateFormat
-
 * [period](#period)() : Returns a DatePeriod between $start and $end with $interval interval.  
   Il $end is not specified, it will be the last day of $start's month.
-
 
 ## Public methods
 
-* [format](#format)()1* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
+* [format](#format)()1
+* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"
 - `< 24h` and **yesterday** : "$yesterday H:i"
 - `> 24h` : $dateFormat
-
 * [period](#period)() : Returns a DatePeriod between $start and $end with $interval interval.  
   Il $end is not specified, it will be the last day of $start's month.
-
 
 ## Static methods
 

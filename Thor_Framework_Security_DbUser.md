@@ -6,32 +6,43 @@ This extension of BaseUser gives a way to have an Identity stored in DB.
 
 ## Static methods
 
-* [getIndexes](#getIndexes)()1* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
-
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
-
+* [getIndexes](#getIndexes)()1
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1
+* [getPrimaryKeys](#getPrimaryKeys)()1
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [setUsername](#setUsername)()1* [setPwdHashFrom](#setPwdHashFrom)()1* [getIdentifier](#getIdentifier)()1* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
-
-* [hasPassword](#hasPassword)()1* [hasPermission](#hasPermission)()1* [addPermission](#addPermission)()1* [removePermission](#removePermission)()1* [getPermissions](#getPermissions)()1* [setPermissions](#setPermissions)()1* [setParameter](#setParameter)()1* [getParameter](#getParameter)()1* [getParameters](#getParameters)()1* [getIndexes](#getIndexes)()1* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
-
+* [__construct](#__construct)()1
+* [setUsername](#setUsername)()1
+* [setPwdHashFrom](#setPwdHashFrom)()1
+* [getIdentifier](#getIdentifier)()1
+* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
+* [hasPassword](#hasPassword)()1
+* [hasPermission](#hasPermission)()1
+* [addPermission](#addPermission)()1
+* [removePermission](#removePermission)()1
+* [getPermissions](#getPermissions)()1
+* [setPermissions](#setPermissions)()1
+* [setParameter](#setParameter)()1
+* [getParameter](#getParameter)()1
+* [getParameters](#getParameters)()1
+* [getIndexes](#getIndexes)()1
+* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
-
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
-
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1
+* [getPrimaryKeys](#getPrimaryKeys)()1
+* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
   If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
-
-* [getPrimary](#getPrimary)()1* [getFormerPrimary](#getFormerPrimary)()1* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
-
-* [getPrimaryString](#getPrimaryString)()1* [setPrimary](#setPrimary)() : Sets primary key(s).
-
+* [getPrimary](#getPrimary)()1
+* [getFormerPrimary](#getFormerPrimary)()1
+* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
+* [getPrimaryString](#getPrimaryString)()1
+* [setPrimary](#setPrimary)() : Sets primary key(s).
 * [getPublicId](#getPublicId)() : Gets the public_id of this class.
-
 * [generatePublicId](#generatePublicId)() : Generates a new GUID formatted public_id..
-
 
 ## Static methods
 

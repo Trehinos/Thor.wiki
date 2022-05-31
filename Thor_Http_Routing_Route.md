@@ -7,30 +7,19 @@ Describes a route.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [getRouteName](#getRouteName)() : The name of this route.
-
+* [__construct](#__construct)()1
+* [getRouteName](#getRouteName)() : The name of this route.
 * [setControllerClass](#setControllerClass)() : Sets the class to instantiate when this route matches the request.
-
 * [setControllerMethod](#setControllerMethod)() : Sets the method to execute when this route matches the request.
-
 * [matches](#matches)() : Returns true if this route matches the specified path.
-
 * [url](#url)() : Gets a URL corresponding this route with provided parameters.
-
 * [getPath](#getPath)() : Gets this route's path.
-
 * [getMethod](#getMethod)() : Gets the HttpMethod(s) which matches this route.
-
 * [getAllowedMethods](#getAllowedMethods)() : Gets the allowed methods names.
-
 * [getParameters](#getParameters)() : Gets the route parameters.
-
 * [getFilledParams](#getFilledParams)() : Gets the route parameters with their values from the matched Request.
-
 * [getControllerClass](#getControllerClass)() : Gets the class to instantiate when this route matches the request.
-
 * [getControllerMethod](#getControllerMethod)() : Gets the method to execute when this route matches the request.
-
 
 ## Public methods
 

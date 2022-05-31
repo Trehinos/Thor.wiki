@@ -5,6 +5,7 @@
 ## Public methods
 
 * [hasPermission](#hasPermission)()1
+
 ## Public methods
 
 ### `hasPermission()`

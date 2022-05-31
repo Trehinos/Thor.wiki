@@ -7,12 +7,10 @@ to specify the corresponding table name, primary keys and auto-increment.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [getTableName](#getTableName)() : Returns the SQL table name.
-
+* [__construct](#__construct)()1
+* [getTableName](#getTableName)() : Returns the SQL table name.
 * [getPrimaryKeys](#getPrimaryKeys)() : Returns the primary keys of the class.
-
 * [getAutoColumnName](#getAutoColumnName)() : Returns the auto-increment column name. Can be null if none is defined.
-
 
 ## Public methods
 

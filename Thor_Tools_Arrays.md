@@ -19,7 +19,6 @@ into an array
 ...
 ]
 
-
 ## Public methods
 
 * [turnOver](#turnOver)() : Transform an array
@@ -36,7 +35,6 @@ into an array
 'KEY2' => [0 => 'VALUE', 1 => '', 2 => '', 3 => ''...],
 ...
 ]
-
 
 ## Static methods
 

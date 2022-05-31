@@ -5,9 +5,22 @@
 ## Static methods
 
 * [normalize](#normalize)()1
+
 ## Public methods
 
-* [__construct](#__construct)()1* [file](#file)()1* [from](#from)()1* [subject](#subject)()1* [rawMessage](#rawMessage)()1* [set](#set)()1* [header](#header)()1* [to](#to)()1* [getMessage](#getMessage)()1* [normalize](#normalize)()1* [send](#send)()1* [addPart](#addPart)()1
+* [__construct](#__construct)()1
+* [file](#file)()1
+* [from](#from)()1
+* [subject](#subject)()1
+* [rawMessage](#rawMessage)()1
+* [set](#set)()1
+* [header](#header)()1
+* [to](#to)()1
+* [getMessage](#getMessage)()1
+* [normalize](#normalize)()1
+* [send](#send)()1
+* [addPart](#addPart)()1
+
 ## Static methods
 
 ### `normalize()`

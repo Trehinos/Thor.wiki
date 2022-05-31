@@ -6,10 +6,14 @@ A factory to create the WebServer.
 
 ## Static methods
 
-* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()1* [produce](#produce)()1
+* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()1
+* [produce](#produce)()1
+
 ## Public methods
 
-* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()1* [produce](#produce)()1
+* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()1
+* [produce](#produce)()1
+
 ## Static methods
 
 ### `creatWebServerFromConfiguration()`

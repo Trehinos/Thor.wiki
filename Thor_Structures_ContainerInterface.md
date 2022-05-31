@@ -10,26 +10,18 @@ This is NOT the PSR's interface of Container.
 
 * [setItem](#setItem)() : Sets one item in the container.  
   If another item with the same name is already in the container, it is replaced by the specified item.
-
 * [getItem](#getItem)() : Gets one item from the container.  
   If no item matches the specified key, this method returns null.
-
 * [removeItem](#removeItem)() : Removes one item in the container.  
   Returns true if the item was successfully removed, or false otherwise.
-
 * [hasItem](#hasItem)() : Returns true if an item matches the specified key.
-
 * [eachItem](#eachItem)() : Performs an operation on each item in the container.  
   If $keys is specified, only performs the operation on the matched items.  
   $operation signature : function (string $key, ContainerInterface|ItemInterface|null $value): mixed  
   This function returns the list of $operation results.
-
 * [copyInto](#copyInto)() : Copy the content of this Container into the specified Container.
-
 * [getKey](#getKey)() : Gets the key of the Item.
-
 * [getValue](#getValue)() : Gets the item's value.
-
 
 ## Public methods
 

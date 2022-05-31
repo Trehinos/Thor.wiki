@@ -6,9 +6,20 @@ This implementation of identity provide a simple User with username as identity 
 
 ## Public methods
 
-* [__construct](#__construct)()1* [getIdentifier](#getIdentifier)()1* [setUsername](#setUsername)()1* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
+* [__construct](#__construct)()1
+* [getIdentifier](#getIdentifier)()1
+* [setUsername](#setUsername)()1
+* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
+* [hasPassword](#hasPassword)()1
+* [hasPermission](#hasPermission)()1
+* [addPermission](#addPermission)()1
+* [removePermission](#removePermission)()1
+* [getPermissions](#getPermissions)()1
+* [setPermissions](#setPermissions)()1
+* [setParameter](#setParameter)()1
+* [getParameter](#getParameter)()1
+* [getParameters](#getParameters)()1
 
-* [hasPassword](#hasPassword)()1* [hasPermission](#hasPermission)()1* [addPermission](#addPermission)()1* [removePermission](#removePermission)()1* [getPermissions](#getPermissions)()1* [setPermissions](#setPermissions)()1* [setParameter](#setParameter)()1* [getParameter](#getParameter)()1* [getParameters](#getParameters)()1
 ## Public methods
 
 ### `__construct()`

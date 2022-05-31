@@ -8,14 +8,42 @@ Describes an HTTP Request send to a Server.
 
 * [create](#create)() : Creates a new Request with some parameters as optionals.
 
-
 ## Public methods
 
-* [__construct](#__construct)()1* [getServerParams](#getServerParams)()1* [getCookieParams](#getCookieParams)()1* [withCookieParams](#withCookieParams)()1* [getQueryParams](#getQueryParams)()1* [withQueryParams](#withQueryParams)()1* [getUploadedFiles](#getUploadedFiles)()1* [withUploadedFiles](#withUploadedFiles)()1* [getParsedBody](#getParsedBody)()1* [withParsedBody](#withParsedBody)()1* [getAttributes](#getAttributes)()1* [getAttribute](#getAttribute)()1* [withAttribute](#withAttribute)()1* [withoutAttribute](#withoutAttribute)()1* [create](#create)() : Creates a new Request with some parameters as optionals.
-
+* [__construct](#__construct)()1
+* [getServerParams](#getServerParams)()1
+* [getCookieParams](#getCookieParams)()1
+* [withCookieParams](#withCookieParams)()1
+* [getQueryParams](#getQueryParams)()1
+* [withQueryParams](#withQueryParams)()1
+* [getUploadedFiles](#getUploadedFiles)()1
+* [withUploadedFiles](#withUploadedFiles)()1
+* [getParsedBody](#getParsedBody)()1
+* [withParsedBody](#withParsedBody)()1
+* [getAttributes](#getAttributes)()1
+* [getAttribute](#getAttribute)()1
+* [withAttribute](#withAttribute)()1
+* [withoutAttribute](#withoutAttribute)()1
+* [create](#create)() : Creates a new Request with some parameters as optionals.
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
+* [getRequestTarget](#getRequestTarget)()1
+* [withRequestTarget](#withRequestTarget)()1
+* [getMethod](#getMethod)()1
+* [withMethod](#withMethod)()1
+* [getUri](#getUri)()1
+* [withUri](#withUri)()1
+* [getProtocolVersion](#getProtocolVersion)()1
+* [withProtocolVersion](#withProtocolVersion)()1
+* [getHeaders](#getHeaders)()1
+* [getHeaderLine](#getHeaderLine)()1
+* [getHeader](#getHeader)()1
+* [hasHeader](#hasHeader)()1
+* [withHeader](#withHeader)()1
+* [withAddedHeader](#withAddedHeader)()1
+* [withoutHeader](#withoutHeader)()1
+* [getBody](#getBody)()1
+* [withBody](#withBody)()1
 
-* [getRequestTarget](#getRequestTarget)()1* [withRequestTarget](#withRequestTarget)()1* [getMethod](#getMethod)()1* [withMethod](#withMethod)()1* [getUri](#getUri)()1* [withUri](#withUri)()1* [getProtocolVersion](#getProtocolVersion)()1* [withProtocolVersion](#withProtocolVersion)()1* [getHeaders](#getHeaders)()1* [getHeaderLine](#getHeaderLine)()1* [getHeader](#getHeader)()1* [hasHeader](#hasHeader)()1* [withHeader](#withHeader)()1* [withAddedHeader](#withAddedHeader)()1* [withoutHeader](#withoutHeader)()1* [getBody](#getBody)()1* [withBody](#withBody)()1
 ## Static methods
 
 ### `create()`

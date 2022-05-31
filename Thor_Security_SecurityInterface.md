@@ -7,16 +7,11 @@ Interface of a Security context of Thor.
 ## Public methods
 
 * [getFirewalls](#getFirewalls)() : Gets the firewalls of the security context.
-
 * [getAuthenticator](#getAuthenticator)() : Gets the authenticator of this context.
-
 * [getProvider](#getProvider)() : Gets the provider of this context.
-
 * [protect](#protect)() : Protect the server from a Request.  
   Returns null or a redirect response.
-
 * [getCurrentIdentity](#getCurrentIdentity)() : Gets the current authenticated identity.
-
 
 ## Public methods
 

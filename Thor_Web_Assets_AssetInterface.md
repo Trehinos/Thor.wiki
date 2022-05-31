@@ -5,10 +5,9 @@
 ## Public methods
 
 * [getContent](#getContent)() : Gets the file content
-
 * [getFilename](#getFilename)() : Gets the file name
-
 * [getType](#getType)()1
+
 ## Public methods
 
 ### `getContent()`

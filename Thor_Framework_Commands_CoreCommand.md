@@ -12,25 +12,27 @@ This Command class Contains main commands of Thor-Api commands :
 
 ## Static methods
 
-* [loadDaemons](#loadDaemons)()1* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
-
+* [loadDaemons](#loadDaemons)()1
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [routeSet](#routeSet)()1* [setEnv](#setEnv)()1* [setup](#setup)()1* [routeList](#routeList)()1* [clearCache](#clearCache)()1* [clearLogs](#clearLogs)()1* [update](#update)()1* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
-
+* [__construct](#__construct)()1
+* [routeSet](#routeSet)()1
+* [setEnv](#setEnv)()1
+* [setup](#setup)()1
+* [routeList](#routeList)()1
+* [clearCache](#clearCache)()1
+* [clearLogs](#clearLogs)()1
+* [update](#update)()1
+* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 * [set](#set)() : Set an argument of this command.
-
 * [get](#get)() : Get an argument of this command.
-
 * [error](#error)() : Displays an error and stops the execution of the program.
-
 * [usage](#usage)() : Display this command's usage.  
   Uses CliKernel->displayCommandUsage().
-
 * [help](#help)() : Display this command's help.  
   Uses CliKernel->displayCommandDescription().
-
 
 ## Static methods
 

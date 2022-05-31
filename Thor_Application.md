@@ -8,28 +8,20 @@ and executes the kernel corresponding the calling entry point.
 ## Static methods
 
 * [create](#create)() : Creates the application with the configuration.
-
 * [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
-
 * [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level.
-
 * [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
-
 
 ## Public methods
 
-* [__construct](#__construct)()1* [create](#create)() : Creates the application with the configuration.
-
+* [__construct](#__construct)()1
+* [create](#create)() : Creates the application with the configuration.
 * [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
-
 * [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level.
-
 * [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
-
 * [execute](#execute)() : Executes the kernel.  
   This function catches any Throwable not cached by a nested function to log it and displays it if  
   `Thor::isDev() === true`
-
 
 ## Static methods
 

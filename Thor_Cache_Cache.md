@@ -10,14 +10,25 @@ It can be used as a temporary memory.
 
 * [__construct](#__construct)() : Construct a memory cache.  
   The container will be named "Memory Cache".
-
-* [get](#get)()1* [has](#has)()1* [hasExpired](#hasExpired)() : Returns true if the cache item has expired.
-
+* [get](#get)()1
+* [has](#has)()1
+* [hasExpired](#hasExpired)() : Returns true if the cache item has expired.
 * [multiple](#multiple)() : Executes the callable for each element in $items.
+* [set](#set)()1
+* [delete](#delete)()1
+* [clear](#clear)()1
+* [getMultiple](#getMultiple)()1
+* [setMultiple](#setMultiple)()1
+* [deleteMultiple](#deleteMultiple)()1
+* [getValue](#getValue)() : Gets the container items.
+* [setItem](#setItem)()1
+* [getItem](#getItem)()1
+* [hasItem](#hasItem)()1
+* [eachItem](#eachItem)()1
+* [copyInto](#copyInto)()1
+* [removeItem](#removeItem)()1
+* [getKey](#getKey)()1
 
-* [set](#set)()1* [delete](#delete)()1* [clear](#clear)()1* [getMultiple](#getMultiple)()1* [setMultiple](#setMultiple)()1* [deleteMultiple](#deleteMultiple)()1* [getValue](#getValue)() : Gets the container items.
-
-* [setItem](#setItem)()1* [getItem](#getItem)()1* [hasItem](#hasItem)()1* [eachItem](#eachItem)()1* [copyInto](#copyInto)()1* [removeItem](#removeItem)()1* [getKey](#getKey)()1
 ## Public methods
 
 ### `__construct()`

@@ -7,33 +7,23 @@
 * [instantiate](#instantiate)() : Instantiate a Daemon from an array.  
   The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
-
 ## Public methods
 
-* [execute](#execute)()1* [__construct](#__construct)() : Construct a new Daemon.
-
+* [execute](#execute)()1
+* [__construct](#__construct)() : Construct a new Daemon.
 * [instantiate](#instantiate)() : Instantiate a Daemon from an array.  
   The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
-
 * [getName](#getName)() : Returns the daemon name (MUST match the filename)
-
 * [getPeriodicity](#getPeriodicity)() : Get daemon periodicity.
-
 * [isActive](#isActive)() : Returns true if it is active.  
   A daemon is active if it is enabled and during it's activation period.
-
 * [isNowRunnable](#isNowRunnable)() : Returns true if it is active and lastTime + periodicity > now.
-
 * [isEnabled](#isEnabled)() : Returns true if the daemon is enabled.
-
 * [getStartToday](#getStartToday)() : Gets the start of the active period of the daemon today.
-
 * [getEndToday](#getEndToday)() : Gets the end of the active period of the daemon today.
-
 * [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable.  
   In case of a Throwable is caught, it writes it in the state file
 and throws it again.
-
 
 ## Static methods
 

@@ -7,29 +7,17 @@ A class to control Cli output.
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new Console with default mode.
-
 * [mode](#mode)() : Changes Foreground and Background colors.
-
 * [__destruct](#__destruct)() : Reset the cursor
-
 * [color](#color)() : Change Foreground color.
-
 * [fColor](#fColor)() : Change Foreground color.
-
 * [bColor](#bColor)() : Change Background color.
-
 * [clear](#clear)() : Clear the screen
-
 * [write](#write)() : Print a text on the screen.
-
 * [writeFix](#writeFix)() : Print a text on the screen.
-
 * [writeInline](#writeInline)() : Print a text on the screen. And locate the cursor at the beginning of the same line.
-
 * [writeln](#writeln)() : Print a text on the screen. Then, print a new line.
-
 * [echoes](#echoes)() : Write all the texts with specified modes/colors.
-
 
 ## Public methods
 

@@ -8,7 +8,6 @@ This interface describes a process that can be executed.
 
 * [execute](#execute)() : Executes the process.
 
-
 ## Public methods
 
 ### `execute()`

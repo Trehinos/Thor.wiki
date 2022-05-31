@@ -4,7 +4,11 @@
 
 ## Public methods
 
-* [phpType](#phpType)()1* [sqlType](#sqlType)()1* [toPhpValue](#toPhpValue)()1* [toSqlValue](#toSqlValue)()1
+* [phpType](#phpType)()1
+* [sqlType](#sqlType)()1
+* [toPhpValue](#toPhpValue)()1
+* [toSqlValue](#toSqlValue)()1
+
 ## Public methods
 
 ### `phpType()`

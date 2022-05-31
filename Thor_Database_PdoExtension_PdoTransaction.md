@@ -9,20 +9,15 @@ commit() is explicitly called.
 
 ## Public methods
 
-* [__construct](#__construct)()1* [__destruct](#__destruct)()1* [begin](#begin)() : Sends a beginTransaction() to PDO.
-
+* [__construct](#__construct)()1
+* [__destruct](#__destruct)()1
+* [begin](#begin)() : Sends a beginTransaction() to PDO.
 * [commit](#commit)() : Sends a commit() to PDO.
-
 * [rollback](#rollback)() : Sends a rollBack() to PDO.
-
 * [execute](#execute)() : Executes a parameterized SQL-query with the PdoHandler.
-
 * [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
-
 * [request](#request)() : Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
-
 * [getPdoHandler](#getPdoHandler)() : Gets the PdoHandler of this requester.
-
 
 ## Public methods
 

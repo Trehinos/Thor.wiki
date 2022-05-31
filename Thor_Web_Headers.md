@@ -5,9 +5,21 @@
 ## Static methods
 
 * [create](#create)()1
+
 ## Public methods
 
-* [__construct](#__construct)()1* [create](#create)()1* [clear](#clear)()1* [get](#get)()1* [host](#host)()1* [merge](#merge)()1* [date](#date)()1* [userAgent](#userAgent)()1* [contentType](#contentType)()1* [contentLength](#contentLength)()1* [authorization](#authorization)()1
+* [__construct](#__construct)()1
+* [create](#create)()1
+* [clear](#clear)()1
+* [get](#get)()1
+* [host](#host)()1
+* [merge](#merge)()1
+* [date](#date)()1
+* [userAgent](#userAgent)()1
+* [contentType](#contentType)()1
+* [contentLength](#contentLength)()1
+* [authorization](#authorization)()1
+
 ## Static methods
 
 ### `create()`

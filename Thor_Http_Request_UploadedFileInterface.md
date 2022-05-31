@@ -19,7 +19,6 @@ native PHP stream wrapper to work with such functions).
   If the moveTo() method has been called previously, this method MUST raise
 an exception.  
   created.
-
 * [moveTo](#moveTo)() : Move the uploaded file to a new location.  
   Use this method as an alternative to move_uploaded_file(). This method is
 guaranteed to work in both SAPI and non-SAPI environments.
@@ -38,19 +37,16 @@ used to ensure permissions and upload status are verified correctly.
   If you wish to move to a stream, use getStream(), as SAPI operations
 cannot guarantee writing to stream destinations.  
   the second or subsequent call to the method.
-
 * [getSize](#getSize)() : Retrieve the file size.  
   Implementations SHOULD return the value stored in the "size" key of
 the file in the $_FILES array if available, as PHP calculates this based
 on the actual size transmitted.
-
 * [getError](#getError)() : Retrieve the error associated with the uploaded file.  
   The return value MUST be one of PHP's UPLOAD_ERR_XXX constants.  
   If the file was uploaded successfully, this method MUST return
 UPLOAD_ERR_OK.  
   Implementations SHOULD return the value stored in the "error" key of
 the file in the $_FILES array.
-
 * [getClientFilename](#getClientFilename)() : Retrieve the filename sent by the client.  
   Do not trust the value returned by this method. A client could send
 a malicious filename with the intention to corrupt or hack your
@@ -58,7 +54,6 @@ application.
   Implementations SHOULD return the value stored in the "name" key of
 the file in the $_FILES array.  
   was provided.
-
 * [getClientMediaType](#getClientMediaType)() : Retrieve the media type sent by the client.  
   Do not trust the value returned by this method. A client could send
 a malicious media type with the intention to corrupt or hack your
@@ -66,7 +61,6 @@ application.
   Implementations SHOULD return the value stored in the "type" key of
 the file in the $_FILES array.  
   was provided.
-
 
 ## Public methods
 

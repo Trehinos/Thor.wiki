@@ -6,10 +6,16 @@ A factory to create HttpServers.
 
 ## Static methods
 
-* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)()1* [produceSecurity](#produceSecurity)()1* [produce](#produce)()1
+* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)()1
+* [produceSecurity](#produceSecurity)()1
+* [produce](#produce)()1
+
 ## Public methods
 
-* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)()1* [produceSecurity](#produceSecurity)()1* [produce](#produce)()1
+* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)()1
+* [produceSecurity](#produceSecurity)()1
+* [produce](#produce)()1
+
 ## Static methods
 
 ### `createHttpServerFromConfiguration()`

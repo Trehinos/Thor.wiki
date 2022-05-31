@@ -4,10 +4,18 @@
 
 ## Static methods
 
-* [icon](#icon)()1* [node](#node)()1* [button](#button)()1* [div](#div)()1
+* [icon](#icon)()1
+* [node](#node)()1
+* [button](#button)()1
+* [div](#div)()1
+
 ## Public methods
 
-* [icon](#icon)()1* [node](#node)()1* [button](#button)()1* [div](#div)()1
+* [icon](#icon)()1
+* [node](#node)()1
+* [button](#button)()1
+* [div](#div)()1
+
 ## Static methods
 
 ### `icon()`
