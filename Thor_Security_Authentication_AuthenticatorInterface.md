@@ -6,9 +6,9 @@ Authenticator interface of Thor security contexts.
 
 ## Public methods
 
-* [authenticate](#authenticate)() : Authenticate an identity.
-
-After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`
+* [authenticate](#authenticate)() : Authenticate an identity.    
+    
+After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`    
 and `$this->isAuthenticated()` MUST return true.
 
 * [current](#current)() : Returns the identifier of the current authenticated identity.
@@ -21,9 +21,9 @@ and `$this->isAuthenticated()` MUST return true.
 ## Public methods
 
 ### authenticate()
-Authenticate an identity.
-
-After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`
+Authenticate an identity.    
+    
+After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`    
 and `$this->isAuthenticated()` MUST return true.
 
 #### Parameters

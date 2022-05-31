@@ -2,7 +2,7 @@
 
 **Namesepace** : `Thor\Application`
 
-Main class of the framework. It loads the global configuration, sets the logger level
+Main class of the framework. It loads the global configuration, sets the logger level    
 and executes the kernel corresponding the calling entry point.
 
 ## Static methods
@@ -28,10 +28,10 @@ and executes the kernel corresponding the calling entry point.
 
 * [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
 
-* [execute](#execute)() : Executes the kernel.
-
-This function catches any Throwable not cached by a nested function to log it and displays it if
-
+* [execute](#execute)() : Executes the kernel.    
+    
+This function catches any Throwable not cached by a nested function to log it and displays it if    
+    
 `Thor::isDev() === true`
 
 
@@ -134,10 +134,10 @@ Gets the kernel corresponding the $thor_kernel string.
 ?Thor\KernelInterface
 
 ### execute()
-Executes the kernel.
-
-This function catches any Throwable not cached by a nested function to log it and displays it if
-
+Executes the kernel.    
+    
+This function catches any Throwable not cached by a nested function to log it and displays it if    
+    
 `Thor::isDev() === true`
 
 #### Return type

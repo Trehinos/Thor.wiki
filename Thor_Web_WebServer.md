@@ -2,8 +2,8 @@
 
 **Namesepace** : `Thor\Web\WebServer`
 
-Handles a ServerRequestInterface and send a ResponseInterface.
-
+Handles a ServerRequestInterface and send a ResponseInterface.    
+    
 In comparison with an HttpServer, this server handles a Twig Environment.
 
 ## Public methods
@@ -18,12 +18,12 @@ In comparison with an HttpServer, this server handles a Twig Environment.
 
 * [getRouter](#getRouter)() : Gets the router of this server.
 
-* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
-
+* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
-* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.
-
+* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
 * [getPdos](#getPdos)() : Gets the PdoCollection.
@@ -96,8 +96,8 @@ Gets the router of this server.
 Thor\Http\Routing\Router
 
 ### getRequester()
-Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
-
+Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
 #### Parameters
@@ -109,8 +109,8 @@ If no PdoHandler is found, returns `null`.
 ?Thor\Database\PdoExtension\PdoRequester
 
 ### getHandler()
-Gets the handler from $name in this server's PdoCollection.
-
+Gets the handler from $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
 #### Parameters

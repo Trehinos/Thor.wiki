@@ -14,26 +14,26 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 * [table](#table)() : Gets the table name.
 
-* [read](#read)() : Gets one/some/all column(s) of one row.
-
+* [read](#read)() : Gets one/some/all column(s) of one row.    
+    
 Returns `null` if the row has not been found.
 
-* [readOne](#readOne)() : Gets one row from its primary keys.
-
+* [readOne](#readOne)() : Gets one row from its primary keys.    
+    
 Returns `null` if the row has not been found.
 
-* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.
-
+* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.    
+    
 Returns `null` if the row has not been found.
 
 * [readMultipleBy](#readMultipleBy)() : Gets multiple rows from the specified criteria.
 
-* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.
-
+* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.    
+    
 Returns true if the statement has correctly been executed.
 
-* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.
-
+* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.    
+    
 Returns true if the statement has correctly been executed.
 
 
@@ -76,8 +76,8 @@ Gets the table name.
 string
 
 ### read()
-Gets one/some/all column(s) of one row.
-
+Gets one/some/all column(s) of one row.    
+    
 Returns `null` if the row has not been found.
 
 #### Parameters
@@ -90,8 +90,8 @@ Returns `null` if the row has not been found.
 ?array
 
 ### readOne()
-Gets one row from its primary keys.
-
+Gets one row from its primary keys.    
+    
 Returns `null` if the row has not been found.
 
 #### Parameters
@@ -103,8 +103,8 @@ Returns `null` if the row has not been found.
 ?object
 
 ### readOneBy()
-Gets one row from the specified criteria.
-
+Gets one row from the specified criteria.    
+    
 Returns `null` if the row has not been found.
 
 #### Parameters
@@ -127,8 +127,8 @@ Gets multiple rows from the specified criteria.
 array
 
 ### updateOne()
-Updates all column of the corresponding row in DB.
-
+Updates all column of the corresponding row in DB.    
+    
 Returns true if the statement has correctly been executed.
 
 #### Parameters
@@ -140,8 +140,8 @@ Returns true if the statement has correctly been executed.
 bool
 
 ### deleteOne()
-Delete the corresponding row in DB.
-
+Delete the corresponding row in DB.    
+    
 Returns true if the statement has correctly been executed.
 
 #### Parameters

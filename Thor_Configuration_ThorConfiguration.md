@@ -8,8 +8,8 @@
 
 * [get](#get)() : 
 
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.
-
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.    
+    
 If true, search in the res/static/ folder.
 
 * [loadYml](#loadYml)() : 
@@ -41,8 +41,8 @@ If true, search in the res/static/ folder.
 
 * [get](#get)() : 
 
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.
-
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.    
+    
 If true, search in the res/static/ folder.
 
 * [loadYml](#loadYml)() : 
@@ -114,8 +114,8 @@ If true, search in the res/static/ folder.
 static
 
 ### fromFile()
-Gets the configuration from a file in the resources' folder.
-
+Gets the configuration from a file in the resources' folder.    
+    
 If true, search in the res/static/ folder.
 
 #### Parameters
@@ -241,8 +241,8 @@ string
 static
 
 ### fromFile()
-Gets the configuration from a file in the resources' folder.
-
+Gets the configuration from a file in the resources' folder.    
+    
 If true, search in the res/static/ folder.
 
 #### Parameters

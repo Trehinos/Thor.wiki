@@ -2,10 +2,10 @@
 
 **Namesepace** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
 
-This class is made to convert various forms of data around PdoRowInterface.
-
-Converts :
-- `PdoRowInterface` `<->` array
+This class is made to convert various forms of data around PdoRowInterface.    
+    
+Converts :    
+- `PdoRowInterface` `<->` array    
 - `PdoRowInterface` `<->` json string
 
 ## Static methods

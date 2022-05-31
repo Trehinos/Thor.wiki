@@ -2,14 +2,14 @@
 
 **Namesepace** : `Thor\Tools\PlaceholderFormat`
 
-* `SIGIL` : "Your name is $name."
-
-* `CURLY` : "Your name is {name}."
-
-* `SHELL` : "Your name is ${name}."
-
-* `BRACKETS` : "Your name is [=name]."
-
+* `SIGIL` : "Your name is $name."    
+    
+* `CURLY` : "Your name is {name}."    
+    
+* `SHELL` : "Your name is ${name}."    
+    
+* `BRACKETS` : "Your name is [=name]."    
+    
 * `ESCAPE` : "Your name is \\(name)."
 
 ## Cases

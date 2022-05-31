@@ -16,8 +16,8 @@ Provides an object-oriented style for stream operations.
 
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
 
-* [openFile](#openFile)() : Open a file and returns the resource stream.
-
+* [openFile](#openFile)() : Open a file and returns the resource stream.    
+    
 This is a utility function.
 
 
@@ -47,8 +47,8 @@ This is a utility function.
 
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
 
-* [openFile](#openFile)() : Open a file and returns the resource stream.
-
+* [openFile](#openFile)() : Open a file and returns the resource stream.    
+    
 This is a utility function.
 
 * [rewind](#rewind)() : 
@@ -135,8 +135,8 @@ Opens a file and returns the corresponding Stream.
 self
 
 ### openFile()
-Open a file and returns the resource stream.
-
+Open a file and returns the resource stream.    
+    
 This is a utility function.
 
 #### Parameters
@@ -278,8 +278,8 @@ Opens a file and returns the corresponding Stream.
 self
 
 ### openFile()
-Open a file and returns the resource stream.
-
+Open a file and returns the resource stream.    
+    
 This is a utility function.
 
 #### Parameters

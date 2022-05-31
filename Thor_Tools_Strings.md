@@ -10,10 +10,10 @@ Provides static methods to operate on strings.
 
 * [interpolate](#interpolate)() : 
 
-* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,    
 - otherwise : returns `''`.
 
-* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,    
 - otherwise : returns `''`.
 
 
@@ -23,10 +23,10 @@ Provides static methods to operate on strings.
 
 * [interpolate](#interpolate)() : 
 
-* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
+* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,    
 - otherwise : returns `''`.
 
-* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
+* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,    
 - otherwise : returns `''`.
 
 
@@ -59,7 +59,7 @@ string
 string
 
 ### prefix()
-- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
+- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,    
 - otherwise : returns `''`.
 
 #### Parameters
@@ -72,7 +72,7 @@ string
 string
 
 ### suffix()
-- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
+- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,    
 - otherwise : returns `''`.
 
 #### Parameters
@@ -114,7 +114,7 @@ string
 string
 
 ### prefix()
-- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
+- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,    
 - otherwise : returns `''`.
 
 #### Parameters
@@ -127,7 +127,7 @@ string
 string
 
 ### suffix()
-- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
+- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,    
 - otherwise : returns `''`.
 
 #### Parameters

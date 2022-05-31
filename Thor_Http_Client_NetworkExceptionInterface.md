@@ -2,16 +2,16 @@
 
 **Namesepace** : `Thor\Http\Client\NetworkExceptionInterface`
 
-Thrown when the request cannot be completed because of network issues.
-
-There is no response object as this exception is thrown when no response has been received.
-
+Thrown when the request cannot be completed because of network issues.    
+    
+There is no response object as this exception is thrown when no response has been received.    
+    
 Example: the target host name can not be resolved or the connection failed.
 
 ## Public methods
 
-* [getRequest](#getRequest)() : Returns the request.
-
+* [getRequest](#getRequest)() : Returns the request.    
+    
 The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 * [getMessage](#getMessage)() : 
@@ -34,8 +34,8 @@ The request object MAY be a different object from the one passed to ClientInterf
 ## Public methods
 
 ### getRequest()
-Returns the request.
-
+Returns the request.    
+    
 The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 #### Return type

@@ -2,11 +2,11 @@
 
 **Namesepace** : `Thor\Database\PdoExtension\PdoTransaction`
 
-A PdoRequester with transactions. The queries are only executed at this object destruction or when
-commit() is explicitly called.
-
-If $autoTransaction is set to false, it will not perform the queries at destruction but only with commit().
-
+A PdoRequester with transactions. The queries are only executed at this object destruction or when    
+commit() is explicitly called.    
+    
+If $autoTransaction is set to false, it will not perform the queries at destruction but only with commit().    
+    
 The DBMS MUST be compatible with transactions.
 
 ## Public methods

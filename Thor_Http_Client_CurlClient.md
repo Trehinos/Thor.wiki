@@ -6,8 +6,8 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 ## Static methods
 
-* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if value is a string,
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :    
+* ['Header: value'] if value is a string,    
 * ['Header: value1, value2...'] if value is an array.
 
 
@@ -21,8 +21,8 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 * [prepare](#prepare)() : Prepares a request to be sent with `execute()`.
 
-* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if value is a string,
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :    
+* ['Header: value'] if value is a string,    
 * ['Header: value1, value2...'] if value is an array.
 
 * [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client.
@@ -33,8 +33,8 @@ Provides an implementation of ClientInterface to send requests with Curl.
 ## Static methods
 
 ### toHeadersLines()
-Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if value is a string,
+Transforms a ['Header' => value] array to an array :    
+* ['Header: value'] if value is a string,    
 * ['Header: value1, value2...'] if value is an array.
 
 #### Parameters
@@ -85,8 +85,8 @@ Prepares a request to be sent with `execute()`.
 self
 
 ### toHeadersLines()
-Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if value is a string,
+Transforms a ['Header' => value] array to an array :    
+* ['Header: value'] if value is a string,    
 * ['Header: value1, value2...'] if value is an array.
 
 #### Parameters

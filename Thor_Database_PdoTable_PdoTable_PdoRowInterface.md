@@ -2,10 +2,10 @@
 
 **Namesepace** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
-Represents a class describing an SQL table.
-
-The class implementing this interface can then be used with CrudHelper or SchemaHelper.
-
+Represents a class describing an SQL table.    
+    
+The class implementing this interface can then be used with CrudHelper or SchemaHelper.    
+    
 Use PdoRowTrait, AbstractPdoRow or BasePdoRow to implement easily all methods and use with PdoTable\Attributes.
 
 ## Static methods
@@ -31,8 +31,8 @@ Use PdoRowTrait, AbstractPdoRow or BasePdoRow to implement easily all methods an
 
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
 
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.
-
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.    
+    
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 * [reset](#reset)() : Copy formerPrimary on primary array
@@ -113,8 +113,8 @@ PDOStatement::fetch().
 array
 
 ### fromPdoArray()
-This method hydrates the object from the $pdoArray array.
-
+This method hydrates the object from the $pdoArray array.    
+    
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters

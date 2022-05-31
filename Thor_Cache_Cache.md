@@ -2,15 +2,15 @@
 
 **Namesepace** : `Thor\Cache\Cache`
 
-This class represents a memory cache and a container.
-
-As this class never effectively persists data in persistent memory, it should not be used as is.
+This class represents a memory cache and a container.    
+    
+As this class never effectively persists data in persistent memory, it should not be used as is.    
 It can be used as a temporary memory.
 
 ## Public methods
 
-* [__construct](#__construct)() : Construct a memory cache.
-
+* [__construct](#__construct)() : Construct a memory cache.    
+    
 The container will be named "Memory Cache".
 
 * [get](#get)() : 
@@ -53,8 +53,8 @@ The container will be named "Memory Cache".
 ## Public methods
 
 ### __construct()
-Construct a memory cache.
-
+Construct a memory cache.    
+    
 The container will be named "Memory Cache".
 
 #### Parameters

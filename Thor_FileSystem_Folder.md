@@ -18,8 +18,8 @@ Static utilities to perform operations on folders.
 
 * [fileList](#fileList)() : 
 
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
-
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.    
+    
 Returns true if the folder is effectively deleted.
 
 
@@ -35,8 +35,8 @@ Returns true if the folder is effectively deleted.
 
 * [fileList](#fileList)() : 
 
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.
-
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.    
+    
 Returns true if the folder is effectively deleted.
 
 
@@ -118,8 +118,8 @@ void
 array
 
 ### removeIfEmpty()
-Removes a folder if it is empty.
-
+Removes a folder if it is empty.    
+    
 Returns true if the folder is effectively deleted.
 
 #### Parameters
@@ -198,8 +198,8 @@ void
 array
 
 ### removeIfEmpty()
-Removes a folder if it is empty.
-
+Removes a folder if it is empty.    
+    
 Returns true if the folder is effectively deleted.
 
 #### Parameters

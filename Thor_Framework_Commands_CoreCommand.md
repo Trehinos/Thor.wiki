@@ -2,12 +2,12 @@
 
 **Namesepace** : `Thor\Framework\Commands\CoreCommand`
 
-This Command class Contains main commands of Thor-Api commands :
-- clear/cache
-- clear/logs
-- core/setup
-- core/update
-- route/set
+This Command class Contains main commands of Thor-Api commands :    
+- clear/cache    
+- clear/logs    
+- core/setup    
+- core/update    
+- route/set    
 - route/list
 
 ## Static methods
@@ -43,12 +43,12 @@ This Command class Contains main commands of Thor-Api commands :
 
 * [error](#error)() : Displays an error and stops the execution of the program.
 
-* [usage](#usage)() : Display this command's usage.
-
+* [usage](#usage)() : Display this command's usage.    
+    
 Uses CliKernel->displayCommandUsage().
 
-* [help](#help)() : Display this command's help.
-
+* [help](#help)() : Display this command's help.    
+    
 Uses CliKernel->displayCommandDescription().
 
 
@@ -188,8 +188,8 @@ Displays an error and stops the execution of the program.
 never
 
 ### usage()
-Display this command's usage.
-
+Display this command's usage.    
+    
 Uses CliKernel->displayCommandUsage().
 
 #### Parameters
@@ -201,8 +201,8 @@ Uses CliKernel->displayCommandUsage().
 void
 
 ### help()
-Display this command's help.
-
+Display this command's help.    
+    
 Uses CliKernel->displayCommandDescription().
 
 #### Parameters

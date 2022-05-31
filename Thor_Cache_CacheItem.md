@@ -6,7 +6,7 @@ This class represent an element of a Thor\Cache\Cache object.
 
 ## Public methods
 
-* [__construct](#__construct)() : Constructs a new CacheItem.
+* [__construct](#__construct)() : Constructs a new CacheItem.    
 .
 
 * [expires](#expires)() : Returns false if this item can't expire.
@@ -21,7 +21,7 @@ This class represent an element of a Thor\Cache\Cache object.
 ## Public methods
 
 ### __construct()
-Constructs a new CacheItem.
+Constructs a new CacheItem.    
 .
 
 #### Parameters

@@ -2,14 +2,14 @@
 
 **Namesepace** : `Thor\Cli\CliKernel`
 
-This class is the Kernel launched by the `thor.php` entry point.
-
+This class is the Kernel launched by the `thor.php` entry point.    
+    
 It is made to run the command defined in `thor/res/static/commands.yml` and specified in the command line.
 
 ## Static methods
 
-* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.
-
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.    
+    
 An output file can be specified to catch echoes.
 
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
@@ -31,8 +31,8 @@ An output file can be specified to catch echoes.
 
 * [__construct](#__construct)() : Construct a CliKernel with database and commands configuration.
 
-* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.
-
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.    
+    
 An output file can be specified to catch echoes.
 
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
@@ -59,8 +59,8 @@ An output file can be specified to catch echoes.
 ## Static methods
 
 ### executeBackgroundProgram()
-Run the terminal command specified in the background.
-
+Run the terminal command specified in the background.    
+    
 An output file can be specified to catch echoes.
 
 #### Parameters
@@ -149,8 +149,8 @@ Construct a CliKernel with database and commands configuration.
 
 
 ### executeBackgroundProgram()
-Run the terminal command specified in the background.
-
+Run the terminal command specified in the background.    
+    
 An output file can be specified to catch echoes.
 
 #### Parameters

@@ -59,8 +59,8 @@ This extension of BaseUser gives a way to have an Identity stored in DB.
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.
-
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.    
+    
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 * [getPrimary](#getPrimary)() : 
@@ -305,8 +305,8 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
 
 ### fromPdoArray()
-This method hydrates the object from the $pdoArray array.
-
+This method hydrates the object from the $pdoArray array.    
+    
 If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters

@@ -12,90 +12,90 @@ A factory to create standard Responses.
 
 * [html](#html)() : Generates a custom HTML response.
 
-* [ok](#ok)() : 200 OK
-
+* [ok](#ok)() : 200 OK    
+    
 OK response but respond with no content.
 
-* [created](#created)() : 201 CREATED
-
+* [created](#created)() : 201 CREATED    
+    
 OK response, a resource has been created and the response will point it.
 
-* [accepted](#accepted)() : 202 ACCEPTED
-
-OK response but still processing.
-
+* [accepted](#accepted)() : 202 ACCEPTED    
+    
+OK response but still processing.    
+    
 The payload MAY describe the request's status and point a status monitor.
 
-* [noContent](#noContent)() : 204 NO CONTENT
-
+* [noContent](#noContent)() : 204 NO CONTENT    
+    
 OK response but respond with no content.
 
-* [resetContent](#resetContent)() : 205 RESET CONTENT
-
+* [resetContent](#resetContent)() : 205 RESET CONTENT    
+    
 OK response with no content but tell the user agent to reload the resource.
 
-* [moved](#moved)() : 301 MOVED PERMANENTLY
-
+* [moved](#moved)() : 301 MOVED PERMANENTLY    
+    
 The resource has been moved permanently with no guaranty on the method and body idempotence.
 
-* [found](#found)() : 302 FOUND
-
+* [found](#found)() : 302 FOUND    
+    
 Used for a temporary redirect with no guaranties on the method and body idempotence.
 
-* [seeOther](#seeOther)() : 303 SEE OTHER
-
-Used for redirection after a PUT or POST operation.
-
+* [seeOther](#seeOther)() : 303 SEE OTHER    
+    
+Used for redirection after a PUT or POST operation.    
+    
 Always redirect to a GET request.
 
-* [notModified](#notModified)() : 304 NOT MODIFIED
-
-The resource has not changed.
-
+* [notModified](#notModified)() : 304 NOT MODIFIED    
+    
+The resource has not changed.    
+    
 Always redirect to a GET request.
 
-* [temporaryRedirect](#temporaryRedirect)() : 307 TEMPORARY REDIRECT
-
+* [temporaryRedirect](#temporaryRedirect)() : 307 TEMPORARY REDIRECT    
+    
 Used for a temporary redirect with guaranties on the method and body idempotence.
 
-* [permanentRedirect](#permanentRedirect)() : 308 PERMANENT REDIRECT
-
+* [permanentRedirect](#permanentRedirect)() : 308 PERMANENT REDIRECT    
+    
 Used for a permanent redirect with guaranties on the method and body idempotence.
 
-* [badRequest](#badRequest)() : 400 BAD REQUEST
-
+* [badRequest](#badRequest)() : 400 BAD REQUEST    
+    
 Signal to the client that the request contains some client's errors (syntax, message, etc.)
 
-* [unauthorized](#unauthorized)() : 401 UNAUTHORIZED
-
+* [unauthorized](#unauthorized)() : 401 UNAUTHORIZED    
+    
 "Unauthenticated". MUST provide a way to authenticate.
 
-* [forbidden](#forbidden)() : 403 FORBIDDEN
-
+* [forbidden](#forbidden)() : 403 FORBIDDEN    
+    
 Signal to the client that the user has not the permission to access the resource.
 
-* [notFound](#notFound)() : 404 NOT FOUND
-
+* [notFound](#notFound)() : 404 NOT FOUND    
+    
 Signal to the client that the resource is not found at this Uri.
 
-* [methodNotAllowed](#methodNotAllowed)() : 405 METHOD NOT ALLOWED
-
+* [methodNotAllowed](#methodNotAllowed)() : 405 METHOD NOT ALLOWED    
+    
 Used to signal to a client that the request method is not valid for this resource.
 
-* [conflict](#conflict)() : 409 CONFLICT
-
+* [conflict](#conflict)() : 409 CONFLICT    
+    
 Used to signal to a client that the request generate conflict with the current state of the server.
 
-* [internalServerError](#internalServerError)() : 500 INTERNAL SERVER ERROR
-
+* [internalServerError](#internalServerError)() : 500 INTERNAL SERVER ERROR    
+    
 Indicates that the server encountered an unexpected condition.
 
-* [notImplemented](#notImplemented)() : 501 NOT IMPLEMENTED
-
+* [notImplemented](#notImplemented)() : 501 NOT IMPLEMENTED    
+    
 Indicates that the server does not support the functionality to fulfill the request.
 
-* [serviceUnavailable](#serviceUnavailable)() : 503 SERVICE UNAVAILABLE
-
+* [serviceUnavailable](#serviceUnavailable)() : 503 SERVICE UNAVAILABLE    
+    
 Indicates that the server is not ready to respond. The response MUST contain a Retry-After field.
 
 
@@ -107,90 +107,90 @@ Indicates that the server is not ready to respond. The response MUST contain a R
 
 * [html](#html)() : Generates a custom HTML response.
 
-* [ok](#ok)() : 200 OK
-
+* [ok](#ok)() : 200 OK    
+    
 OK response but respond with no content.
 
-* [created](#created)() : 201 CREATED
-
+* [created](#created)() : 201 CREATED    
+    
 OK response, a resource has been created and the response will point it.
 
-* [accepted](#accepted)() : 202 ACCEPTED
-
-OK response but still processing.
-
+* [accepted](#accepted)() : 202 ACCEPTED    
+    
+OK response but still processing.    
+    
 The payload MAY describe the request's status and point a status monitor.
 
-* [noContent](#noContent)() : 204 NO CONTENT
-
+* [noContent](#noContent)() : 204 NO CONTENT    
+    
 OK response but respond with no content.
 
-* [resetContent](#resetContent)() : 205 RESET CONTENT
-
+* [resetContent](#resetContent)() : 205 RESET CONTENT    
+    
 OK response with no content but tell the user agent to reload the resource.
 
-* [moved](#moved)() : 301 MOVED PERMANENTLY
-
+* [moved](#moved)() : 301 MOVED PERMANENTLY    
+    
 The resource has been moved permanently with no guaranty on the method and body idempotence.
 
-* [found](#found)() : 302 FOUND
-
+* [found](#found)() : 302 FOUND    
+    
 Used for a temporary redirect with no guaranties on the method and body idempotence.
 
-* [seeOther](#seeOther)() : 303 SEE OTHER
-
-Used for redirection after a PUT or POST operation.
-
+* [seeOther](#seeOther)() : 303 SEE OTHER    
+    
+Used for redirection after a PUT or POST operation.    
+    
 Always redirect to a GET request.
 
-* [notModified](#notModified)() : 304 NOT MODIFIED
-
-The resource has not changed.
-
+* [notModified](#notModified)() : 304 NOT MODIFIED    
+    
+The resource has not changed.    
+    
 Always redirect to a GET request.
 
-* [temporaryRedirect](#temporaryRedirect)() : 307 TEMPORARY REDIRECT
-
+* [temporaryRedirect](#temporaryRedirect)() : 307 TEMPORARY REDIRECT    
+    
 Used for a temporary redirect with guaranties on the method and body idempotence.
 
-* [permanentRedirect](#permanentRedirect)() : 308 PERMANENT REDIRECT
-
+* [permanentRedirect](#permanentRedirect)() : 308 PERMANENT REDIRECT    
+    
 Used for a permanent redirect with guaranties on the method and body idempotence.
 
-* [badRequest](#badRequest)() : 400 BAD REQUEST
-
+* [badRequest](#badRequest)() : 400 BAD REQUEST    
+    
 Signal to the client that the request contains some client's errors (syntax, message, etc.)
 
-* [unauthorized](#unauthorized)() : 401 UNAUTHORIZED
-
+* [unauthorized](#unauthorized)() : 401 UNAUTHORIZED    
+    
 "Unauthenticated". MUST provide a way to authenticate.
 
-* [forbidden](#forbidden)() : 403 FORBIDDEN
-
+* [forbidden](#forbidden)() : 403 FORBIDDEN    
+    
 Signal to the client that the user has not the permission to access the resource.
 
-* [notFound](#notFound)() : 404 NOT FOUND
-
+* [notFound](#notFound)() : 404 NOT FOUND    
+    
 Signal to the client that the resource is not found at this Uri.
 
-* [methodNotAllowed](#methodNotAllowed)() : 405 METHOD NOT ALLOWED
-
+* [methodNotAllowed](#methodNotAllowed)() : 405 METHOD NOT ALLOWED    
+    
 Used to signal to a client that the request method is not valid for this resource.
 
-* [conflict](#conflict)() : 409 CONFLICT
-
+* [conflict](#conflict)() : 409 CONFLICT    
+    
 Used to signal to a client that the request generate conflict with the current state of the server.
 
-* [internalServerError](#internalServerError)() : 500 INTERNAL SERVER ERROR
-
+* [internalServerError](#internalServerError)() : 500 INTERNAL SERVER ERROR    
+    
 Indicates that the server encountered an unexpected condition.
 
-* [notImplemented](#notImplemented)() : 501 NOT IMPLEMENTED
-
+* [notImplemented](#notImplemented)() : 501 NOT IMPLEMENTED    
+    
 Indicates that the server does not support the functionality to fulfill the request.
 
-* [serviceUnavailable](#serviceUnavailable)() : 503 SERVICE UNAVAILABLE
-
+* [serviceUnavailable](#serviceUnavailable)() : 503 SERVICE UNAVAILABLE    
+    
 Indicates that the server is not ready to respond. The response MUST contain a Retry-After field.
 
 
@@ -239,8 +239,8 @@ Generates a custom HTML response.
 Thor\Http\Response\Response
 
 ### ok()
-200 OK
-
+200 OK    
+    
 OK response but respond with no content.
 
 #### Parameters
@@ -253,8 +253,8 @@ OK response but respond with no content.
 Thor\Http\Response\Response
 
 ### created()
-201 CREATED
-
+201 CREATED    
+    
 OK response, a resource has been created and the response will point it.
 
 #### Parameters
@@ -268,10 +268,10 @@ OK response, a resource has been created and the response will point it.
 Thor\Http\Response\Response
 
 ### accepted()
-202 ACCEPTED
-
-OK response but still processing.
-
+202 ACCEPTED    
+    
+OK response but still processing.    
+    
 The payload MAY describe the request's status and point a status monitor.
 
 #### Parameters
@@ -283,8 +283,8 @@ The payload MAY describe the request's status and point a status monitor.
 Thor\Http\Response\Response
 
 ### noContent()
-204 NO CONTENT
-
+204 NO CONTENT    
+    
 OK response but respond with no content.
 
 #### Return type
@@ -292,8 +292,8 @@ OK response but respond with no content.
 Thor\Http\Response\Response
 
 ### resetContent()
-205 RESET CONTENT
-
+205 RESET CONTENT    
+    
 OK response with no content but tell the user agent to reload the resource.
 
 #### Return type
@@ -301,8 +301,8 @@ OK response with no content but tell the user agent to reload the resource.
 Thor\Http\Response\Response
 
 ### moved()
-301 MOVED PERMANENTLY
-
+301 MOVED PERMANENTLY    
+    
 The resource has been moved permanently with no guaranty on the method and body idempotence.
 
 #### Parameters
@@ -314,8 +314,8 @@ The resource has been moved permanently with no guaranty on the method and body 
 Thor\Http\Response\Response
 
 ### found()
-302 FOUND
-
+302 FOUND    
+    
 Used for a temporary redirect with no guaranties on the method and body idempotence.
 
 #### Parameters
@@ -327,10 +327,10 @@ Used for a temporary redirect with no guaranties on the method and body idempote
 Thor\Http\Response\Response
 
 ### seeOther()
-303 SEE OTHER
-
-Used for redirection after a PUT or POST operation.
-
+303 SEE OTHER    
+    
+Used for redirection after a PUT or POST operation.    
+    
 Always redirect to a GET request.
 
 #### Parameters
@@ -342,10 +342,10 @@ Always redirect to a GET request.
 Thor\Http\Response\Response
 
 ### notModified()
-304 NOT MODIFIED
-
-The resource has not changed.
-
+304 NOT MODIFIED    
+    
+The resource has not changed.    
+    
 Always redirect to a GET request.
 
 #### Parameters
@@ -362,8 +362,8 @@ Always redirect to a GET request.
 Thor\Http\Response\Response
 
 ### temporaryRedirect()
-307 TEMPORARY REDIRECT
-
+307 TEMPORARY REDIRECT    
+    
 Used for a temporary redirect with guaranties on the method and body idempotence.
 
 #### Parameters
@@ -375,8 +375,8 @@ Used for a temporary redirect with guaranties on the method and body idempotence
 Thor\Http\Response\Response
 
 ### permanentRedirect()
-308 PERMANENT REDIRECT
-
+308 PERMANENT REDIRECT    
+    
 Used for a permanent redirect with guaranties on the method and body idempotence.
 
 #### Parameters
@@ -388,8 +388,8 @@ Used for a permanent redirect with guaranties on the method and body idempotence
 Thor\Http\Response\Response
 
 ### badRequest()
-400 BAD REQUEST
-
+400 BAD REQUEST    
+    
 Signal to the client that the request contains some client's errors (syntax, message, etc.)
 
 #### Parameters
@@ -401,8 +401,8 @@ Signal to the client that the request contains some client's errors (syntax, mes
 Thor\Http\Response\Response
 
 ### unauthorized()
-401 UNAUTHORIZED
-
+401 UNAUTHORIZED    
+    
 "Unauthenticated". MUST provide a way to authenticate.
 
 #### Parameters
@@ -416,8 +416,8 @@ Thor\Http\Response\Response
 Thor\Http\Response\Response
 
 ### forbidden()
-403 FORBIDDEN
-
+403 FORBIDDEN    
+    
 Signal to the client that the user has not the permission to access the resource.
 
 #### Return type
@@ -425,8 +425,8 @@ Signal to the client that the user has not the permission to access the resource
 Thor\Http\Response\Response
 
 ### notFound()
-404 NOT FOUND
-
+404 NOT FOUND    
+    
 Signal to the client that the resource is not found at this Uri.
 
 #### Parameters
@@ -438,8 +438,8 @@ Signal to the client that the resource is not found at this Uri.
 Thor\Http\Response\Response
 
 ### methodNotAllowed()
-405 METHOD NOT ALLOWED
-
+405 METHOD NOT ALLOWED    
+    
 Used to signal to a client that the request method is not valid for this resource.
 
 #### Parameters
@@ -451,8 +451,8 @@ Used to signal to a client that the request method is not valid for this resourc
 Thor\Http\Response\Response
 
 ### conflict()
-409 CONFLICT
-
+409 CONFLICT    
+    
 Used to signal to a client that the request generate conflict with the current state of the server.
 
 #### Parameters
@@ -464,8 +464,8 @@ Used to signal to a client that the request generate conflict with the current s
 Thor\Http\Response\Response
 
 ### internalServerError()
-500 INTERNAL SERVER ERROR
-
+500 INTERNAL SERVER ERROR    
+    
 Indicates that the server encountered an unexpected condition.
 
 #### Parameters
@@ -477,8 +477,8 @@ Indicates that the server encountered an unexpected condition.
 Thor\Http\Response\Response
 
 ### notImplemented()
-501 NOT IMPLEMENTED
-
+501 NOT IMPLEMENTED    
+    
 Indicates that the server does not support the functionality to fulfill the request.
 
 #### Return type
@@ -486,8 +486,8 @@ Indicates that the server does not support the functionality to fulfill the requ
 Thor\Http\Response\Response
 
 ### serviceUnavailable()
-503 SERVICE UNAVAILABLE
-
+503 SERVICE UNAVAILABLE    
+    
 Indicates that the server is not ready to respond. The response MUST contain a Retry-After field.
 
 #### Parameters
@@ -544,8 +544,8 @@ Generates a custom HTML response.
 Thor\Http\Response\Response
 
 ### ok()
-200 OK
-
+200 OK    
+    
 OK response but respond with no content.
 
 #### Parameters
@@ -558,8 +558,8 @@ OK response but respond with no content.
 Thor\Http\Response\Response
 
 ### created()
-201 CREATED
-
+201 CREATED    
+    
 OK response, a resource has been created and the response will point it.
 
 #### Parameters
@@ -573,10 +573,10 @@ OK response, a resource has been created and the response will point it.
 Thor\Http\Response\Response
 
 ### accepted()
-202 ACCEPTED
-
-OK response but still processing.
-
+202 ACCEPTED    
+    
+OK response but still processing.    
+    
 The payload MAY describe the request's status and point a status monitor.
 
 #### Parameters
@@ -588,8 +588,8 @@ The payload MAY describe the request's status and point a status monitor.
 Thor\Http\Response\Response
 
 ### noContent()
-204 NO CONTENT
-
+204 NO CONTENT    
+    
 OK response but respond with no content.
 
 #### Return type
@@ -597,8 +597,8 @@ OK response but respond with no content.
 Thor\Http\Response\Response
 
 ### resetContent()
-205 RESET CONTENT
-
+205 RESET CONTENT    
+    
 OK response with no content but tell the user agent to reload the resource.
 
 #### Return type
@@ -606,8 +606,8 @@ OK response with no content but tell the user agent to reload the resource.
 Thor\Http\Response\Response
 
 ### moved()
-301 MOVED PERMANENTLY
-
+301 MOVED PERMANENTLY    
+    
 The resource has been moved permanently with no guaranty on the method and body idempotence.
 
 #### Parameters
@@ -619,8 +619,8 @@ The resource has been moved permanently with no guaranty on the method and body 
 Thor\Http\Response\Response
 
 ### found()
-302 FOUND
-
+302 FOUND    
+    
 Used for a temporary redirect with no guaranties on the method and body idempotence.
 
 #### Parameters
@@ -632,10 +632,10 @@ Used for a temporary redirect with no guaranties on the method and body idempote
 Thor\Http\Response\Response
 
 ### seeOther()
-303 SEE OTHER
-
-Used for redirection after a PUT or POST operation.
-
+303 SEE OTHER    
+    
+Used for redirection after a PUT or POST operation.    
+    
 Always redirect to a GET request.
 
 #### Parameters
@@ -647,10 +647,10 @@ Always redirect to a GET request.
 Thor\Http\Response\Response
 
 ### notModified()
-304 NOT MODIFIED
-
-The resource has not changed.
-
+304 NOT MODIFIED    
+    
+The resource has not changed.    
+    
 Always redirect to a GET request.
 
 #### Parameters
@@ -667,8 +667,8 @@ Always redirect to a GET request.
 Thor\Http\Response\Response
 
 ### temporaryRedirect()
-307 TEMPORARY REDIRECT
-
+307 TEMPORARY REDIRECT    
+    
 Used for a temporary redirect with guaranties on the method and body idempotence.
 
 #### Parameters
@@ -680,8 +680,8 @@ Used for a temporary redirect with guaranties on the method and body idempotence
 Thor\Http\Response\Response
 
 ### permanentRedirect()
-308 PERMANENT REDIRECT
-
+308 PERMANENT REDIRECT    
+    
 Used for a permanent redirect with guaranties on the method and body idempotence.
 
 #### Parameters
@@ -693,8 +693,8 @@ Used for a permanent redirect with guaranties on the method and body idempotence
 Thor\Http\Response\Response
 
 ### badRequest()
-400 BAD REQUEST
-
+400 BAD REQUEST    
+    
 Signal to the client that the request contains some client's errors (syntax, message, etc.)
 
 #### Parameters
@@ -706,8 +706,8 @@ Signal to the client that the request contains some client's errors (syntax, mes
 Thor\Http\Response\Response
 
 ### unauthorized()
-401 UNAUTHORIZED
-
+401 UNAUTHORIZED    
+    
 "Unauthenticated". MUST provide a way to authenticate.
 
 #### Parameters
@@ -721,8 +721,8 @@ Thor\Http\Response\Response
 Thor\Http\Response\Response
 
 ### forbidden()
-403 FORBIDDEN
-
+403 FORBIDDEN    
+    
 Signal to the client that the user has not the permission to access the resource.
 
 #### Return type
@@ -730,8 +730,8 @@ Signal to the client that the user has not the permission to access the resource
 Thor\Http\Response\Response
 
 ### notFound()
-404 NOT FOUND
-
+404 NOT FOUND    
+    
 Signal to the client that the resource is not found at this Uri.
 
 #### Parameters
@@ -743,8 +743,8 @@ Signal to the client that the resource is not found at this Uri.
 Thor\Http\Response\Response
 
 ### methodNotAllowed()
-405 METHOD NOT ALLOWED
-
+405 METHOD NOT ALLOWED    
+    
 Used to signal to a client that the request method is not valid for this resource.
 
 #### Parameters
@@ -756,8 +756,8 @@ Used to signal to a client that the request method is not valid for this resourc
 Thor\Http\Response\Response
 
 ### conflict()
-409 CONFLICT
-
+409 CONFLICT    
+    
 Used to signal to a client that the request generate conflict with the current state of the server.
 
 #### Parameters
@@ -769,8 +769,8 @@ Used to signal to a client that the request generate conflict with the current s
 Thor\Http\Response\Response
 
 ### internalServerError()
-500 INTERNAL SERVER ERROR
-
+500 INTERNAL SERVER ERROR    
+    
 Indicates that the server encountered an unexpected condition.
 
 #### Parameters
@@ -782,8 +782,8 @@ Indicates that the server encountered an unexpected condition.
 Thor\Http\Response\Response
 
 ### notImplemented()
-501 NOT IMPLEMENTED
-
+501 NOT IMPLEMENTED    
+    
 Indicates that the server does not support the functionality to fulfill the request.
 
 #### Return type
@@ -791,8 +791,8 @@ Indicates that the server does not support the functionality to fulfill the requ
 Thor\Http\Response\Response
 
 ### serviceUnavailable()
-503 SERVICE UNAVAILABLE
-
+503 SERVICE UNAVAILABLE    
+    
 Indicates that the server is not ready to respond. The response MUST contain a Retry-After field.
 
 #### Parameters

@@ -2,7 +2,7 @@
 
 **Namesepace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn`
 
-Describe a PdoColumn attribute. Use this attribute on a PdoRowInterface implementor
+Describe a PdoColumn attribute. Use this attribute on a PdoRowInterface implementor    
 to specify a column from which read and which to write data in the database.
 
 ## Public methods

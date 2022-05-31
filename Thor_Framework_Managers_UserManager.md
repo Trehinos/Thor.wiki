@@ -29,28 +29,28 @@ User manager class.
 
 * [createUser](#createUser)() : Creates a user with specified username and password and returns public ID.
 
-* [updateUser](#updateUser)() : Updates a user in the database from its public ID.
-
+* [updateUser](#updateUser)() : Updates a user in the database from its public ID.    
+    
 Returns `false` if the query fail or the user has not been persisted yet.
 
-* [setPassword](#setPassword)() : Sets the password of an existing user identified by the specified public ID.
-
+* [setPassword](#setPassword)() : Sets the password of an existing user identified by the specified public ID.    
+    
 Returns `false` if the query fail or the user has not been persisted yet.
 
-* [deleteOne](#deleteOne)() : Deletes a user from its public ID.
-
+* [deleteOne](#deleteOne)() : Deletes a user from its public ID.    
+    
 Returns `false` if the query fail or the user has not been persisted yet.
 
-* [getFromUsername](#getFromUsername)() : Gets a user from Database from its username.
-
+* [getFromUsername](#getFromUsername)() : Gets a user from Database from its username.    
+    
 Returns `null` if the user is not found.
 
-* [verifyUserPassword](#verifyUserPassword)() : Verify if the clear password specified corresponds the user found with the specified public ID.
-
+* [verifyUserPassword](#verifyUserPassword)() : Verify if the clear password specified corresponds the user found with the specified public ID.    
+    
 Returns true if it corresponds, false if not and null if the user is not found.
 
-* [getFromPublicId](#getFromPublicId)() : Gets a user from Database from its public ID.
-
+* [getFromPublicId](#getFromPublicId)() : Gets a user from Database from its public ID.    
+    
 Returns `null` if the user is not found.
 
 * [getUserCrud](#getUserCrud)() : Gets the CrudHelper of this manager.
@@ -150,8 +150,8 @@ Creates a user with specified username and password and returns public ID.
 string
 
 ### updateUser()
-Updates a user in the database from its public ID.
-
+Updates a user in the database from its public ID.    
+    
 Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
@@ -165,8 +165,8 @@ Returns `false` if the query fail or the user has not been persisted yet.
 bool
 
 ### setPassword()
-Sets the password of an existing user identified by the specified public ID.
-
+Sets the password of an existing user identified by the specified public ID.    
+    
 Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
@@ -179,8 +179,8 @@ Returns `false` if the query fail or the user has not been persisted yet.
 bool
 
 ### deleteOne()
-Deletes a user from its public ID.
-
+Deletes a user from its public ID.    
+    
 Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
@@ -192,8 +192,8 @@ Returns `false` if the query fail or the user has not been persisted yet.
 bool
 
 ### getFromUsername()
-Gets a user from Database from its username.
-
+Gets a user from Database from its username.    
+    
 Returns `null` if the user is not found.
 
 #### Parameters
@@ -205,8 +205,8 @@ Returns `null` if the user is not found.
 ?Thor\Framework\Security\DbUser
 
 ### verifyUserPassword()
-Verify if the clear password specified corresponds the user found with the specified public ID.
-
+Verify if the clear password specified corresponds the user found with the specified public ID.    
+    
 Returns true if it corresponds, false if not and null if the user is not found.
 
 #### Parameters
@@ -219,8 +219,8 @@ Returns true if it corresponds, false if not and null if the user is not found.
 ?bool
 
 ### getFromPublicId()
-Gets a user from Database from its public ID.
-
+Gets a user from Database from its public ID.    
+    
 Returns `null` if the user is not found.
 
 #### Parameters

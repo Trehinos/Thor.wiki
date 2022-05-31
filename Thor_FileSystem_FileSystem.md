@@ -24,12 +24,12 @@ Static utilities to control filesystem.
 
 * [chmod](#chmod)() : Sets a file's permissions.
 
-* [read](#read)() : Reads from a file.
+* [read](#read)() : Reads from a file.    
 Returns null if the file doesn't exist.
 
 * [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
 
-* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
+* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.    
 Returns null if no '.' is found.
 
 * [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
@@ -59,12 +59,12 @@ Returns null if no '.' is found.
 
 * [chmod](#chmod)() : Sets a file's permissions.
 
-* [read](#read)() : Reads from a file.
+* [read](#read)() : Reads from a file.    
 Returns null if the file doesn't exist.
 
 * [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
 
-* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
+* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.    
 Returns null if no '.' is found.
 
 * [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
@@ -180,7 +180,7 @@ Sets a file's permissions.
 bool
 
 ### read()
-Reads from a file.
+Reads from a file.    
 Returns null if the file doesn't exist.
 
 #### Parameters
@@ -204,7 +204,7 @@ Returns true if the file as the exact specified permissions.
 ?bool
 
 ### getExtension()
-Returns the last part of a (*.{ext}) string.
+Returns the last part of a (*.{ext}) string.    
 Returns null if no '.' is found.
 
 #### Parameters
@@ -363,7 +363,7 @@ Sets a file's permissions.
 bool
 
 ### read()
-Reads from a file.
+Reads from a file.    
 Returns null if the file doesn't exist.
 
 #### Parameters
@@ -387,7 +387,7 @@ Returns true if the file as the exact specified permissions.
 ?bool
 
 ### getExtension()
-Returns the last part of a (*.{ext}) string.
+Returns the last part of a (*.{ext}) string.    
 Returns null if no '.' is found.
 
 #### Parameters

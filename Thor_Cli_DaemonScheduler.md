@@ -2,8 +2,8 @@
 
 **Namesepace** : `Thor\Cli\DaemonScheduler`
 
-This class is the Kernel of thor daemons.
-
+This class is the Kernel of thor daemons.    
+    
 Its entry point is `thor/bin/daemon.php`.
 
 ## Static methods
@@ -21,8 +21,8 @@ Its entry point is `thor/bin/daemon.php`.
 
 * [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration.
 
-* [execute](#execute)() : Executed by the entry point `thor/bin/daemons.php`.
-
+* [execute](#execute)() : Executed by the entry point `thor/bin/daemons.php`.    
+    
 Usage : php thor/bin/daemons.php [daemonName]
 
 * [executeDaemon](#executeDaemon)() : Executes the specified daemon.
@@ -85,8 +85,8 @@ Creates the DaemonScheduler with the specified configuration.
 static
 
 ### execute()
-Executed by the entry point `thor/bin/daemons.php`.
-
+Executed by the entry point `thor/bin/daemons.php`.    
+    
 Usage : php thor/bin/daemons.php [daemonName]
 
 #### Return type

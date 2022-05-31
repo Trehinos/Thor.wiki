@@ -2,11 +2,11 @@
 
 **Namesepace** : `Thor\Framework\Commands\DaemonCommand`
 
-This Command contains all daemons related Thor-Api commands :
-- daemon/start
-- daemon/stop
-- damon/reset
-- daemon/status
+This Command contains all daemons related Thor-Api commands :    
+- daemon/start    
+- daemon/stop    
+- damon/reset    
+- daemon/status    
 - daemon/kill
 
 ## Static methods
@@ -38,12 +38,12 @@ This Command contains all daemons related Thor-Api commands :
 
 * [error](#error)() : Displays an error and stops the execution of the program.
 
-* [usage](#usage)() : Display this command's usage.
-
+* [usage](#usage)() : Display this command's usage.    
+    
 Uses CliKernel->displayCommandUsage().
 
-* [help](#help)() : Display this command's help.
-
+* [help](#help)() : Display this command's help.    
+    
 Uses CliKernel->displayCommandDescription().
 
 
@@ -169,8 +169,8 @@ Displays an error and stops the execution of the program.
 never
 
 ### usage()
-Display this command's usage.
-
+Display this command's usage.    
+    
 Uses CliKernel->displayCommandUsage().
 
 #### Parameters
@@ -182,8 +182,8 @@ Uses CliKernel->displayCommandUsage().
 void
 
 ### help()
-Display this command's help.
-
+Display this command's help.    
+    
 Uses CliKernel->displayCommandDescription().
 
 #### Parameters

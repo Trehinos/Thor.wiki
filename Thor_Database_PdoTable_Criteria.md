@@ -8,14 +8,14 @@ Describes a where SQL statement.
 
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria.
 
-* [compile](#compile)() : Static method to generate SQL without a Criteria instantiation.
-
-'fieldName' =>  ''  -> DIRECT VALUE
-
-'fieldName' => []  -> IN
-
-'and' => [[], []]
-
+* [compile](#compile)() : Static method to generate SQL without a Criteria instantiation.    
+    
+'fieldName' =>  ''  -> DIRECT VALUE    
+    
+'fieldName' => []  -> IN    
+    
+'and' => [[], []]    
+    
 'or' => [[], []]
 
 * [parseValue](#parseValue)() : 
@@ -23,51 +23,51 @@ Describes a where SQL statement.
 
 ## Public methods
 
-* [__construct](#__construct)() : **An example of criteria** :
-
-['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]
-
-
-'fieldName' => value  -> DIRECT VALUE
-
-'fieldName' => []  -> IN
-
-'and' => [[], []]
-
-'or' => [[], []]
-
-value can be prefixed by one of these operators :
-
-=, !=, <>, >=, <=, >, <
-
-% (LIKE '%value%')
-
-!% (NOT LIKE '%value%')
-
-%* (LIKE '%value')
-
-*% (LIKE 'value%')
-
-if value === null, it will be 'IS NULL' in the SQL statement.
-
-if value === '!', it will be 'IS NOT NULL' in the SQL statement.
-
-if is_array(value), it will generate an IN statement.
-
+* [__construct](#__construct)() : **An example of criteria** :    
+    
+['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]    
+    
+    
+'fieldName' => value  -> DIRECT VALUE    
+    
+'fieldName' => []  -> IN    
+    
+'and' => [[], []]    
+    
+'or' => [[], []]    
+    
+value can be prefixed by one of these operators :    
+    
+=, !=, <>, >=, <=, >, <    
+    
+% (LIKE '%value%')    
+    
+!% (NOT LIKE '%value%')    
+    
+%* (LIKE '%value')    
+    
+*% (LIKE 'value%')    
+    
+if value === null, it will be 'IS NULL' in the SQL statement.    
+    
+if value === '!', it will be 'IS NOT NULL' in the SQL statement.    
+    
+if is_array(value), it will generate an IN statement.    
+    
 Write '=operator' to test the equality with one of these special operators.
 
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria.
 
 * [getSql](#getSql)() : Get the SQL statement. Without "WHERE".
 
-* [compile](#compile)() : Static method to generate SQL without a Criteria instantiation.
-
-'fieldName' =>  ''  -> DIRECT VALUE
-
-'fieldName' => []  -> IN
-
-'and' => [[], []]
-
+* [compile](#compile)() : Static method to generate SQL without a Criteria instantiation.    
+    
+'fieldName' =>  ''  -> DIRECT VALUE    
+    
+'fieldName' => []  -> IN    
+    
+'and' => [[], []]    
+    
 'or' => [[], []]
 
 * [getParams](#getParams)() : Returns the parameters of the SQL statement.
@@ -87,14 +87,14 @@ Returns a WHERE statement for the specified Criteria.
 string
 
 ### compile()
-Static method to generate SQL without a Criteria instantiation.
-
-'fieldName' =>  ''  -> DIRECT VALUE
-
-'fieldName' => []  -> IN
-
-'and' => [[], []]
-
+Static method to generate SQL without a Criteria instantiation.    
+    
+'fieldName' =>  ''  -> DIRECT VALUE    
+    
+'fieldName' => []  -> IN    
+    
+'and' => [[], []]    
+    
 'or' => [[], []]
 
 #### Parameters
@@ -121,37 +121,37 @@ array
 ## Public methods
 
 ### __construct()
-**An example of criteria** :
-
-['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]
-
-
-'fieldName' => value  -> DIRECT VALUE
-
-'fieldName' => []  -> IN
-
-'and' => [[], []]
-
-'or' => [[], []]
-
-value can be prefixed by one of these operators :
-
-=, !=, <>, >=, <=, >, <
-
-% (LIKE '%value%')
-
-!% (NOT LIKE '%value%')
-
-%* (LIKE '%value')
-
-*% (LIKE 'value%')
-
-if value === null, it will be 'IS NULL' in the SQL statement.
-
-if value === '!', it will be 'IS NOT NULL' in the SQL statement.
-
-if is_array(value), it will generate an IN statement.
-
+**An example of criteria** :    
+    
+['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]    
+    
+    
+'fieldName' => value  -> DIRECT VALUE    
+    
+'fieldName' => []  -> IN    
+    
+'and' => [[], []]    
+    
+'or' => [[], []]    
+    
+value can be prefixed by one of these operators :    
+    
+=, !=, <>, >=, <=, >, <    
+    
+% (LIKE '%value%')    
+    
+!% (NOT LIKE '%value%')    
+    
+%* (LIKE '%value')    
+    
+*% (LIKE 'value%')    
+    
+if value === null, it will be 'IS NULL' in the SQL statement.    
+    
+if value === '!', it will be 'IS NOT NULL' in the SQL statement.    
+    
+if is_array(value), it will generate an IN statement.    
+    
 Write '=operator' to test the equality with one of these special operators.
 
 #### Parameters
@@ -182,14 +182,14 @@ Get the SQL statement. Without "WHERE".
 string
 
 ### compile()
-Static method to generate SQL without a Criteria instantiation.
-
-'fieldName' =>  ''  -> DIRECT VALUE
-
-'fieldName' => []  -> IN
-
-'and' => [[], []]
-
+Static method to generate SQL without a Criteria instantiation.    
+    
+'fieldName' =>  ''  -> DIRECT VALUE    
+    
+'fieldName' => []  -> IN    
+    
+'and' => [[], []]    
+    
 'or' => [[], []]
 
 #### Parameters

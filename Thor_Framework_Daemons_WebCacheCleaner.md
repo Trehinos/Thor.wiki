@@ -6,8 +6,8 @@
 
 ## Static methods
 
-* [instantiate](#instantiate)() : Instantiate a Daemon from an array.
-
+* [instantiate](#instantiate)() : Instantiate a Daemon from an array.    
+    
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 
@@ -17,16 +17,16 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 * [__construct](#__construct)() : Construct a new Daemon.
 
-* [instantiate](#instantiate)() : Instantiate a Daemon from an array.
-
+* [instantiate](#instantiate)() : Instantiate a Daemon from an array.    
+    
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 * [getName](#getName)() : Returns the daemon name (MUST match the filename)
 
 * [getPeriodicity](#getPeriodicity)() : Get daemon periodicity.
 
-* [isActive](#isActive)() : Returns true if it is active.
-
+* [isActive](#isActive)() : Returns true if it is active.    
+    
 A daemon is active if it is enabled and during it's activation period.
 
 * [isNowRunnable](#isNowRunnable)() : Returns true if it is active and lastTime + periodicity > now.
@@ -37,17 +37,17 @@ A daemon is active if it is enabled and during it's activation period.
 
 * [getEndToday](#getEndToday)() : Gets the end of the active period of the daemon today.
 
-* [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable.
-
-In case of a Throwable is caught, it writes it in the state file
+* [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable.    
+    
+In case of a Throwable is caught, it writes it in the state file    
 and throws it again.
 
 
 ## Static methods
 
 ### instantiate()
-Instantiate a Daemon from an array.
-
+Instantiate a Daemon from an array.    
+    
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 #### Parameters
@@ -84,8 +84,8 @@ Construct a new Daemon.
 
 
 ### instantiate()
-Instantiate a Daemon from an array.
-
+Instantiate a Daemon from an array.    
+    
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 #### Parameters
@@ -111,8 +111,8 @@ Get daemon periodicity.
 int
 
 ### isActive()
-Returns true if it is active.
-
+Returns true if it is active.    
+    
 A daemon is active if it is enabled and during it's activation period.
 
 #### Return type
@@ -152,9 +152,9 @@ Gets the end of the active period of the daemon today.
 DateTime
 
 ### executeIfRunnable()
-Execute the daemon if it is runnable.
-
-In case of a Throwable is caught, it writes it in the state file
+Execute the daemon if it is runnable.    
+    
+In case of a Throwable is caught, it writes it in the state file    
 and throws it again.
 
 #### Parameters

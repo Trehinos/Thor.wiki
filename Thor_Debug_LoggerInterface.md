@@ -2,45 +2,45 @@
 
 **Namesepace** : `Thor\Debug\LoggerInterface`
 
-Describes a logger instance.
-
-The message MUST be a string or object implementing __toString().
-
-The message MAY contain placeholders in the form: {foo} where foo
-will be replaced by the context data in key "foo".
-
-The context array can contain arbitrary data, the only assumption that
-can be made by implementors is that if an Exception instance is given
-to produce a stack trace, it MUST be in a key named "exception".
-
-See https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md
+Describes a logger instance.    
+    
+The message MUST be a string or object implementing __toString().    
+    
+The message MAY contain placeholders in the form: {foo} where foo    
+will be replaced by the context data in key "foo".    
+    
+The context array can contain arbitrary data, the only assumption that    
+can be made by implementors is that if an Exception instance is given    
+to produce a stack trace, it MUST be in a key named "exception".    
+    
+See https://github.com/php-fig/fig-standards/blob/master/accepted/PSR-3-logger-interface.md    
 for the full interface specification.
 
 ## Public methods
 
 * [emergency](#emergency)() : System is unusable.
 
-* [alert](#alert)() : Action must be taken immediately.
-
-Example: Entire website down, database unavailable, etc. This should
+* [alert](#alert)() : Action must be taken immediately.    
+    
+Example: Entire website down, database unavailable, etc. This should    
 trigger the SMS alerts and wake you up.
 
-* [critical](#critical)() : Critical conditions.
-
+* [critical](#critical)() : Critical conditions.    
+    
 Example: Application component unavailable, unexpected exception.
 
-* [error](#error)() : Runtime errors that do not require immediate action but should typically
+* [error](#error)() : Runtime errors that do not require immediate action but should typically    
 be logged and monitored.
 
-* [warning](#warning)() : Exceptional occurrences that are not errors.
-
-Example: Use of deprecated APIs, poor use of an API, undesirable things
+* [warning](#warning)() : Exceptional occurrences that are not errors.    
+    
+Example: Use of deprecated APIs, poor use of an API, undesirable things    
 that are not necessarily wrong.
 
 * [notice](#notice)() : Normal but significant events.
 
-* [info](#info)() : Interesting events.
-
+* [info](#info)() : Interesting events.    
+    
 Example: User logs in, SQL logs.
 
 * [debug](#debug)() : Detailed debug information.
@@ -63,9 +63,9 @@ System is unusable.
 void
 
 ### alert()
-Action must be taken immediately.
-
-Example: Entire website down, database unavailable, etc. This should
+Action must be taken immediately.    
+    
+Example: Entire website down, database unavailable, etc. This should    
 trigger the SMS alerts and wake you up.
 
 #### Parameters
@@ -78,8 +78,8 @@ trigger the SMS alerts and wake you up.
 void
 
 ### critical()
-Critical conditions.
-
+Critical conditions.    
+    
 Example: Application component unavailable, unexpected exception.
 
 #### Parameters
@@ -92,7 +92,7 @@ Example: Application component unavailable, unexpected exception.
 void
 
 ### error()
-Runtime errors that do not require immediate action but should typically
+Runtime errors that do not require immediate action but should typically    
 be logged and monitored.
 
 #### Parameters
@@ -105,9 +105,9 @@ be logged and monitored.
 void
 
 ### warning()
-Exceptional occurrences that are not errors.
-
-Example: Use of deprecated APIs, poor use of an API, undesirable things
+Exceptional occurrences that are not errors.    
+    
+Example: Use of deprecated APIs, poor use of an API, undesirable things    
 that are not necessarily wrong.
 
 #### Parameters
@@ -132,8 +132,8 @@ Normal but significant events.
 void
 
 ### info()
-Interesting events.
-
+Interesting events.    
+    
 Example: User logs in, SQL logs.
 
 #### Parameters

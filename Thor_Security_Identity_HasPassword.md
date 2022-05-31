@@ -8,8 +8,8 @@
 
 * [hasPassword](#hasPassword)() : Return true if this identity has a password.
 
-* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this identity's password.
-
+* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this identity's password.    
+    
 If hasPassword() === false, this method MUST return true.
 
 
@@ -23,8 +23,8 @@ Return true if this identity has a password.
 bool
 
 ### isPassword()
-Returns true if the specified clear password correspond this identity's password.
-
+Returns true if the specified clear password correspond this identity's password.    
+    
 If hasPassword() === false, this method MUST return true.
 
 #### Parameters

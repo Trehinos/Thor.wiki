@@ -12,10 +12,10 @@ Common operations on session with an autostart.
 
 * [start](#start)() : Starts a session if not started. If $regenerateId is true, it creates a new session ID.
 
-* [delete](#delete)() : Deletes all data in session, commit, and delete the session cookie.
+* [delete](#delete)() : Deletes all data in session, commit, and delete the session cookie.    
 Then start a session with a new ID.
 
-* [clear](#clear)() : Clears the current session.
+* [clear](#clear)() : Clears the current session.    
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
 * [commit](#commit)() : Writes changes in SESSION and terminate the session.
@@ -24,8 +24,8 @@ Does not invalidate the cookie, so a start() may retrieve the original data.
 
 * [write](#write)() : Sets an element in session
 
-* [read](#read)() : Reads an element from session.
-
+* [read](#read)() : Reads an element from session.    
+    
 Returns $default if the element is not found.
 
 
@@ -37,10 +37,10 @@ Returns $default if the element is not found.
 
 * [start](#start)() : Starts a session if not started. If $regenerateId is true, it creates a new session ID.
 
-* [delete](#delete)() : Deletes all data in session, commit, and delete the session cookie.
+* [delete](#delete)() : Deletes all data in session, commit, and delete the session cookie.    
 Then start a session with a new ID.
 
-* [clear](#clear)() : Clears the current session.
+* [clear](#clear)() : Clears the current session.    
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
 * [commit](#commit)() : Writes changes in SESSION and terminate the session.
@@ -49,8 +49,8 @@ Does not invalidate the cookie, so a start() may retrieve the original data.
 
 * [write](#write)() : Sets an element in session
 
-* [read](#read)() : Reads an element from session.
-
+* [read](#read)() : Reads an element from session.    
+    
 Returns $default if the element is not found.
 
 
@@ -82,7 +82,7 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 void
 
 ### delete()
-Deletes all data in session, commit, and delete the session cookie.
+Deletes all data in session, commit, and delete the session cookie.    
 Then start a session with a new ID.
 
 #### Return type
@@ -90,7 +90,7 @@ Then start a session with a new ID.
 void
 
 ### clear()
-Clears the current session.
+Clears the current session.    
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
 #### Return type
@@ -128,8 +128,8 @@ Sets an element in session
 void
 
 ### read()
-Reads an element from session.
-
+Reads an element from session.    
+    
 Returns $default if the element is not found.
 
 #### Parameters
@@ -170,7 +170,7 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 void
 
 ### delete()
-Deletes all data in session, commit, and delete the session cookie.
+Deletes all data in session, commit, and delete the session cookie.    
 Then start a session with a new ID.
 
 #### Return type
@@ -178,7 +178,7 @@ Then start a session with a new ID.
 void
 
 ### clear()
-Clears the current session.
+Clears the current session.    
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
 #### Return type
@@ -216,8 +216,8 @@ Sets an element in session
 void
 
 ### read()
-Reads an element from session.
-
+Reads an element from session.    
+    
 Returns $default if the element is not found.
 
 #### Parameters

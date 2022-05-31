@@ -2,7 +2,7 @@
 
 **Namesepace** : `Thor\Debug\Logger`
 
-Logger class for Thor.
+Logger class for Thor.    
 Provides a static context to have a unique global Logger object.
 
 ## Static methods
@@ -11,7 +11,7 @@ Provides a static context to have a unique global Logger object.
 
 * [getLogLevel](#getLogLevel)() : 
 
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
+* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.    
 The details are written with the LogLevel::DEBUG level.
 
 * [write](#write)() : Writes a message with the static Logger.
@@ -29,7 +29,7 @@ The details are written with the LogLevel::DEBUG level.
 
 * [getLogLevel](#getLogLevel)() : 
 
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
+* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.    
 The details are written with the LogLevel::DEBUG level.
 
 * [write](#write)() : Writes a message with the static Logger.
@@ -80,7 +80,7 @@ self
 Thor\Debug\LogLevel
 
 ### logThrowable()
-Logs a Throwable : the message is written with an LogLevel::ERROR level.
+Logs a Throwable : the message is written with an LogLevel::ERROR level.    
 The details are written with the LogLevel::DEBUG level.
 
 #### Parameters
@@ -169,7 +169,7 @@ self
 Thor\Debug\LogLevel
 
 ### logThrowable()
-Logs a Throwable : the message is written with an LogLevel::ERROR level.
+Logs a Throwable : the message is written with an LogLevel::ERROR level.    
 The details are written with the LogLevel::DEBUG level.
 
 #### Parameters

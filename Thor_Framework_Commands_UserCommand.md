@@ -2,10 +2,10 @@
 
 **Namesepace** : `Thor\Framework\Commands\UserCommand`
 
-This Command contains user management Thor-Api commands :
-- user/create
-- user/edit
-- user/delete
+This Command contains user management Thor-Api commands :    
+- user/create    
+- user/edit    
+- user/delete    
 - user/list
 
 ## Static methods
@@ -35,12 +35,12 @@ This Command contains user management Thor-Api commands :
 
 * [error](#error)() : Displays an error and stops the execution of the program.
 
-* [usage](#usage)() : Display this command's usage.
-
+* [usage](#usage)() : Display this command's usage.    
+    
 Uses CliKernel->displayCommandUsage().
 
-* [help](#help)() : Display this command's help.
-
+* [help](#help)() : Display this command's help.    
+    
 Uses CliKernel->displayCommandDescription().
 
 
@@ -163,8 +163,8 @@ Displays an error and stops the execution of the program.
 never
 
 ### usage()
-Display this command's usage.
-
+Display this command's usage.    
+    
 Uses CliKernel->displayCommandUsage().
 
 #### Parameters
@@ -176,8 +176,8 @@ Uses CliKernel->displayCommandUsage().
 void
 
 ### help()
-Display this command's help.
-
+Display this command's help.    
+    
 Uses CliKernel->displayCommandDescription().
 
 #### Parameters

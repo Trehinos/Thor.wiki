@@ -2,13 +2,13 @@
 
 **Namesepace** : `Thor\Framework\Factories\Configurations`
 
-This class loads configuration files from thor/res/{static/config}/*yml files
+This class loads configuration files from thor/res/{static/config}/*yml files    
 and keep their in memory accessible statically.
 
 ## Static methods
 
-* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.
-
+* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.    
+    
 If no filename is given, loads all daemons configurations.
 
 * [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
@@ -22,8 +22,8 @@ If no filename is given, loads all daemons configurations.
 
 ## Public methods
 
-* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.
-
+* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.    
+    
 If no filename is given, loads all daemons configurations.
 
 * [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
@@ -38,8 +38,8 @@ If no filename is given, loads all daemons configurations.
 ## Static methods
 
 ### getDaemonsConfig()
-Gets the configuration of a daemon.
-
+Gets the configuration of a daemon.    
+    
 If no filename is given, loads all daemons configurations.
 
 #### Parameters
@@ -82,8 +82,8 @@ Thor\Configuration\Configuration
 ## Public methods
 
 ### getDaemonsConfig()
-Gets the configuration of a daemon.
-
+Gets the configuration of a daemon.    
+    
 If no filename is given, loads all daemons configurations.
 
 #### Parameters

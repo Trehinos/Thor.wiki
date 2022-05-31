@@ -14,12 +14,12 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 
 * [getRouter](#getRouter)() : Gets the router of this server.
 
-* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
-
+* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
-* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.
-
+* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
 * [getPdos](#getPdos)() : Gets the PdoCollection.
@@ -39,12 +39,12 @@ If no PdoHandler is found, returns `null`.
 
 ## Protected methods
 
-* [route](#route)() : Uses the router to return the Route corresponding the $request Request.
-
-Returns `false` if the HttpMethod is invalid.
-The route will be retrievable from outside context with `$server->getRouter()->errorRoute`.
-
-Returns `null` if no Route was found for this request.
+* [route](#route)() : Uses the router to return the Route corresponding the $request Request.    
+    
+Returns `false` if the HttpMethod is invalid.    
+The route will be retrievable from outside context with `$server->getRouter()->errorRoute`.    
+    
+Returns `null` if no Route was found for this request.    
 In this case, `$server->getRouter()->errorRoute` stays null.
 
 
@@ -90,8 +90,8 @@ Gets the router of this server.
 Thor\Http\Routing\Router
 
 ### getRequester()
-Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
-
+Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
 #### Parameters
@@ -103,8 +103,8 @@ If no PdoHandler is found, returns `null`.
 ?Thor\Database\PdoExtension\PdoRequester
 
 ### getHandler()
-Gets the handler from $name in this server's PdoCollection.
-
+Gets the handler from $name in this server's PdoCollection.    
+    
 If no PdoHandler is found, returns `null`.
 
 #### Parameters
@@ -190,12 +190,12 @@ Thor\Http\UriInterface
 ## Protected methods
 
 ### route()
-Uses the router to return the Route corresponding the $request Request.
-
-Returns `false` if the HttpMethod is invalid.
-The route will be retrievable from outside context with `$server->getRouter()->errorRoute`.
-
-Returns `null` if no Route was found for this request.
+Uses the router to return the Route corresponding the $request Request.    
+    
+Returns `false` if the HttpMethod is invalid.    
+The route will be retrievable from outside context with `$server->getRouter()->errorRoute`.    
+    
+Returns `null` if no Route was found for this request.    
 In this case, `$server->getRouter()->errorRoute` stays null.
 
 #### Parameters

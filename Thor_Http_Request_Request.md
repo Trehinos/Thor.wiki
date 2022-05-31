@@ -2,8 +2,8 @@
 
 **Namesepace** : `Thor\Http\Request\Request`
 
-Describes a base HTTP Request.
-
+Describes a base HTTP Request.    
+    
 This class is not attended to be instantiated directly in any project.
 
 ## Static methods

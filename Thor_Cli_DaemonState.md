@@ -10,11 +10,11 @@ Represents the current state of a Thor daemon.
 
 * [getFileName](#getFileName)() : Gets the configuration filepath of the daemon bound with this state object.
 
-* [getPid](#getPid)() : Gets system PID of the daemon. Returns null if the daemon is not running.
-
+* [getPid](#getPid)() : Gets system PID of the daemon. Returns null if the daemon is not running.    
+    
 The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
 
-* [setPid](#setPid)() : Sets the system PID. It does not **change** the PID :
+* [setPid](#setPid)() : Sets the system PID. It does not **change** the PID :    
 this method is used to update the daemon state.
 
 * [load](#load)() : Loads the current state of the daemon from state file.
@@ -25,8 +25,8 @@ this method is used to update the daemon state.
 
 * [getError](#getError)() : Gets the last error of this daemon.
 
-* [setRunning](#setRunning)() : Sets the running state of the daemon.
-
+* [setRunning](#setRunning)() : Sets the running state of the daemon.    
+    
 If set to true, the lastRun field will also be set.
 
 * [isRunning](#isRunning)() : Returns true if the daemon is now running.
@@ -61,8 +61,8 @@ Gets the configuration filepath of the daemon bound with this state object.
 string
 
 ### getPid()
-Gets system PID of the daemon. Returns null if the daemon is not running.
-
+Gets system PID of the daemon. Returns null if the daemon is not running.    
+    
 The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
 
 #### Return type
@@ -70,7 +70,7 @@ The PID is loaded from the state file at load(), this value can be outdated at t
 ?string
 
 ### setPid()
-Sets the system PID. It does not **change** the PID :
+Sets the system PID. It does not **change** the PID :    
 this method is used to update the daemon state.
 
 #### Parameters
@@ -114,8 +114,8 @@ Gets the last error of this daemon.
 ?string
 
 ### setRunning()
-Sets the running state of the daemon.
-
+Sets the running state of the daemon.    
+    
 If set to true, the lastRun field will also be set.
 
 #### Parameters

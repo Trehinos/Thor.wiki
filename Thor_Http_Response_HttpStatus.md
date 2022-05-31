@@ -2,8 +2,8 @@
 
 **Namesepace** : `Thor\Http\Response\HttpStatus`
 
-Defines an HTTP status code.
-
+Defines an HTTP status code.    
+    
 Every valid HTTP status code defined by the IANA is declared in this enumeration.
 
 ## Cases

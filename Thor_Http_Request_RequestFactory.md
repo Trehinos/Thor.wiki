@@ -8,10 +8,10 @@
 
 * [get](#get)() : 
 
-* [http11Request](#http11Request)() : Performs a Request::create() with some default headers
-
-
-Host: $uri->getHost()
+* [http11Request](#http11Request)() : Performs a Request::create() with some default headers    
+    
+    
+Host: $uri->getHost()    
 Content-length: strlen($data)
 
 * [head](#head)() : 
@@ -33,10 +33,10 @@ Content-length: strlen($data)
 
 * [get](#get)() : 
 
-* [http11Request](#http11Request)() : Performs a Request::create() with some default headers
-
-
-Host: $uri->getHost()
+* [http11Request](#http11Request)() : Performs a Request::create() with some default headers    
+    
+    
+Host: $uri->getHost()    
 Content-length: strlen($data)
 
 * [head](#head)() : 
@@ -69,10 +69,10 @@ Content-length: strlen($data)
 Thor\Http\Request\Request
 
 ### http11Request()
-Performs a Request::create() with some default headers
-
-
-Host: $uri->getHost()
+Performs a Request::create() with some default headers    
+    
+    
+Host: $uri->getHost()    
 Content-length: strlen($data)
 
 #### Parameters
@@ -194,10 +194,10 @@ Thor\Http\Request\Request
 Thor\Http\Request\Request
 
 ### http11Request()
-Performs a Request::create() with some default headers
-
-
-Host: $uri->getHost()
+Performs a Request::create() with some default headers    
+    
+    
+Host: $uri->getHost()    
 Content-length: strlen($data)
 
 #### Parameters

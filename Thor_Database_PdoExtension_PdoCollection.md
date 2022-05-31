@@ -21,12 +21,12 @@ Holds a collection of PdoHandlers.
 
 * [__construct](#__construct)() : 
 
-* [add](#add)() : Adds a new PdoHandler in the collection.
-
+* [add](#add)() : Adds a new PdoHandler in the collection.    
+    
 Fluent method.
 
-* [get](#get)() : Gets a PdoHandler from its name.
-
+* [get](#get)() : Gets a PdoHandler from its name.    
+    
 If the PdoHandler is not found in the collection, this method returns null.
 
 * [all](#all)() : Gets all PdoHandlers in this collection.
@@ -252,8 +252,8 @@ static
 
 
 ### add()
-Adds a new PdoHandler in the collection.
-
+Adds a new PdoHandler in the collection.    
+    
 Fluent method.
 
 #### Parameters
@@ -266,8 +266,8 @@ Fluent method.
 self
 
 ### get()
-Gets a PdoHandler from its name.
-
+Gets a PdoHandler from its name.    
+    
 If the PdoHandler is not found in the collection, this method returns null.
 
 #### Parameters

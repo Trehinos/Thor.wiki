@@ -2,14 +2,14 @@
 
 **Namesepace** : `Thor\Web\WebKernel`
 
-WebKernel of Thor. It is by default instantiated with the `index.php` entry point.
-
+WebKernel of Thor. It is by default instantiated with the `index.php` entry point.    
+    
 Works like the HttpKernel but with a WebServer instead of HttpServer.
 
 ## Static methods
 
-* [create](#create)() : This function return a new kernel.
-
+* [create](#create)() : This function return a new kernel.    
+    
 It loads the configuration files and use it to instantiate the Kernel.
 
 * [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
@@ -21,8 +21,8 @@ It loads the configuration files and use it to instantiate the Kernel.
 
 * [__construct](#__construct)() : 
 
-* [create](#create)() : This function return a new kernel.
-
+* [create](#create)() : This function return a new kernel.    
+    
 It loads the configuration files and use it to instantiate the Kernel.
 
 * [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
@@ -31,9 +31,9 @@ It loads the configuration files and use it to instantiate the Kernel.
 
 * [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context.
 
-* [execute](#execute)() : This method executes the HttpKernel :
-1. Load a ServerRequestInterface from the globals,
-2. Let the HttpServer handle it (security, controller, etc),
+* [execute](#execute)() : This method executes the HttpKernel :    
+1. Load a ServerRequestInterface from the globals,    
+2. Let the HttpServer handle it (security, controller, etc),    
 3. Uses the returned ResponseInterface to send the response.
 
 
@@ -47,8 +47,8 @@ It loads the configuration files and use it to instantiate the Kernel.
 ## Static methods
 
 ### create()
-This function return a new kernel.
-
+This function return a new kernel.    
+    
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type
@@ -88,8 +88,8 @@ void
 
 
 ### create()
-This function return a new kernel.
-
+This function return a new kernel.    
+    
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type
@@ -126,9 +126,9 @@ This function exit the program if PHP is run from Cli context.
 void
 
 ### execute()
-This method executes the HttpKernel :
-1. Load a ServerRequestInterface from the globals,
-2. Let the HttpServer handle it (security, controller, etc),
+This method executes the HttpKernel :    
+1. Load a ServerRequestInterface from the globals,    
+2. Let the HttpServer handle it (security, controller, etc),    
 3. Uses the returned ResponseInterface to send the response.
 
 #### Return type

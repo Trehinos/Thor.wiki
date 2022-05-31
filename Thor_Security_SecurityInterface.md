@@ -12,8 +12,8 @@ Interface of a Security context of Thor.
 
 * [getProvider](#getProvider)() : Gets the provider of this context.
 
-* [protect](#protect)() : Protect the server from a Request.
-
+* [protect](#protect)() : Protect the server from a Request.    
+    
 Returns null or a redirect response.
 
 * [getCurrentIdentity](#getCurrentIdentity)() : Gets the current authenticated identity.
@@ -43,8 +43,8 @@ Gets the provider of this context.
 Thor\Security\Identity\ProviderInterface
 
 ### protect()
-Protect the server from a Request.
-
+Protect the server from a Request.    
+    
 Returns null or a redirect response.
 
 #### Parameters

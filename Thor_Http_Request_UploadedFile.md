@@ -6,7 +6,7 @@ This class can be used to manage files uploaded by an HTML form.
 
 ## Static methods
 
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]    
 to an $array[name] = UploadedFile(...).
 
 * [createUploadedFileFromSpec](#createUploadedFileFromSpec)() : 
@@ -18,7 +18,7 @@ to an $array[name] = UploadedFile(...).
 
 * [__construct](#__construct)() : 
 
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]    
 to an $array[name] = UploadedFile(...).
 
 * [getStream](#getStream)() : 
@@ -37,7 +37,7 @@ to an $array[name] = UploadedFile(...).
 ## Static methods
 
 ### normalizeFiles()
-Translate the original $_FILES[field][name] = [...]
+Translate the original $_FILES[field][name] = [...]    
 to an $array[name] = UploadedFile(...).
 
 #### Parameters
@@ -89,7 +89,7 @@ array
 
 
 ### normalizeFiles()
-Translate the original $_FILES[field][name] = [...]
+Translate the original $_FILES[field][name] = [...]    
 to an $array[name] = UploadedFile(...).
 
 #### Parameters

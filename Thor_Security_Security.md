@@ -18,8 +18,8 @@ Default abstract implementation of a Thor's Security context.
 
 * [getCurrentIdentity](#getCurrentIdentity)() : 
 
-* [protect](#protect)() : Protect the server from a Request.
-
+* [protect](#protect)() : Protect the server from a Request.    
+    
 Returns null or a redirect response.
 
 
@@ -78,8 +78,8 @@ Thor\Security\Identity\ProviderInterface
 ?Thor\Security\Identity\IdentityInterface
 
 ### protect()
-Protect the server from a Request.
-
+Protect the server from a Request.    
+    
 Returns null or a redirect response.
 
 #### Parameters

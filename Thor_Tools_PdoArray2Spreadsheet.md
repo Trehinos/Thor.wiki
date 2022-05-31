@@ -10,8 +10,8 @@
 
 * [toXlsx](#toXlsx)() : 
 
-* [build](#build)() : <ul>
-<li>OPTION_NO_HEADERS</li>
+* [build](#build)() : <ul>    
+<li>OPTION_NO_HEADERS</li>    
 </ul>
 
 
@@ -37,8 +37,8 @@
 PhpOffice\PhpSpreadsheet\Spreadsheet
 
 ### build()
-<ul>
-<li>OPTION_NO_HEADERS</li>
+<ul>    
+<li>OPTION_NO_HEADERS</li>    
 </ul>
 
 #### Parameters

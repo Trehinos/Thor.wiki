@@ -8,14 +8,14 @@ Provides some Date and Time utilities.
 
 * [format](#format)() : 
 
-* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
-between $relativeTo (default is now) and $date :
-- `< 24h` and **today** : "H:i"
-- `< 24h` and **yesterday** : "$yesterday H:i"
+* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time    
+between $relativeTo (default is now) and $date :    
+- `< 24h` and **today** : "H:i"    
+- `< 24h` and **yesterday** : "$yesterday H:i"    
 - `> 24h` : $dateFormat
 
-* [period](#period)() : Returns a DatePeriod between $start and $end with $interval interval.
-
+* [period](#period)() : Returns a DatePeriod between $start and $end with $interval interval.    
+    
 Il $end is not specified, it will be the last day of $start's month.
 
 
@@ -23,14 +23,14 @@ Il $end is not specified, it will be the last day of $start's month.
 
 * [format](#format)() : 
 
-* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
-between $relativeTo (default is now) and $date :
-- `< 24h` and **today** : "H:i"
-- `< 24h` and **yesterday** : "$yesterday H:i"
+* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time    
+between $relativeTo (default is now) and $date :    
+- `< 24h` and **today** : "H:i"    
+- `< 24h` and **yesterday** : "$yesterday H:i"    
 - `> 24h` : $dateFormat
 
-* [period](#period)() : Returns a DatePeriod between $start and $end with $interval interval.
-
+* [period](#period)() : Returns a DatePeriod between $start and $end with $interval interval.    
+    
 Il $end is not specified, it will be the last day of $start's month.
 
 
@@ -50,10 +50,10 @@ Il $end is not specified, it will be the last day of $start's month.
 string
 
 ### getRelativeDateTime()
-Returns a string from a DateTimeInterface, accordingly to relative time
-between $relativeTo (default is now) and $date :
-- `< 24h` and **today** : "H:i"
-- `< 24h` and **yesterday** : "$yesterday H:i"
+Returns a string from a DateTimeInterface, accordingly to relative time    
+between $relativeTo (default is now) and $date :    
+- `< 24h` and **today** : "H:i"    
+- `< 24h` and **yesterday** : "$yesterday H:i"    
 - `> 24h` : $dateFormat
 
 #### Parameters
@@ -68,8 +68,8 @@ between $relativeTo (default is now) and $date :
 string
 
 ### period()
-Returns a DatePeriod between $start and $end with $interval interval.
-
+Returns a DatePeriod between $start and $end with $interval interval.    
+    
 Il $end is not specified, it will be the last day of $start's month.
 
 #### Parameters
@@ -99,10 +99,10 @@ DatePeriod
 string
 
 ### getRelativeDateTime()
-Returns a string from a DateTimeInterface, accordingly to relative time
-between $relativeTo (default is now) and $date :
-- `< 24h` and **today** : "H:i"
-- `< 24h` and **yesterday** : "$yesterday H:i"
+Returns a string from a DateTimeInterface, accordingly to relative time    
+between $relativeTo (default is now) and $date :    
+- `< 24h` and **today** : "H:i"    
+- `< 24h` and **yesterday** : "$yesterday H:i"    
 - `> 24h` : $dateFormat
 
 #### Parameters
@@ -117,8 +117,8 @@ between $relativeTo (default is now) and $date :
 string
 
 ### period()
-Returns a DatePeriod between $start and $end with $interval interval.
-
+Returns a DatePeriod between $start and $end with $interval interval.    
+    
 Il $end is not specified, it will be the last day of $start's month.
 
 #### Parameters

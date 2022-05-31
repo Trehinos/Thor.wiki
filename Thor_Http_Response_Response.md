@@ -8,8 +8,8 @@ Describes a Response of an HTTP Request.
 
 * [create](#create)() : Creates a new Response with default parameters.
 
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
-
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.    
+    
 The body will be filled with the reason phrase corresponding the status.
 
 
@@ -19,8 +19,8 @@ The body will be filled with the reason phrase corresponding the status.
 
 * [create](#create)() : Creates a new Response with default parameters.
 
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.
-
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.    
+    
 The body will be filled with the reason phrase corresponding the status.
 
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
@@ -73,8 +73,8 @@ Creates a new Response with default parameters.
 self
 
 ### createFromStatus()
-Creates a Response from its status.
-
+Creates a Response from its status.    
+    
 The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
@@ -119,8 +119,8 @@ Creates a new Response with default parameters.
 self
 
 ### createFromStatus()
-Creates a Response from its status.
-
+Creates a Response from its status.    
+    
 The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
