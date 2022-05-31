@@ -1,22 +1,12 @@
 # Thor `final class`
 
-**Namesepace** : `Thor\Thor`
+**Namespace** : `Thor\Thor`
 
 A general utility class for Thor.
 
 ## Static methods
 
-* [config](#config)() : 
-
-* [version](#version)() : 
-
-* [versionName](#versionName)() : 
-
-* [appName](#appName)() : 
-
-* [vendor](#vendor)() : 
-
-* [isDev](#isDev)() : Returns true if the current Thor's environment is Env::DEV.
+* [config](#config)()1* [version](#version)()1* [versionName](#versionName)()1* [appName](#appName)()1* [vendor](#vendor)()1* [isDev](#isDev)() : Returns true if the current Thor's environment is Env::DEV.
 
 * [isDebug](#isDebug)() : Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 
@@ -25,15 +15,7 @@ A general utility class for Thor.
 
 ## Public methods
 
-* [version](#version)() : 
-
-* [versionName](#versionName)() : 
-
-* [appName](#appName)() : 
-
-* [vendor](#vendor)() : 
-
-* [isDev](#isDev)() : Returns true if the current Thor's environment is Env::DEV.
+* [version](#version)()1* [versionName](#versionName)()1* [appName](#appName)()1* [vendor](#vendor)()1* [isDev](#isDev)() : Returns true if the current Thor's environment is Env::DEV.
 
 * [isDebug](#isDebug)() : Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 
@@ -43,28 +25,18 @@ A general utility class for Thor.
 ## Static methods
 
 ### `config()`
-
-
 #### Return type : `Thor\Configuration\ThorConfiguration`
 
 ### `version()`
-
-
 #### Return type : `string`
 
 ### `versionName()`
-
-
 #### Return type : `string`
 
 ### `appName()`
-
-
 #### Return type : `string`
 
 ### `vendor()`
-
-
 #### Return type : `string`
 
 ### `isDev()`
@@ -86,23 +58,15 @@ Gets the current Thor's environment.
 ## Public methods
 
 ### `version()`
-
-
 #### Return type : `string`
 
 ### `versionName()`
-
-
 #### Return type : `string`
 
 ### `appName()`
-
-
 #### Return type : `string`
 
 ### `vendor()`
-
-
 #### Return type : `string`
 
 ### `isDev()`

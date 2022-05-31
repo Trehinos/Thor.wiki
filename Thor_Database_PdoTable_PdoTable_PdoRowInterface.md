@@ -1,6 +1,6 @@
 # PdoRowInterface `interface`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
 Represents a class describing an SQL table.  
   The class implementing this interface can then be used with CrudHelper or SchemaHelper.  
@@ -10,37 +10,19 @@ Represents a class describing an SQL table.
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
-
-* [getPrimaryKeys](#getPrimaryKeys)() : 
-
-* [getIndexes](#getIndexes)() : 
-
-
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getIndexes](#getIndexes)()1
 ## Public methods
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
-
-* [getPrimaryKeys](#getPrimaryKeys)() : 
-
-* [getIndexes](#getIndexes)() : 
-
-* [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getIndexes](#getIndexes)()1* [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
 
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
   If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 * [reset](#reset)() : Copy formerPrimary on primary array
 
-* [getPrimary](#getPrimary)() : 
-
-* [getFormerPrimary](#getFormerPrimary)() : 
-
-* [getPrimaryString](#getPrimaryString)() : 
-
-
+* [getPrimary](#getPrimary)()1* [getFormerPrimary](#getFormerPrimary)()1* [getPrimaryString](#getPrimaryString)()1
 ## Static methods
 
 ### `getPdoTable()`
@@ -49,18 +31,12 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 ### `getPdoColumnsDefinitions()`
-
-
 #### Return type : `array`
 
 ### `getPrimaryKeys()`
-
-
 #### Return type : `array`
 
 ### `getIndexes()`
-
-
 #### Return type : `array`
 
 
@@ -72,18 +48,12 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 ### `getPdoColumnsDefinitions()`
-
-
 #### Return type : `array`
 
 ### `getPrimaryKeys()`
-
-
 #### Return type : `array`
 
 ### `getIndexes()`
-
-
 #### Return type : `array`
 
 ### `toPdoArray()`
@@ -108,18 +78,12 @@ Copy formerPrimary on primary array
 #### Return type : `void`
 
 ### `getPrimary()`
-
-
 #### Return type : `array`
 
 ### `getFormerPrimary()`
-
-
 #### Return type : `array`
 
 ### `getPrimaryString()`
-
-
 #### Return type : `string`
 
 

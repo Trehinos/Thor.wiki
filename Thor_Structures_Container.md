@@ -1,6 +1,6 @@
 # Container `class`
 
-**Namesepace** : `Thor\Structures\Container`
+**Namespace** : `Thor\Structures\Container`
 
 This is NOT the PSR's interface of Container.  
   This file defines a container & composite implementation.  
@@ -8,30 +8,12 @@ This is NOT the PSR's interface of Container.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
+* [__construct](#__construct)()1* [getValue](#getValue)() : Gets the container items.
 
-* [getValue](#getValue)() : Gets the container items.
-
-* [setItem](#setItem)() : 
-
-* [getItem](#getItem)() : 
-
-* [hasItem](#hasItem)() : 
-
-* [eachItem](#eachItem)() : 
-
-* [copyInto](#copyInto)() : 
-
-* [removeItem](#removeItem)() : 
-
-* [getKey](#getKey)() : 
-
-
+* [setItem](#setItem)()1* [getItem](#getItem)()1* [hasItem](#hasItem)()1* [eachItem](#eachItem)()1* [copyInto](#copyInto)()1* [removeItem](#removeItem)()1* [getKey](#getKey)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $key`
@@ -45,8 +27,6 @@ Gets the container items.
 #### Return type : `Thor\Structures\Collection\Collection`
 
 ### `setItem()`
-
-
 #### Parameters
 
 * `Thor\Structures\ItemInterface $child`
@@ -54,8 +34,6 @@ Gets the container items.
 #### Return type : `static`
 
 ### `getItem()`
-
-
 #### Parameters
 
 * `string $key`
@@ -63,8 +41,6 @@ Gets the container items.
 #### Return type : `?Thor\Structures\ItemInterface`
 
 ### `hasItem()`
-
-
 #### Parameters
 
 * `string $key`
@@ -72,8 +48,6 @@ Gets the container items.
 #### Return type : `bool`
 
 ### `eachItem()`
-
-
 #### Parameters
 
 * `callable $operation`
@@ -82,8 +56,6 @@ Gets the container items.
 #### Return type : `array`
 
 ### `copyInto()`
-
-
 #### Parameters
 
 * `Thor\Structures\ContainerInterface $container`
@@ -92,8 +64,6 @@ Gets the container items.
 #### Return type : `static`
 
 ### `removeItem()`
-
-
 #### Parameters
 
 * `string $key`
@@ -101,8 +71,6 @@ Gets the container items.
 #### Return type : `bool`
 
 ### `getKey()`
-
-
 #### Return type : `string`
 
 

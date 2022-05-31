@@ -1,14 +1,12 @@
 # PdoRequester `class`
 
-**Namesepace** : `Thor\Database\PdoExtension\PdoRequester`
+**Namespace** : `Thor\Database\PdoExtension\PdoRequester`
 
 Defines a class which performs SQL queries on a PDO connection wrapped in a PdoHandler.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHandler.
+* [__construct](#__construct)()1* [execute](#execute)() : Executes a parameterized SQL-query with the PdoHandler.
 
 * [executeMultiple](#executeMultiple)() : Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
 
@@ -20,8 +18,6 @@ Defines a class which performs SQL queries on a PDO connection wrapped in a PdoH
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoExtension\PdoHandler $handler`

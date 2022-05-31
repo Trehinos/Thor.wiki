@@ -1,23 +1,13 @@
 # HasParameters `interface`
 
-**Namesepace** : `Thor\Security\Identity\HasParameters`
-
-
+**Namespace** : `Thor\Security\Identity\HasParameters`
 
 ## Public methods
 
-* [setParameter](#setParameter)() : 
-
-* [getParameter](#getParameter)() : 
-
-* [getParameters](#getParameters)() : 
-
-
+* [setParameter](#setParameter)()1* [getParameter](#getParameter)()1* [getParameters](#getParameters)()1
 ## Public methods
 
 ### `setParameter()`
-
-
 #### Parameters
 
 * `string $key`
@@ -26,8 +16,6 @@
 #### Return type : `void`
 
 ### `getParameter()`
-
-
 #### Parameters
 
 * `string $key`
@@ -35,8 +23,6 @@
 #### Return type : `mixed`
 
 ### `getParameters()`
-
-
 #### Return type : `array`
 
 

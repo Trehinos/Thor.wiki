@@ -1,6 +1,6 @@
 # CrudInterface `interface`
 
-**Namesepace** : `Thor\Database\PdoTable\CrudInterface`
+**Namespace** : `Thor\Database\PdoTable\CrudInterface`
 
 Class CrudHelper : SQL CRUD operation requester for PdoRows.
 

@@ -1,62 +1,26 @@
 # RequestFactory `final class`
 
-**Namesepace** : `Thor\Http\Request\RequestFactory`
-
-
+**Namespace** : `Thor\Http\Request\RequestFactory`
 
 ## Static methods
 
-* [get](#get)() : 
-
-* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
+* [get](#get)()1* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
   
 Host: $uri->getHost()
 Content-length: strlen($data)
 
-* [head](#head)() : 
-
-* [post](#post)() : 
-
-* [formPost](#formPost)() : 
-
-* [multipart](#multipart)() : 
-
-* [jsonPost](#jsonPost)() : 
-
-* [put](#put)() : 
-
-* [jsonPut](#jsonPut)() : 
-
-
+* [head](#head)()1* [post](#post)()1* [formPost](#formPost)()1* [multipart](#multipart)()1* [jsonPost](#jsonPost)()1* [put](#put)()1* [jsonPut](#jsonPut)()1
 ## Public methods
 
-* [get](#get)() : 
-
-* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
+* [get](#get)()1* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
   
 Host: $uri->getHost()
 Content-length: strlen($data)
 
-* [head](#head)() : 
-
-* [post](#post)() : 
-
-* [formPost](#formPost)() : 
-
-* [multipart](#multipart)() : 
-
-* [jsonPost](#jsonPost)() : 
-
-* [put](#put)() : 
-
-* [jsonPut](#jsonPut)() : 
-
-
+* [head](#head)()1* [post](#post)()1* [formPost](#formPost)()1* [multipart](#multipart)()1* [jsonPost](#jsonPost)()1* [put](#put)()1* [jsonPut](#jsonPut)()1
 ## Static methods
 
 ### `get()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -81,8 +45,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `head()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -91,8 +53,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `post()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -102,8 +62,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `formPost()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -114,8 +72,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `multipart()`
-
-
 #### Parameters
 
 * `array $data`
@@ -125,8 +81,6 @@ Content-length: strlen($data)
 #### Return type : `string`
 
 ### `jsonPost()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -136,8 +90,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `put()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -147,8 +99,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `jsonPut()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -161,8 +111,6 @@ Content-length: strlen($data)
 ## Public methods
 
 ### `get()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -187,8 +135,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `head()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -197,8 +143,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `post()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -208,8 +152,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `formPost()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -220,8 +162,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `multipart()`
-
-
 #### Parameters
 
 * `array $data`
@@ -231,8 +171,6 @@ Content-length: strlen($data)
 #### Return type : `string`
 
 ### `jsonPost()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -242,8 +180,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `put()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`
@@ -253,8 +189,6 @@ Content-length: strlen($data)
 #### Return type : `Thor\Http\Request\Request`
 
 ### `jsonPut()`
-
-
 #### Parameters
 
 * `Thor\Http\UriInterface $uri`

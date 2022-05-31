@@ -1,6 +1,6 @@
 # SecurityInterface `interface`
 
-**Namesepace** : `Thor\Security\SecurityInterface`
+**Namespace** : `Thor\Security\SecurityInterface`
 
 Interface of a Security context of Thor.
 

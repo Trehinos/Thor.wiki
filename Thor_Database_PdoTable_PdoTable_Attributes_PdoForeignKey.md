@@ -1,14 +1,12 @@
 # PdoForeignKey `class`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoForeignKey`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoForeignKey`
 
 Represents a foreign key between two classes describing SQL tables.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getName](#getName)() : Gets the foreign key name.
+* [__construct](#__construct)()1* [getName](#getName)() : Gets the foreign key name.
 
 * [getClassName](#getClassName)() : Gets the bound PdoRowInterface implementor class name.
 
@@ -20,8 +18,6 @@ Represents a foreign key between two classes describing SQL tables.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $className`

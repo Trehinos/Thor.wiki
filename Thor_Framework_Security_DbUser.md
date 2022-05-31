@@ -1,76 +1,32 @@
 # DbUser `class`
 
-**Namesepace** : `Thor\Framework\Security\DbUser`
+**Namespace** : `Thor\Framework\Security\DbUser`
 
 This extension of BaseUser gives a way to have an Identity stored in DB.
 
 ## Static methods
 
-* [getIndexes](#getIndexes)() : 
+* [getIndexes](#getIndexes)()1* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
-
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
-
-* [getPrimaryKeys](#getPrimaryKeys)() : 
-
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
 
 ## Public methods
 
-* [__construct](#__construct)() : 
+* [__construct](#__construct)()1* [setUsername](#setUsername)()1* [setPwdHashFrom](#setPwdHashFrom)()1* [getIdentifier](#getIdentifier)()1* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
 
-* [setUsername](#setUsername)() : 
-
-* [setPwdHashFrom](#setPwdHashFrom)() : 
-
-* [getIdentifier](#getIdentifier)() : 
-
-* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
-
-* [hasPassword](#hasPassword)() : 
-
-* [hasPermission](#hasPermission)() : 
-
-* [addPermission](#addPermission)() : 
-
-* [removePermission](#removePermission)() : 
-
-* [getPermissions](#getPermissions)() : 
-
-* [setPermissions](#setPermissions)() : 
-
-* [setParameter](#setParameter)() : 
-
-* [getParameter](#getParameter)() : 
-
-* [getParameters](#getParameters)() : 
-
-* [getIndexes](#getIndexes)() : 
-
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+* [hasPassword](#hasPassword)()1* [hasPermission](#hasPermission)()1* [addPermission](#addPermission)()1* [removePermission](#removePermission)()1* [getPermissions](#getPermissions)()1* [setPermissions](#setPermissions)()1* [setParameter](#setParameter)()1* [getParameter](#getParameter)()1* [getParameters](#getParameters)()1* [getIndexes](#getIndexes)()1* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
 
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
-
-* [getPrimaryKeys](#getPrimaryKeys)() : 
-
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
   If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
-* [getPrimary](#getPrimary)() : 
+* [getPrimary](#getPrimary)()1* [getFormerPrimary](#getFormerPrimary)()1* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
-* [getFormerPrimary](#getFormerPrimary)() : 
-
-* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
-
-* [getPrimaryString](#getPrimaryString)() : 
-
-* [setPrimary](#setPrimary)() : Sets primary key(s).
+* [getPrimaryString](#getPrimaryString)()1* [setPrimary](#setPrimary)() : Sets primary key(s).
 
 * [getPublicId](#getPublicId)() : Gets the public_id of this class.
 
@@ -80,8 +36,6 @@ This extension of BaseUser gives a way to have an Identity stored in DB.
 ## Static methods
 
 ### `getIndexes()`
-
-
 #### Return type : `array`
 
 ### `getTableAttributes()`
@@ -90,13 +44,9 @@ Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 #### Return type : `array`
 
 ### `getPdoColumnsDefinitions()`
-
-
 #### Return type : `array`
 
 ### `getPrimaryKeys()`
-
-
 #### Return type : `array`
 
 ### `getPdoTable()`
@@ -108,8 +58,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `?int $id = null`
@@ -122,8 +70,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : ``
 
 ### `setUsername()`
-
-
 #### Parameters
 
 * `string $username`
@@ -131,8 +77,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `void`
 
 ### `setPwdHashFrom()`
-
-
 #### Parameters
 
 * `string $clearPassword`
@@ -140,8 +84,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : `void`
 
 ### `getIdentifier()`
-
-
 #### Return type : `string`
 
 ### `isPassword()`
@@ -154,13 +96,9 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `bool`
 
 ### `hasPassword()`
-
-
 #### Return type : `bool`
 
 ### `hasPermission()`
-
-
 #### Parameters
 
 * `string $permission`
@@ -168,8 +106,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `bool`
 
 ### `addPermission()`
-
-
 #### Parameters
 
 * `string $permission`
@@ -177,8 +113,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `removePermission()`
-
-
 #### Parameters
 
 * `string $permission`
@@ -186,13 +120,9 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `getPermissions()`
-
-
 #### Return type : `array`
 
 ### `setPermissions()`
-
-
 #### Parameters
 
 * `array $permissions`
@@ -200,8 +130,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `setParameter()`
-
-
 #### Parameters
 
 * `string $key`
@@ -210,8 +138,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `getParameter()`
-
-
 #### Parameters
 
 * `string $key`
@@ -219,13 +145,9 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `mixed`
 
 ### `getParameters()`
-
-
 #### Return type : `array`
 
 ### `getIndexes()`
-
-
 #### Return type : `array`
 
 ### `getTableAttributes()`
@@ -239,13 +161,9 @@ PDOStatement::fetch().
 #### Return type : `array`
 
 ### `getPdoColumnsDefinitions()`
-
-
 #### Return type : `array`
 
 ### `getPrimaryKeys()`
-
-
 #### Return type : `array`
 
 ### `getPdoTable()`
@@ -265,13 +183,9 @@ This method hydrates the object from the $pdoArray array.
 #### Return type : `void`
 
 ### `getPrimary()`
-
-
 #### Return type : `array`
 
 ### `getFormerPrimary()`
-
-
 #### Return type : `array`
 
 ### `reset()`
@@ -280,8 +194,6 @@ Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 #### Return type : `void`
 
 ### `getPrimaryString()`
-
-
 #### Return type : `string`
 
 ### `setPrimary()`

@@ -1,21 +1,15 @@
 # MultipleProvider `class`
 
-**Namesepace** : `Thor\Security\Identity\MultipleProvider`
+**Namespace** : `Thor\Security\Identity\MultipleProvider`
 
 Gives a way to look for an Identity in multiple Providers.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getIdentity](#getIdentity)() : 
-
-
+* [__construct](#__construct)()1* [getIdentity](#getIdentity)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `array $providers`
@@ -23,8 +17,6 @@ Gives a way to look for an Identity in multiple Providers.
 #### Return type : ``
 
 ### `getIdentity()`
-
-
 #### Parameters
 
 * `string $identifier`

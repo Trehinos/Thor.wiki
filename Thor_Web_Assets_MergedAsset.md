@@ -1,49 +1,13 @@
 # MergedAsset `class`
 
-**Namesepace** : `Thor\Web\Assets\MergedAsset`
-
-
+**Namespace** : `Thor\Web\Assets\MergedAsset`
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [setNode](#setNode)() : 
-
-* [getContent](#getContent)() : 
-
-* [getFilename](#getFilename)() : 
-
-* [getType](#getType)() : 
-
-* [getParent](#getParent)() : 
-
-* [setAttribute](#setAttribute)() : 
-
-* [getAttributes](#getAttributes)() : 
-
-* [getAttribute](#getAttribute)() : 
-
-* [addChild](#addChild)() : 
-
-* [getName](#getName)() : 
-
-* [setName](#setName)() : 
-
-* [getData](#getData)() : 
-
-* [getChildren](#getChildren)() : 
-
-* [getHtml](#getHtml)() : 
-
-* [setData](#setData)() : 
-
-
+* [__construct](#__construct)()1* [setNode](#setNode)()1* [getContent](#getContent)()1* [getFilename](#getFilename)()1* [getType](#getType)()1* [getParent](#getParent)()1* [setAttribute](#setAttribute)()1* [getAttributes](#getAttributes)()1* [getAttribute](#getAttribute)()1* [addChild](#addChild)()1* [getName](#getName)()1* [setName](#setName)()1* [getData](#getData)()1* [getChildren](#getChildren)()1* [getHtml](#getHtml)()1* [setData](#setData)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\Assets\AssetType $type`
@@ -54,33 +18,21 @@
 #### Return type : ``
 
 ### `setNode()`
-
-
 #### Return type : `void`
 
 ### `getContent()`
-
-
 #### Return type : `string`
 
 ### `getFilename()`
-
-
 #### Return type : `string`
 
 ### `getType()`
-
-
 #### Return type : `Thor\Web\Assets\AssetType`
 
 ### `getParent()`
-
-
 #### Return type : `?Thor\Web\Node`
 
 ### `setAttribute()`
-
-
 #### Parameters
 
 * `string $name`
@@ -89,13 +41,9 @@
 #### Return type : `void`
 
 ### `getAttributes()`
-
-
 #### Return type : `array`
 
 ### `getAttribute()`
-
-
 #### Parameters
 
 * `string $name`
@@ -103,8 +51,6 @@
 #### Return type : `?string`
 
 ### `addChild()`
-
-
 #### Parameters
 
 * `Thor\Web\Node $node`
@@ -112,13 +58,9 @@
 #### Return type : `void`
 
 ### `getName()`
-
-
 #### Return type : `string`
 
 ### `setName()`
-
-
 #### Parameters
 
 * `string $name`
@@ -126,23 +68,15 @@
 #### Return type : `void`
 
 ### `getData()`
-
-
 #### Return type : `string`
 
 ### `getChildren()`
-
-
 #### Return type : `array`
 
 ### `getHtml()`
-
-
 #### Return type : `string`
 
 ### `setData()`
-
-
 #### Parameters
 
 * `mixed $data`

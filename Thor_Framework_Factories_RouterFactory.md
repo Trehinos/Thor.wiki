@@ -1,38 +1,18 @@
 # RouterFactory `final class`
 
-**Namesepace** : `Thor\Framework\Factories\RouterFactory`
+**Namespace** : `Thor\Framework\Factories\RouterFactory`
 
 The router from configuration.
 
 ## Static methods
 
-* [createRouterFromConfiguration](#createRouterFromConfiguration)() : 
-
-* [createRouterFromRoutes](#createRouterFromRoutes)() : 
-
-* [createRoutesFromConfiguration](#createRoutesFromConfiguration)() : 
-
-* [createRoute](#createRoute)() : 
-
-* [loadRouteAttr](#loadRouteAttr)() : 
-
-
+* [createRouterFromConfiguration](#createRouterFromConfiguration)()1* [createRouterFromRoutes](#createRouterFromRoutes)()1* [createRoutesFromConfiguration](#createRoutesFromConfiguration)()1* [createRoute](#createRoute)()1* [loadRouteAttr](#loadRouteAttr)()1
 ## Public methods
 
-* [createRouterFromConfiguration](#createRouterFromConfiguration)() : 
-
-* [createRouterFromRoutes](#createRouterFromRoutes)() : 
-
-* [createRoutesFromConfiguration](#createRoutesFromConfiguration)() : 
-
-* [createRoute](#createRoute)() : 
-
-
+* [createRouterFromConfiguration](#createRouterFromConfiguration)()1* [createRouterFromRoutes](#createRouterFromRoutes)()1* [createRoutesFromConfiguration](#createRoutesFromConfiguration)()1* [createRoute](#createRoute)()1
 ## Static methods
 
 ### `createRouterFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Framework\Configurations\RoutesConfiguration $routes`
@@ -40,8 +20,6 @@ The router from configuration.
 #### Return type : `Thor\Http\Routing\Router`
 
 ### `createRouterFromRoutes()`
-
-
 #### Parameters
 
 * `array $routes`
@@ -49,8 +27,6 @@ The router from configuration.
 #### Return type : `Thor\Http\Routing\Router`
 
 ### `createRoutesFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Framework\Configurations\RoutesConfiguration $routes`
@@ -58,8 +34,6 @@ The router from configuration.
 #### Return type : `array`
 
 ### `createRoute()`
-
-
 #### Parameters
 
 * `string $routeName`
@@ -73,8 +47,6 @@ The router from configuration.
 #### Return type : `array`
 
 ### `loadRouteAttr()`
-
-
 #### Parameters
 
 * `array $routesObj`
@@ -86,8 +58,6 @@ The router from configuration.
 ## Public methods
 
 ### `createRouterFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Framework\Configurations\RoutesConfiguration $routes`
@@ -95,8 +65,6 @@ The router from configuration.
 #### Return type : `Thor\Http\Routing\Router`
 
 ### `createRouterFromRoutes()`
-
-
 #### Parameters
 
 * `array $routes`
@@ -104,8 +72,6 @@ The router from configuration.
 #### Return type : `Thor\Http\Routing\Router`
 
 ### `createRoutesFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Framework\Configurations\RoutesConfiguration $routes`
@@ -113,8 +79,6 @@ The router from configuration.
 #### Return type : `array`
 
 ### `createRoute()`
-
-
 #### Parameters
 
 * `string $routeName`

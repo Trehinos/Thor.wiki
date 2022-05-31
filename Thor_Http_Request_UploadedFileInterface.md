@@ -1,6 +1,6 @@
 # UploadedFileInterface `interface`
 
-**Namesepace** : `Thor\Http\Request\UploadedFileInterface`
+**Namespace** : `Thor\Http\Request\UploadedFileInterface`
 
 Value object representing a file uploaded through an HTTP request.  
   Instances of this interface are considered immutable; all methods that

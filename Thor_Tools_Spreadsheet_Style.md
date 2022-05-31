@@ -1,36 +1,16 @@
 # Style `final class`
 
-**Namesepace** : `Thor\Tools\Spreadsheet\Style`
-
-
+**Namespace** : `Thor\Tools\Spreadsheet\Style`
 
 ## Static methods
 
-* [color](#color)() : 
-
-* [setColor](#setColor)() : 
-
-* [createStyle](#createStyle)() : 
-
-
+* [color](#color)()1* [setColor](#setColor)()1* [createStyle](#createStyle)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [color](#color)() : 
-
-* [setColor](#setColor)() : 
-
-* [apply](#apply)() : 
-
-* [createStyle](#createStyle)() : 
-
-
+* [__construct](#__construct)()1* [color](#color)()1* [setColor](#setColor)()1* [apply](#apply)()1* [createStyle](#createStyle)()1
 ## Static methods
 
 ### `color()`
-
-
 #### Parameters
 
 * `string $name`
@@ -38,8 +18,6 @@
 #### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
 
 ### `setColor()`
-
-
 #### Parameters
 
 * `string $name`
@@ -48,8 +26,6 @@
 #### Return type : `void`
 
 ### `createStyle()`
-
-
 #### Parameters
 
 * `string $fontName = "Calibri"`
@@ -69,8 +45,6 @@
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `?PhpOffice\PhpSpreadsheet\Style\Font $font = null`
@@ -80,8 +54,6 @@
 #### Return type : ``
 
 ### `color()`
-
-
 #### Parameters
 
 * `string $name`
@@ -89,8 +61,6 @@
 #### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
 
 ### `setColor()`
-
-
 #### Parameters
 
 * `string $name`
@@ -99,8 +69,6 @@
 #### Return type : `void`
 
 ### `apply()`
-
-
 #### Parameters
 
 * `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
@@ -108,8 +76,6 @@
 #### Return type : `void`
 
 ### `createStyle()`
-
-
 #### Parameters
 
 * `string $fontName = "Calibri"`

@@ -1,27 +1,15 @@
 # DataTables `final class`
 
-**Namesepace** : `Thor\Tools\DataTables`
+**Namespace** : `Thor\Tools\DataTables`
 
 Bridge for DataTables and PdoTable.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [process](#process)() : 
-
-* [getDatabase](#getDatabase)() : 
-
-* [getColumns](#getColumns)() : 
-
-* [getDataTable](#getDataTable)() : 
-
-
+* [__construct](#__construct)()1* [process](#process)()1* [getDatabase](#getDatabase)()1* [getColumns](#getColumns)()1* [getDataTable](#getDataTable)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $className`
@@ -32,8 +20,6 @@ Bridge for DataTables and PdoTable.
 #### Return type : ``
 
 ### `process()`
-
-
 #### Parameters
 
 * `array $toProcess`
@@ -41,18 +27,12 @@ Bridge for DataTables and PdoTable.
 #### Return type : `string`
 
 ### `getDatabase()`
-
-
 #### Return type : `DataTables\Database`
 
 ### `getColumns()`
-
-
 #### Return type : `array`
 
 ### `getDataTable()`
-
-
 #### Parameters
 
 * `array $labels = []`

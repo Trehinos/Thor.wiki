@@ -1,30 +1,12 @@
 # Security `final class`
 
-**Namesepace** : `Thor\Framework\Actions\Security`
+**Namespace** : `Thor\Framework\Actions\Security`
 
 WebController of security routes (login, check and logout).
 
 ## Public methods
 
-* [login](#login)() : 
-
-* [check](#check)() : 
-
-* [logout](#logout)() : 
-
-* [__construct](#__construct)() : 
-
-* [hasMessages](#hasMessages)() : 
-
-* [error](#error)() : 
-
-* [getServer](#getServer)() : 
-
-* [addMessage](#addMessage)() : 
-
-* [getMessages](#getMessages)() : 
-
-* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
+* [login](#login)()1* [check](#check)()1* [logout](#logout)()1* [__construct](#__construct)()1* [hasMessages](#hasMessages)()1* [error](#error)()1* [getServer](#getServer)()1* [addMessage](#addMessage)()1* [getMessages](#getMessages)()1* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 
 * [getRequest](#getRequest)() : Gets the request send by the client.
 
@@ -48,23 +30,15 @@ WebController of security routes (login, check and logout).
 ## Public methods
 
 ### `login()`
-
-
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `check()`
-
-
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `logout()`
-
-
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
@@ -72,13 +46,9 @@ WebController of security routes (login, check and logout).
 #### Return type : ``
 
 ### `hasMessages()`
-
-
 #### Return type : `bool`
 
 ### `error()`
-
-
 #### Parameters
 
 * `string $languageKey`
@@ -87,13 +57,9 @@ WebController of security routes (login, check and logout).
 #### Return type : `void`
 
 ### `getServer()`
-
-
 #### Return type : `Thor\Web\WebServer`
 
 ### `addMessage()`
-
-
 #### Parameters
 
 * `string $message`
@@ -104,8 +70,6 @@ WebController of security routes (login, check and logout).
 #### Return type : `void`
 
 ### `getMessages()`
-
-
 #### Return type : `array`
 
 ### `twigResponse()`

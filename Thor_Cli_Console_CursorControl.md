@@ -1,8 +1,6 @@
 # CursorControl `class`
 
-**Namesepace** : `Thor\Cli\Console\CursorControl`
-
-
+**Namespace** : `Thor\Cli\Console\CursorControl`
 
 ## Static methods
 
@@ -21,9 +19,7 @@
 
 ## Public methods
 
-* [resolves](#resolves)() : 
-
-* [moveUp](#moveUp)() : Moves the cursor up.
+* [resolves](#resolves)()1* [moveUp](#moveUp)() : Moves the cursor up.
 
 * [moveDown](#moveDown)() : Moves the cursor down.
 
@@ -93,8 +89,6 @@ Locate the cursor at the specified row ($y) and column ($x).
 ## Public methods
 
 ### `resolves()`
-
-
 #### Return type : `void`
 
 ### `moveUp()`

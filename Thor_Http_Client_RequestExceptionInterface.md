@@ -1,6 +1,6 @@
 # RequestExceptionInterface `interface`
 
-**Namesepace** : `Thor\Http\Client\RequestExceptionInterface`
+**Namespace** : `Thor\Http\Client\RequestExceptionInterface`
 
 Exception for when a request failed.  
   Examples:
@@ -12,23 +12,7 @@ Exception for when a request failed.
 * [getRequest](#getRequest)() : Returns the request.  
   The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
-* [getMessage](#getMessage)() : 
-
-* [getCode](#getCode)() : 
-
-* [getFile](#getFile)() : 
-
-* [getLine](#getLine)() : 
-
-* [getTrace](#getTrace)() : 
-
-* [getPrevious](#getPrevious)() : 
-
-* [getTraceAsString](#getTraceAsString)() : 
-
-* [__toString](#__toString)() : 
-
-
+* [getMessage](#getMessage)()1* [getCode](#getCode)()1* [getFile](#getFile)()1* [getLine](#getLine)()1* [getTrace](#getTrace)()1* [getPrevious](#getPrevious)()1* [getTraceAsString](#getTraceAsString)()1* [__toString](#__toString)()1
 ## Public methods
 
 ### `getRequest()`
@@ -38,43 +22,27 @@ Returns the request.
 #### Return type : `Thor\Http\Request\RequestInterface`
 
 ### `getMessage()`
-
-
 #### Return type : `string`
 
 ### `getCode()`
-
-
 #### Return type : ``
 
 ### `getFile()`
-
-
 #### Return type : `string`
 
 ### `getLine()`
-
-
 #### Return type : `int`
 
 ### `getTrace()`
-
-
 #### Return type : `array`
 
 ### `getPrevious()`
-
-
 #### Return type : `?Throwable`
 
 ### `getTraceAsString()`
-
-
 #### Return type : `string`
 
 ### `__toString()`
-
-
 #### Return type : `string`
 
 

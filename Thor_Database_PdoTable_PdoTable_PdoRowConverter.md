@@ -1,6 +1,6 @@
 # PdoRowConverter `final class`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
 
 This class is made to convert various forms of data around PdoRowInterface.  
   Converts :
@@ -9,31 +9,17 @@ This class is made to convert various forms of data around PdoRowInterface.
 
 ## Static methods
 
-* [fromJson](#fromJson)() : 
-
-* [fromArray](#fromArray)() : 
-
-
+* [fromJson](#fromJson)()1* [fromArray](#fromArray)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [fromJson](#fromJson)() : 
-
-* [fromArray](#fromArray)() : 
-
-* [get](#get)() : Gets the instantiated PdoRow.
+* [__construct](#__construct)()1* [fromJson](#fromJson)()1* [fromArray](#fromArray)()1* [get](#get)() : Gets the instantiated PdoRow.
 
 * [toJson](#toJson)() : Gets the json string of the current PdoRow.
 
-* [toArray](#toArray)() : 
-
-
+* [toArray](#toArray)()1
 ## Static methods
 
 ### `fromJson()`
-
-
 #### Parameters
 
 * `string $className`
@@ -43,8 +29,6 @@ This class is made to convert various forms of data around PdoRowInterface.
 #### Return type : `self`
 
 ### `fromArray()`
-
-
 #### Parameters
 
 * `string $className`
@@ -57,8 +41,6 @@ This class is made to convert various forms of data around PdoRowInterface.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\PdoRowInterface $pdoRow`
@@ -66,8 +48,6 @@ This class is made to convert various forms of data around PdoRowInterface.
 #### Return type : ``
 
 ### `fromJson()`
-
-
 #### Parameters
 
 * `string $className`
@@ -77,8 +57,6 @@ This class is made to convert various forms of data around PdoRowInterface.
 #### Return type : `self`
 
 ### `fromArray()`
-
-
 #### Parameters
 
 * `string $className`
@@ -98,8 +76,6 @@ Gets the json string of the current PdoRow.
 #### Return type : `string`
 
 ### `toArray()`
-
-
 #### Return type : `array`
 
 

@@ -1,8 +1,6 @@
 # WebCacheCleaner `final class`
 
-**Namesepace** : `Thor\Framework\Daemons\WebCacheCleaner`
-
-
+**Namespace** : `Thor\Framework\Daemons\WebCacheCleaner`
 
 ## Static methods
 
@@ -12,9 +10,7 @@
 
 ## Public methods
 
-* [execute](#execute)() : 
-
-* [__construct](#__construct)() : Construct a new Daemon.
+* [execute](#execute)()1* [__construct](#__construct)() : Construct a new Daemon.
 
 * [instantiate](#instantiate)() : Instantiate a Daemon from an array.  
   The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
@@ -55,8 +51,6 @@ Instantiate a Daemon from an array.
 ## Public methods
 
 ### `execute()`
-
-
 #### Return type : `void`
 
 ### `__construct()`

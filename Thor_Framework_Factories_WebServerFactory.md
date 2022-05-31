@@ -1,28 +1,18 @@
 # WebServerFactory `final class`
 
-**Namesepace** : `Thor\Framework\Factories\WebServerFactory`
+**Namespace** : `Thor\Framework\Factories\WebServerFactory`
 
 A factory to create the WebServer.
 
 ## Static methods
 
-* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)() : 
-
-* [produce](#produce)() : 
-
-
+* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()1* [produce](#produce)()1
 ## Public methods
 
-* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)() : 
-
-* [produce](#produce)() : 
-
-
+* [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()1* [produce](#produce)()1
 ## Static methods
 
 ### `creatWebServerFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $config`
@@ -30,8 +20,6 @@ A factory to create the WebServer.
 #### Return type : `Thor\Web\WebServer`
 
 ### `produce()`
-
-
 #### Parameters
 
 * `Thor\Http\Routing\Router $router`
@@ -46,8 +34,6 @@ A factory to create the WebServer.
 ## Public methods
 
 ### `creatWebServerFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $config`
@@ -55,8 +41,6 @@ A factory to create the WebServer.
 #### Return type : `Thor\Web\WebServer`
 
 ### `produce()`
-
-
 #### Parameters
 
 * `Thor\Http\Routing\Router $router`

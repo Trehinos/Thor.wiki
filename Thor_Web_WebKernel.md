@@ -1,6 +1,6 @@
 # WebKernel `class`
 
-**Namesepace** : `Thor\Web\WebKernel`
+**Namespace** : `Thor\Web\WebKernel`
 
 WebKernel of Thor. It is by default instantiated with the `index.php` entry point.  
   Works like the HttpKernel but with a WebServer instead of HttpServer.
@@ -17,9 +17,7 @@ WebKernel of Thor. It is by default instantiated with the `index.php` entry poin
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [create](#create)() : This function return a new kernel.  
+* [__construct](#__construct)()1* [create](#create)() : This function return a new kernel.  
   It loads the configuration files and use it to instantiate the Kernel.
 
 * [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
@@ -36,11 +34,7 @@ WebKernel of Thor. It is by default instantiated with the `index.php` entry poin
 
 ## Protected methods
 
-* [alterResponse](#alterResponse)() : 
-
-* [alterRequest](#alterRequest)() : 
-
-
+* [alterResponse](#alterResponse)()1* [alterRequest](#alterRequest)()1
 ## Static methods
 
 ### `create()`
@@ -67,8 +61,6 @@ This function exit the program if PHP is run from Cli context.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
@@ -116,8 +108,6 @@ This method executes the HttpKernel :
 ## Protected methods
 
 ### `alterResponse()`
-
-
 #### Parameters
 
 * `Thor\Http\Response\ResponseInterface $response`
@@ -125,8 +115,6 @@ This method executes the HttpKernel :
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `alterRequest()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`

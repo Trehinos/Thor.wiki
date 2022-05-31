@@ -1,20 +1,14 @@
 # FileSystem `final class`
 
-**Namesepace** : `Thor\FileSystem\FileSystem`
+**Namespace** : `Thor\FileSystem\FileSystem`
 
 Static utilities to control filesystem.
 
 ## Static methods
 
-* [isDir](#isDir)() : 
+* [isDir](#isDir)()1* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
 
-* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
-
-* [readable](#readable)() : 
-
-* [writable](#writable)() : 
-
-* [exists](#exists)() : Returns if a file exists.
+* [readable](#readable)()1* [writable](#writable)()1* [exists](#exists)() : Returns if a file exists.
 
 * [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
@@ -36,20 +30,12 @@ Returns null if no '.' is found.
 
 * [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
 
-* [permissionsStringFor](#permissionsStringFor)() : 
-
-
+* [permissionsStringFor](#permissionsStringFor)()1
 ## Public methods
 
-* [isDir](#isDir)() : 
+* [isDir](#isDir)()1* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
 
-* [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
-
-* [readable](#readable)() : 
-
-* [writable](#writable)() : 
-
-* [exists](#exists)() : Returns if a file exists.
+* [readable](#readable)()1* [writable](#writable)()1* [exists](#exists)() : Returns if a file exists.
 
 * [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
@@ -75,8 +61,6 @@ Returns null if no '.' is found.
 ## Static methods
 
 ### `isDir()`
-
-
 #### Parameters
 
 * `string $name`
@@ -93,8 +77,6 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `readable()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -102,8 +84,6 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `writable()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -210,8 +190,6 @@ Returns a permissions string like in a `ls -la` command.
 #### Return type : `?string`
 
 ### `permissionsStringFor()`
-
-
 #### Parameters
 
 * `int $permission`
@@ -228,8 +206,6 @@ Returns a permissions string like in a `ls -la` command.
 ## Public methods
 
 ### `isDir()`
-
-
 #### Parameters
 
 * `string $name`
@@ -246,8 +222,6 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `readable()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -255,8 +229,6 @@ Deletes a file if it exists. Do nothing otherwise.
 #### Return type : `bool`
 
 ### `writable()`
-
-
 #### Parameters
 
 * `string $filename`

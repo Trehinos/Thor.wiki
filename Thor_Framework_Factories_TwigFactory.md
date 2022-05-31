@@ -1,32 +1,18 @@
 # TwigFactory `final class`
 
-**Namesepace** : `Thor\Framework\Factories\TwigFactory`
+**Namespace** : `Thor\Framework\Factories\TwigFactory`
 
 A factory to create the Twig Environment from configuration.
 
 ## Static methods
 
-* [defaultTwigEnvironment](#defaultTwigEnvironment)() : 
-
-* [createTwigFromConfiguration](#createTwigFromConfiguration)() : 
-
-
+* [defaultTwigEnvironment](#defaultTwigEnvironment)()1* [createTwigFromConfiguration](#createTwigFromConfiguration)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [createTwigFromConfiguration](#createTwigFromConfiguration)() : 
-
-* [produce](#produce)() : 
-
-* [addDefaults](#addDefaults)() : 
-
-
+* [__construct](#__construct)()1* [createTwigFromConfiguration](#createTwigFromConfiguration)()1* [produce](#produce)()1* [addDefaults](#addDefaults)()1
 ## Static methods
 
 ### `defaultTwigEnvironment()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $twig_config`
@@ -34,8 +20,6 @@ A factory to create the Twig Environment from configuration.
 #### Return type : `Twig\Environment`
 
 ### `createTwigFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $server`
@@ -47,8 +31,6 @@ A factory to create the Twig Environment from configuration.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $twigConfig`
@@ -56,8 +38,6 @@ A factory to create the Twig Environment from configuration.
 #### Return type : ``
 
 ### `createTwigFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $server`
@@ -66,13 +46,9 @@ A factory to create the Twig Environment from configuration.
 #### Return type : `Twig\Environment`
 
 ### `produce()`
-
-
 #### Return type : `Twig\Environment`
 
 ### `addDefaults()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $server`

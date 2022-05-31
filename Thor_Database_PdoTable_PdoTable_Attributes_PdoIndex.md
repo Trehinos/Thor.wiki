@@ -1,14 +1,12 @@
 # PdoIndex `class`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`
 
 Represents an table index.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getName](#getName)() : Gets the index's name.
+* [__construct](#__construct)()1* [getName](#getName)() : Gets the index's name.
 
 * [getColumnNames](#getColumnNames)() : Gets the column names of this index.
 
@@ -20,8 +18,6 @@ Represents an table index.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `array $columnNames`

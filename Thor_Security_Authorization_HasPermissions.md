@@ -1,19 +1,13 @@
 # HasPermissions `interface`
 
-**Namesepace** : `Thor\Security\Authorization\HasPermissions`
-
-
+**Namespace** : `Thor\Security\Authorization\HasPermissions`
 
 ## Public methods
 
-* [hasPermission](#hasPermission)() : 
-
-
+* [hasPermission](#hasPermission)()1
 ## Public methods
 
 ### `hasPermission()`
-
-
 #### Parameters
 
 * `string $permission`

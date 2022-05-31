@@ -1,15 +1,13 @@
 # PdoTable `class`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 Describe a PdoTable attribute. Use this attribute on a PdoRowInterface implementor
 to specify the corresponding table name, primary keys and auto-increment.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getTableName](#getTableName)() : Returns the SQL table name.
+* [__construct](#__construct)()1* [getTableName](#getTableName)() : Returns the SQL table name.
 
 * [getPrimaryKeys](#getPrimaryKeys)() : Returns the primary keys of the class.
 
@@ -19,8 +17,6 @@ to specify the corresponding table name, primary keys and auto-increment.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `?string $tableName = null`

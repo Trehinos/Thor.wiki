@@ -1,6 +1,6 @@
 # Session `final class`
 
-**Namesepace** : `Thor\Http\Session`
+**Namespace** : `Thor\Http\Session`
 
 Common operations on session with an autostart.
 

@@ -1,6 +1,6 @@
 # PlaceholderFormat `enum`
 
-**Namesepace** : `Thor\Tools\PlaceholderFormat`
+**Namespace** : `Thor\Tools\PlaceholderFormat`
 
 * `SIGIL` : "Your name is $name."  
   * `CURLY` : "Your name is {name}."  
@@ -11,17 +11,7 @@
 ## Cases
 
 ### SIGIL
-
-
 ### CURLY
-
-
 ### SHELL
-
-
 ### BRACKETS
-
-
 ### ESCAPE
-
-

@@ -1,19 +1,15 @@
 # HasId `interface`
 
-**Namesepace** : `Thor\Database\PdoTable\HasId`
+**Namespace** : `Thor\Database\PdoTable\HasId`
 
 Adds an "id" column to a PdoRowInterface.
 
 ## Public methods
 
-* [getId](#getId)() : 
-
-
+* [getId](#getId)()1
 ## Public methods
 
 ### `getId()`
-
-
 #### Return type : `?int`
 
 

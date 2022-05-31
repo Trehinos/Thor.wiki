@@ -1,178 +1,16 @@
 # StyleCollection `class`
 
-**Namesepace** : `Thor\Tools\Spreadsheet\StyleCollection`
-
-
+**Namespace** : `Thor\Tools\Spreadsheet\StyleCollection`
 
 ## Static methods
 
-* [combine](#combine)() : 
-
-* [fillKeys](#fillKeys)() : 
-
-* [fill](#fill)() : 
-
-* [range](#range)() : 
-
-
+* [combine](#combine)()1* [fillKeys](#fillKeys)()1* [fill](#fill)()1* [range](#range)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [addStyle](#addStyle)() : 
-
-* [getStyle](#getStyle)() : 
-
-* [combine](#combine)() : 
-
-* [fillKeys](#fillKeys)() : 
-
-* [fill](#fill)() : 
-
-* [range](#range)() : 
-
-* [__serialize](#__serialize)() : 
-
-* [__unserialize](#__unserialize)() : 
-
-* [toArray](#toArray)() : 
-
-* [offsetExists](#offsetExists)() : 
-
-* [offsetGet](#offsetGet)() : 
-
-* [offsetSet](#offsetSet)() : 
-
-* [offsetUnset](#offsetUnset)() : 
-
-* [count](#count)() : 
-
-* [current](#current)() : 
-
-* [next](#next)() : 
-
-* [key](#key)() : 
-
-* [valid](#valid)() : 
-
-* [rewind](#rewind)() : 
-
-* [changeKeyCase](#changeKeyCase)() : 
-
-* [chunk](#chunk)() : 
-
-* [column](#column)() : 
-
-* [countValues](#countValues)() : 
-
-* [filter](#filter)() : 
-
-* [flip](#flip)() : 
-
-* [keys](#keys)() : 
-
-* [map](#map)() : 
-
-* [merge](#merge)() : 
-
-* [mergeRecursive](#mergeRecursive)() : 
-
-* [pad](#pad)() : 
-
-* [replace](#replace)() : 
-
-* [replaceRecursive](#replaceRecursive)() : 
-
-* [reverse](#reverse)() : 
-
-* [slice](#slice)() : 
-
-* [splice](#splice)() : 
-
-* [unique](#unique)() : 
-
-* [values](#values)() : 
-
-* [diff](#diff)() : 
-
-* [uDiff](#uDiff)() : 
-
-* [diffAssoc](#diffAssoc)() : 
-
-* [diffUAssoc](#diffUAssoc)() : 
-
-* [uDiffAssoc](#uDiffAssoc)() : 
-
-* [uDiffUAssoc](#uDiffUAssoc)() : 
-
-* [diffKey](#diffKey)() : 
-
-* [diffUKey](#diffUKey)() : 
-
-* [intersect](#intersect)() : 
-
-* [uIntersect](#uIntersect)() : 
-
-* [intersectAssoc](#intersectAssoc)() : 
-
-* [uIntersectAssoc](#uIntersectAssoc)() : 
-
-* [intersectKey](#intersectKey)() : 
-
-* [intersectUAssoc](#intersectUAssoc)() : 
-
-* [uIntersectUAssoc](#uIntersectUAssoc)() : 
-
-* [intersectUKey](#intersectUKey)() : 
-
-* [rand](#rand)() : 
-
-* [search](#search)() : 
-
-* [isList](#isList)() : 
-
-* [keyExists](#keyExists)() : 
-
-* [keyFirst](#keyFirst)() : 
-
-* [keyLast](#keyLast)() : 
-
-* [product](#product)() : 
-
-* [sum](#sum)() : 
-
-* [reduce](#reduce)() : 
-
-* [in](#in)() : 
-
-* [multiSort](#multiSort)() : 
-
-* [pop](#pop)() : 
-
-* [push](#push)() : 
-
-* [shift](#shift)() : 
-
-* [unshift](#unshift)() : 
-
-* [walk](#walk)() : 
-
-* [shuffle](#shuffle)() : 
-
-* [sort](#sort)() : 
-
-* [kSort](#kSort)() : 
-
-* [natSort](#natSort)() : 
-
-* [uSort](#uSort)() : 
-
-
+* [__construct](#__construct)()1* [addStyle](#addStyle)()1* [getStyle](#getStyle)()1* [combine](#combine)()1* [fillKeys](#fillKeys)()1* [fill](#fill)()1* [range](#range)()1* [__serialize](#__serialize)()1* [__unserialize](#__unserialize)()1* [toArray](#toArray)()1* [offsetExists](#offsetExists)()1* [offsetGet](#offsetGet)()1* [offsetSet](#offsetSet)()1* [offsetUnset](#offsetUnset)()1* [count](#count)()1* [current](#current)()1* [next](#next)()1* [key](#key)()1* [valid](#valid)()1* [rewind](#rewind)()1* [changeKeyCase](#changeKeyCase)()1* [chunk](#chunk)()1* [column](#column)()1* [countValues](#countValues)()1* [filter](#filter)()1* [flip](#flip)()1* [keys](#keys)()1* [map](#map)()1* [merge](#merge)()1* [mergeRecursive](#mergeRecursive)()1* [pad](#pad)()1* [replace](#replace)()1* [replaceRecursive](#replaceRecursive)()1* [reverse](#reverse)()1* [slice](#slice)()1* [splice](#splice)()1* [unique](#unique)()1* [values](#values)()1* [diff](#diff)()1* [uDiff](#uDiff)()1* [diffAssoc](#diffAssoc)()1* [diffUAssoc](#diffUAssoc)()1* [uDiffAssoc](#uDiffAssoc)()1* [uDiffUAssoc](#uDiffUAssoc)()1* [diffKey](#diffKey)()1* [diffUKey](#diffUKey)()1* [intersect](#intersect)()1* [uIntersect](#uIntersect)()1* [intersectAssoc](#intersectAssoc)()1* [uIntersectAssoc](#uIntersectAssoc)()1* [intersectKey](#intersectKey)()1* [intersectUAssoc](#intersectUAssoc)()1* [uIntersectUAssoc](#uIntersectUAssoc)()1* [intersectUKey](#intersectUKey)()1* [rand](#rand)()1* [search](#search)()1* [isList](#isList)()1* [keyExists](#keyExists)()1* [keyFirst](#keyFirst)()1* [keyLast](#keyLast)()1* [product](#product)()1* [sum](#sum)()1* [reduce](#reduce)()1* [in](#in)()1* [multiSort](#multiSort)()1* [pop](#pop)()1* [push](#push)()1* [shift](#shift)()1* [unshift](#unshift)()1* [walk](#walk)()1* [shuffle](#shuffle)()1* [sort](#sort)()1* [kSort](#kSort)()1* [natSort](#natSort)()1* [uSort](#uSort)()1
 ## Static methods
 
 ### `combine()`
-
-
 #### Parameters
 
 * `self $keys`
@@ -181,8 +19,6 @@
 #### Return type : `static`
 
 ### `fillKeys()`
-
-
 #### Parameters
 
 * `self $keys`
@@ -191,8 +27,6 @@
 #### Return type : `static`
 
 ### `fill()`
-
-
 #### Parameters
 
 * `int $start = 0`
@@ -202,8 +36,6 @@
 #### Return type : `static`
 
 ### `range()`
-
-
 #### Parameters
 
 * `string|int|float $start`
@@ -216,8 +48,6 @@
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `array $styles = []`
@@ -225,8 +55,6 @@
 #### Return type : ``
 
 ### `addStyle()`
-
-
 #### Parameters
 
 * `string $name`
@@ -235,8 +63,6 @@
 #### Return type : `static`
 
 ### `getStyle()`
-
-
 #### Parameters
 
 * `string $name`
@@ -244,8 +70,6 @@
 #### Return type : `?Thor\Tools\Spreadsheet\Style`
 
 ### `combine()`
-
-
 #### Parameters
 
 * `self $keys`
@@ -254,8 +78,6 @@
 #### Return type : `static`
 
 ### `fillKeys()`
-
-
 #### Parameters
 
 * `self $keys`
@@ -264,8 +86,6 @@
 #### Return type : `static`
 
 ### `fill()`
-
-
 #### Parameters
 
 * `int $start = 0`
@@ -275,8 +95,6 @@
 #### Return type : `static`
 
 ### `range()`
-
-
 #### Parameters
 
 * `string|int|float $start`
@@ -286,13 +104,9 @@
 #### Return type : `static`
 
 ### `__serialize()`
-
-
 #### Return type : `array`
 
 ### `__unserialize()`
-
-
 #### Parameters
 
 * `array $data`
@@ -300,13 +114,9 @@
 #### Return type : `void`
 
 ### `toArray()`
-
-
 #### Return type : `array`
 
 ### `offsetExists()`
-
-
 #### Parameters
 
 * `mixed $offset`
@@ -314,8 +124,6 @@
 #### Return type : `bool`
 
 ### `offsetGet()`
-
-
 #### Parameters
 
 * `mixed $offset`
@@ -323,8 +131,6 @@
 #### Return type : `mixed`
 
 ### `offsetSet()`
-
-
 #### Parameters
 
 * `mixed $offset`
@@ -333,8 +139,6 @@
 #### Return type : `void`
 
 ### `offsetUnset()`
-
-
 #### Parameters
 
 * `mixed $offset`
@@ -342,8 +146,6 @@
 #### Return type : `void`
 
 ### `count()`
-
-
 #### Parameters
 
 * `bool $recursive = false`
@@ -351,33 +153,21 @@
 #### Return type : `int`
 
 ### `current()`
-
-
 #### Return type : `mixed`
 
 ### `next()`
-
-
 #### Return type : `void`
 
 ### `key()`
-
-
 #### Return type : `string|int`
 
 ### `valid()`
-
-
 #### Return type : `bool`
 
 ### `rewind()`
-
-
 #### Return type : `void`
 
 ### `changeKeyCase()`
-
-
 #### Parameters
 
 * `Thor\Structures\Collection\KeyCase $case`
@@ -385,8 +175,6 @@
 #### Return type : `static`
 
 ### `chunk()`
-
-
 #### Parameters
 
 * `int $length`
@@ -395,8 +183,6 @@
 #### Return type : `static`
 
 ### `column()`
-
-
 #### Parameters
 
 * `string|int|null $columnKey`
@@ -405,13 +191,9 @@
 #### Return type : `static`
 
 ### `countValues()`
-
-
 #### Return type : `static`
 
 ### `filter()`
-
-
 #### Parameters
 
 * `?callable $filterFunction = null`
@@ -420,13 +202,9 @@
 #### Return type : `static`
 
 ### `flip()`
-
-
 #### Return type : `static`
 
 ### `keys()`
-
-
 #### Parameters
 
 * `mixed $searchValue = null`
@@ -435,8 +213,6 @@
 #### Return type : `static`
 
 ### `map()`
-
-
 #### Parameters
 
 * `?callable $function`
@@ -445,8 +221,6 @@
 #### Return type : `static`
 
 ### `merge()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -454,8 +228,6 @@
 #### Return type : `static`
 
 ### `mergeRecursive()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -463,8 +235,6 @@
 #### Return type : `static`
 
 ### `pad()`
-
-
 #### Parameters
 
 * `int $length`
@@ -473,8 +243,6 @@
 #### Return type : `static`
 
 ### `replace()`
-
-
 #### Parameters
 
 * `self $replacements = ""`
@@ -482,8 +250,6 @@
 #### Return type : `static`
 
 ### `replaceRecursive()`
-
-
 #### Parameters
 
 * `self $replacements = ""`
@@ -491,8 +257,6 @@
 #### Return type : `static`
 
 ### `reverse()`
-
-
 #### Parameters
 
 * `bool $preserveKeys = false`
@@ -500,8 +264,6 @@
 #### Return type : `static`
 
 ### `slice()`
-
-
 #### Parameters
 
 * `int $offset`
@@ -511,8 +273,6 @@
 #### Return type : `static`
 
 ### `splice()`
-
-
 #### Parameters
 
 * `int $offset`
@@ -522,8 +282,6 @@
 #### Return type : `static`
 
 ### `unique()`
-
-
 #### Parameters
 
 * `Thor\Structures\Collection\UniqueSortFlag $sortFlag = (...)`
@@ -531,13 +289,9 @@
 #### Return type : `static`
 
 ### `values()`
-
-
 #### Return type : `static`
 
 ### `diff()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -545,8 +299,6 @@
 #### Return type : `static`
 
 ### `uDiff()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -555,8 +307,6 @@
 #### Return type : `static`
 
 ### `diffAssoc()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -564,8 +314,6 @@
 #### Return type : `static`
 
 ### `diffUAssoc()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -574,8 +322,6 @@
 #### Return type : `static`
 
 ### `uDiffAssoc()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -584,8 +330,6 @@
 #### Return type : `static`
 
 ### `uDiffUAssoc()`
-
-
 #### Parameters
 
 * `callable $compareKey`
@@ -595,8 +339,6 @@
 #### Return type : `static`
 
 ### `diffKey()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -604,8 +346,6 @@
 #### Return type : `static`
 
 ### `diffUKey()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -614,8 +354,6 @@
 #### Return type : `static`
 
 ### `intersect()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -623,8 +361,6 @@
 #### Return type : `static`
 
 ### `uIntersect()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -633,8 +369,6 @@
 #### Return type : `static`
 
 ### `intersectAssoc()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -642,8 +376,6 @@
 #### Return type : `static`
 
 ### `uIntersectAssoc()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -652,8 +384,6 @@
 #### Return type : `static`
 
 ### `intersectKey()`
-
-
 #### Parameters
 
 * `self $arrays = ""`
@@ -661,8 +391,6 @@
 #### Return type : `static`
 
 ### `intersectUAssoc()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -671,8 +399,6 @@
 #### Return type : `static`
 
 ### `uIntersectUAssoc()`
-
-
 #### Parameters
 
 * `callable $compareKey`
@@ -682,8 +408,6 @@
 #### Return type : `static`
 
 ### `intersectUKey()`
-
-
 #### Parameters
 
 * `callable $compare`
@@ -692,8 +416,6 @@
 #### Return type : `static`
 
 ### `rand()`
-
-
 #### Parameters
 
 * `int $num = 1`
@@ -701,8 +423,6 @@
 #### Return type : `static|string|int`
 
 ### `search()`
-
-
 #### Parameters
 
 * `mixed $needle`
@@ -711,13 +431,9 @@
 #### Return type : `string|int|false`
 
 ### `isList()`
-
-
 #### Return type : `bool`
 
 ### `keyExists()`
-
-
 #### Parameters
 
 * `string|int $key`
@@ -725,28 +441,18 @@
 #### Return type : `bool`
 
 ### `keyFirst()`
-
-
 #### Return type : `string|int|null`
 
 ### `keyLast()`
-
-
 #### Return type : `string|int|null`
 
 ### `product()`
-
-
 #### Return type : `int|float`
 
 ### `sum()`
-
-
 #### Return type : `int|float`
 
 ### `reduce()`
-
-
 #### Parameters
 
 * `callable $callback`
@@ -755,8 +461,6 @@
 #### Return type : `mixed`
 
 ### `in()`
-
-
 #### Parameters
 
 * `mixed $needle`
@@ -765,8 +469,6 @@
 #### Return type : `bool`
 
 ### `multiSort()`
-
-
 #### Parameters
 
 * `Thor\Structures\Collection\SortOrder $sortOrder = (...)`
@@ -775,13 +477,9 @@
 #### Return type : `void`
 
 ### `pop()`
-
-
 #### Return type : `mixed`
 
 ### `push()`
-
-
 #### Parameters
 
 * `mixed $values = ""`
@@ -789,13 +487,9 @@
 #### Return type : `int`
 
 ### `shift()`
-
-
 #### Return type : `mixed`
 
 ### `unshift()`
-
-
 #### Parameters
 
 * `mixed $values = ""`
@@ -803,8 +497,6 @@
 #### Return type : `int`
 
 ### `walk()`
-
-
 #### Parameters
 
 * `callable $callback`
@@ -813,13 +505,9 @@
 #### Return type : `bool`
 
 ### `shuffle()`
-
-
 #### Return type : `bool`
 
 ### `sort()`
-
-
 #### Parameters
 
 * `Thor\Structures\Collection\SortOrder $order = (...)`
@@ -829,8 +517,6 @@
 #### Return type : `bool`
 
 ### `kSort()`
-
-
 #### Parameters
 
 * `Thor\Structures\Collection\SortOrder $order = (...)`
@@ -839,8 +525,6 @@
 #### Return type : `bool`
 
 ### `natSort()`
-
-
 #### Parameters
 
 * `bool $caseInsensitive = false`
@@ -848,8 +532,6 @@
 #### Return type : `bool`
 
 ### `uSort()`
-
-
 #### Parameters
 
 * `callable $compare`

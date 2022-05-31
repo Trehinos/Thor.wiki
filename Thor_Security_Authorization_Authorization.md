@@ -1,21 +1,13 @@
 # Authorization `class`
 
-**Namesepace** : `Thor\Security\Authorization\Authorization`
-
-
+**Namespace** : `Thor\Security\Authorization\Authorization`
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [isAuthorized](#isAuthorized)() : 
-
-
+* [__construct](#__construct)()1* [isAuthorized](#isAuthorized)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $permissions = ""`
@@ -23,8 +15,6 @@
 #### Return type : ``
 
 ### `isAuthorized()`
-
-
 #### Parameters
 
 * `Thor\Security\Authorization\HasPermissions $hasPermissions`

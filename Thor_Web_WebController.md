@@ -1,24 +1,12 @@
 # WebController `abstract class`
 
-**Namesepace** : `Thor\Web\WebController`
+**Namespace** : `Thor\Web\WebController`
 
 Base controller for web context.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [hasMessages](#hasMessages)() : 
-
-* [error](#error)() : 
-
-* [getServer](#getServer)() : 
-
-* [addMessage](#addMessage)() : 
-
-* [getMessages](#getMessages)() : 
-
-* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
+* [__construct](#__construct)()1* [hasMessages](#hasMessages)()1* [error](#error)()1* [getServer](#getServer)()1* [addMessage](#addMessage)()1* [getMessages](#getMessages)()1* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 
 * [getRequest](#getRequest)() : Gets the request send by the client.
 
@@ -42,8 +30,6 @@ Base controller for web context.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
@@ -51,13 +37,9 @@ Base controller for web context.
 #### Return type : ``
 
 ### `hasMessages()`
-
-
 #### Return type : `bool`
 
 ### `error()`
-
-
 #### Parameters
 
 * `string $languageKey`
@@ -66,13 +48,9 @@ Base controller for web context.
 #### Return type : `void`
 
 ### `getServer()`
-
-
 #### Return type : `Thor\Web\WebServer`
 
 ### `addMessage()`
-
-
 #### Parameters
 
 * `string $message`
@@ -83,8 +61,6 @@ Base controller for web context.
 #### Return type : `void`
 
 ### `getMessages()`
-
-
 #### Return type : `array`
 
 ### `twigResponse()`

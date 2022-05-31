@@ -1,6 +1,6 @@
 # IdentityInterface `interface`
 
-**Namesepace** : `Thor\Security\Identity\IdentityInterface`
+**Namespace** : `Thor\Security\Identity\IdentityInterface`
 
 This interface provides a way to identify a user.
 

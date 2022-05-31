@@ -1,6 +1,6 @@
 # CacheItem `class`
 
-**Namesepace** : `Thor\Cache\CacheItem`
+**Namespace** : `Thor\Cache\CacheItem`
 
 This class represent an element of a Thor\Cache\Cache object.
 
@@ -13,11 +13,7 @@ This class represent an element of a Thor\Cache\Cache object.
 
 * [hasExpired](#hasExpired)() : Returns true if the item has expired.
 
-* [getKey](#getKey)() : 
-
-* [getValue](#getValue)() : 
-
-
+* [getKey](#getKey)()1* [getValue](#getValue)()1
 ## Public methods
 
 ### `__construct()`
@@ -43,13 +39,9 @@ Returns true if the item has expired.
 #### Return type : `bool`
 
 ### `getKey()`
-
-
 #### Return type : `string`
 
 ### `getValue()`
-
-
 #### Return type : `mixed`
 
 

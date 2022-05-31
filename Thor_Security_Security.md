@@ -1,6 +1,6 @@
 # Security `abstract class`
 
-**Namesepace** : `Thor\Security\Security`
+**Namespace** : `Thor\Security\Security`
 
 Default abstract implementation of a Thor's Security context.
 
@@ -8,17 +8,7 @@ Default abstract implementation of a Thor's Security context.
 
 * [__construct](#__construct)() : Security constructor.
 
-* [getFirewalls](#getFirewalls)() : 
-
-* [addFirewall](#addFirewall)() : 
-
-* [getAuthenticator](#getAuthenticator)() : 
-
-* [getProvider](#getProvider)() : 
-
-* [getCurrentIdentity](#getCurrentIdentity)() : 
-
-* [protect](#protect)() : Protect the server from a Request.  
+* [getFirewalls](#getFirewalls)()1* [addFirewall](#addFirewall)()1* [getAuthenticator](#getAuthenticator)()1* [getProvider](#getProvider)()1* [getCurrentIdentity](#getCurrentIdentity)()1* [protect](#protect)() : Protect the server from a Request.  
   Returns null or a redirect response.
 
 
@@ -36,13 +26,9 @@ Security constructor.
 #### Return type : ``
 
 ### `getFirewalls()`
-
-
 #### Return type : `array`
 
 ### `addFirewall()`
-
-
 #### Parameters
 
 * `Thor\Security\Firewall $firewall`
@@ -50,18 +36,12 @@ Security constructor.
 #### Return type : `void`
 
 ### `getAuthenticator()`
-
-
 #### Return type : `Thor\Security\Authentication\AuthenticatorInterface`
 
 ### `getProvider()`
-
-
 #### Return type : `Thor\Security\Identity\ProviderInterface`
 
 ### `getCurrentIdentity()`
-
-
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
 
 ### `protect()`

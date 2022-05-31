@@ -1,28 +1,18 @@
 # SecurityFactory `final class`
 
-**Namesepace** : `Thor\Framework\Factories\SecurityFactory`
+**Namespace** : `Thor\Framework\Factories\SecurityFactory`
 
 A factory to create the security context and firewalls from configuration.
 
 ## Static methods
 
-* [produceSecurity](#produceSecurity)() : 
-
-* [produceFirewall](#produceFirewall)() : 
-
-
+* [produceSecurity](#produceSecurity)()1* [produceFirewall](#produceFirewall)()1
 ## Public methods
 
-* [produceSecurity](#produceSecurity)() : 
-
-* [produceFirewall](#produceFirewall)() : 
-
-
+* [produceSecurity](#produceSecurity)()1* [produceFirewall](#produceFirewall)()1
 ## Static methods
 
 ### `produceSecurity()`
-
-
 #### Parameters
 
 * `Thor\Http\Server\HttpServer $server`
@@ -31,8 +21,6 @@ A factory to create the security context and firewalls from configuration.
 #### Return type : `?Thor\Security\SecurityInterface`
 
 ### `produceFirewall()`
-
-
 #### Parameters
 
 * `Thor\Security\SecurityInterface $security`
@@ -45,8 +33,6 @@ A factory to create the security context and firewalls from configuration.
 ## Public methods
 
 ### `produceSecurity()`
-
-
 #### Parameters
 
 * `Thor\Http\Server\HttpServer $server`
@@ -55,8 +41,6 @@ A factory to create the security context and firewalls from configuration.
 #### Return type : `?Thor\Security\SecurityInterface`
 
 ### `produceFirewall()`
-
-
 #### Parameters
 
 * `Thor\Security\SecurityInterface $security`

@@ -1,27 +1,13 @@
 # MySql `class`
 
-**Namesepace** : `Thor\Database\PdoTable\Driver\MySql`
-
-
+**Namespace** : `Thor\Database\PdoTable\Driver\MySql`
 
 ## Public methods
 
-* [createTable](#createTable)() : 
-
-* [addColumn](#addColumn)() : 
-
-* [addIndex](#addIndex)() : 
-
-* [primaryKeys](#primaryKeys)() : 
-
-* [createIndexes](#createIndexes)() : 
-
-
+* [createTable](#createTable)()1* [addColumn](#addColumn)()1* [addIndex](#addIndex)()1* [primaryKeys](#primaryKeys)()1* [createIndexes](#createIndexes)()1
 ## Public methods
 
 ### `createTable()`
-
-
 #### Parameters
 
 * `string $className`
@@ -29,8 +15,6 @@
 #### Return type : `string`
 
 ### `addColumn()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn $column`
@@ -39,8 +23,6 @@
 #### Return type : `string`
 
 ### `addIndex()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index`
@@ -48,8 +30,6 @@
 #### Return type : `string`
 
 ### `primaryKeys()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $table`
@@ -58,8 +38,6 @@
 #### Return type : `string`
 
 ### `createIndexes()`
-
-
 #### Parameters
 
 * `string $className`

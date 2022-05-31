@@ -1,16 +1,12 @@
 # Api `final class`
 
-**Namesepace** : `Thor\Framework\Actions\Api`
+**Namespace** : `Thor\Framework\Actions\Api`
 
 HttpController to test the api.php entry point.
 
 ## Public methods
 
-* [index](#index)() : 
-
-* [__construct](#__construct)() : 
-
-* [getRequest](#getRequest)() : Gets the request send by the client.
+* [index](#index)()1* [__construct](#__construct)()1* [getRequest](#getRequest)() : Gets the request send by the client.
 
 * [attribute](#attribute)() : Gets an attribute from the request.
 
@@ -34,13 +30,9 @@ HttpController to test the api.php entry point.
 ## Public methods
 
 ### `index()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Http\Server\HttpServer $httpServer`

@@ -1,6 +1,6 @@
 # Folder `final class`
 
-**Namesepace** : `Thor\FileSystem\Folder`
+**Namespace** : `Thor\FileSystem\Folder`
 
 Static utilities to perform operations on folders.
 
@@ -8,17 +8,13 @@ Static utilities to perform operations on folders.
 
 * [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
-* [isSpecial](#isSpecial)() : 
-
-* [copyTree](#copyTree)() : Copies the specified path to $dest.
+* [isSpecial](#isSpecial)()1* [copyTree](#copyTree)() : Copies the specified path to $dest.
 
 * [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder. Recursively.
 
 * [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
 
-* [fileList](#fileList)() : 
-
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
+* [fileList](#fileList)()1* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
   Returns true if the folder is effectively deleted.
 
 
@@ -32,9 +28,7 @@ Static utilities to perform operations on folders.
 
 * [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
 
-* [fileList](#fileList)() : 
-
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
+* [fileList](#fileList)()1* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
   Returns true if the folder is effectively deleted.
 
 
@@ -54,8 +48,6 @@ Removes all elements in the corresponding $path and returns an array of all file
 #### Return type : `array`
 
 ### `isSpecial()`
-
-
 #### Parameters
 
 * `string $file`
@@ -95,8 +87,6 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `void`
 
 ### `fileList()`
-
-
 #### Parameters
 
 * `string $path`
@@ -162,8 +152,6 @@ Creates (a) folder(s) recursively if the path does not exist.
 #### Return type : `void`
 
 ### `fileList()`
-
-
 #### Parameters
 
 * `string $path`

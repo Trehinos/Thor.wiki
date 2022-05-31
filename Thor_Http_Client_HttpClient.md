@@ -1,25 +1,13 @@
 # HttpClient `abstract class`
 
-**Namesepace** : `Thor\Http\Client\HttpClient`
-
-
+**Namespace** : `Thor\Http\Client\HttpClient`
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [operation](#operation)() : 
-
-* [getAuthenticationToken](#getAuthenticationToken)() : 
-
-* [sendRequest](#sendRequest)() : 
-
-
+* [__construct](#__construct)()1* [operation](#operation)()1* [getAuthenticationToken](#getAuthenticationToken)()1* [sendRequest](#sendRequest)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Http\Client\CurlClient $curl`
@@ -28,8 +16,6 @@
 #### Return type : ``
 
 ### `operation()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\HttpMethod $method`
@@ -43,13 +29,9 @@
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `getAuthenticationToken()`
-
-
 #### Return type : `?string`
 
 ### `sendRequest()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\RequestInterface $request`

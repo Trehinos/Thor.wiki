@@ -1,14 +1,12 @@
 # CrudHelper `final class`
 
-**Namesepace** : `Thor\Database\PdoTable\CrudHelper`
+**Namespace** : `Thor\Database\PdoTable\CrudHelper`
 
 Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Static methods
 
-* [instantiateFromRow](#instantiateFromRow)() : 
-
-
+* [instantiateFromRow](#instantiateFromRow)()1
 ## Public methods
 
 * [__construct](#__construct)() : CrudHelper constructor.
@@ -16,9 +14,7 @@ Creates a new CRUD requester to manage PdoRows
 
 * [listAll](#listAll)() : List all rows of the entity managed by this Crud.
 
-* [table](#table)() : 
-
-* [createOne](#createOne)() : Create one row in DB.
+* [table](#table)()1* [createOne](#createOne)() : Create one row in DB.
 
 * [createMultiple](#createMultiple)() : Creates multiple rows in DB.
 
@@ -39,14 +35,10 @@ Creates a new CRUD requester to manage PdoRows
 * [deleteOne](#deleteOne)() : Delete the corresponding row in DB.  
   Returns true if the statement has correctly been executed.
 
-* [instantiateFromRow](#instantiateFromRow)() : 
-
-
+* [instantiateFromRow](#instantiateFromRow)()1
 ## Static methods
 
 ### `instantiateFromRow()`
-
-
 #### Parameters
 
 * `string $className`
@@ -76,8 +68,6 @@ List all rows of the entity managed by this Crud.
 #### Return type : `array`
 
 ### `table()`
-
-
 #### Return type : `string`
 
 ### `createOne()`
@@ -159,8 +149,6 @@ Delete the corresponding row in DB.
 #### Return type : `bool`
 
 ### `instantiateFromRow()`
-
-
 #### Parameters
 
 * `string $className`

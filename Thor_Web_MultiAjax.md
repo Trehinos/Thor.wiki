@@ -1,24 +1,10 @@
 # MultiAjax `class`
 
-**Namesepace** : `Thor\Web\MultiAjax`
-
-
+**Namespace** : `Thor\Web\MultiAjax`
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [hasMessages](#hasMessages)() : 
-
-* [error](#error)() : 
-
-* [getServer](#getServer)() : 
-
-* [addMessage](#addMessage)() : 
-
-* [getMessages](#getMessages)() : 
-
-* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
+* [__construct](#__construct)()1* [hasMessages](#hasMessages)()1* [error](#error)()1* [getServer](#getServer)()1* [addMessage](#addMessage)()1* [getMessages](#getMessages)()1* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 
 * [getRequest](#getRequest)() : Gets the request send by the client.
 
@@ -41,14 +27,10 @@
 
 ## Protected methods
 
-* [ajaxResponse](#ajaxResponse)() : 
-
-
+* [ajaxResponse](#ajaxResponse)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
@@ -56,13 +38,9 @@
 #### Return type : ``
 
 ### `hasMessages()`
-
-
 #### Return type : `bool`
 
 ### `error()`
-
-
 #### Parameters
 
 * `string $languageKey`
@@ -71,13 +49,9 @@
 #### Return type : `void`
 
 ### `getServer()`
-
-
 #### Return type : `Thor\Web\WebServer`
 
 ### `addMessage()`
-
-
 #### Parameters
 
 * `string $message`
@@ -88,8 +62,6 @@
 #### Return type : `void`
 
 ### `getMessages()`
-
-
 #### Return type : `array`
 
 ### `twigResponse()`
@@ -195,8 +167,6 @@ Sends a redirect response with an Uri corresponding the route name.
 ## Protected methods
 
 ### `ajaxResponse()`
-
-
 #### Parameters
 
 * `array $data = []`

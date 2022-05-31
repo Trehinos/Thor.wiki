@@ -1,61 +1,21 @@
 # TwigFunctionFactory `final class`
 
-**Namesepace** : `Thor\Framework\Factories\TwigFunctionFactory`
+**Namespace** : `Thor\Framework\Factories\TwigFunctionFactory`
 
 A factory to create twig Functions.
 
 ## Static methods
 
-* [toast](#toast)() : 
-
-* [asset](#asset)() : 
-
-* [option](#option)() : 
-
-* [authorized](#authorized)() : 
-
-* [url](#url)() : 
-
-* [icon](#icon)() : 
-
-* [render](#render)() : 
-
-* [dump](#dump)() : 
-
-* [uuid](#uuid)() : 
-
-
+* [toast](#toast)()1* [asset](#asset)()1* [option](#option)()1* [authorized](#authorized)()1* [url](#url)()1* [icon](#icon)()1* [render](#render)()1* [dump](#dump)()1* [uuid](#uuid)()1
 ## Public methods
 
-* [toast](#toast)() : 
-
-* [asset](#asset)() : 
-
-* [option](#option)() : 
-
-* [authorized](#authorized)() : 
-
-* [url](#url)() : 
-
-* [icon](#icon)() : 
-
-* [render](#render)() : 
-
-* [dump](#dump)() : 
-
-* [uuid](#uuid)() : 
-
-
+* [toast](#toast)()1* [asset](#asset)()1* [option](#option)()1* [authorized](#authorized)()1* [url](#url)()1* [icon](#icon)()1* [render](#render)()1* [dump](#dump)()1* [uuid](#uuid)()1
 ## Static methods
 
 ### `toast()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `asset()`
-
-
 #### Parameters
 
 * `array $assetsList`
@@ -63,13 +23,9 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `option()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `authorized()`
-
-
 #### Parameters
 
 * `?Thor\Security\SecurityInterface $security = null`
@@ -77,8 +33,6 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `url()`
-
-
 #### Parameters
 
 * `Thor\Http\Routing\Router $router`
@@ -86,13 +40,9 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `icon()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `render()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $server`
@@ -100,13 +50,9 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `dump()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `uuid()`
-
-
 #### Parameters
 
 * `int $defaultSize = 8`
@@ -117,13 +63,9 @@ A factory to create twig Functions.
 ## Public methods
 
 ### `toast()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `asset()`
-
-
 #### Parameters
 
 * `array $assetsList`
@@ -131,13 +73,9 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `option()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `authorized()`
-
-
 #### Parameters
 
 * `?Thor\Security\SecurityInterface $security = null`
@@ -145,8 +83,6 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `url()`
-
-
 #### Parameters
 
 * `Thor\Http\Routing\Router $router`
@@ -154,13 +90,9 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `icon()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `render()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $server`
@@ -168,13 +100,9 @@ A factory to create twig Functions.
 #### Return type : `Twig\TwigFunction`
 
 ### `dump()`
-
-
 #### Return type : `Twig\TwigFunction`
 
 ### `uuid()`
-
-
 #### Parameters
 
 * `int $defaultSize = 8`

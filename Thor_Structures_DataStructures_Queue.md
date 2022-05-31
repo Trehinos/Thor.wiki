@@ -1,26 +1,16 @@
 # Queue `interface`
 
-**Namesepace** : `Thor\Structures\DataStructures\Queue`
-
-
+**Namespace** : `Thor\Structures\DataStructures\Queue`
 
 ## Public methods
 
-* [dequeue](#dequeue)() : 
-
-* [queue](#queue)() : 
-
-
+* [dequeue](#dequeue)()1* [queue](#queue)()1
 ## Public methods
 
 ### `dequeue()`
-
-
 #### Return type : `mixed`
 
 ### `queue()`
-
-
 #### Parameters
 
 * `mixed $value`

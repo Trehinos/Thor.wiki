@@ -1,8 +1,6 @@
 # Repl `final class`
 
-**Namesepace** : `Thor\Cli\Repl`
-
-
+**Namespace** : `Thor\Cli\Repl`
 
 ## Static methods
 
@@ -11,13 +9,7 @@
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [repl](#repl)() : 
-
-* [read](#read)() : 
-
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [__construct](#__construct)()1* [repl](#repl)()1* [read](#read)()1* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 
 * [set](#set)() : Set an argument of this command.
 
@@ -48,8 +40,6 @@ Get arguments of this command with values from the command line.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $command`
@@ -59,13 +49,9 @@ Get arguments of this command with values from the command line.
 #### Return type : ``
 
 ### `repl()`
-
-
 #### Return type : `void`
 
 ### `read()`
-
-
 #### Return type : `string`
 
 ### `getArgs()`

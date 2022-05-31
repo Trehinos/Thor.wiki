@@ -1,6 +1,6 @@
 # MiddlewareInterface `interface`
 
-**Namesepace** : `Thor\Http\Server\MiddlewareInterface`
+**Namespace** : `Thor\Http\Server\MiddlewareInterface`
 
 Participant in processing a server request and response.  
   An HTTP middleware component participates in processing an HTTP message:

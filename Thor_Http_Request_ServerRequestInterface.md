@@ -1,6 +1,6 @@
 # ServerRequestInterface `interface`
 
-**Namesepace** : `Thor\Http\Request\ServerRequestInterface`
+**Namespace** : `Thor\Http\Request\ServerRequestInterface`
 
 Representation of an incoming, server-side HTTP request.  
   Per the HTTP specification, this interface includes properties for

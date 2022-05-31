@@ -1,6 +1,6 @@
 # UploadedFile `class`
 
-**Namesepace** : `Thor\Http\Request\UploadedFile`
+**Namespace** : `Thor\Http\Request\UploadedFile`
 
 This class can be used to manage files uploaded by an HTML form.
 
@@ -9,31 +9,13 @@ This class can be used to manage files uploaded by an HTML form.
 * [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
-* [createUploadedFileFromSpec](#createUploadedFileFromSpec)() : 
-
-* [normalizeNestedFileSpec](#normalizeNestedFileSpec)() : 
-
-
+* [createUploadedFileFromSpec](#createUploadedFileFromSpec)()1* [normalizeNestedFileSpec](#normalizeNestedFileSpec)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
+* [__construct](#__construct)()1* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
-* [getStream](#getStream)() : 
-
-* [moveTo](#moveTo)() : 
-
-* [getSize](#getSize)() : 
-
-* [getError](#getError)() : 
-
-* [getClientFilename](#getClientFilename)() : 
-
-* [getClientMediaType](#getClientMediaType)() : 
-
-
+* [getStream](#getStream)()1* [moveTo](#moveTo)()1* [getSize](#getSize)()1* [getError](#getError)()1* [getClientFilename](#getClientFilename)()1* [getClientMediaType](#getClientMediaType)()1
 ## Static methods
 
 ### `normalizeFiles()`
@@ -47,8 +29,6 @@ to an $array[name] = UploadedFile(...).
 #### Return type : `array`
 
 ### `createUploadedFileFromSpec()`
-
-
 #### Parameters
 
 * `array $value`
@@ -56,8 +36,6 @@ to an $array[name] = UploadedFile(...).
 #### Return type : `Thor\Http\Request\UploadedFile|array`
 
 ### `normalizeNestedFileSpec()`
-
-
 #### Parameters
 
 * `array $files = []`
@@ -68,8 +46,6 @@ to an $array[name] = UploadedFile(...).
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Stream\StreamInterface $stream`
@@ -91,13 +67,9 @@ to an $array[name] = UploadedFile(...).
 #### Return type : `array`
 
 ### `getStream()`
-
-
 #### Return type : `Thor\Stream\StreamInterface`
 
 ### `moveTo()`
-
-
 #### Parameters
 
 * `string $targetPath`
@@ -105,23 +77,15 @@ to an $array[name] = UploadedFile(...).
 #### Return type : `void`
 
 ### `getSize()`
-
-
 #### Return type : `?int`
 
 ### `getError()`
-
-
 #### Return type : `Thor\Http\Request\UploadError`
 
 ### `getClientFilename()`
-
-
 #### Return type : `?string`
 
 ### `getClientMediaType()`
-
-
 #### Return type : `?string`
 
 

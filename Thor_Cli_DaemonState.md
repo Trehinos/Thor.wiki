@@ -1,14 +1,12 @@
 # DaemonState `final class`
 
-**Namesepace** : `Thor\Cli\DaemonState`
+**Namespace** : `Thor\Cli\DaemonState`
 
 Represents the current state of a Thor daemon.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getFileName](#getFileName)() : Gets the configuration filepath of the daemon bound with this state object.
+* [__construct](#__construct)()1* [getFileName](#getFileName)() : Gets the configuration filepath of the daemon bound with this state object.
 
 * [getPid](#getPid)() : Gets system PID of the daemon. Returns null if the daemon is not running.  
   The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
@@ -29,11 +27,7 @@ this method is used to update the daemon state.
 
 * [isRunning](#isRunning)() : Returns true if the daemon is now running.
 
-* [getNextRun](#getNextRun)() : 
-
-* [getLastRun](#getLastRun)() : 
-
-* [setLastRun](#setLastRun)() : Sets the lastRun field.
+* [getNextRun](#getNextRun)()1* [getLastRun](#getLastRun)()1* [setLastRun](#setLastRun)() : Sets the lastRun field.
 
 * [setNextRun](#setNextRun)() : Sets the lastRun field.
 
@@ -41,8 +35,6 @@ this method is used to update the daemon state.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Cli\Daemon $daemon`
@@ -110,13 +102,9 @@ Returns true if the daemon is now running.
 #### Return type : `bool`
 
 ### `getNextRun()`
-
-
 #### Return type : `?DateTime`
 
 ### `getLastRun()`
-
-
 #### Return type : `?DateTime`
 
 ### `setLastRun()`

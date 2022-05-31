@@ -1,6 +1,6 @@
 # Daemon `abstract class`
 
-**Namesepace** : `Thor\Cli\Daemon`
+**Namespace** : `Thor\Cli\Daemon`
 
 Describes a Thor Daemon defined in `thor/res/static/daemons/*`.  
   The daemon $name MUST match the filename.

@@ -1,32 +1,16 @@
 # Builder `final class`
 
-**Namesepace** : `Thor\Tools\Spreadsheet\Builder`
-
-
+**Namespace** : `Thor\Tools\Spreadsheet\Builder`
 
 ## Static methods
 
-* [read](#read)() : 
-
-
+* [read](#read)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [spreadsheet](#spreadsheet)() : 
-
-* [cell](#cell)() : 
-
-* [write](#write)() : 
-
-* [read](#read)() : 
-
-
+* [__construct](#__construct)()1* [spreadsheet](#spreadsheet)()1* [cell](#cell)()1* [write](#write)()1* [read](#read)()1
 ## Static methods
 
 ### `read()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -38,8 +22,6 @@
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `?PhpOffice\PhpSpreadsheet\Spreadsheet $spreadsheet = null`
@@ -49,13 +31,9 @@
 #### Return type : ``
 
 ### `spreadsheet()`
-
-
 #### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
 
 ### `cell()`
-
-
 #### Parameters
 
 * `mixed $value`
@@ -66,8 +44,6 @@
 #### Return type : `self`
 
 ### `write()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -75,8 +51,6 @@
 #### Return type : `void`
 
 ### `read()`
-
-
 #### Parameters
 
 * `string $filename`

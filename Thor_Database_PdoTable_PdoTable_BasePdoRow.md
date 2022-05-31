@@ -1,57 +1,35 @@
 # BasePdoRow `abstract class`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\BasePdoRow`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\BasePdoRow`
 
 Default implementor of PdoRowInterface.
 
 ## Static methods
 
-* [getIndexes](#getIndexes)() : 
+* [getIndexes](#getIndexes)()1* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
-
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
-
-* [getPrimaryKeys](#getPrimaryKeys)() : 
-
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getIndexes](#getIndexes)() : 
-
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+* [__construct](#__construct)()1* [getIndexes](#getIndexes)()1* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
 
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)() : 
-
-* [getPrimaryKeys](#getPrimaryKeys)() : 
-
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1* [getPrimaryKeys](#getPrimaryKeys)()1* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
   If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
-* [getPrimary](#getPrimary)() : 
+* [getPrimary](#getPrimary)()1* [getFormerPrimary](#getFormerPrimary)()1* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
-* [getFormerPrimary](#getFormerPrimary)() : 
-
-* [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
-
-* [getPrimaryString](#getPrimaryString)() : 
-
-* [setPrimary](#setPrimary)() : Sets primary key(s).
+* [getPrimaryString](#getPrimaryString)()1* [setPrimary](#setPrimary)() : Sets primary key(s).
 
 
 ## Static methods
 
 ### `getIndexes()`
-
-
 #### Return type : `array`
 
 ### `getTableAttributes()`
@@ -60,13 +38,9 @@ Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 #### Return type : `array`
 
 ### `getPdoColumnsDefinitions()`
-
-
 #### Return type : `array`
 
 ### `getPrimaryKeys()`
-
-
 #### Return type : `array`
 
 ### `getPdoTable()`
@@ -78,8 +52,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `array $primaries = []`
@@ -87,8 +59,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 #### Return type : ``
 
 ### `getIndexes()`
-
-
 #### Return type : `array`
 
 ### `getTableAttributes()`
@@ -102,13 +72,9 @@ PDOStatement::fetch().
 #### Return type : `array`
 
 ### `getPdoColumnsDefinitions()`
-
-
 #### Return type : `array`
 
 ### `getPrimaryKeys()`
-
-
 #### Return type : `array`
 
 ### `getPdoTable()`
@@ -128,13 +94,9 @@ This method hydrates the object from the $pdoArray array.
 #### Return type : `void`
 
 ### `getPrimary()`
-
-
 #### Return type : `array`
 
 ### `getFormerPrimary()`
-
-
 #### Return type : `array`
 
 ### `reset()`
@@ -143,8 +105,6 @@ Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 #### Return type : `void`
 
 ### `getPrimaryString()`
-
-
 #### Return type : `string`
 
 ### `setPrimary()`

@@ -1,15 +1,13 @@
 # PdoColumn `class`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn`
 
 Describe a PdoColumn attribute. Use this attribute on a PdoRowInterface implementor
 to specify a column from which read and which to write data in the database.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this object callable.
+* [__construct](#__construct)()1* [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this object callable.
 
 * [toSql](#toSql)() : Transforms the $phpValue to an SQL value with this object callable.
 
@@ -27,8 +25,6 @@ to specify a column from which read and which to write data in the database.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $name`

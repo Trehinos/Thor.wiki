@@ -1,27 +1,13 @@
 # DriverInterface `interface`
 
-**Namesepace** : `Thor\Database\PdoTable\Driver\DriverInterface`
-
-
+**Namespace** : `Thor\Database\PdoTable\Driver\DriverInterface`
 
 ## Public methods
 
-* [addColumn](#addColumn)() : 
-
-* [addIndex](#addIndex)() : 
-
-* [primaryKeys](#primaryKeys)() : 
-
-* [createTable](#createTable)() : 
-
-* [createIndexes](#createIndexes)() : 
-
-
+* [addColumn](#addColumn)()1* [addIndex](#addIndex)()1* [primaryKeys](#primaryKeys)()1* [createTable](#createTable)()1* [createIndexes](#createIndexes)()1
 ## Public methods
 
 ### `addColumn()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn $column`
@@ -30,8 +16,6 @@
 #### Return type : `string`
 
 ### `addIndex()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index`
@@ -39,8 +23,6 @@
 #### Return type : `string`
 
 ### `primaryKeys()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $table`
@@ -49,8 +31,6 @@
 #### Return type : `string`
 
 ### `createTable()`
-
-
 #### Parameters
 
 * `string $className`
@@ -58,8 +38,6 @@
 #### Return type : `string`
 
 ### `createIndexes()`
-
-
 #### Parameters
 
 * `string $className`

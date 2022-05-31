@@ -1,54 +1,28 @@
 # Iterator `interface`
 
-**Namesepace** : `Thor\Structures\DataStructures\Iterator`
-
-
+**Namespace** : `Thor\Structures\DataStructures\Iterator`
 
 ## Public methods
 
-* [previous](#previous)() : 
-
-* [current](#current)() : 
-
-* [next](#next)() : 
-
-* [key](#key)() : 
-
-* [valid](#valid)() : 
-
-* [rewind](#rewind)() : 
-
-
+* [previous](#previous)()1* [current](#current)()1* [next](#next)()1* [key](#key)()1* [valid](#valid)()1* [rewind](#rewind)()1
 ## Public methods
 
 ### `previous()`
-
-
 #### Return type : `mixed`
 
 ### `current()`
-
-
 #### Return type : ``
 
 ### `next()`
-
-
 #### Return type : ``
 
 ### `key()`
-
-
 #### Return type : ``
 
 ### `valid()`
-
-
 #### Return type : ``
 
 ### `rewind()`
-
-
 #### Return type : ``
 
 

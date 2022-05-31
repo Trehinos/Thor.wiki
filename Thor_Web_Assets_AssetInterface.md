@@ -1,8 +1,6 @@
 # AssetInterface `interface`
 
-**Namesepace** : `Thor\Web\Assets\AssetInterface`
-
-
+**Namespace** : `Thor\Web\Assets\AssetInterface`
 
 ## Public methods
 
@@ -10,9 +8,7 @@
 
 * [getFilename](#getFilename)() : Gets the file name
 
-* [getType](#getType)() : 
-
-
+* [getType](#getType)()1
 ## Public methods
 
 ### `getContent()`
@@ -26,8 +22,6 @@ Gets the file name
 #### Return type : `string`
 
 ### `getType()`
-
-
 #### Return type : `Thor\Web\Assets\AssetType`
 
 

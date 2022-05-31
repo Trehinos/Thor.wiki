@@ -1,6 +1,6 @@
 # StreamInterface `interface`
 
-**Namesepace** : `Thor\Stream\StreamInterface`
+**Namespace** : `Thor\Stream\StreamInterface`
 
 Describes a data stream.  
   Typically, an instance will wrap a PHP stream; this interface provides

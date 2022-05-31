@@ -1,6 +1,6 @@
 # HasIdTrait `trait`
 
-**Namesepace** : `Thor\Database\PdoTable\HasIdTrait`
+**Namespace** : `Thor\Database\PdoTable\HasIdTrait`
 
 Adds an "id" column to a PdoRowInterface.
 

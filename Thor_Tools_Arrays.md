@@ -1,8 +1,6 @@
 # Arrays `final class`
 
-**Namesepace** : `Thor\Tools\Arrays`
-
-
+**Namespace** : `Thor\Tools\Arrays`
 
 ## Static methods
 

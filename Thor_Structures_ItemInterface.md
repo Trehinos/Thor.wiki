@@ -1,6 +1,6 @@
 # ItemInterface `interface`
 
-**Namesepace** : `Thor\Structures\ItemInterface`
+**Namespace** : `Thor\Structures\ItemInterface`
 
 Interface for a Container Item.
 

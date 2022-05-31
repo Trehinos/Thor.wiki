@@ -1,6 +1,6 @@
 # CurlClient `final class`
 
-**Namesepace** : `Thor\Http\Client\CurlClient`
+**Namespace** : `Thor\Http\Client\CurlClient`
 
 Provides an implementation of ClientInterface to send requests with Curl.
 
@@ -13,9 +13,7 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response.
+* [__construct](#__construct)()1* [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response.
 
 * [execute](#execute)() : Sends the request to the server.
 
@@ -27,9 +25,7 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 * [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client.
 
-* [__destruct](#__destruct)() : 
-
-
+* [__destruct](#__destruct)()1
 ## Static methods
 
 ### `toHeadersLines()`
@@ -47,8 +43,6 @@ Transforms a ['Header' => value] array to an array :
 ## Public methods
 
 ### `__construct()`
-
-
 #### Return type : ``
 
 ### `sendRequest()`
@@ -91,8 +85,6 @@ Returns the CurlHandle of this client.
 #### Return type : `CurlHandle`
 
 ### `__destruct()`
-
-
 #### Return type : ``
 
 

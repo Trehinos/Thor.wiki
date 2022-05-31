@@ -1,27 +1,21 @@
 # Firewall `class`
 
-**Namesepace** : `Thor\Security\Firewall`
+**Namespace** : `Thor\Security\Firewall`
 
 Thor firewall.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [redirect](#redirect)() : True if the Request will cause a redirection.
+* [__construct](#__construct)()1* [redirect](#redirect)() : True if the Request will cause a redirection.
 
 * [pathIsExcluded](#pathIsExcluded)() : True if the Request is excluded with its path.
 
 * [routeIsExcluded](#routeIsExcluded)() : True if the matched route of the router is in this firewall's excluded routes.
 
-* [handle](#handle)() : 
-
-
+* [handle](#handle)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Security\SecurityInterface $security`
@@ -60,8 +54,6 @@ True if the matched route of the router is in this firewall's excluded routes.
 #### Return type : `bool`
 
 ### `handle()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`

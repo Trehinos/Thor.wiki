@@ -1,6 +1,6 @@
 # Env `enum`
 
-**Namesepace** : `Thor\Env`
+**Namespace** : `Thor\Env`
 
 Defines all valid Thor environments.
 

@@ -1,6 +1,6 @@
 # CacheInterface `interface`
 
-**Namesepace** : `Thor\Cache\CacheInterface`
+**Namespace** : `Thor\Cache\CacheInterface`
 
 PSR-16 : SimpleCache interface
 

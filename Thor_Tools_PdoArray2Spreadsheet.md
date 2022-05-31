@@ -1,16 +1,10 @@
 # PdoArray2Spreadsheet `final class`
 
-**Namesepace** : `Thor\Tools\PdoArray2Spreadsheet`
-
-
+**Namespace** : `Thor\Tools\PdoArray2Spreadsheet`
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [toXlsx](#toXlsx)() : 
-
-* [build](#build)() : <ul>
+* [__construct](#__construct)()1* [toXlsx](#toXlsx)()1* [build](#build)() : <ul>
 <li>OPTION_NO_HEADERS</li>
 </ul>
 
@@ -18,8 +12,6 @@
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Structures\Collection\Collection $pdoArray`
@@ -28,8 +20,6 @@
 #### Return type : ``
 
 ### `toXlsx()`
-
-
 #### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
 
 ### `build()`

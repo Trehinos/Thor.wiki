@@ -1,43 +1,17 @@
 # BaseUser `class`
 
-**Namesepace** : `Thor\Security\Identity\BaseUser`
+**Namespace** : `Thor\Security\Identity\BaseUser`
 
 This implementation of identity provide a simple User with username as identity and a hashed password.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
+* [__construct](#__construct)()1* [getIdentifier](#getIdentifier)()1* [setUsername](#setUsername)()1* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
 
-* [getIdentifier](#getIdentifier)() : 
-
-* [setUsername](#setUsername)() : 
-
-* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this user's password.
-
-* [hasPassword](#hasPassword)() : 
-
-* [hasPermission](#hasPermission)() : 
-
-* [addPermission](#addPermission)() : 
-
-* [removePermission](#removePermission)() : 
-
-* [getPermissions](#getPermissions)() : 
-
-* [setPermissions](#setPermissions)() : 
-
-* [setParameter](#setParameter)() : 
-
-* [getParameter](#getParameter)() : 
-
-* [getParameters](#getParameters)() : 
-
-
+* [hasPassword](#hasPassword)()1* [hasPermission](#hasPermission)()1* [addPermission](#addPermission)()1* [removePermission](#removePermission)()1* [getPermissions](#getPermissions)()1* [setPermissions](#setPermissions)()1* [setParameter](#setParameter)()1* [getParameter](#getParameter)()1* [getParameters](#getParameters)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $username`
@@ -48,13 +22,9 @@ This implementation of identity provide a simple User with username as identity 
 #### Return type : ``
 
 ### `getIdentifier()`
-
-
 #### Return type : `string`
 
 ### `setUsername()`
-
-
 #### Parameters
 
 * `string $username`
@@ -71,13 +41,9 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `bool`
 
 ### `hasPassword()`
-
-
 #### Return type : `bool`
 
 ### `hasPermission()`
-
-
 #### Parameters
 
 * `string $permission`
@@ -85,8 +51,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `bool`
 
 ### `addPermission()`
-
-
 #### Parameters
 
 * `string $permission`
@@ -94,8 +58,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `removePermission()`
-
-
 #### Parameters
 
 * `string $permission`
@@ -103,13 +65,9 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `getPermissions()`
-
-
 #### Return type : `array`
 
 ### `setPermissions()`
-
-
 #### Parameters
 
 * `array $permissions`
@@ -117,8 +75,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `setParameter()`
-
-
 #### Parameters
 
 * `string $key`
@@ -127,8 +83,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `void`
 
 ### `getParameter()`
-
-
 #### Parameters
 
 * `string $key`
@@ -136,8 +90,6 @@ Returns true if the specified clear password correspond this user's password.
 #### Return type : `mixed`
 
 ### `getParameters()`
-
-
 #### Return type : `array`
 
 

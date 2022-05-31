@@ -1,17 +1,13 @@
 # Router `final class`
 
-**Namesepace** : `Thor\Http\Routing\Router`
+**Namespace** : `Thor\Http\Routing\Router`
 
 Describes a router.  
   This class hold an array of routes which can match a Request.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getUrl](#getUrl)() : 
-
-* [getRoute](#getRoute)() : Gets a route from its name.
+* [__construct](#__construct)()1* [getUrl](#getUrl)()1* [getRoute](#getRoute)() : Gets a route from its name.
 
 * [match](#match)() : Returns the route corresponding the specified RequestInterface.  
   Returns `false` if the HttpMethod is invalid.
@@ -30,8 +26,6 @@ In this case, `$router->errorRoute` stays null.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `array $routes`
@@ -39,8 +33,6 @@ In this case, `$router->errorRoute` stays null.
 #### Return type : ``
 
 ### `getUrl()`
-
-
 #### Parameters
 
 * `string $routeName`

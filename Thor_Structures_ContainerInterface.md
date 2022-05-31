@@ -1,6 +1,6 @@
 # ContainerInterface `interface`
 
-**Namesepace** : `Thor\Structures\ContainerInterface`
+**Namespace** : `Thor\Structures\ContainerInterface`
 
 This is NOT the PSR's interface of Container.  
   This file defines a container & composite interface.  

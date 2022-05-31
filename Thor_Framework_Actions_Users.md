@@ -1,48 +1,12 @@
 # Users `final class`
 
-**Namesepace** : `Thor\Framework\Actions\Users`
+**Namespace** : `Thor\Framework\Actions\Users`
 
 User forms view and action and list WebController.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [usersInterface](#usersInterface)() : 
-
-* [usersTable](#usersTable)() : 
-
-* [usersTableActions](#usersTableActions)() : 
-
-* [createForm](#createForm)() : 
-
-* [createAction](#createAction)() : 
-
-* [editForm](#editForm)() : 
-
-* [editAction](#editAction)() : 
-
-* [passwordForm](#passwordForm)() : 
-
-* [passwordAction](#passwordAction)() : 
-
-* [deleteAction](#deleteAction)() : 
-
-* [userParametersFrom](#userParametersFrom)() : 
-
-* [userParametersAction](#userParametersAction)() : 
-
-* [hasMessages](#hasMessages)() : 
-
-* [error](#error)() : 
-
-* [getServer](#getServer)() : 
-
-* [addMessage](#addMessage)() : 
-
-* [getMessages](#getMessages)() : 
-
-* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
+* [__construct](#__construct)()1* [usersInterface](#usersInterface)()1* [usersTable](#usersTable)()1* [usersTableActions](#usersTableActions)()1* [createForm](#createForm)()1* [createAction](#createAction)()1* [editForm](#editForm)()1* [editAction](#editAction)()1* [passwordForm](#passwordForm)()1* [passwordAction](#passwordAction)()1* [deleteAction](#deleteAction)()1* [userParametersFrom](#userParametersFrom)()1* [userParametersAction](#userParametersAction)()1* [hasMessages](#hasMessages)()1* [error](#error)()1* [getServer](#getServer)()1* [addMessage](#addMessage)()1* [getMessages](#getMessages)()1* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 
 * [getRequest](#getRequest)() : Gets the request send by the client.
 
@@ -66,8 +30,6 @@ User forms view and action and list WebController.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
@@ -75,33 +37,21 @@ User forms view and action and list WebController.
 #### Return type : ``
 
 ### `usersInterface()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `usersTable()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `usersTableActions()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `createForm()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `createAction()`
-
-
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `editForm()`
-
-
 #### Parameters
 
 * `string $public_id`
@@ -109,8 +59,6 @@ User forms view and action and list WebController.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `editAction()`
-
-
 #### Parameters
 
 * `string $public_id`
@@ -118,8 +66,6 @@ User forms view and action and list WebController.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `passwordForm()`
-
-
 #### Parameters
 
 * `string $public_id`
@@ -127,8 +73,6 @@ User forms view and action and list WebController.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `passwordAction()`
-
-
 #### Parameters
 
 * `string $public_id`
@@ -136,8 +80,6 @@ User forms view and action and list WebController.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `deleteAction()`
-
-
 #### Parameters
 
 * `string $public_id`
@@ -145,8 +87,6 @@ User forms view and action and list WebController.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `userParametersFrom()`
-
-
 #### Parameters
 
 * `string $public_id`
@@ -154,8 +94,6 @@ User forms view and action and list WebController.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `userParametersAction()`
-
-
 #### Parameters
 
 * `string $public_id`
@@ -163,13 +101,9 @@ User forms view and action and list WebController.
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `hasMessages()`
-
-
 #### Return type : `bool`
 
 ### `error()`
-
-
 #### Parameters
 
 * `string $languageKey`
@@ -178,13 +112,9 @@ User forms view and action and list WebController.
 #### Return type : `void`
 
 ### `getServer()`
-
-
 #### Return type : `Thor\Web\WebServer`
 
 ### `addMessage()`
-
-
 #### Parameters
 
 * `string $message`
@@ -195,8 +125,6 @@ User forms view and action and list WebController.
 #### Return type : `void`
 
 ### `getMessages()`
-
-
 #### Return type : `array`
 
 ### `twigResponse()`

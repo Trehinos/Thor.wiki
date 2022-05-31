@@ -1,6 +1,6 @@
 # Criteria `final class`
 
-**Namesepace** : `Thor\Database\PdoTable\Criteria`
+**Namespace** : `Thor\Database\PdoTable\Criteria`
 
 Describes a where SQL statement.
 
@@ -14,9 +14,7 @@ Describes a where SQL statement.
   'and' => [[], []]  
   'or' => [[], []]
 
-* [parseValue](#parseValue)() : 
-
-
+* [parseValue](#parseValue)()1
 ## Public methods
 
 * [__construct](#__construct)() : **An example of criteria** :  
@@ -76,8 +74,6 @@ Static method to generate SQL without a Criteria instantiation.
 #### Return type : `array`
 
 ### `parseValue()`
-
-
 #### Parameters
 
 * `?string $value`

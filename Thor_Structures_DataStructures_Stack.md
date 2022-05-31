@@ -1,26 +1,16 @@
 # Stack `interface`
 
-**Namesepace** : `Thor\Structures\DataStructures\Stack`
-
-
+**Namespace** : `Thor\Structures\DataStructures\Stack`
 
 ## Public methods
 
-* [pop](#pop)() : 
-
-* [push](#push)() : 
-
-
+* [pop](#pop)()1* [push](#push)()1
 ## Public methods
 
 ### `pop()`
-
-
 #### Return type : `mixed`
 
 ### `push()`
-
-
 #### Parameters
 
 * `mixed $value = ""`

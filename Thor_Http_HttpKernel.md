@@ -1,6 +1,6 @@
 # HttpKernel `class`
 
-**Namesepace** : `Thor\Http\HttpKernel`
+**Namespace** : `Thor\Http\HttpKernel`
 
 HttpKernel of Thor. It is by default instantiated with the `api.php` entry point.
 
@@ -16,9 +16,7 @@ HttpKernel of Thor. It is by default instantiated with the `api.php` entry point
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [create](#create)() : This function return a new kernel.  
+* [__construct](#__construct)()1* [create](#create)() : This function return a new kernel.  
   It loads the configuration files and use it to instantiate the Kernel.
 
 * [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context.
@@ -35,11 +33,7 @@ HttpKernel of Thor. It is by default instantiated with the `api.php` entry point
 
 ## Protected methods
 
-* [alterResponse](#alterResponse)() : 
-
-* [alterRequest](#alterRequest)() : 
-
-
+* [alterResponse](#alterResponse)()1* [alterRequest](#alterRequest)()1
 ## Static methods
 
 ### `create()`
@@ -66,8 +60,6 @@ This static function returns a new HttpKernel with specified configuration.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Http\Server\HttpServer $server`
@@ -115,8 +107,6 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 ## Protected methods
 
 ### `alterResponse()`
-
-
 #### Parameters
 
 * `Thor\Http\Response\ResponseInterface $response`
@@ -124,8 +114,6 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `alterRequest()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`

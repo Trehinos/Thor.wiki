@@ -1,21 +1,15 @@
 # DatabaseUserProvider `class`
 
-**Namesepace** : `Thor\Framework\Security\DatabaseUserProvider`
+**Namespace** : `Thor\Framework\Security\DatabaseUserProvider`
 
 This class provides a way to retrieve a DbUser from DB.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getIdentity](#getIdentity)() : 
-
-
+* [__construct](#__construct)()1* [getIdentity](#getIdentity)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\CrudHelper $userCrud`
@@ -24,8 +18,6 @@ This class provides a way to retrieve a DbUser from DB.
 #### Return type : ``
 
 ### `getIdentity()`
-
-
 #### Parameters
 
 * `string $identifier`

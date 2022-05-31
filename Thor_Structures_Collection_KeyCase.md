@@ -1,14 +1,8 @@
 # KeyCase `enum`
 
-**Namesepace** : `Thor\Structures\Collection\KeyCase`
-
-
+**Namespace** : `Thor\Structures\Collection\KeyCase`
 
 ## Cases
 
 ### LOWER
-
-
 ### UPPER
-
-

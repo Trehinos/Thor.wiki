@@ -1,32 +1,18 @@
 # HttpServerFactory `final class`
 
-**Namesepace** : `Thor\Framework\Factories\HttpServerFactory`
+**Namespace** : `Thor\Framework\Factories\HttpServerFactory`
 
 A factory to create HttpServers.
 
 ## Static methods
 
-* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)() : 
-
-* [produceSecurity](#produceSecurity)() : 
-
-* [produce](#produce)() : 
-
-
+* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)()1* [produceSecurity](#produceSecurity)()1* [produce](#produce)()1
 ## Public methods
 
-* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)() : 
-
-* [produceSecurity](#produceSecurity)() : 
-
-* [produce](#produce)() : 
-
-
+* [createHttpServerFromConfiguration](#createHttpServerFromConfiguration)()1* [produceSecurity](#produceSecurity)()1* [produce](#produce)()1
 ## Static methods
 
 ### `createHttpServerFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $config`
@@ -34,8 +20,6 @@ A factory to create HttpServers.
 #### Return type : `Thor\Http\Server\HttpServer`
 
 ### `produceSecurity()`
-
-
 #### Parameters
 
 * `Thor\Http\Server\HttpServer $server`
@@ -44,8 +28,6 @@ A factory to create HttpServers.
 #### Return type : `?Thor\Security\SecurityInterface`
 
 ### `produce()`
-
-
 #### Parameters
 
 * `Thor\Http\Routing\Router $router`
@@ -59,8 +41,6 @@ A factory to create HttpServers.
 ## Public methods
 
 ### `createHttpServerFromConfiguration()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $config`
@@ -68,8 +48,6 @@ A factory to create HttpServers.
 #### Return type : `Thor\Http\Server\HttpServer`
 
 ### `produceSecurity()`
-
-
 #### Parameters
 
 * `Thor\Http\Server\HttpServer $server`
@@ -78,8 +56,6 @@ A factory to create HttpServers.
 #### Return type : `?Thor\Security\SecurityInterface`
 
 ### `produce()`
-
-
 #### Parameters
 
 * `Thor\Http\Routing\Router $router`

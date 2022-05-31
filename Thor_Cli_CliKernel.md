@@ -1,6 +1,6 @@
 # CliKernel `final class`
 
-**Namesepace** : `Thor\Cli\CliKernel`
+**Namespace** : `Thor\Cli\CliKernel`
 
 This class is the Kernel launched by the `thor.php` entry point.  
   It is made to run the command defined in `thor/res/static/commands.yml` and specified in the command line.
@@ -12,9 +12,7 @@ This class is the Kernel launched by the `thor.php` entry point.
 
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
 
-* [create](#create)() : 
-
-* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
+* [create](#create)()1* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
 
 * [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
 
@@ -22,9 +20,7 @@ This class is the Kernel launched by the `thor.php` entry point.
 
 * [executeProgram](#executeProgram)() : Run the terminal command specified in a terminal.
 
-* [getArgs](#getArgs)() : 
-
-
+* [getArgs](#getArgs)()1
 ## Public methods
 
 * [__construct](#__construct)() : Construct a CliKernel with database and commands configuration.
@@ -34,9 +30,7 @@ This class is the Kernel launched by the `thor.php` entry point.
 
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
 
-* [create](#create)() : 
-
-* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
+* [create](#create)()1* [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
 
 * [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
 
@@ -46,9 +40,7 @@ This class is the Kernel launched by the `thor.php` entry point.
 
 * [execute](#execute)() : Executes a command from the command line.
 
-* [getArgs](#getArgs)() : 
-
-* [displayCommandDescription](#displayCommandDescription)() : This method prints a command description in a terminal.
+* [getArgs](#getArgs)()1* [displayCommandDescription](#displayCommandDescription)() : This method prints a command description in a terminal.
 
 * [displayCommandUsage](#displayCommandUsage)() : This method prints a command usage in a terminal.
 
@@ -72,8 +64,6 @@ Returns true if PHP is run by q Windows system, false otherwise.
 #### Return type : `bool`
 
 ### `create()`
-
-
 #### Return type : `static`
 
 ### `guardCli()`
@@ -110,8 +100,6 @@ Run the terminal command specified in a terminal.
 #### Return type : `void`
 
 ### `getArgs()`
-
-
 #### Return type : `array`
 
 
@@ -143,8 +131,6 @@ Returns true if PHP is run by q Windows system, false otherwise.
 #### Return type : `bool`
 
 ### `create()`
-
-
 #### Return type : `static`
 
 ### `guardCli()`
@@ -186,8 +172,6 @@ Executes a command from the command line.
 #### Return type : `void`
 
 ### `getArgs()`
-
-
 #### Return type : `array`
 
 ### `displayCommandDescription()`

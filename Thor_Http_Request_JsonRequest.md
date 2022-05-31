@@ -1,6 +1,6 @@
 # JsonRequest `class`
 
-**Namesepace** : `Thor\Http\Request\JsonRequest`
+**Namespace** : `Thor\Http\Request\JsonRequest`
 
 A class too create Json APIs.
 
@@ -15,9 +15,7 @@ A class too create Json APIs.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [encode](#encode)() : Encodes specified data to JSON.
+* [__construct](#__construct)()1* [encode](#encode)() : Encodes specified data to JSON.
 
 * [getData](#getData)() : Get data as a decoded JSON (it can be any scalar or array).
 
@@ -27,41 +25,7 @@ A class too create Json APIs.
 
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
 
-* [getRequestTarget](#getRequestTarget)() : 
-
-* [withRequestTarget](#withRequestTarget)() : 
-
-* [getMethod](#getMethod)() : 
-
-* [withMethod](#withMethod)() : 
-
-* [getUri](#getUri)() : 
-
-* [withUri](#withUri)() : 
-
-* [getProtocolVersion](#getProtocolVersion)() : 
-
-* [withProtocolVersion](#withProtocolVersion)() : 
-
-* [getHeaders](#getHeaders)() : 
-
-* [getHeaderLine](#getHeaderLine)() : 
-
-* [getHeader](#getHeader)() : 
-
-* [hasHeader](#hasHeader)() : 
-
-* [withHeader](#withHeader)() : 
-
-* [withAddedHeader](#withAddedHeader)() : 
-
-* [withoutHeader](#withoutHeader)() : 
-
-* [getBody](#getBody)() : 
-
-* [withBody](#withBody)() : 
-
-
+* [getRequestTarget](#getRequestTarget)()1* [withRequestTarget](#withRequestTarget)()1* [getMethod](#getMethod)()1* [withMethod](#withMethod)()1* [getUri](#getUri)()1* [withUri](#withUri)()1* [getProtocolVersion](#getProtocolVersion)()1* [withProtocolVersion](#withProtocolVersion)()1* [getHeaders](#getHeaders)()1* [getHeaderLine](#getHeaderLine)()1* [getHeader](#getHeader)()1* [hasHeader](#hasHeader)()1* [withHeader](#withHeader)()1* [withAddedHeader](#withAddedHeader)()1* [withoutHeader](#withoutHeader)()1* [getBody](#getBody)()1* [withBody](#withBody)()1
 ## Static methods
 
 ### `encode()`
@@ -99,8 +63,6 @@ Creates a new Request with some parameters as optionals.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\HttpMethod $method`
@@ -153,13 +115,9 @@ Gets the string corresponding the current request.
 #### Return type : `string`
 
 ### `getRequestTarget()`
-
-
 #### Return type : `string`
 
 ### `withRequestTarget()`
-
-
 #### Parameters
 
 * `string $requestTarget`
@@ -167,13 +125,9 @@ Gets the string corresponding the current request.
 #### Return type : `static`
 
 ### `getMethod()`
-
-
 #### Return type : `Thor\Http\Request\HttpMethod`
 
 ### `withMethod()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\HttpMethod $method`
@@ -181,13 +135,9 @@ Gets the string corresponding the current request.
 #### Return type : `static`
 
 ### `getUri()`
-
-
 #### Return type : `thor\Http\UriInterface`
 
 ### `withUri()`
-
-
 #### Parameters
 
 * `thor\Http\UriInterface $uri`
@@ -196,13 +146,9 @@ Gets the string corresponding the current request.
 #### Return type : `static`
 
 ### `getProtocolVersion()`
-
-
 #### Return type : `Thor\Http\ProtocolVersion`
 
 ### `withProtocolVersion()`
-
-
 #### Parameters
 
 * `Thor\Http\ProtocolVersion $version`
@@ -210,13 +156,9 @@ Gets the string corresponding the current request.
 #### Return type : `static`
 
 ### `getHeaders()`
-
-
 #### Return type : `array`
 
 ### `getHeaderLine()`
-
-
 #### Parameters
 
 * `string $name`
@@ -224,8 +166,6 @@ Gets the string corresponding the current request.
 #### Return type : `string`
 
 ### `getHeader()`
-
-
 #### Parameters
 
 * `string $name`
@@ -233,8 +173,6 @@ Gets the string corresponding the current request.
 #### Return type : `array`
 
 ### `hasHeader()`
-
-
 #### Parameters
 
 * `string $name`
@@ -242,8 +180,6 @@ Gets the string corresponding the current request.
 #### Return type : `bool`
 
 ### `withHeader()`
-
-
 #### Parameters
 
 * `string $name`
@@ -252,8 +188,6 @@ Gets the string corresponding the current request.
 #### Return type : `static`
 
 ### `withAddedHeader()`
-
-
 #### Parameters
 
 * `string $name`
@@ -262,8 +196,6 @@ Gets the string corresponding the current request.
 #### Return type : `static`
 
 ### `withoutHeader()`
-
-
 #### Parameters
 
 * `string $name`
@@ -271,13 +203,9 @@ Gets the string corresponding the current request.
 #### Return type : `static`
 
 ### `getBody()`
-
-
 #### Return type : `Thor\Stream\StreamInterface`
 
 ### `withBody()`
-
-
 #### Parameters
 
 * `Thor\Stream\StreamInterface $body`

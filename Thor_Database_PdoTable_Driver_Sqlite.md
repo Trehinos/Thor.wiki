@@ -1,27 +1,13 @@
 # Sqlite `class`
 
-**Namesepace** : `Thor\Database\PdoTable\Driver\Sqlite`
-
-
+**Namespace** : `Thor\Database\PdoTable\Driver\Sqlite`
 
 ## Public methods
 
-* [createTable](#createTable)() : 
-
-* [addColumn](#addColumn)() : 
-
-* [primaryKeys](#primaryKeys)() : 
-
-* [createIndexes](#createIndexes)() : 
-
-* [addIndex](#addIndex)() : 
-
-
+* [createTable](#createTable)()1* [addColumn](#addColumn)()1* [primaryKeys](#primaryKeys)()1* [createIndexes](#createIndexes)()1* [addIndex](#addIndex)()1
 ## Public methods
 
 ### `createTable()`
-
-
 #### Parameters
 
 * `string $className`
@@ -29,8 +15,6 @@
 #### Return type : `string`
 
 ### `addColumn()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn $column`
@@ -39,8 +23,6 @@
 #### Return type : `string`
 
 ### `primaryKeys()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $table`
@@ -49,8 +31,6 @@
 #### Return type : `string`
 
 ### `createIndexes()`
-
-
 #### Parameters
 
 * `string $className`
@@ -58,8 +38,6 @@
 #### Return type : `array`
 
 ### `addIndex()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index`

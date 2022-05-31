@@ -1,6 +1,6 @@
 # CoreCommand `final class`
 
-**Namesepace** : `Thor\Framework\Commands\CoreCommand`
+**Namespace** : `Thor\Framework\Commands\CoreCommand`
 
 This Command class Contains main commands of Thor-Api commands :
 - clear/cache
@@ -12,30 +12,12 @@ This Command class Contains main commands of Thor-Api commands :
 
 ## Static methods
 
-* [loadDaemons](#loadDaemons)() : 
-
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [loadDaemons](#loadDaemons)()1* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [routeSet](#routeSet)() : 
-
-* [setEnv](#setEnv)() : 
-
-* [setup](#setup)() : 
-
-* [routeList](#routeList)() : 
-
-* [clearCache](#clearCache)() : 
-
-* [clearLogs](#clearLogs)() : 
-
-* [update](#update)() : 
-
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
+* [__construct](#__construct)()1* [routeSet](#routeSet)()1* [setEnv](#setEnv)()1* [setup](#setup)()1* [routeList](#routeList)()1* [clearCache](#clearCache)()1* [clearLogs](#clearLogs)()1* [update](#update)()1* [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 
 * [set](#set)() : Set an argument of this command.
 
@@ -53,8 +35,6 @@ This Command class Contains main commands of Thor-Api commands :
 ## Static methods
 
 ### `loadDaemons()`
-
-
 #### Return type : `array`
 
 ### `getArgs()`
@@ -71,8 +51,6 @@ Get arguments of this command with values from the command line.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $command`
@@ -82,38 +60,24 @@ Get arguments of this command with values from the command line.
 #### Return type : ``
 
 ### `routeSet()`
-
-
 #### Return type : `void`
 
 ### `setEnv()`
-
-
 #### Return type : `void`
 
 ### `setup()`
-
-
 #### Return type : `void`
 
 ### `routeList()`
-
-
 #### Return type : `void`
 
 ### `clearCache()`
-
-
 #### Return type : `void`
 
 ### `clearLogs()`
-
-
 #### Return type : `void`
 
 ### `update()`
-
-
 #### Return type : `void`
 
 ### `getArgs()`

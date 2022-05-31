@@ -1,6 +1,6 @@
 # LogLevel `enum`
 
-**Namesepace** : `Thor\Debug\LogLevel`
+**Namespace** : `Thor\Debug\LogLevel`
 
 ## INFO (dev)
 Interesting events.  
@@ -25,26 +25,10 @@ System is unusable.
 ## Cases
 
 ### INFO
-
-
 ### NOTICE
-
-
 ### DEBUG
-
-
 ### WARNING
-
-
 ### ERROR
-
-
 ### CRITICAL
-
-
 ### ALERT
-
-
 ### EMERGENCY
-
-

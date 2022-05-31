@@ -1,6 +1,6 @@
 # UserManager `final class`
 
-**Namesepace** : `Thor\Framework\Managers\UserManager`
+**Namespace** : `Thor\Framework\Managers\UserManager`
 
 User manager class.
 
@@ -8,26 +8,12 @@ User manager class.
 
 * [generatePassword](#generatePassword)() : Generates a random password.
 
-* [getPermissions](#getPermissions)() : 
-
-* [getPermissionLabelsFunction](#getPermissionLabelsFunction)() : 
-
-* [getLanguages](#getLanguages)() : 
-
-
+* [getPermissions](#getPermissions)()1* [getPermissionLabelsFunction](#getPermissionLabelsFunction)()1* [getLanguages](#getLanguages)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
+* [__construct](#__construct)()1* [generatePassword](#generatePassword)() : Generates a random password.
 
-* [generatePassword](#generatePassword)() : Generates a random password.
-
-* [getPermissions](#getPermissions)() : 
-
-* [getPermissionLabelsFunction](#getPermissionLabelsFunction)() : 
-
-* [getLanguages](#getLanguages)() : 
-
-* [createUser](#createUser)() : Creates a user with specified username and password and returns public ID.
+* [getPermissions](#getPermissions)()1* [getPermissionLabelsFunction](#getPermissionLabelsFunction)()1* [getLanguages](#getLanguages)()1* [createUser](#createUser)() : Creates a user with specified username and password and returns public ID.
 
 * [updateUser](#updateUser)() : Updates a user in the database from its public ID.  
   Returns `false` if the query fail or the user has not been persisted yet.
@@ -62,26 +48,18 @@ Generates a random password.
 #### Return type : `string`
 
 ### `getPermissions()`
-
-
 #### Return type : `array`
 
 ### `getPermissionLabelsFunction()`
-
-
 #### Return type : `callable`
 
 ### `getLanguages()`
-
-
 #### Return type : `array`
 
 
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoTable\CrudHelper $userCrud`
@@ -98,18 +76,12 @@ Generates a random password.
 #### Return type : `string`
 
 ### `getPermissions()`
-
-
 #### Return type : `array`
 
 ### `getPermissionLabelsFunction()`
-
-
 #### Return type : `callable`
 
 ### `getLanguages()`
-
-
 #### Return type : `array`
 
 ### `createUser()`

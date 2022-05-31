@@ -1,15 +1,13 @@
 # Route `final class`
 
-**Namesepace** : `Thor\Http\Routing\Route`
+**Namespace** : `Thor\Http\Routing\Route`
 
 Describes a route.  
   This class is intended to recognize a request target and let the RequestHandler known it matches it.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getRouteName](#getRouteName)() : The name of this route.
+* [__construct](#__construct)()1* [getRouteName](#getRouteName)() : The name of this route.
 
 * [setControllerClass](#setControllerClass)() : Sets the class to instantiate when this route matches the request.
 
@@ -37,8 +35,6 @@ Describes a route.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `?string $routeName = null`

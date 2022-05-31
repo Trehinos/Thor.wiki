@@ -1,6 +1,6 @@
 # ValidatorInterface `interface`
 
-**Namesepace** : `Thor\Validation\ValidatorInterface`
+**Namespace** : `Thor\Validation\ValidatorInterface`
 
 Defines a way to validate data.
 

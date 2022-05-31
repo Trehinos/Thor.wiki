@@ -1,90 +1,22 @@
 # CommandsConfiguration `final class`
 
-**Namesepace** : `Thor\Framework\Configurations\CommandsConfiguration`
-
-
+**Namespace** : `Thor\Framework\Configurations\CommandsConfiguration`
 
 ## Static methods
 
-* [get](#get)() : 
-
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
+* [get](#get)()1* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
   If true, search in the res/static/ folder.
 
-* [loadYml](#loadYml)() : 
-
-* [writeTo](#writeTo)() : 
-
-
+* [loadYml](#loadYml)()1* [writeTo](#writeTo)()1
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [get](#get)() : 
-
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
+* [__construct](#__construct)()1* [get](#get)()1* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
   If true, search in the res/static/ folder.
 
-* [loadYml](#loadYml)() : 
-
-* [writeTo](#writeTo)() : 
-
-* [merge](#merge)() : 
-
-* [offsetExists](#offsetExists)() : 
-
-* [offsetGet](#offsetGet)() : 
-
-* [offsetSet](#offsetSet)() : 
-
-* [offsetUnset](#offsetUnset)() : 
-
-* [append](#append)() : 
-
-* [getArrayCopy](#getArrayCopy)() : 
-
-* [count](#count)() : 
-
-* [getFlags](#getFlags)() : 
-
-* [setFlags](#setFlags)() : 
-
-* [asort](#asort)() : 
-
-* [ksort](#ksort)() : 
-
-* [uasort](#uasort)() : 
-
-* [uksort](#uksort)() : 
-
-* [natsort](#natsort)() : 
-
-* [natcasesort](#natcasesort)() : 
-
-* [unserialize](#unserialize)() : 
-
-* [serialize](#serialize)() : 
-
-* [__serialize](#__serialize)() : 
-
-* [__unserialize](#__unserialize)() : 
-
-* [getIterator](#getIterator)() : 
-
-* [exchangeArray](#exchangeArray)() : 
-
-* [setIteratorClass](#setIteratorClass)() : 
-
-* [getIteratorClass](#getIteratorClass)() : 
-
-* [__debugInfo](#__debugInfo)() : 
-
-
+* [loadYml](#loadYml)()1* [writeTo](#writeTo)()1* [merge](#merge)()1* [offsetExists](#offsetExists)()1* [offsetGet](#offsetGet)()1* [offsetSet](#offsetSet)()1* [offsetUnset](#offsetUnset)()1* [append](#append)()1* [getArrayCopy](#getArrayCopy)()1* [count](#count)()1* [getFlags](#getFlags)()1* [setFlags](#setFlags)()1* [asort](#asort)()1* [ksort](#ksort)()1* [uasort](#uasort)()1* [uksort](#uksort)()1* [natsort](#natsort)()1* [natcasesort](#natcasesort)()1* [unserialize](#unserialize)()1* [serialize](#serialize)()1* [__serialize](#__serialize)()1* [__unserialize](#__unserialize)()1* [getIterator](#getIterator)()1* [exchangeArray](#exchangeArray)()1* [setIteratorClass](#setIteratorClass)()1* [getIteratorClass](#getIteratorClass)()1* [__debugInfo](#__debugInfo)()1
 ## Static methods
 
 ### `get()`
-
-
 #### Parameters
 
 * `mixed $args = ""`
@@ -103,8 +35,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : `static`
 
 ### `loadYml()`
-
-
 #### Parameters
 
 * `string $name`
@@ -113,8 +43,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : `array`
 
 ### `writeTo()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $configuration`
@@ -127,13 +55,9 @@ Gets the configuration from a file in the resources' folder.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Return type : ``
 
 ### `get()`
-
-
 #### Parameters
 
 * `mixed $args = ""`
@@ -152,8 +76,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : `static`
 
 ### `loadYml()`
-
-
 #### Parameters
 
 * `string $name`
@@ -162,8 +84,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : `array`
 
 ### `writeTo()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $configuration`
@@ -173,8 +93,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : `bool`
 
 ### `merge()`
-
-
 #### Parameters
 
 * `Thor\Configuration\Configuration $configuration`
@@ -182,8 +100,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : `static`
 
 ### `offsetExists()`
-
-
 #### Parameters
 
 * `mixed $key`
@@ -191,8 +107,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `offsetGet()`
-
-
 #### Parameters
 
 * `mixed $key`
@@ -200,8 +114,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `offsetSet()`
-
-
 #### Parameters
 
 * `mixed $key`
@@ -210,8 +122,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `offsetUnset()`
-
-
 #### Parameters
 
 * `mixed $key`
@@ -219,8 +129,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `append()`
-
-
 #### Parameters
 
 * `mixed $value`
@@ -228,23 +136,15 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `getArrayCopy()`
-
-
 #### Return type : ``
 
 ### `count()`
-
-
 #### Return type : ``
 
 ### `getFlags()`
-
-
 #### Return type : ``
 
 ### `setFlags()`
-
-
 #### Parameters
 
 * `int $flags`
@@ -252,8 +152,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `asort()`
-
-
 #### Parameters
 
 * `int $flags = 0`
@@ -261,8 +159,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `ksort()`
-
-
 #### Parameters
 
 * `int $flags = 0`
@@ -270,8 +166,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `uasort()`
-
-
 #### Parameters
 
 * `callable $callback`
@@ -279,8 +173,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `uksort()`
-
-
 #### Parameters
 
 * `callable $callback`
@@ -288,18 +180,12 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `natsort()`
-
-
 #### Return type : ``
 
 ### `natcasesort()`
-
-
 #### Return type : ``
 
 ### `unserialize()`
-
-
 #### Parameters
 
 * `string $data`
@@ -307,18 +193,12 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `serialize()`
-
-
 #### Return type : ``
 
 ### `__serialize()`
-
-
 #### Return type : ``
 
 ### `__unserialize()`
-
-
 #### Parameters
 
 * `array $data`
@@ -326,13 +206,9 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `getIterator()`
-
-
 #### Return type : ``
 
 ### `exchangeArray()`
-
-
 #### Parameters
 
 * `object|array $array`
@@ -340,8 +216,6 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `setIteratorClass()`
-
-
 #### Parameters
 
 * `string $iteratorClass`
@@ -349,13 +223,9 @@ Gets the configuration from a file in the resources' folder.
 #### Return type : ``
 
 ### `getIteratorClass()`
-
-
 #### Return type : ``
 
 ### `__debugInfo()`
-
-
 #### Return type : ``
 
 

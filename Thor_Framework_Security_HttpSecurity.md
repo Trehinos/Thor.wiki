@@ -1,31 +1,15 @@
 # HttpSecurity `class`
 
-**Namesepace** : `Thor\Framework\Security\HttpSecurity`
+**Namespace** : `Thor\Framework\Security\HttpSecurity`
 
 Default HTTP security context.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getFirewalls](#getFirewalls)() : 
-
-* [addFirewall](#addFirewall)() : 
-
-* [getAuthenticator](#getAuthenticator)() : 
-
-* [getProvider](#getProvider)() : 
-
-* [getCurrentIdentity](#getCurrentIdentity)() : 
-
-* [protect](#protect)() : 
-
-
+* [__construct](#__construct)()1* [getFirewalls](#getFirewalls)()1* [addFirewall](#addFirewall)()1* [getAuthenticator](#getAuthenticator)()1* [getProvider](#getProvider)()1* [getCurrentIdentity](#getCurrentIdentity)()1* [protect](#protect)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoExtension\PdoRequester $requester`
@@ -34,13 +18,9 @@ Default HTTP security context.
 #### Return type : ``
 
 ### `getFirewalls()`
-
-
 #### Return type : `array`
 
 ### `addFirewall()`
-
-
 #### Parameters
 
 * `Thor\Security\Firewall $firewall`
@@ -48,23 +28,15 @@ Default HTTP security context.
 #### Return type : `void`
 
 ### `getAuthenticator()`
-
-
 #### Return type : `Thor\Security\Authentication\AuthenticatorInterface`
 
 ### `getProvider()`
-
-
 #### Return type : `Thor\Security\Identity\ProviderInterface`
 
 ### `getCurrentIdentity()`
-
-
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
 
 ### `protect()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`

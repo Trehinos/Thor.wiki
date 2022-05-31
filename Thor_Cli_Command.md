@@ -1,6 +1,6 @@
 # Command `abstract class`
 
-**Namesepace** : `Thor\Cli\Command`
+**Namespace** : `Thor\Cli\Command`
 
 Base class for any Thor command.  
   The command MUST extends this class and be defined in ``thor/res/static/commands.yml`.

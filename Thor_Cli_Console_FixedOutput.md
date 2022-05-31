@@ -1,21 +1,13 @@
 # FixedOutput `class`
 
-**Namesepace** : `Thor\Cli\Console\FixedOutput`
-
-
+**Namespace** : `Thor\Cli\Console\FixedOutput`
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [__toString](#__toString)() : 
-
-
+* [__construct](#__construct)()1* [__toString](#__toString)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $text = ""`
@@ -25,8 +17,6 @@
 #### Return type : ``
 
 ### `__toString()`
-
-
 #### Return type : `string`
 
 

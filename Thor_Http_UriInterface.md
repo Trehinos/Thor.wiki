@@ -1,6 +1,6 @@
 # UriInterface `interface`
 
-**Namesepace** : `Thor\Http\UriInterface`
+**Namespace** : `Thor\Http\UriInterface`
 
 Value object representing a URI.  
   This interface is meant to represent URIs according to RFC 3986 and to

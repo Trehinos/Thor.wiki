@@ -1,19 +1,13 @@
 # StyleApplier `interface`
 
-**Namesepace** : `Thor\Tools\Spreadsheet\StyleApplier`
-
-
+**Namespace** : `Thor\Tools\Spreadsheet\StyleApplier`
 
 ## Public methods
 
-* [apply](#apply)() : 
-
-
+* [apply](#apply)()1
 ## Public methods
 
 ### `apply()`
-
-
 #### Parameters
 
 * `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`

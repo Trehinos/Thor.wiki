@@ -1,6 +1,6 @@
 # ResponseFactory `final class`
 
-**Namesepace** : `Thor\Http\Response\ResponseFactory`
+**Namespace** : `Thor\Http\Response\ResponseFactory`
 
 A factory to create standard Responses.
 

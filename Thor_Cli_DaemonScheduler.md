@@ -1,6 +1,6 @@
 # DaemonScheduler `final class`
 
-**Namesepace** : `Thor\Cli\DaemonScheduler`
+**Namespace** : `Thor\Cli\DaemonScheduler`
 
 This class is the Kernel of thor daemons.  
   Its entry point is `thor/bin/daemon.php`.
@@ -14,9 +14,7 @@ This class is the Kernel of thor daemons.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration.
+* [__construct](#__construct)()1* [create](#create)() : Creates the DaemonScheduler with the daemons' configuration.
 
 * [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration.
 
@@ -27,9 +25,7 @@ This class is the Kernel of thor daemons.
 
 * [getDaemons](#getDaemons)() : Gets daemons of this DaemonScheduler.
 
-* [getDaemon](#getDaemon)() : 
-
-
+* [getDaemon](#getDaemon)()1
 ## Static methods
 
 ### `create()`
@@ -50,8 +46,6 @@ Creates the DaemonScheduler with the specified configuration.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `array $daemons`
@@ -94,8 +88,6 @@ Gets daemons of this DaemonScheduler.
 #### Return type : `array`
 
 ### `getDaemon()`
-
-
 #### Parameters
 
 * `string $daemonName`

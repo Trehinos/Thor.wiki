@@ -1,6 +1,6 @@
 # HasPublicIdTrait `trait`
 
-**Namesepace** : `Thor\Database\PdoTable\HasPublicIdTrait`
+**Namespace** : `Thor\Database\PdoTable\HasPublicIdTrait`
 
 Adds a "public_id" column to a PdoRowInterface.
 

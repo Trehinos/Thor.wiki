@@ -1,40 +1,12 @@
 # Main `final class`
 
-**Namesepace** : `Thor\Framework\Actions\Main`
+**Namespace** : `Thor\Framework\Actions\Main`
 
 WebController, this is the main controller to serve Responses for the main routes of Thor.
 
 ## Public methods
 
-* [index](#index)() : 
-
-* [indexPage](#indexPage)() : 
-
-* [help](#help)() : 
-
-* [documentationPage](#documentationPage)() : 
-
-* [menu](#menu)() : 
-
-* [changelog](#changelog)() : 
-
-* [about](#about)() : 
-
-* [legal](#legal)() : 
-
-* [__construct](#__construct)() : 
-
-* [hasMessages](#hasMessages)() : 
-
-* [error](#error)() : 
-
-* [getServer](#getServer)() : 
-
-* [addMessage](#addMessage)() : 
-
-* [getMessages](#getMessages)() : 
-
-* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
+* [index](#index)()1* [indexPage](#indexPage)()1* [help](#help)()1* [documentationPage](#documentationPage)()1* [menu](#menu)()1* [changelog](#changelog)()1* [about](#about)()1* [legal](#legal)()1* [__construct](#__construct)()1* [hasMessages](#hasMessages)()1* [error](#error)()1* [getServer](#getServer)()1* [addMessage](#addMessage)()1* [getMessages](#getMessages)()1* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 
 * [getRequest](#getRequest)() : Gets the request send by the client.
 
@@ -58,48 +30,30 @@ WebController, this is the main controller to serve Responses for the main route
 ## Public methods
 
 ### `index()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `indexPage()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `help()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `documentationPage()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `menu()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `changelog()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `about()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `legal()`
-
-
 #### Return type : `Thor\Http\Response\Response`
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
@@ -107,13 +61,9 @@ WebController, this is the main controller to serve Responses for the main route
 #### Return type : ``
 
 ### `hasMessages()`
-
-
 #### Return type : `bool`
 
 ### `error()`
-
-
 #### Parameters
 
 * `string $languageKey`
@@ -122,13 +72,9 @@ WebController, this is the main controller to serve Responses for the main route
 #### Return type : `void`
 
 ### `getServer()`
-
-
 #### Return type : `Thor\Web\WebServer`
 
 ### `addMessage()`
-
-
 #### Parameters
 
 * `string $message`
@@ -139,8 +85,6 @@ WebController, this is the main controller to serve Responses for the main route
 #### Return type : `void`
 
 ### `getMessages()`
-
-
 #### Return type : `array`
 
 ### `twigResponse()`

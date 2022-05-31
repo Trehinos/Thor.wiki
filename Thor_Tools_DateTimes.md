@@ -1,14 +1,12 @@
 # DateTimes `final class`
 
-**Namesepace** : `Thor\Tools\DateTimes`
+**Namespace** : `Thor\Tools\DateTimes`
 
 Provides some Date and Time utilities.
 
 ## Static methods
 
-* [format](#format)() : 
-
-* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
+* [format](#format)()1* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"
 - `< 24h` and **yesterday** : "$yesterday H:i"
@@ -20,9 +18,7 @@ between $relativeTo (default is now) and $date :
 
 ## Public methods
 
-* [format](#format)() : 
-
-* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
+* [format](#format)()1* [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"
 - `< 24h` and **yesterday** : "$yesterday H:i"
@@ -35,8 +31,6 @@ between $relativeTo (default is now) and $date :
 ## Static methods
 
 ### `format()`
-
-
 #### Parameters
 
 * `string $date`
@@ -77,8 +71,6 @@ Returns a DatePeriod between $start and $end with $interval interval.
 ## Public methods
 
 ### `format()`
-
-
 #### Parameters
 
 * `string $date`

@@ -1,6 +1,6 @@
 # ResponseInterface `interface`
 
-**Namesepace** : `Thor\Http\Response\ResponseInterface`
+**Namespace** : `Thor\Http\Response\ResponseInterface`
 
 Representation of an outgoing, server-side response.  
   Per the HTTP specification, this interface includes properties for

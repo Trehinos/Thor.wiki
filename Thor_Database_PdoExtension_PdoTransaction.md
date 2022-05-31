@@ -1,6 +1,6 @@
 # PdoTransaction `final class`
 
-**Namesepace** : `Thor\Database\PdoExtension\PdoTransaction`
+**Namespace** : `Thor\Database\PdoExtension\PdoTransaction`
 
 A PdoRequester with transactions. The queries are only executed at this object destruction or when
 commit() is explicitly called.  
@@ -9,11 +9,7 @@ commit() is explicitly called.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [__destruct](#__destruct)() : 
-
-* [begin](#begin)() : Sends a beginTransaction() to PDO.
+* [__construct](#__construct)()1* [__destruct](#__destruct)()1* [begin](#begin)() : Sends a beginTransaction() to PDO.
 
 * [commit](#commit)() : Sends a commit() to PDO.
 
@@ -31,8 +27,6 @@ commit() is explicitly called.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Database\PdoExtension\PdoHandler $handler`
@@ -41,8 +35,6 @@ commit() is explicitly called.
 #### Return type : ``
 
 ### `__destruct()`
-
-
 #### Return type : ``
 
 ### `begin()`

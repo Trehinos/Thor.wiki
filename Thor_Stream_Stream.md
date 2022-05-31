@@ -1,6 +1,6 @@
 # Stream `class`
 
-**Namesepace** : `Thor\Stream\Stream`
+**Namespace** : `Thor\Stream\Stream`
 
 Provides an object-oriented style for stream operations.
 
@@ -22,25 +22,11 @@ Provides an object-oriented style for stream operations.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
+* [__construct](#__construct)()1* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
 
-* [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
+* [eof](#eof)()1* [read](#read)()1* [isReadable](#isReadable)()1* [getMetadata](#getMetadata)()1* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
 
-* [eof](#eof)() : 
-
-* [read](#read)() : 
-
-* [isReadable](#isReadable)() : 
-
-* [getMetadata](#getMetadata)() : 
-
-* [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
-
-* [write](#write)() : 
-
-* [isWritable](#isWritable)() : 
-
-* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
+* [write](#write)()1* [isWritable](#isWritable)()1* [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
 
 * [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
 
@@ -49,27 +35,7 @@ Provides an object-oriented style for stream operations.
 * [openFile](#openFile)() : Open a file and returns the resource stream.  
   This is a utility function.
 
-* [rewind](#rewind)() : 
-
-* [seek](#seek)() : 
-
-* [isSeekable](#isSeekable)() : 
-
-* [__destruct](#__destruct)() : 
-
-* [close](#close)() : 
-
-* [detach](#detach)() : 
-
-* [__toString](#__toString)() : 
-
-* [getContents](#getContents)() : 
-
-* [getSize](#getSize)() : 
-
-* [tell](#tell)() : 
-
-
+* [rewind](#rewind)()1* [seek](#seek)()1* [isSeekable](#isSeekable)()1* [__destruct](#__destruct)()1* [close](#close)()1* [detach](#detach)()1* [__toString](#__toString)()1* [getContents](#getContents)()1* [getSize](#getSize)()1* [tell](#tell)()1
 ## Static methods
 
 ### `copyToString()`
@@ -137,8 +103,6 @@ Open a file and returns the resource stream.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * ` $stream`
@@ -157,13 +121,9 @@ Copy the content of the Stream into the returned string.
 #### Return type : `string`
 
 ### `eof()`
-
-
 #### Return type : `bool`
 
 ### `read()`
-
-
 #### Parameters
 
 * `int $length`
@@ -171,13 +131,9 @@ Copy the content of the Stream into the returned string.
 #### Return type : `string`
 
 ### `isReadable()`
-
-
 #### Return type : `bool`
 
 ### `getMetadata()`
-
-
 #### Parameters
 
 * `?string $key = null`
@@ -197,8 +153,6 @@ Copy a Stream into another Stream.
 #### Return type : `void`
 
 ### `write()`
-
-
 #### Parameters
 
 * `string $string`
@@ -206,8 +160,6 @@ Copy a Stream into another Stream.
 #### Return type : `int`
 
 ### `isWritable()`
-
-
 #### Return type : `bool`
 
 ### `createFromResource()`
@@ -250,13 +202,9 @@ Open a file and returns the resource stream.
 #### Return type : ``
 
 ### `rewind()`
-
-
 #### Return type : `void`
 
 ### `seek()`
-
-
 #### Parameters
 
 * `int $offset`
@@ -265,43 +213,27 @@ Open a file and returns the resource stream.
 #### Return type : `void`
 
 ### `isSeekable()`
-
-
 #### Return type : `bool`
 
 ### `__destruct()`
-
-
 #### Return type : ``
 
 ### `close()`
-
-
 #### Return type : `void`
 
 ### `detach()`
-
-
 #### Return type : ``
 
 ### `__toString()`
-
-
 #### Return type : `string`
 
 ### `getContents()`
-
-
 #### Return type : `string`
 
 ### `getSize()`
-
-
 #### Return type : `?int`
 
 ### `tell()`
-
-
 #### Return type : `int`
 
 

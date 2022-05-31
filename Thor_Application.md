@@ -1,6 +1,6 @@
 # Application `final class`
 
-**Namesepace** : `Thor\Application`
+**Namespace** : `Thor\Application`
 
 Main class of the framework. It loads the global configuration, sets the logger level
 and executes the kernel corresponding the calling entry point.
@@ -18,9 +18,7 @@ and executes the kernel corresponding the calling entry point.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [create](#create)() : Creates the application with the configuration.
+* [__construct](#__construct)()1* [create](#create)() : Creates the application with the configuration.
 
 * [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
 
@@ -72,8 +70,6 @@ Gets the kernel corresponding the $thor_kernel string.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `?Thor\KernelInterface $kernel = null`

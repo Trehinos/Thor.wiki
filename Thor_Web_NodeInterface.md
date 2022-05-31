@@ -1,44 +1,16 @@
 # NodeInterface `interface`
 
-**Namesepace** : `Thor\Web\NodeInterface`
-
-
+**Namespace** : `Thor\Web\NodeInterface`
 
 ## Public methods
 
-* [getParent](#getParent)() : 
-
-* [setAttribute](#setAttribute)() : 
-
-* [getAttributes](#getAttributes)() : 
-
-* [getAttribute](#getAttribute)() : 
-
-* [addChild](#addChild)() : 
-
-* [getName](#getName)() : 
-
-* [setName](#setName)() : 
-
-* [getData](#getData)() : 
-
-* [getChildren](#getChildren)() : 
-
-* [getHtml](#getHtml)() : 
-
-* [setData](#setData)() : 
-
-
+* [getParent](#getParent)()1* [setAttribute](#setAttribute)()1* [getAttributes](#getAttributes)()1* [getAttribute](#getAttribute)()1* [addChild](#addChild)()1* [getName](#getName)()1* [setName](#setName)()1* [getData](#getData)()1* [getChildren](#getChildren)()1* [getHtml](#getHtml)()1* [setData](#setData)()1
 ## Public methods
 
 ### `getParent()`
-
-
 #### Return type : `?Thor\Web\Node`
 
 ### `setAttribute()`
-
-
 #### Parameters
 
 * `string $name`
@@ -47,13 +19,9 @@
 #### Return type : `void`
 
 ### `getAttributes()`
-
-
 #### Return type : `array`
 
 ### `getAttribute()`
-
-
 #### Parameters
 
 * `string $name`
@@ -61,8 +29,6 @@
 #### Return type : `?string`
 
 ### `addChild()`
-
-
 #### Parameters
 
 * `Thor\Web\Node $node`
@@ -70,13 +36,9 @@
 #### Return type : `void`
 
 ### `getName()`
-
-
 #### Return type : `string`
 
 ### `setName()`
-
-
 #### Parameters
 
 * `string $name`
@@ -84,23 +46,15 @@
 #### Return type : `void`
 
 ### `getData()`
-
-
 #### Return type : `string`
 
 ### `getChildren()`
-
-
 #### Return type : `array`
 
 ### `getHtml()`
-
-
 #### Return type : `string`
 
 ### `setData()`
-
-
 #### Parameters
 
 * `mixed $data`

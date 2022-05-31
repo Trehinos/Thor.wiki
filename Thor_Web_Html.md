@@ -1,36 +1,16 @@
 # Html `final class`
 
-**Namesepace** : `Thor\Web\Html`
-
-
+**Namespace** : `Thor\Web\Html`
 
 ## Static methods
 
-* [icon](#icon)() : 
-
-* [node](#node)() : 
-
-* [button](#button)() : 
-
-* [div](#div)() : 
-
-
+* [icon](#icon)()1* [node](#node)()1* [button](#button)()1* [div](#div)()1
 ## Public methods
 
-* [icon](#icon)() : 
-
-* [node](#node)() : 
-
-* [button](#button)() : 
-
-* [div](#div)() : 
-
-
+* [icon](#icon)()1* [node](#node)()1* [button](#button)()1* [div](#div)()1
 ## Static methods
 
 ### `icon()`
-
-
 #### Parameters
 
 * `string $iconName`
@@ -39,8 +19,6 @@
 #### Return type : `Thor\Web\Node`
 
 ### `node()`
-
-
 #### Parameters
 
 * `string $tag`
@@ -50,8 +28,6 @@
 #### Return type : `Thor\Web\Node`
 
 ### `button()`
-
-
 #### Parameters
 
 * `?Thor\Web\Node $icon`
@@ -61,8 +37,6 @@
 #### Return type : `Thor\Web\Node`
 
 ### `div()`
-
-
 #### Parameters
 
 * `array $attrs = []`
@@ -74,8 +48,6 @@
 ## Public methods
 
 ### `icon()`
-
-
 #### Parameters
 
 * `string $iconName`
@@ -84,8 +56,6 @@
 #### Return type : `Thor\Web\Node`
 
 ### `node()`
-
-
 #### Parameters
 
 * `string $tag`
@@ -95,8 +65,6 @@
 #### Return type : `Thor\Web\Node`
 
 ### `button()`
-
-
 #### Parameters
 
 * `?Thor\Web\Node $icon`
@@ -106,8 +74,6 @@
 #### Return type : `Thor\Web\Node`
 
 ### `div()`
-
-
 #### Parameters
 
 * `array $attrs = []`

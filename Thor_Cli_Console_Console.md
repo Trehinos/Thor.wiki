@@ -1,6 +1,6 @@
 # Console `class`
 
-**Namesepace** : `Thor\Cli\Console\Console`
+**Namespace** : `Thor\Cli\Console\Console`
 
 A class to control Cli output.
 

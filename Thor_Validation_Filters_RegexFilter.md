@@ -1,21 +1,15 @@
 # RegexFilter `class`
 
-**Namesepace** : `Thor\Validation\Filters\RegexFilter`
+**Namespace** : `Thor\Validation\Filters\RegexFilter`
 
 Filters strings corresponding a regular expression.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [filter](#filter)() : 
-
-
+* [__construct](#__construct)()1* [filter](#filter)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $regExp = ".*"`
@@ -23,8 +17,6 @@ Filters strings corresponding a regular expression.
 #### Return type : ``
 
 ### `filter()`
-
-
 #### Parameters
 
 * `mixed $value`

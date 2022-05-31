@@ -1,6 +1,6 @@
 # Logger `final class`
 
-**Namesepace** : `Thor\Debug\Logger`
+**Namespace** : `Thor\Debug\Logger`
 
 Logger class for Thor.
 Provides a static context to have a unique global Logger object.
@@ -9,9 +9,7 @@ Provides a static context to have a unique global Logger object.
 
 * [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger.
 
-* [getLogLevel](#getLogLevel)() : 
-
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
+* [getLogLevel](#getLogLevel)()1* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
 * [write](#write)() : Writes a message with the static Logger.
@@ -23,40 +21,18 @@ The details are written with the LogLevel::DEBUG level.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
+* [__construct](#__construct)()1* [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger.
 
-* [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger.
-
-* [getLogLevel](#getLogLevel)() : 
-
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
+* [getLogLevel](#getLogLevel)()1* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
 * [write](#write)() : Writes a message with the static Logger.
 
-* [log](#log)() : 
-
-* [get](#get)() : Gets the current static Logger.
+* [log](#log)()1* [get](#get)() : Gets the current static Logger.
 
 * [writeDebug](#writeDebug)() : Writes data encoded into JSON with the static Logger.
 
-* [emergency](#emergency)() : 
-
-* [alert](#alert)() : 
-
-* [critical](#critical)() : 
-
-* [error](#error)() : 
-
-* [warning](#warning)() : 
-
-* [notice](#notice)() : 
-
-* [info](#info)() : 
-
-* [debug](#debug)() : 
-
-
+* [emergency](#emergency)()1* [alert](#alert)()1* [critical](#critical)()1* [error](#error)()1* [warning](#warning)()1* [notice](#notice)()1* [info](#info)()1* [debug](#debug)()1
 ## Static methods
 
 ### `setDefaultLogger()`
@@ -71,8 +47,6 @@ Sets the static Logger.
 #### Return type : `self`
 
 ### `getLogLevel()`
-
-
 #### Return type : `Thor\Debug\LogLevel`
 
 ### `logThrowable()`
@@ -123,8 +97,6 @@ Writes data encoded into JSON with the static Logger.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Debug\LogLevel $logLevel = (...)`
@@ -146,8 +118,6 @@ Sets the static Logger.
 #### Return type : `self`
 
 ### `getLogLevel()`
-
-
 #### Return type : `Thor\Debug\LogLevel`
 
 ### `logThrowable()`
@@ -173,8 +143,6 @@ Writes a message with the static Logger.
 #### Return type : `void`
 
 ### `log()`
-
-
 #### Parameters
 
 * `Thor\Debug\LogLevel $level`
@@ -206,8 +174,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `emergency()`
-
-
 #### Parameters
 
 * `Stringable|string $message`
@@ -216,8 +182,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `alert()`
-
-
 #### Parameters
 
 * `Stringable|string $message`
@@ -226,8 +190,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `critical()`
-
-
 #### Parameters
 
 * `Stringable|string $message`
@@ -236,8 +198,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `error()`
-
-
 #### Parameters
 
 * `Stringable|string $message`
@@ -246,8 +206,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `warning()`
-
-
 #### Parameters
 
 * `Stringable|string $message`
@@ -256,8 +214,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `notice()`
-
-
 #### Parameters
 
 * `Stringable|string $message`
@@ -266,8 +222,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `info()`
-
-
 #### Parameters
 
 * `Stringable|string $message`
@@ -276,8 +230,6 @@ Writes data encoded into JSON with the static Logger.
 #### Return type : `void`
 
 ### `debug()`
-
-
 #### Parameters
 
 * `Stringable|string $message`

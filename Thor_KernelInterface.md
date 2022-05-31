@@ -1,6 +1,6 @@
 # KernelInterface `interface`
 
-**Namesepace** : `Thor\KernelInterface`
+**Namespace** : `Thor\KernelInterface`
 
 Defines a Thor Kernel.
 

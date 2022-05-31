@@ -1,6 +1,6 @@
 # LoggerInterface `interface`
 
-**Namesepace** : `Thor\Debug\LoggerInterface`
+**Namespace** : `Thor\Debug\LoggerInterface`
 
 Describes a logger instance.  
   The message MUST be a string or object implementing __toString().  

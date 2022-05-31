@@ -1,23 +1,17 @@
 # PdoAttributesReader `final class`
 
-**Namesepace** : `Thor\Database\PdoTable\PdoTable\PdoAttributesReader`
+**Namespace** : `Thor\Database\PdoTable\PdoTable\PdoAttributesReader`
 
 Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 
 ## Static methods
 
-* [parseAttributes](#parseAttributes)() : 
-
-* [_merge](#_merge)() : 
-
-* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
+* [parseAttributes](#parseAttributes)()1* [_merge](#_merge)()1* [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
 
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getAttributes](#getAttributes)() : Returns attributes of the read class.
+* [__construct](#__construct)()1* [getAttributes](#getAttributes)() : Returns attributes of the read class.
 
 * [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
 
@@ -25,8 +19,6 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 ## Static methods
 
 ### `parseAttributes()`
-
-
 #### Parameters
 
 * `ReflectionClass $rc`
@@ -34,8 +26,6 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 #### Return type : `array`
 
 ### `_merge()`
-
-
 #### Parameters
 
 * `?Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $tableA`
@@ -62,8 +52,6 @@ Returns attributes of the specified class.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $classname`

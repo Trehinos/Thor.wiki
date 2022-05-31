@@ -1,6 +1,6 @@
 # AuthenticatorInterface `interface`
 
-**Namesepace** : `Thor\Security\Authentication\AuthenticatorInterface`
+**Namespace** : `Thor\Security\Authentication\AuthenticatorInterface`
 
 Authenticator interface of Thor security contexts.
 

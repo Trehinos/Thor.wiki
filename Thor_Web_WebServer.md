@@ -1,21 +1,17 @@
 # WebServer `class`
 
-**Namesepace** : `Thor\Web\WebServer`
+**Namespace** : `Thor\Web\WebServer`
 
 Handles a ServerRequestInterface and send a ResponseInterface.  
   In comparison with an HttpServer, this server handles a Twig Environment.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [getTwig](#getTwig)() : Gets the Twig Environment of the server.
+* [__construct](#__construct)()1* [getTwig](#getTwig)() : Gets the Twig Environment of the server.
 
 * [getRequest](#getRequest)() : Gets the served request.
 
-* [handle](#handle)() : 
-
-* [getRouter](#getRouter)() : Gets the router of this server.
+* [handle](#handle)()1* [getRouter](#getRouter)() : Gets the router of this server.
 
 * [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.  
   If no PdoHandler is found, returns `null`.
@@ -40,14 +36,10 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 
 ## Protected methods
 
-* [route](#route)() : 
-
-
+* [route](#route)()1
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Http\Routing\Router $router`
@@ -69,8 +61,6 @@ Gets the served request.
 #### Return type : `?Thor\Http\Request\ServerRequestInterface`
 
 ### `handle()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`
@@ -163,8 +153,6 @@ Generates an Uri from the routeName.
 ## Protected methods
 
 ### `route()`
-
-
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`

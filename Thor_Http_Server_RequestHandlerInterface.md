@@ -1,6 +1,6 @@
 # RequestHandlerInterface `interface`
 
-**Namesepace** : `Thor\Http\Server\RequestHandlerInterface`
+**Namespace** : `Thor\Http\Server\RequestHandlerInterface`
 
 Handles a server request and produces a response.  
   An HTTP request handler process an HTTP request in order to produce an

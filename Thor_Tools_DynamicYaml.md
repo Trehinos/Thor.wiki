@@ -1,32 +1,16 @@
 # DynamicYaml `final class`
 
-**Namesepace** : `Thor\Tools\DynamicYaml`
-
-
+**Namespace** : `Thor\Tools\DynamicYaml`
 
 ## Static methods
 
-* [withAutoContext](#withAutoContext)() : 
-
-* [fromFile](#fromFile)() : 
-
-* [interpolateData](#interpolateData)() : 
-
-* [interpolate](#interpolate)() : 
-
-
+* [withAutoContext](#withAutoContext)()1* [fromFile](#fromFile)()1* [interpolateData](#interpolateData)()1* [interpolate](#interpolate)()1
 ## Public methods
 
-* [withAutoContext](#withAutoContext)() : 
-
-* [fromFile](#fromFile)() : 
-
-
+* [withAutoContext](#withAutoContext)()1* [fromFile](#fromFile)()1
 ## Static methods
 
 ### `withAutoContext()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -37,8 +21,6 @@
 #### Return type : `array`
 
 ### `fromFile()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -48,8 +30,6 @@
 #### Return type : `array`
 
 ### `interpolateData()`
-
-
 #### Parameters
 
 * `array $data`
@@ -59,8 +39,6 @@
 #### Return type : `array`
 
 ### `interpolate()`
-
-
 #### Parameters
 
 * `string $string`
@@ -73,8 +51,6 @@
 ## Public methods
 
 ### `withAutoContext()`
-
-
 #### Parameters
 
 * `string $filename`
@@ -85,8 +61,6 @@
 #### Return type : `array`
 
 ### `fromFile()`
-
-
 #### Parameters
 
 * `string $filename`

@@ -1,6 +1,6 @@
 # UserCommand `final class`
 
-**Namesepace** : `Thor\Framework\Commands\UserCommand`
+**Namespace** : `Thor\Framework\Commands\UserCommand`
 
 This Command contains user management Thor-Api commands :
 - user/create
@@ -15,15 +15,11 @@ This Command contains user management Thor-Api commands :
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [createUser](#createUser)() : Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
+* [__construct](#__construct)()1* [createUser](#createUser)() : Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
 
 * [editUser](#editUser)() : Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
 
-* [guardPid](#guardPid)() : 
-
-* [deleteUser](#deleteUser)() : Thor\Framework user/delete -pid PID
+* [guardPid](#guardPid)()1* [deleteUser](#deleteUser)() : Thor\Framework user/delete -pid PID
 
 * [listUsers](#listUsers)() : Thor\Framework user/list [-search SEARCH_STRING]
 
@@ -58,8 +54,6 @@ Get arguments of this command with values from the command line.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `string $command`
@@ -79,8 +73,6 @@ Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEA
 #### Return type : `void`
 
 ### `guardPid()`
-
-
 #### Parameters
 
 * `?string $pid`

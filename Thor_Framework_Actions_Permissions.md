@@ -1,30 +1,12 @@
 # Permissions `final class`
 
-**Namesepace** : `Thor\Framework\Actions\Permissions`
+**Namespace** : `Thor\Framework\Actions\Permissions`
 
 User permissions view and action and list WebController.
 
 ## Public methods
 
-* [__construct](#__construct)() : 
-
-* [permissionsForm](#permissionsForm)() : 
-
-* [permissionsAction](#permissionsAction)() : 
-
-* [addPermissionLine](#addPermissionLine)() : 
-
-* [hasMessages](#hasMessages)() : 
-
-* [error](#error)() : 
-
-* [getServer](#getServer)() : 
-
-* [addMessage](#addMessage)() : 
-
-* [getMessages](#getMessages)() : 
-
-* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
+* [__construct](#__construct)()1* [permissionsForm](#permissionsForm)()1* [permissionsAction](#permissionsAction)()1* [addPermissionLine](#addPermissionLine)()1* [hasMessages](#hasMessages)()1* [error](#error)()1* [getServer](#getServer)()1* [addMessage](#addMessage)()1* [getMessages](#getMessages)()1* [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 
 * [getRequest](#getRequest)() : Gets the request send by the client.
 
@@ -48,8 +30,6 @@ User permissions view and action and list WebController.
 ## Public methods
 
 ### `__construct()`
-
-
 #### Parameters
 
 * `Thor\Web\WebServer $webServer`
@@ -57,28 +37,18 @@ User permissions view and action and list WebController.
 #### Return type : ``
 
 ### `permissionsForm()`
-
-
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `permissionsAction()`
-
-
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `addPermissionLine()`
-
-
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 ### `hasMessages()`
-
-
 #### Return type : `bool`
 
 ### `error()`
-
-
 #### Parameters
 
 * `string $languageKey`
@@ -87,13 +57,9 @@ User permissions view and action and list WebController.
 #### Return type : `void`
 
 ### `getServer()`
-
-
 #### Return type : `Thor\Web\WebServer`
 
 ### `addMessage()`
-
-
 #### Parameters
 
 * `string $message`
@@ -104,8 +70,6 @@ User permissions view and action and list WebController.
 #### Return type : `void`
 
 ### `getMessages()`
-
-
 #### Return type : `array`
 
 ### `twigResponse()`
