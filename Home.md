@@ -14,6 +14,8 @@
   
 ## Thor libraries
 
+[Classes documentation](doc/README.md)
+
 - [Database](Database)
   - [Database configuration](Database#database-configuration)
   - [PdoExtension](Database#pdoextension-public-api)
