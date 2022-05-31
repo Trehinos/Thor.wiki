@@ -2,15 +2,13 @@
 
 **Namesepace** : `Thor\Cli\CliKernel`
 
-This class is the Kernel launched by the `thor.php` entry point.    
-    
-It is made to run the command defined in `thor/res/static/commands.yml` and specified in the command line.
+This class is the Kernel launched by the `thor.php` entry point.  
+  It is made to run the command defined in `thor/res/static/commands.yml` and specified in the command line.
 
 ## Static methods
 
-* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.    
-    
-An output file can be specified to catch echoes.
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.  
+  An output file can be specified to catch echoes.
 
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
 
@@ -31,9 +29,8 @@ An output file can be specified to catch echoes.
 
 * [__construct](#__construct)() : Construct a CliKernel with database and commands configuration.
 
-* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.    
-    
-An output file can be specified to catch echoes.
+* [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.  
+  An output file can be specified to catch echoes.
 
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
 
@@ -58,208 +55,166 @@ An output file can be specified to catch echoes.
 
 ## Static methods
 
-### executeBackgroundProgram()
-Run the terminal command specified in the background.    
-    
-An output file can be specified to catch echoes.
+### `executeBackgroundProgram()`
+Run the terminal command specified in the background.  
+  An output file can be specified to catch echoes.
 
 #### Parameters
 
-* string $cmd
-* ?string $outputFile = null
+* `string $cmd`
+* `?string $outputFile = null`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### isWindows()
+### `isWindows()`
 Returns true if PHP is run by q Windows system, false otherwise.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### create()
+### `create()`
 
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### guardCli()
+### `guardCli()`
 This function exit the program if PHP is not run from Cli context.
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### executeCommand()
+### `executeCommand()`
 Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
 
-* string $commandName
-* array $args = []
+* `string $commandName`
+* `array $args = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### executeProgram()
+### `executeProgram()`
 Run the terminal command specified in a terminal.
 
 #### Parameters
 
-* string $cmd
+* `string $cmd`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getArgs()
+### `getArgs()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $configuration
+* `Thor\Configuration\Configuration $configuration`
 
-#### Return type
+#### Return type : ``
 
-
-
-### executeBackgroundProgram()
-Run the terminal command specified in the background.    
-    
-An output file can be specified to catch echoes.
+### `executeBackgroundProgram()`
+Run the terminal command specified in the background.  
+  An output file can be specified to catch echoes.
 
 #### Parameters
 
-* string $cmd
-* ?string $outputFile = null
+* `string $cmd`
+* `?string $outputFile = null`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### isWindows()
+### `isWindows()`
 Returns true if PHP is run by q Windows system, false otherwise.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### create()
+### `create()`
 
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### guardCli()
+### `guardCli()`
 This function exit the program if PHP is not run from Cli context.
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### executeCommand()
+### `executeCommand()`
 Run the Thor command specified in a terminal with its specified arguments values.
 
 #### Parameters
 
-* string $commandName
-* array $args = []
+* `string $commandName`
+* `array $args = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### executeProgram()
+### `executeProgram()`
 Run the terminal command specified in a terminal.
 
 #### Parameters
 
-* string $cmd
+* `string $cmd`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### execute()
+### `execute()`
 Executes a command from the command line.
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getArgs()
+### `getArgs()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### displayCommandDescription()
+### `displayCommandDescription()`
 This method prints a command description in a terminal.
 
 #### Parameters
 
-* string $command
-* string $description
-* array $args = []
+* `string $command`
+* `string $description`
+* `array $args = []`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### displayCommandUsage()
+### `displayCommandUsage()`
 This method prints a command usage in a terminal.
 
 #### Parameters
 
-* string $command
-* array $args = []
+* `string $command`
+* `array $args = []`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public properties
 
-### pdos:Thor\Database\PdoExtension\PdoCollection
-### console:Thor\Cli\Console\Console
-### commands:array
+### `pdos:Thor\Database\PdoExtension\PdoCollection`
+### `console:Thor\Cli\Console\Console`
+### `commands:array`
 

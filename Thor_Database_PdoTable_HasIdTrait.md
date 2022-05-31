@@ -11,11 +11,9 @@ Adds an "id" column to a PdoRowInterface.
 
 ## Public methods
 
-### getId()
+### `getId()`
 Gets the public_id of this class.
 
-#### Return type
-
-?int
+#### Return type : `?int`
 
 

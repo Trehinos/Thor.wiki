@@ -2,7 +2,7 @@
 
 **Namesepace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
-Describe a PdoTable attribute. Use this attribute on a PdoRowInterface implementor    
+Describe a PdoTable attribute. Use this attribute on a PdoRowInterface implementor
 to specify the corresponding table name, primary keys and auto-increment.
 
 ## Public methods
@@ -18,38 +18,30 @@ to specify the corresponding table name, primary keys and auto-increment.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* ?string $tableName = null
-* array $primary = []
-* ?string $auto = null
+* `?string $tableName = null`
+* `array $primary = []`
+* `?string $auto = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getTableName()
+### `getTableName()`
 Returns the SQL table name.
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### getPrimaryKeys()
+### `getPrimaryKeys()`
 Returns the primary keys of the class.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAutoColumnName()
+### `getAutoColumnName()`
 Returns the auto-increment column name. Can be null if none is defined.
 
-#### Return type
-
-?string
+#### Return type : `?string`
 
 

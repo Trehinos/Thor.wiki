@@ -13,26 +13,22 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $permissions = ""
+* `string $permissions = ""`
 
-#### Return type
+#### Return type : ``
 
-
-
-### isAuthorized()
+### `isAuthorized()`
 
 
 #### Parameters
 
-* Thor\Security\Authorization\HasPermissions $hasPermissions
+* `Thor\Security\Authorization\HasPermissions $hasPermissions`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 

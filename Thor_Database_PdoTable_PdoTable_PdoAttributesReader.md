@@ -24,76 +24,64 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 
 ## Static methods
 
-### parseAttributes()
+### `parseAttributes()`
 
 
 #### Parameters
 
-* ReflectionClass $rc
+* `ReflectionClass $rc`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### _merge()
+### `_merge()`
 
 
 #### Parameters
 
-* ?Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $tableA
-* ?Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $tableB
-* array $columnsA
-* array $columnsB
-* array $indexA
-* array $indexB
-* array $fkA
-* array $fkB
+* `?Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $tableA`
+* `?Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $tableB`
+* `array $columnsA`
+* `array $columnsB`
+* `array $indexA`
+* `array $indexB`
+* `array $fkA`
+* `array $fkB`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### pdoTableInformation()
+### `pdoTableInformation()`
 Returns attributes of the specified class.
 
 #### Parameters
 
-* string $className
+* `string $className`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $classname
+* `string $classname`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getAttributes()
+### `getAttributes()`
 Returns attributes of the read class.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### pdoTableInformation()
+### `pdoTableInformation()`
 Returns attributes of the specified class.
 
 #### Parameters
 
-* string $className
+* `string $className`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

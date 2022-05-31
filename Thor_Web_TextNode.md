@@ -33,114 +33,90 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $data
-* ?Thor\Web\Node $parent = null
+* `string $data`
+* `?Thor\Web\Node $parent = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getHtml()
+### `getHtml()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getChildren()
+### `getChildren()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### addChild()
+### `addChild()`
 
 
 #### Parameters
 
-* Thor\Web\Node $node
+* `Thor\Web\Node $node`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setAttribute()
+### `setAttribute()`
 
 
 #### Parameters
 
-* string $name
-* string|bool|null $value
+* `string $name`
+* `string|bool|null $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setName()
+### `setName()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setData()
+### `setData()`
 
 
 #### Parameters
 
-* mixed $data
+* `mixed $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getData()
+### `getData()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getParent()
+### `getParent()`
 
 
-#### Return type
+#### Return type : `?Thor\Web\Node`
 
-?Thor\Web\Node
-
-### getAttributes()
+### `getAttributes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAttribute()
+### `getAttribute()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### getName()
+### `getName()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

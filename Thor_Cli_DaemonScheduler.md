@@ -2,9 +2,8 @@
 
 **Namesepace** : `Thor\Cli\DaemonScheduler`
 
-This class is the Kernel of thor daemons.    
-    
-Its entry point is `thor/bin/daemon.php`.
+This class is the Kernel of thor daemons.  
+  Its entry point is `thor/bin/daemon.php`.
 
 ## Static methods
 
@@ -21,9 +20,8 @@ Its entry point is `thor/bin/daemon.php`.
 
 * [createFromConfiguration](#createFromConfiguration)() : Creates the DaemonScheduler with the specified configuration.
 
-* [execute](#execute)() : Executed by the entry point `thor/bin/daemons.php`.    
-    
-Usage : php thor/bin/daemons.php [daemonName]
+* [execute](#execute)() : Executed by the entry point `thor/bin/daemons.php`.  
+  Usage : php thor/bin/daemons.php [daemonName]
 
 * [executeDaemon](#executeDaemon)() : Executes the specified daemon.
 
@@ -34,93 +32,74 @@ Usage : php thor/bin/daemons.php [daemonName]
 
 ## Static methods
 
-### create()
+### `create()`
 Creates the DaemonScheduler with the daemons' configuration.
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 Creates the DaemonScheduler with the specified configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
-
-static
+#### Return type : `static`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* array $daemons
+* `array $daemons`
 
-#### Return type
+#### Return type : ``
 
-
-
-### create()
+### `create()`
 Creates the DaemonScheduler with the daemons' configuration.
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 Creates the DaemonScheduler with the specified configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
+#### Return type : `static`
 
-static
+### `execute()`
+Executed by the entry point `thor/bin/daemons.php`.  
+  Usage : php thor/bin/daemons.php [daemonName]
 
-### execute()
-Executed by the entry point `thor/bin/daemons.php`.    
-    
-Usage : php thor/bin/daemons.php [daemonName]
+#### Return type : `void`
 
-#### Return type
-
-void
-
-### executeDaemon()
+### `executeDaemon()`
 Executes the specified daemon.
 
 #### Parameters
 
-* ?Thor\Cli\Daemon $daemon
-* bool $force = false
+* `?Thor\Cli\Daemon $daemon`
+* `bool $force = false`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getDaemons()
+### `getDaemons()`
 Gets daemons of this DaemonScheduler.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getDaemon()
+### `getDaemon()`
 
 
 #### Parameters
 
-* string $daemonName
+* `string $daemonName`
 
-#### Return type
-
-?Thor\Cli\Daemon
+#### Return type : `?Thor\Cli\Daemon`
 
 

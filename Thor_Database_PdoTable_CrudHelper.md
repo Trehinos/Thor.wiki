@@ -11,7 +11,7 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Public methods
 
-* [__construct](#__construct)() : CrudHelper constructor.    
+* [__construct](#__construct)() : CrudHelper constructor.
 Creates a new CRUD requester to manage PdoRows
 
 * [listAll](#listAll)() : List all rows of the entity managed by this Crud.
@@ -22,188 +22,152 @@ Creates a new CRUD requester to manage PdoRows
 
 * [createMultiple](#createMultiple)() : Creates multiple rows in DB.
 
-* [readOne](#readOne)() : Gets one row from its primary keys.    
-    
-Returns `null` if the row has not been found.
+* [readOne](#readOne)() : Gets one row from its primary keys.  
+  Returns `null` if the row has not been found.
 
-* [read](#read)() : Gets one/some/all column(s) of one row.    
-    
-Returns `null` if the row has not been found.
+* [read](#read)() : Gets one/some/all column(s) of one row.  
+  Returns `null` if the row has not been found.
 
-* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.    
-    
-Returns `null` if the row has not been found.
+* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.  
+  Returns `null` if the row has not been found.
 
 * [readMultipleBy](#readMultipleBy)() : Gets multiple rows from the specified criteria.
 
-* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
-* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
 * [instantiateFromRow](#instantiateFromRow)() : 
 
 
 ## Static methods
 
-### instantiateFromRow()
+### `instantiateFromRow()`
 
 
 #### Parameters
 
-* string $className
-* array $row
-* bool $fromDb = false
-* mixed $constructorArguments = ""
+* `string $className`
+* `array $row`
+* `bool $fromDb = false`
+* `mixed $constructorArguments = ""`
 
-#### Return type
-
-object
+#### Return type : `object`
 
 
 ## Public methods
 
-### __construct()
-CrudHelper constructor.    
+### `__construct()`
+CrudHelper constructor.
 Creates a new CRUD requester to manage PdoRows
 
 #### Parameters
 
-* string $className
-* Thor\Database\PdoExtension\PdoRequester $requester
+* `string $className`
+* `Thor\Database\PdoExtension\PdoRequester $requester`
 
-#### Return type
+#### Return type : ``
 
-
-
-### listAll()
+### `listAll()`
 List all rows of the entity managed by this Crud.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### table()
+### `table()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### createOne()
+### `createOne()`
 Create one row in DB.
 
 #### Parameters
 
-* object $row
+* `object $row`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### createMultiple()
+### `createMultiple()`
 Creates multiple rows in DB.
 
 #### Parameters
 
-* array $rows
+* `array $rows`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### readOne()
-Gets one row from its primary keys.    
-    
-Returns `null` if the row has not been found.
+### `readOne()`
+Gets one row from its primary keys.  
+  Returns `null` if the row has not been found.
 
 #### Parameters
 
-* array $primaries
+* `array $primaries`
 
-#### Return type
+#### Return type : `?object`
 
-?object
-
-### read()
-Gets one/some/all column(s) of one row.    
-    
-Returns `null` if the row has not been found.
+### `read()`
+Gets one/some/all column(s) of one row.  
+  Returns `null` if the row has not been found.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
-* array|string|null $columns = null
+* `Thor\Database\PdoTable\Criteria $criteria`
+* `array|string|null $columns = null`
 
-#### Return type
+#### Return type : `?array`
 
-?array
-
-### readOneBy()
-Gets one row from the specified criteria.    
-    
-Returns `null` if the row has not been found.
+### `readOneBy()`
+Gets one row from the specified criteria.  
+  Returns `null` if the row has not been found.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
+* `Thor\Database\PdoTable\Criteria $criteria`
 
-#### Return type
+#### Return type : `?object`
 
-?object
-
-### readMultipleBy()
+### `readMultipleBy()`
 Gets multiple rows from the specified criteria.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
+* `Thor\Database\PdoTable\Criteria $criteria`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### updateOne()
-Updates all column of the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+### `updateOne()`
+Updates all column of the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object $row
+* `object $row`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### deleteOne()
-Delete the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+### `deleteOne()`
+Delete the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object $row
+* `object $row`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### instantiateFromRow()
+### `instantiateFromRow()`
 
 
 #### Parameters
 
-* string $className
-* array $row
-* bool $fromDb = false
-* mixed $constructorArguments = ""
+* `string $className`
+* `array $row`
+* `bool $fromDb = false`
+* `mixed $constructorArguments = ""`
 
-#### Return type
-
-object
+#### Return type : `object`
 
 

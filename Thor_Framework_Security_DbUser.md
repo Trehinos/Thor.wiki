@@ -59,9 +59,8 @@ This extension of BaseUser gives a way to have an Identity stored in DB.
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.    
-    
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
+  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 * [getPrimary](#getPrimary)() : 
 
@@ -80,295 +79,228 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 
 ## Static methods
 
-### getIndexes()
+### `getIndexes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getTableAttributes()
+### `getTableAttributes()`
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoColumnsDefinitions()
+### `getPdoColumnsDefinitions()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrimaryKeys()
+### `getPrimaryKeys()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoTable()
+### `getPdoTable()`
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type
-
-Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+#### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* ?int $id = null
-* string $username = ""
-* string $clearPassword = ""
-* array $permissions = []
-* array $parameters = []
-* ?string $public_id = null
+* `?int $id = null`
+* `string $username = ""`
+* `string $clearPassword = ""`
+* `array $permissions = []`
+* `array $parameters = []`
+* `?string $public_id = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### setUsername()
+### `setUsername()`
 
 
 #### Parameters
 
-* string $username
+* `string $username`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setPwdHashFrom()
+### `setPwdHashFrom()`
 
 
 #### Parameters
 
-* string $clearPassword
+* `string $clearPassword`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getIdentifier()
+### `getIdentifier()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### isPassword()
+### `isPassword()`
 Returns true if the specified clear password correspond this user's password.
 
 #### Parameters
 
-* string $clearPassword
+* `string $clearPassword`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### hasPassword()
+### `hasPassword()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### hasPermission()
+### `hasPermission()`
 
 
 #### Parameters
 
-* string $permission
+* `string $permission`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### addPermission()
+### `addPermission()`
 
 
 #### Parameters
 
-* string $permission
+* `string $permission`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### removePermission()
+### `removePermission()`
 
 
 #### Parameters
 
-* string $permission
+* `string $permission`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPermissions()
+### `getPermissions()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### setPermissions()
+### `setPermissions()`
 
 
 #### Parameters
 
-* array $permissions
+* `array $permissions`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setParameter()
+### `setParameter()`
 
 
 #### Parameters
 
-* string $key
-* mixed $value
+* `string $key`
+* `mixed $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getParameter()
+### `getParameter()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### getParameters()
+### `getParameters()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getIndexes()
+### `getIndexes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getTableAttributes()
+### `getTableAttributes()`
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### toPdoArray()
+### `toPdoArray()`
 PDOStatement::fetch().
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoColumnsDefinitions()
+### `getPdoColumnsDefinitions()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrimaryKeys()
+### `getPrimaryKeys()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoTable()
+### `getPdoTable()`
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type
+#### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
-Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
-
-### fromPdoArray()
-This method hydrates the object from the $pdoArray array.    
-    
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+### `fromPdoArray()`
+This method hydrates the object from the $pdoArray array.  
+  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters
 
-* array $pdoArray
-* bool $fromDb = false
+* `array $pdoArray`
+* `bool $fromDb = false`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPrimary()
+### `getPrimary()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getFormerPrimary()
+### `getFormerPrimary()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### reset()
+### `reset()`
 Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPrimaryString()
+### `getPrimaryString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setPrimary()
+### `setPrimary()`
 Sets primary key(s).
 
 #### Parameters
 
-* array $primary
+* `array $primary`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPublicId()
+### `getPublicId()`
 Gets the public_id of this class.
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### generatePublicId()
+### `generatePublicId()`
 Generates a new GUID formatted public_id..
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

@@ -8,10 +8,9 @@
 
 * [get](#get)() : 
 
-* [http11Request](#http11Request)() : Performs a Request::create() with some default headers    
-    
-    
-Host: $uri->getHost()    
+* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
+  
+Host: $uri->getHost()
 Content-length: strlen($data)
 
 * [head](#head)() : 
@@ -33,10 +32,9 @@ Content-length: strlen($data)
 
 * [get](#get)() : 
 
-* [http11Request](#http11Request)() : Performs a Request::create() with some default headers    
-    
-    
-Host: $uri->getHost()    
+* [http11Request](#http11Request)() : Performs a Request::create() with some default headers  
+  
+Host: $uri->getHost()
 Content-length: strlen($data)
 
 * [head](#head)() : 
@@ -56,255 +54,217 @@ Content-length: strlen($data)
 
 ## Static methods
 
-### get()
+### `get()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### http11Request()
-Performs a Request::create() with some default headers    
-    
-    
-Host: $uri->getHost()    
+### `http11Request()`
+Performs a Request::create() with some default headers  
+  
+Host: $uri->getHost()
 Content-length: strlen($data)
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod $method
-* Thor\Http\UriInterface $uri
-* string $data = ""
-* array $headers = []
-* string $contentType = "text/plain"
+* `Thor\Http\Request\HttpMethod $method`
+* `Thor\Http\UriInterface $uri`
+* `string $data = ""`
+* `array $headers = []`
+* `string $contentType = "text/plain"`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### head()
+### `head()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### post()
+### `post()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### formPost()
+### `formPost()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
-* ?string $boundary = null
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
+* `?string $boundary = null`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### multipart()
+### `multipart()`
 
 
 #### Parameters
 
-* array $data
-* string $boundary
-* string $contentDisposition = "form-data"
+* `array $data`
+* `string $boundary`
+* `string $contentDisposition = "form-data"`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### jsonPost()
+### `jsonPost()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### put()
+### `put()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### jsonPut()
+### `jsonPut()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
-
-Thor\Http\Request\Request
+#### Return type : `Thor\Http\Request\Request`
 
 
 ## Public methods
 
-### get()
+### `get()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### http11Request()
-Performs a Request::create() with some default headers    
-    
-    
-Host: $uri->getHost()    
+### `http11Request()`
+Performs a Request::create() with some default headers  
+  
+Host: $uri->getHost()
 Content-length: strlen($data)
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod $method
-* Thor\Http\UriInterface $uri
-* string $data = ""
-* array $headers = []
-* string $contentType = "text/plain"
+* `Thor\Http\Request\HttpMethod $method`
+* `Thor\Http\UriInterface $uri`
+* `string $data = ""`
+* `array $headers = []`
+* `string $contentType = "text/plain"`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### head()
+### `head()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### post()
+### `post()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### formPost()
+### `formPost()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
-* ?string $boundary = null
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
+* `?string $boundary = null`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### multipart()
+### `multipart()`
 
 
 #### Parameters
 
-* array $data
-* string $boundary
-* string $contentDisposition = "form-data"
+* `array $data`
+* `string $boundary`
+* `string $contentDisposition = "form-data"`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### jsonPost()
+### `jsonPost()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### put()
+### `put()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
+#### Return type : `Thor\Http\Request\Request`
 
-Thor\Http\Request\Request
-
-### jsonPut()
+### `jsonPut()`
 
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* array $data
-* array $headers = []
+* `Thor\Http\UriInterface $uri`
+* `array $data`
+* `array $headers = []`
 
-#### Return type
-
-Thor\Http\Request\Request
+#### Return type : `Thor\Http\Request\Request`
 
 
 ## Public properties
 
-### userAgent:string
+### `userAgent:string`
 

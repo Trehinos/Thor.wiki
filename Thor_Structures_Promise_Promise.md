@@ -17,45 +17,37 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* mixed $value = null
+* `mixed $value = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getState()
+### `getState()`
 
 
-#### Return type
+#### Return type : `Thor\Structures\Promise\PromiseState`
 
-Thor\Structures\Promise\PromiseState
-
-### then()
+### `then()`
 
 
 #### Parameters
 
-* ?callable $onFulfillment = null
-* ?callable $onRejection = null
+* `?callable $onFulfillment = null`
+* `?callable $onRejection = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### wait()
+### `wait()`
 
 
 #### Parameters
 
-* bool $unwrap = true
+* `bool $unwrap = true`
 
-#### Return type
-
-
+#### Return type : ``
 
 

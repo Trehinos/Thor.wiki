@@ -19,55 +19,45 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* int $size = 10
+* `int $size = 10`
 
-#### Return type
+#### Return type : ``
 
-
-
-### toPhpValue()
+### `toPhpValue()`
 
 
 #### Parameters
 
-* mixed $sqlValue
+* `mixed $sqlValue`
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### toSqlValue()
+### `toSqlValue()`
 
 
 #### Parameters
 
-* mixed $phpValue
+* `mixed $phpValue`
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### phpType()
+### `phpType()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### sqlType()
+### `sqlType()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 
 ## Public properties
 
-### size:int
+### `size:int`
 

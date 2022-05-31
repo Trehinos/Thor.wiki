@@ -2,10 +2,9 @@
 
 **Namesepace** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
 
-This class is made to convert various forms of data around PdoRowInterface.    
-    
-Converts :    
-- `PdoRowInterface` `<->` array    
+This class is made to convert various forms of data around PdoRowInterface.  
+  Converts :
+- `PdoRowInterface` `<->` array
 - `PdoRowInterface` `<->` json string
 
 ## Static methods
@@ -32,91 +31,75 @@ Converts :
 
 ## Static methods
 
-### fromJson()
+### `fromJson()`
 
 
 #### Parameters
 
-* string $className
-* string $json
-* mixed $constructorArguments = ""
+* `string $className`
+* `string $json`
+* `mixed $constructorArguments = ""`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### fromArray()
+### `fromArray()`
 
 
 #### Parameters
 
-* string $className
-* array $data
-* mixed $constructorArguments = ""
+* `string $className`
+* `array $data`
+* `mixed $constructorArguments = ""`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\PdoRowInterface $pdoRow
+* `Thor\Database\PdoTable\PdoTable\PdoRowInterface $pdoRow`
 
-#### Return type
+#### Return type : ``
 
-
-
-### fromJson()
+### `fromJson()`
 
 
 #### Parameters
 
-* string $className
-* string $json
-* mixed $constructorArguments = ""
+* `string $className`
+* `string $json`
+* `mixed $constructorArguments = ""`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### fromArray()
+### `fromArray()`
 
 
 #### Parameters
 
-* string $className
-* array $data
-* mixed $constructorArguments = ""
+* `string $className`
+* `array $data`
+* `mixed $constructorArguments = ""`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### get()
+### `get()`
 Gets the instantiated PdoRow.
 
-#### Return type
+#### Return type : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
-Thor\Database\PdoTable\PdoTable\PdoRowInterface
-
-### toJson()
+### `toJson()`
 Gets the json string of the current PdoRow.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### toArray()
+### `toArray()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

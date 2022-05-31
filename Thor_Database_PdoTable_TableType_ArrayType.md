@@ -19,52 +19,42 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* int $sqlStringSize = 4096
-* string $sqlStringType = "VARCHAR"
+* `int $sqlStringSize = 4096`
+* `string $sqlStringType = "VARCHAR"`
 
-#### Return type
+#### Return type : ``
 
-
-
-### toPhpValue()
+### `toPhpValue()`
 
 
 #### Parameters
 
-* mixed $sqlValue
+* `mixed $sqlValue`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### toSqlValue()
+### `toSqlValue()`
 
 
 #### Parameters
 
-* mixed $phpValue
+* `mixed $phpValue`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### phpType()
+### `phpType()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### sqlType()
+### `sqlType()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

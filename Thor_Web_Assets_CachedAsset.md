@@ -47,175 +47,137 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Web\Assets\AssetType $type
-* string $filename
-* Thor\Http\Uri $uri
-* array $fileList = []
-* DateInterval|int|null $ttl = null
-* string $cacheHostPath = ""
-* string $cacheFilePath = ""
+* `Thor\Web\Assets\AssetType $type`
+* `string $filename`
+* `Thor\Http\Uri $uri`
+* `array $fileList = []`
+* `DateInterval|int|null $ttl = null`
+* `string $cacheHostPath = ""`
+* `string $cacheFilePath = ""`
 
-#### Return type
+#### Return type : ``
 
-
-
-### hasExpired()
+### `hasExpired()`
 Returns true if the item has expired.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getCacheFilename()
+### `getCacheFilename()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### cache()
+### `cache()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getFilename()
+### `getFilename()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setNode()
+### `setNode()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getContent()
+### `getContent()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getType()
+### `getType()`
 
 
-#### Return type
+#### Return type : `Thor\Web\Assets\AssetType`
 
-Thor\Web\Assets\AssetType
-
-### getParent()
+### `getParent()`
 
 
-#### Return type
+#### Return type : `?Thor\Web\Node`
 
-?Thor\Web\Node
-
-### setAttribute()
+### `setAttribute()`
 
 
 #### Parameters
 
-* string $name
-* string|bool|null $value
+* `string $name`
+* `string|bool|null $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getAttributes()
+### `getAttributes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAttribute()
+### `getAttribute()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### addChild()
+### `addChild()`
 
 
 #### Parameters
 
-* Thor\Web\Node $node
+* `Thor\Web\Node $node`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getName()
+### `getName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setName()
+### `setName()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getData()
+### `getData()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getChildren()
+### `getChildren()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getHtml()
+### `getHtml()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setData()
+### `setData()`
 
 
 #### Parameters
 
-* mixed $data
+* `mixed $data`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 
 ## Public properties
 
-### type:Thor\Web\Assets\AssetType
-### name:string
-### filename:string
-### uri:Thor\Http\UriInterface
+### `type:Thor\Web\Assets\AssetType`
+### `name:string`
+### `filename:string`
+### `uri:Thor\Http\UriInterface`
 

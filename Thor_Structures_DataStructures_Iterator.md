@@ -21,46 +21,34 @@
 
 ## Public methods
 
-### previous()
+### `previous()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### current()
+### `current()`
 
 
-#### Return type
+#### Return type : ``
+
+### `next()`
 
 
+#### Return type : ``
 
-### next()
-
-
-#### Return type
+### `key()`
 
 
+#### Return type : ``
 
-### key()
-
-
-#### Return type
+### `valid()`
 
 
+#### Return type : ``
 
-### valid()
-
-
-#### Return type
+### `rewind()`
 
 
-
-### rewind()
-
-
-#### Return type
-
-
+#### Return type : ``
 
 

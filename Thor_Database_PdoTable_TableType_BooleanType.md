@@ -19,53 +19,43 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $sqlType = "INTEGER(1)"
-* string $sqlTrue = "1"
-* string $sqlFalse = "0"
+* `string $sqlType = "INTEGER(1)"`
+* `string $sqlTrue = "1"`
+* `string $sqlFalse = "0"`
 
-#### Return type
+#### Return type : ``
 
-
-
-### toPhpValue()
+### `toPhpValue()`
 
 
 #### Parameters
 
-* mixed $sqlValue
+* `mixed $sqlValue`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### toSqlValue()
+### `toSqlValue()`
 
 
 #### Parameters
 
-* mixed $phpValue
+* `mixed $phpValue`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### phpType()
+### `phpType()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### sqlType()
+### `sqlType()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

@@ -2,15 +2,13 @@
 
 **Namesepace** : `Thor\Web\WebKernel`
 
-WebKernel of Thor. It is by default instantiated with the `index.php` entry point.    
-    
-Works like the HttpKernel but with a WebServer instead of HttpServer.
+WebKernel of Thor. It is by default instantiated with the `index.php` entry point.  
+  Works like the HttpKernel but with a WebServer instead of HttpServer.
 
 ## Static methods
 
-* [create](#create)() : This function return a new kernel.    
-    
-It loads the configuration files and use it to instantiate the Kernel.
+* [create](#create)() : This function return a new kernel.  
+  It loads the configuration files and use it to instantiate the Kernel.
 
 * [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
 
@@ -21,9 +19,8 @@ It loads the configuration files and use it to instantiate the Kernel.
 
 * [__construct](#__construct)() : 
 
-* [create](#create)() : This function return a new kernel.    
-    
-It loads the configuration files and use it to instantiate the Kernel.
+* [create](#create)() : This function return a new kernel.  
+  It loads the configuration files and use it to instantiate the Kernel.
 
 * [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
 
@@ -31,9 +28,9 @@ It loads the configuration files and use it to instantiate the Kernel.
 
 * [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context.
 
-* [execute](#execute)() : This method executes the HttpKernel :    
-1. Load a ServerRequestInterface from the globals,    
-2. Let the HttpServer handle it (security, controller, etc),    
+* [execute](#execute)() : This method executes the HttpKernel :
+1. Load a ServerRequestInterface from the globals,
+2. Let the HttpServer handle it (security, controller, etc),
 3. Uses the returned ResponseInterface to send the response.
 
 
@@ -46,118 +43,94 @@ It loads the configuration files and use it to instantiate the Kernel.
 
 ## Static methods
 
-### create()
-This function return a new kernel.    
-    
-It loads the configuration files and use it to instantiate the Kernel.
+### `create()`
+This function return a new kernel.  
+  It loads the configuration files and use it to instantiate the Kernel.
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 This static function returns a new WebKernel with specified configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### guardHttp()
+### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
 
-#### Return type
-
-void
+#### Return type : `void`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Web\WebServer $webServer
+* `Thor\Web\WebServer $webServer`
 
-#### Return type
+#### Return type : ``
 
+### `create()`
+This function return a new kernel.  
+  It loads the configuration files and use it to instantiate the Kernel.
 
+#### Return type : `static`
 
-### create()
-This function return a new kernel.    
-    
-It loads the configuration files and use it to instantiate the Kernel.
-
-#### Return type
-
-static
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 This static function returns a new WebKernel with specified configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### handle()
+### `handle()`
 Makes the WebServer handle the ServerRequestInterface and returns its ResponseInterface.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $serverRequest
+* `Thor\Http\Request\ServerRequestInterface $serverRequest`
 
-#### Return type
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
-Thor\Http\Response\ResponseInterface
-
-### guardHttp()
+### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### execute()
-This method executes the HttpKernel :    
-1. Load a ServerRequestInterface from the globals,    
-2. Let the HttpServer handle it (security, controller, etc),    
+### `execute()`
+This method executes the HttpKernel :
+1. Load a ServerRequestInterface from the globals,
+2. Let the HttpServer handle it (security, controller, etc),
 3. Uses the returned ResponseInterface to send the response.
 
-#### Return type
-
-void
+#### Return type : `void`
 
 
 ## Protected methods
 
-### alterResponse()
+### `alterResponse()`
 
 
 #### Parameters
 
-* Thor\Http\Response\ResponseInterface $response
+* `Thor\Http\Response\ResponseInterface $response`
 
-#### Return type
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
-Thor\Http\Response\ResponseInterface
-
-### alterRequest()
+### `alterRequest()`
 
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $request
+* `Thor\Http\Request\ServerRequestInterface $request`
 
-#### Return type
-
-Thor\Http\Request\ServerRequestInterface
+#### Return type : `Thor\Http\Request\ServerRequestInterface`
 
 

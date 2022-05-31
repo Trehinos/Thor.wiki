@@ -28,123 +28,107 @@
 
 ## Static methods
 
-### color()
+### `color()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
 
-PhpOffice\PhpSpreadsheet\Style\Color
-
-### setColor()
+### `setColor()`
 
 
 #### Parameters
 
-* string $name
-* PhpOffice\PhpSpreadsheet\Style\Color $color
+* `string $name`
+* `PhpOffice\PhpSpreadsheet\Style\Color $color`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### createStyle()
+### `createStyle()`
 
 
 #### Parameters
 
-* string $fontName = "Calibri"
-* int $size = 10
-* ?PhpOffice\PhpSpreadsheet\Style\Color $fontColor = null
-* string $fillType = "solid"
-* ?PhpOffice\PhpSpreadsheet\Style\Color $fillStartColor = null
-* ?PhpOffice\PhpSpreadsheet\Style\Color $fillEndColor = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderTop = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderRight = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderBottom = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null
+* `string $fontName = "Calibri"`
+* `int $size = 10`
+* `?PhpOffice\PhpSpreadsheet\Style\Color $fontColor = null`
+* `string $fillType = "solid"`
+* `?PhpOffice\PhpSpreadsheet\Style\Color $fillStartColor = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Color $fillEndColor = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderTop = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderRight = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderBottom = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* ?PhpOffice\PhpSpreadsheet\Style\Font $font = null
-* ?PhpOffice\PhpSpreadsheet\Style\Fill $fill = null
-* ?PhpOffice\PhpSpreadsheet\Style\Borders $borders = null
+* `?PhpOffice\PhpSpreadsheet\Style\Font $font = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Fill $fill = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Borders $borders = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### color()
+### `color()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
 
-PhpOffice\PhpSpreadsheet\Style\Color
-
-### setColor()
+### `setColor()`
 
 
 #### Parameters
 
-* string $name
-* PhpOffice\PhpSpreadsheet\Style\Color $color
+* `string $name`
+* `PhpOffice\PhpSpreadsheet\Style\Color $color`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### apply()
+### `apply()`
 
 
 #### Parameters
 
-* PhpOffice\PhpSpreadsheet\Cell\Cell $cell
+* `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### createStyle()
+### `createStyle()`
 
 
 #### Parameters
 
-* string $fontName = "Calibri"
-* int $size = 10
-* ?PhpOffice\PhpSpreadsheet\Style\Color $fontColor = null
-* string $fillType = "solid"
-* ?PhpOffice\PhpSpreadsheet\Style\Color $fillStartColor = null
-* ?PhpOffice\PhpSpreadsheet\Style\Color $fillEndColor = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderTop = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderRight = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderBottom = null
-* ?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null
+* `string $fontName = "Calibri"`
+* `int $size = 10`
+* `?PhpOffice\PhpSpreadsheet\Style\Color $fontColor = null`
+* `string $fillType = "solid"`
+* `?PhpOffice\PhpSpreadsheet\Style\Color $fillStartColor = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Color $fillEndColor = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderTop = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderRight = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderBottom = null`
+* `?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public properties
 
-### font:?PhpOffice\PhpSpreadsheet\Style\Font
-### fill:?PhpOffice\PhpSpreadsheet\Style\Fill
-### borders:?PhpOffice\PhpSpreadsheet\Style\Borders
+### `font:?PhpOffice\PhpSpreadsheet\Style\Font`
+### `fill:?PhpOffice\PhpSpreadsheet\Style\Fill`
+### `borders:?PhpOffice\PhpSpreadsheet\Style\Borders`
 

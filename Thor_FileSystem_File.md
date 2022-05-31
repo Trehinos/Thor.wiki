@@ -30,91 +30,73 @@
 
 ## Static methods
 
-### readFromDisk()
+### `readFromDisk()`
 
 
 #### Parameters
 
-* string $path
+* `string $path`
 
-#### Return type
-
-static
+#### Return type : `static`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $filename
-* Thor\Stream\Stream|string|null $content = null
+* `string $filename`
+* `Thor\Stream\Stream|string|null $content = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### readFromDisk()
+### `readFromDisk()`
 
 
 #### Parameters
 
-* string $path
+* `string $path`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### isSynced()
+### `isSynced()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### writeToDisk()
+### `writeToDisk()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### size()
+### `size()`
 
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### append()
+### `append()`
 
 
 #### Parameters
 
-* string $data
+* `string $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### read()
+### `read()`
 
 
 #### Parameters
 
-* int $length = 1
+* `int $length = 1`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### readAll()
+### `readAll()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

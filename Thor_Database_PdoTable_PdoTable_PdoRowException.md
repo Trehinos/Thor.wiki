@@ -29,80 +29,60 @@ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-*  $message = ""
-*  $code = 0
-* ?Throwable $previous = null
+* ` $message = ""`
+* ` $code = 0`
+* `?Throwable $previous = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### __wakeup()
+### `__wakeup()`
 
 
-#### Return type
+#### Return type : ``
+
+### `getMessage()`
 
 
+#### Return type : `string`
 
-### getMessage()
-
-
-#### Return type
-
-string
-
-### getCode()
+### `getCode()`
 
 
-#### Return type
+#### Return type : ``
+
+### `getFile()`
 
 
+#### Return type : `string`
 
-### getFile()
-
-
-#### Return type
-
-string
-
-### getLine()
+### `getLine()`
 
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### getTrace()
+### `getTrace()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrevious()
+### `getPrevious()`
 
 
-#### Return type
+#### Return type : `?Throwable`
 
-?Throwable
-
-### getTraceAsString()
+### `getTraceAsString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### __toString()
+### `__toString()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

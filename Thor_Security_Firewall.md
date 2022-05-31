@@ -19,74 +19,64 @@ Thor firewall.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Security\SecurityInterface $security
-* Thor\Http\Routing\Router $router
-* string $pattern = "/"
-* ?string $redirect = null
-* ?string $loginRoute = null
-* ?string $logoutRoute = null
-* ?string $checkRoute = null
-* array $excludedRoutes = []
-* array $excludedPaths = []
+* `Thor\Security\SecurityInterface $security`
+* `Thor\Http\Routing\Router $router`
+* `string $pattern = "/"`
+* `?string $redirect = null`
+* `?string $loginRoute = null`
+* `?string $logoutRoute = null`
+* `?string $checkRoute = null`
+* `array $excludedRoutes = []`
+* `array $excludedPaths = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### redirect()
+### `redirect()`
 True if the Request will cause a redirection.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $request
+* `Thor\Http\Request\ServerRequestInterface $request`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### pathIsExcluded()
+### `pathIsExcluded()`
 True if the Request is excluded with its path.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $request
+* `Thor\Http\Request\ServerRequestInterface $request`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### routeIsExcluded()
+### `routeIsExcluded()`
 True if the matched route of the router is in this firewall's excluded routes.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### handle()
+### `handle()`
 
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $request
+* `Thor\Http\Request\ServerRequestInterface $request`
 
-#### Return type
-
-Thor\Http\Response\ResponseInterface
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
 
 ## Public properties
 
-### isAuthenticated:bool
-### pattern:string
-### redirect:?string
-### loginRoute:?string
-### logoutRoute:?string
-### checkRoute:?string
-### excludedRoutes:array
-### excludedPaths:array
+### `isAuthenticated:bool`
+### `pattern:string`
+### `redirect:?string`
+### `loginRoute:?string`
+### `logoutRoute:?string`
+### `checkRoute:?string`
+### `excludedRoutes:array`
+### `excludedPaths:array`
 

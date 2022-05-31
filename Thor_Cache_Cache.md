@@ -2,16 +2,14 @@
 
 **Namesepace** : `Thor\Cache\Cache`
 
-This class represents a memory cache and a container.    
-    
-As this class never effectively persists data in persistent memory, it should not be used as is.    
+This class represents a memory cache and a container.  
+  As this class never effectively persists data in persistent memory, it should not be used as is.
 It can be used as a temporary memory.
 
 ## Public methods
 
-* [__construct](#__construct)() : Construct a memory cache.    
-    
-The container will be named "Memory Cache".
+* [__construct](#__construct)() : Construct a memory cache.  
+  The container will be named "Memory Cache".
 
 * [get](#get)() : 
 
@@ -52,211 +50,172 @@ The container will be named "Memory Cache".
 
 ## Public methods
 
-### __construct()
-Construct a memory cache.    
-    
-The container will be named "Memory Cache".
+### `__construct()`
+Construct a memory cache.  
+  The container will be named "Memory Cache".
 
 #### Parameters
 
-* DateInterval|int|null $defaultTtl = null
+* `DateInterval|int|null $defaultTtl = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### get()
+### `get()`
 
 
 #### Parameters
 
-* string $key
-* mixed $default = null
+* `string $key`
+* `mixed $default = null`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### has()
+### `has()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### hasExpired()
+### `hasExpired()`
 Returns true if the cache item has expired.
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### multiple()
+### `multiple()`
 Executes the callable for each element in $items.
 
 #### Parameters
 
-* iterable $items
-* callable $operation
+* `iterable $items`
+* `callable $operation`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### set()
+### `set()`
 
 
 #### Parameters
 
-* string $key
-* mixed $value
-* DateInterval|int|null $ttl = null
+* `string $key`
+* `mixed $value`
+* `DateInterval|int|null $ttl = null`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### delete()
+### `delete()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### clear()
+### `clear()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getMultiple()
+### `getMultiple()`
 
 
 #### Parameters
 
-* iterable $keys
-* mixed $default = null
+* `iterable $keys`
+* `mixed $default = null`
 
-#### Return type
+#### Return type : `iterable`
 
-iterable
-
-### setMultiple()
+### `setMultiple()`
 
 
 #### Parameters
 
-* iterable $values
-* DateInterval|int|null $ttl = null
+* `iterable $values`
+* `DateInterval|int|null $ttl = null`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### deleteMultiple()
+### `deleteMultiple()`
 
 
 #### Parameters
 
-* iterable $keys
+* `iterable $keys`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getValue()
+### `getValue()`
 Gets the container items.
 
-#### Return type
+#### Return type : `Thor\Structures\Collection\Collection`
 
-Thor\Structures\Collection\Collection
-
-### setItem()
+### `setItem()`
 
 
 #### Parameters
 
-* Thor\Structures\ItemInterface $child
+* `Thor\Structures\ItemInterface $child`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getItem()
+### `getItem()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `?Thor\Structures\ItemInterface`
 
-?Thor\Structures\ItemInterface
-
-### hasItem()
+### `hasItem()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### eachItem()
+### `eachItem()`
 
 
 #### Parameters
 
-* callable $operation
-* ?array $keys = null
+* `callable $operation`
+* `?array $keys = null`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### copyInto()
+### `copyInto()`
 
 
 #### Parameters
 
-* Thor\Structures\ContainerInterface $container
-* ?array $keys = null
+* `Thor\Structures\ContainerInterface $container`
+* `?array $keys = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### removeItem()
+### `removeItem()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getKey()
+### `getKey()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

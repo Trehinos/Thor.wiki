@@ -42,112 +42,82 @@ A general utility class for Thor.
 
 ## Static methods
 
-### config()
+### `config()`
 
 
-#### Return type
+#### Return type : `Thor\Configuration\ThorConfiguration`
 
-Thor\Configuration\ThorConfiguration
-
-### version()
+### `version()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### versionName()
+### `versionName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### appName()
+### `appName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### vendor()
+### `vendor()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### isDev()
+### `isDev()`
 Returns true if the current Thor's environment is Env::DEV.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### isDebug()
+### `isDebug()`
 Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getEnv()
+### `getEnv()`
 Gets the current Thor's environment.
 
-#### Return type
-
-Thor\Env
+#### Return type : `Thor\Env`
 
 
 ## Public methods
 
-### version()
+### `version()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### versionName()
+### `versionName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### appName()
+### `appName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### vendor()
+### `vendor()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### isDev()
+### `isDev()`
 Returns true if the current Thor's environment is Env::DEV.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### isDebug()
+### `isDebug()`
 Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getEnv()
+### `getEnv()`
 Gets the current Thor's environment.
 
-#### Return type
-
-Thor\Env
+#### Return type : `Thor\Env`
 
 

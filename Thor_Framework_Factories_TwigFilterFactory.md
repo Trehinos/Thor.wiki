@@ -40,113 +40,85 @@ A factory to create twig Filters.
 
 ## Static methods
 
-### _()
+### `_()`
 
 
 #### Parameters
 
-* Thor\Web\WebServer $server
+* `Thor\Web\WebServer $server`
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### classname()
+### `classname()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### datetimeRelative()
+### `datetimeRelative()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### date2date()
+### `date2date()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### toUtf8()
+### `toUtf8()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### fromUtf8()
+### `fromUtf8()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### format()
+### `format()`
 
 
-#### Return type
-
-Twig\TwigFilter
+#### Return type : `Twig\TwigFilter`
 
 
 ## Public methods
 
-### _()
+### `_()`
 
 
 #### Parameters
 
-* Thor\Web\WebServer $server
+* `Thor\Web\WebServer $server`
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### classname()
+### `classname()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### datetimeRelative()
+### `datetimeRelative()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### date2date()
+### `date2date()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### toUtf8()
+### `toUtf8()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### fromUtf8()
+### `fromUtf8()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFilter`
 
-Twig\TwigFilter
-
-### format()
+### `format()`
 
 
-#### Return type
-
-Twig\TwigFilter
+#### Return type : `Twig\TwigFilter`
 
 

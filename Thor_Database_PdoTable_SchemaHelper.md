@@ -15,32 +15,26 @@ This class provides methods to execute DQL statements from a PdoAttributesReader
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoRequester $requester
-* Thor\Database\PdoTable\Driver\DriverInterface $driver
-* string $className
-* bool $isDebug = false
+* `Thor\Database\PdoExtension\PdoRequester $requester`
+* `Thor\Database\PdoTable\Driver\DriverInterface $driver`
+* `string $className`
+* `bool $isDebug = false`
 
-#### Return type
+#### Return type : ``
 
-
-
-### createTable()
+### `createTable()`
 Create the table in the database.
 
-#### Return type
+#### Return type : `string|bool`
 
-string|bool
-
-### dropTable()
+### `dropTable()`
 Drop the table in the database.
 
-#### Return type
-
-string|bool
+#### Return type : `string|bool`
 
 

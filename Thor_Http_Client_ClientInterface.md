@@ -11,15 +11,13 @@
 
 ## Public methods
 
-### sendRequest()
+### `sendRequest()`
 Sends a PSR-7 request and returns a PSR-7 response.
 
 #### Parameters
 
-* Thor\Http\Request\RequestInterface $request
+* `Thor\Http\Request\RequestInterface $request`
 
-#### Return type
-
-Thor\Http\Response\ResponseInterface
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
 

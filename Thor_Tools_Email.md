@@ -38,151 +38,125 @@
 
 ## Static methods
 
-### normalize()
+### `normalize()`
 
 
 #### Parameters
 
-* string $message
+* `string $message`
 
-#### Return type
-
-string
+#### Return type : `string`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $from
-* string $subject
-* string $rawMessage
-* array $context = []
-* array $headers = []
-* int $type = 1
+* `string $from`
+* `string $subject`
+* `string $rawMessage`
+* `array $context = []`
+* `array $headers = []`
+* `int $type = 1`
 
-#### Return type
+#### Return type : ``
 
-
-
-### file()
+### `file()`
 
 
 #### Parameters
 
-* string $filepath
-* ?string $filename = null
+* `string $filepath`
+* `?string $filename = null`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### from()
+### `from()`
 
 
 #### Parameters
 
-* ?string $from = null
+* `?string $from = null`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### subject()
+### `subject()`
 
 
 #### Parameters
 
-* ?string $subject = null
+* `?string $subject = null`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### rawMessage()
+### `rawMessage()`
 
 
 #### Parameters
 
-* ?string $rawMessage = null
+* `?string $rawMessage = null`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### set()
+### `set()`
 
 
 #### Parameters
 
-* string $varName
-* mixed $value = true
+* `string $varName`
+* `mixed $value = true`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### header()
+### `header()`
 
 
 #### Parameters
 
-* ?string $header = null
-* ?string $value = null
+* `?string $header = null`
+* `?string $value = null`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### to()
+### `to()`
 
 
 #### Parameters
 
-* ?string $email
+* `?string $email`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getMessage()
+### `getMessage()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### normalize()
+### `normalize()`
 
 
 #### Parameters
 
-* string $message
+* `string $message`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### send()
+### `send()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### addPart()
+### `addPart()`
 
 
 #### Parameters
 
-* array $headers
-* string $body
+* `array $headers`
+* `string $body`
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

@@ -11,11 +11,9 @@ Adds a "public_id" column to a PdoRowInterface.
 
 ## Public methods
 
-### getPublicId()
+### `getPublicId()`
 
 
-#### Return type
-
-?string
+#### Return type : `?string`
 
 

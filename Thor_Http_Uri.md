@@ -54,195 +54,153 @@ Holds and manages an URI.
 
 ## Static methods
 
-### fromGlobals()
+### `fromGlobals()`
 Creates and returns an URI from $_SERVER globals.
 
-#### Return type
+#### Return type : `Thor\Http\UriInterface`
 
-Thor\Http\UriInterface
-
-### extractHostAndPortFromAuthority()
+### `extractHostAndPortFromAuthority()`
 
 
 #### Parameters
 
-* string $authority
+* `string $authority`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### create()
+### `create()`
 Creates an URI from the specified string.
 
 #### Parameters
 
-* string $url
+* `string $url`
 
-#### Return type
-
-self|false
+#### Return type : `self|false`
 
 
 ## Public methods
 
-### fromGlobals()
+### `fromGlobals()`
 Creates and returns an URI from $_SERVER globals.
 
-#### Return type
+#### Return type : `Thor\Http\UriInterface`
 
-Thor\Http\UriInterface
-
-### create()
+### `create()`
 Creates an URI from the specified string.
 
 #### Parameters
 
-* string $url
+* `string $url`
 
-#### Return type
+#### Return type : `self|false`
 
-self|false
-
-### withScheme()
+### `withScheme()`
 
 
 #### Parameters
 
-* string $scheme
+* `string $scheme`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withHost()
+### `withHost()`
 
 
 #### Parameters
 
-* string $host
+* `string $host`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withPort()
+### `withPort()`
 
 
 #### Parameters
 
-* ?int $port = null
+* `?int $port = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withPath()
+### `withPath()`
 
 
 #### Parameters
 
-* string $path
+* `string $path`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withQuery()
+### `withQuery()`
 
 
 #### Parameters
 
-* array $queryArguments
+* `array $queryArguments`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withUserInfo()
+### `withUserInfo()`
 
 
 #### Parameters
 
-* string $user
-* ?string $password = null
+* `string $user`
+* `?string $password = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withFragment()
+### `withFragment()`
 
 
 #### Parameters
 
-* string $fragment
+* `string $fragment`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### __toString()
+### `__toString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getQuery()
+### `getQuery()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getFragment()
+### `getFragment()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getPath()
+### `getPath()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getAuthority()
+### `getAuthority()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getScheme()
+### `getScheme()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getPort()
+### `getPort()`
 
 
-#### Return type
+#### Return type : `?int`
 
-?int
-
-### getUserInfo()
+### `getUserInfo()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getHost()
+### `getHost()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

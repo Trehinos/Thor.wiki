@@ -56,203 +56,159 @@
 
 ## Static methods
 
-### formDefinition()
+### `formDefinition()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $action
-* Thor\Http\Request\HttpMethod $method = (...)
+* `string $action`
+* `Thor\Http\Request\HttpMethod $method = (...)`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getAction()
+### `getAction()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getMethod()
+### `getMethod()`
 
 
-#### Return type
+#### Return type : `Thor\Http\Request\HttpMethod`
 
-Thor\Http\Request\HttpMethod
-
-### getFieldValues()
+### `getFieldValues()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getFieldValue()
+### `getFieldValue()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### setFieldsData()
+### `setFieldsData()`
 
 
 #### Parameters
 
-* array $data
+* `array $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setFields()
+### `setFields()`
 
 
 #### Parameters
 
-* array $data
+* `array $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getField()
+### `getField()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?Thor\Web\Form\Field\FieldInterface`
 
-?Thor\Web\Form\Field\FieldInterface
-
-### getFields()
+### `getFields()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getParent()
+### `getParent()`
 
 
-#### Return type
+#### Return type : `?Thor\Web\Node`
 
-?Thor\Web\Node
-
-### setAttribute()
+### `setAttribute()`
 
 
 #### Parameters
 
-* string $name
-* string|bool|null $value
+* `string $name`
+* `string|bool|null $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getAttributes()
+### `getAttributes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAttribute()
+### `getAttribute()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### addChild()
+### `addChild()`
 
 
 #### Parameters
 
-* Thor\Web\Node $node
+* `Thor\Web\Node $node`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getName()
+### `getName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setName()
+### `setName()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getData()
+### `getData()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getChildren()
+### `getChildren()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getHtml()
+### `getHtml()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setData()
+### `setData()`
 
 
 #### Parameters
 
-* mixed $data
+* `mixed $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### formDefinition()
+### `formDefinition()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

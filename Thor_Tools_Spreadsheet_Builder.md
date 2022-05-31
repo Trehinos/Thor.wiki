@@ -24,81 +24,69 @@
 
 ## Static methods
 
-### read()
+### `read()`
 
 
 #### Parameters
 
-* string $filename
-* Thor\Tools\Spreadsheet\FileType $type
+* `string $filename`
+* `Thor\Tools\Spreadsheet\FileType $type`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* ?PhpOffice\PhpSpreadsheet\Spreadsheet $spreadsheet = null
-* Thor\Tools\Spreadsheet\FileType $type = (...)
-* Thor\Tools\Spreadsheet\StyleCollection $styles = (...)
+* `?PhpOffice\PhpSpreadsheet\Spreadsheet $spreadsheet = null`
+* `Thor\Tools\Spreadsheet\FileType $type = (...)`
+* `Thor\Tools\Spreadsheet\StyleCollection $styles = (...)`
 
-#### Return type
+#### Return type : ``
 
-
-
-### spreadsheet()
+### `spreadsheet()`
 
 
-#### Return type
+#### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
 
-PhpOffice\PhpSpreadsheet\Spreadsheet
-
-### cell()
+### `cell()`
 
 
 #### Parameters
 
-* mixed $value
-* string $coordinates
-* ?int $sheetIndex = null
-* ?string $style = null
+* `mixed $value`
+* `string $coordinates`
+* `?int $sheetIndex = null`
+* `?string $style = null`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### write()
+### `write()`
 
 
 #### Parameters
 
-* string $filename
+* `string $filename`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### read()
+### `read()`
 
 
 #### Parameters
 
-* string $filename
-* Thor\Tools\Spreadsheet\FileType $type
+* `string $filename`
+* `Thor\Tools\Spreadsheet\FileType $type`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public properties
 
-### type:Thor\Tools\Spreadsheet\FileType
-### styles:Thor\Tools\Spreadsheet\StyleCollection
+### `type:Thor\Tools\Spreadsheet\FileType`
+### `styles:Thor\Tools\Spreadsheet\StyleCollection`
 

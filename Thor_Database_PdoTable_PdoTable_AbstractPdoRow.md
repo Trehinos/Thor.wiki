@@ -33,9 +33,8 @@ Merges BasePdoRow and HasPublicId.
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.    
-    
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
+  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 * [getPrimary](#getPrimary)() : 
 
@@ -54,163 +53,122 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 
 ## Static methods
 
-### getIndexes()
+### `getIndexes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getTableAttributes()
+### `getTableAttributes()`
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoColumnsDefinitions()
+### `getPdoColumnsDefinitions()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrimaryKeys()
+### `getPrimaryKeys()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoTable()
+### `getPdoTable()`
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type
-
-Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
+#### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* ?string $public_id = null
-* array $primaries = []
+* `?string $public_id = null`
+* `array $primaries = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getIndexes()
+### `getIndexes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getTableAttributes()
+### `getTableAttributes()`
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### toPdoArray()
+### `toPdoArray()`
 PDOStatement::fetch().
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoColumnsDefinitions()
+### `getPdoColumnsDefinitions()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrimaryKeys()
+### `getPrimaryKeys()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPdoTable()
+### `getPdoTable()`
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type
+#### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
-Thor\Database\PdoTable\PdoTable\Attributes\PdoTable
-
-### fromPdoArray()
-This method hydrates the object from the $pdoArray array.    
-    
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
+### `fromPdoArray()`
+This method hydrates the object from the $pdoArray array.  
+  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
 #### Parameters
 
-* array $pdoArray
-* bool $fromDb = false
+* `array $pdoArray`
+* `bool $fromDb = false`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPrimary()
+### `getPrimary()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getFormerPrimary()
+### `getFormerPrimary()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### reset()
+### `reset()`
 Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPrimaryString()
+### `getPrimaryString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setPrimary()
+### `setPrimary()`
 Sets primary key(s).
 
 #### Parameters
 
-* array $primary
+* `array $primary`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPublicId()
+### `getPublicId()`
 Gets the public_id of this class.
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### generatePublicId()
+### `generatePublicId()`
 Generates a new GUID formatted public_id..
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

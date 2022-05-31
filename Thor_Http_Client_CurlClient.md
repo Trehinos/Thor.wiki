@@ -6,8 +6,8 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 ## Static methods
 
-* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :    
-* ['Header: value'] if value is a string,    
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
+* ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
 
 
@@ -21,8 +21,8 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 * [prepare](#prepare)() : Prepares a request to be sent with `execute()`.
 
-* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :    
-* ['Header: value'] if value is a string,    
+* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
+* ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
 
 * [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client.
@@ -32,83 +32,67 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 ## Static methods
 
-### toHeadersLines()
-Transforms a ['Header' => value] array to an array :    
-* ['Header: value'] if value is a string,    
+### `toHeadersLines()`
+Transforms a ['Header' => value] array to an array :
+* ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
 
 #### Parameters
 
-* array $headers
+* `array $headers`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
-#### Return type
+#### Return type : ``
 
-
-
-### sendRequest()
+### `sendRequest()`
 Sends the specified request and returns the server's response.
 
 #### Parameters
 
-* Thor\Http\Request\RequestInterface $request
+* `Thor\Http\Request\RequestInterface $request`
 
-#### Return type
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
-Thor\Http\Response\ResponseInterface
-
-### execute()
+### `execute()`
 Sends the request to the server.
 
-#### Return type
+#### Return type : `?Thor\Http\Response\ResponseInterface`
 
-?Thor\Http\Response\ResponseInterface
-
-### prepare()
+### `prepare()`
 Prepares a request to be sent with `execute()`.
 
 #### Parameters
 
-* Thor\Http\Request\RequestInterface $request
+* `Thor\Http\Request\RequestInterface $request`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### toHeadersLines()
-Transforms a ['Header' => value] array to an array :    
-* ['Header: value'] if value is a string,    
+### `toHeadersLines()`
+Transforms a ['Header' => value] array to an array :
+* ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
 
 #### Parameters
 
-* array $headers
+* `array $headers`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getCurlHandle()
+### `getCurlHandle()`
 Returns the CurlHandle of this client.
 
-#### Return type
+#### Return type : `CurlHandle`
 
-CurlHandle
-
-### __destruct()
+### `__destruct()`
 
 
-#### Return type
-
-
+#### Return type : ``
 
 

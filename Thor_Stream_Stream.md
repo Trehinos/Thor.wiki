@@ -16,9 +16,8 @@ Provides an object-oriented style for stream operations.
 
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
 
-* [openFile](#openFile)() : Open a file and returns the resource stream.    
-    
-This is a utility function.
+* [openFile](#openFile)() : Open a file and returns the resource stream.  
+  This is a utility function.
 
 
 ## Public methods
@@ -47,9 +46,8 @@ This is a utility function.
 
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
 
-* [openFile](#openFile)() : Open a file and returns the resource stream.    
-    
-This is a utility function.
+* [openFile](#openFile)() : Open a file and returns the resource stream.  
+  This is a utility function.
 
 * [rewind](#rewind)() : 
 
@@ -74,296 +72,236 @@ This is a utility function.
 
 ## Static methods
 
-### copyToString()
+### `copyToString()`
 Copy the content of the Stream into the returned string.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $stream
-* int $maxLen = -1
+* `Thor\Stream\StreamInterface $stream`
+* `int $maxLen = -1`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### copyToStream()
+### `copyToStream()`
 Copy a Stream into another Stream.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $source
-* Thor\Stream\StreamInterface $dest
-* int $maxLen = -1
-* int $bufferSize = 8192
+* `Thor\Stream\StreamInterface $source`
+* `Thor\Stream\StreamInterface $dest`
+* `int $maxLen = -1`
+* `int $bufferSize = 8192`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### createFromResource()
+### `createFromResource()`
 Creates a new Stream object from resource.
 
 #### Parameters
 
-*  $resource
+* ` $resource`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### create()
+### `create()`
 Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
-* string $data
+* `string $data`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### createFromFile()
+### `createFromFile()`
 Opens a file and returns the corresponding Stream.
 
 #### Parameters
 
-* string $filename
-* string $mode
+* `string $filename`
+* `string $mode`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### openFile()
-Open a file and returns the resource stream.    
-    
-This is a utility function.
+### `openFile()`
+Open a file and returns the resource stream.  
+  This is a utility function.
 
 #### Parameters
 
-* string $filename
-* string $mode
+* `string $filename`
+* `string $mode`
 
-#### Return type
-
-
+#### Return type : ``
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-*  $stream
-* array $options = []
+* ` $stream`
+* `array $options = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### copyToString()
+### `copyToString()`
 Copy the content of the Stream into the returned string.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $stream
-* int $maxLen = -1
+* `Thor\Stream\StreamInterface $stream`
+* `int $maxLen = -1`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### eof()
+### `eof()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### read()
+### `read()`
 
 
 #### Parameters
 
-* int $length
+* `int $length`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### isReadable()
+### `isReadable()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getMetadata()
+### `getMetadata()`
 
 
 #### Parameters
 
-* ?string $key = null
+* `?string $key = null`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### copyToStream()
+### `copyToStream()`
 Copy a Stream into another Stream.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $source
-* Thor\Stream\StreamInterface $dest
-* int $maxLen = -1
-* int $bufferSize = 8192
+* `Thor\Stream\StreamInterface $source`
+* `Thor\Stream\StreamInterface $dest`
+* `int $maxLen = -1`
+* `int $bufferSize = 8192`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### write()
+### `write()`
 
 
 #### Parameters
 
-* string $string
+* `string $string`
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### isWritable()
+### `isWritable()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### createFromResource()
+### `createFromResource()`
 Creates a new Stream object from resource.
 
 #### Parameters
 
-*  $resource
+* ` $resource`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### create()
+### `create()`
 Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
-* string $data
+* `string $data`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### createFromFile()
+### `createFromFile()`
 Opens a file and returns the corresponding Stream.
 
 #### Parameters
 
-* string $filename
-* string $mode
+* `string $filename`
+* `string $mode`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### openFile()
-Open a file and returns the resource stream.    
-    
-This is a utility function.
+### `openFile()`
+Open a file and returns the resource stream.  
+  This is a utility function.
 
 #### Parameters
 
-* string $filename
-* string $mode
+* `string $filename`
+* `string $mode`
 
-#### Return type
+#### Return type : ``
 
-
-
-### rewind()
+### `rewind()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### seek()
+### `seek()`
 
 
 #### Parameters
 
-* int $offset
-* int $whence = 0
+* `int $offset`
+* `int $whence = 0`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### isSeekable()
+### `isSeekable()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### __destruct()
+### `__destruct()`
 
 
-#### Return type
+#### Return type : ``
+
+### `close()`
 
 
+#### Return type : `void`
 
-### close()
-
-
-#### Return type
-
-void
-
-### detach()
+### `detach()`
 
 
-#### Return type
+#### Return type : ``
+
+### `__toString()`
 
 
+#### Return type : `string`
 
-### __toString()
-
-
-#### Return type
-
-string
-
-### getContents()
+### `getContents()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getSize()
+### `getSize()`
 
 
-#### Return type
+#### Return type : `?int`
 
-?int
-
-### tell()
+### `tell()`
 
 
-#### Return type
-
-int
+#### Return type : `int`
 
 

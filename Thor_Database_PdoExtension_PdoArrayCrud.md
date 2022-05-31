@@ -38,145 +38,119 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Static methods
 
-### compileRowValues()
+### `compileRowValues()`
 
 
 #### Parameters
 
-* array $row
+* `array $row`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $tableName
-* array $primary
-* Thor\Database\PdoExtension\PdoRequester $requester
+* `string $tableName`
+* `array $primary`
+* `Thor\Database\PdoExtension\PdoRequester $requester`
 
-#### Return type
+#### Return type : ``
 
-
-
-### listAll()
+### `listAll()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### table()
+### `table()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### createOne()
+### `createOne()`
 
 
 #### Parameters
 
-* array $row
+* `array $row`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### createMultiple()
+### `createMultiple()`
 
 
 #### Parameters
 
-* array $rows
+* `array $rows`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### readOne()
+### `readOne()`
 
 
 #### Parameters
 
-* array $primaries
+* `array $primaries`
 
-#### Return type
+#### Return type : `?array`
 
-?array
-
-### read()
+### `read()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
-* array|string|null $columns = null
+* `Thor\Database\PdoTable\Criteria $criteria`
+* `array|string|null $columns = null`
 
-#### Return type
+#### Return type : `?array`
 
-?array
-
-### readOneBy()
+### `readOneBy()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
+* `Thor\Database\PdoTable\Criteria $criteria`
 
-#### Return type
+#### Return type : `?array`
 
-?array
-
-### readOneFromPid()
+### `readOneFromPid()`
 
 
 #### Parameters
 
-* string $pid
+* `string $pid`
 
-#### Return type
+#### Return type : `?array`
 
-?array
-
-### readMultipleBy()
+### `readMultipleBy()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
+* `Thor\Database\PdoTable\Criteria $criteria`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### updateOne()
+### `updateOne()`
 
 
 #### Parameters
 
-* array $row
+* `array $row`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### deleteOne()
+### `deleteOne()`
 
 
 #### Parameters
 
-* array $row
+* `array $row`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 

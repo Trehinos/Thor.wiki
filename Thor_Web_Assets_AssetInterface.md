@@ -15,25 +15,19 @@
 
 ## Public methods
 
-### getContent()
+### `getContent()`
 Gets the file content
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getFilename()
+### `getFilename()`
 Gets the file name
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getType()
+### `getType()`
 
 
-#### Return type
-
-Thor\Web\Assets\AssetType
+#### Return type : `Thor\Web\Assets\AssetType`
 
 

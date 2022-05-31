@@ -2,10 +2,10 @@
 
 **Namesepace** : `Thor\Framework\Commands\UserCommand`
 
-This Command contains user management Thor-Api commands :    
-- user/create    
-- user/edit    
-- user/delete    
+This Command contains user management Thor-Api commands :
+- user/create
+- user/edit
+- user/delete
 - user/list
 
 ## Static methods
@@ -35,157 +35,127 @@ This Command contains user management Thor-Api commands :
 
 * [error](#error)() : Displays an error and stops the execution of the program.
 
-* [usage](#usage)() : Display this command's usage.    
-    
-Uses CliKernel->displayCommandUsage().
+* [usage](#usage)() : Display this command's usage.  
+  Uses CliKernel->displayCommandUsage().
 
-* [help](#help)() : Display this command's help.    
-    
-Uses CliKernel->displayCommandDescription().
+* [help](#help)() : Display this command's help.  
+  Uses CliKernel->displayCommandDescription().
 
 
 ## Static methods
 
-### getArgs()
+### `getArgs()`
 Get arguments of this command with values from the command line.
 
 #### Parameters
 
-* array $argumentsFromCommandLine
-* array $argsSpec
+* `array $argumentsFromCommandLine`
+* `array $argsSpec`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $command
-* array $args
-* Thor\Cli\CliKernel $kernel
+* `string $command`
+* `array $args`
+* `Thor\Cli\CliKernel $kernel`
 
-#### Return type
+#### Return type : ``
 
-
-
-### createUser()
+### `createUser()`
 Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### editUser()
+### `editUser()`
 Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### guardPid()
+### `guardPid()`
 
 
 #### Parameters
 
-* ?string $pid
+* `?string $pid`
 
-#### Return type
+#### Return type : ``
 
-
-
-### deleteUser()
+### `deleteUser()`
 Thor\Framework user/delete -pid PID
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### listUsers()
+### `listUsers()`
 Thor\Framework user/list [-search SEARCH_STRING]
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getArgs()
+### `getArgs()`
 Get arguments of this command with values from the command line.
 
 #### Parameters
 
-* array $argumentsFromCommandLine
-* array $argsSpec
+* `array $argumentsFromCommandLine`
+* `array $argsSpec`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### set()
+### `set()`
 Set an argument of this command.
 
 #### Parameters
 
-* string $arg
-* string|bool $value = true
+* `string $arg`
+* `string|bool $value = true`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### get()
+### `get()`
 Get an argument of this command.
 
 #### Parameters
 
-* string $arg
+* `string $arg`
 
-#### Return type
+#### Return type : `string|bool|null`
 
-string|bool|null
-
-### error()
+### `error()`
 Displays an error and stops the execution of the program.
 
 #### Parameters
 
-* string $title
-* string $message
-* bool $displayUsage = false
-* bool $displayHelp = false
+* `string $title`
+* `string $message`
+* `bool $displayUsage = false`
+* `bool $displayHelp = false`
 
-#### Return type
+#### Return type : `never`
 
-never
-
-### usage()
-Display this command's usage.    
-    
-Uses CliKernel->displayCommandUsage().
+### `usage()`
+Display this command's usage.  
+  Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
-* ?string $name = null
+* `?string $name = null`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### help()
-Display this command's help.    
-    
-Uses CliKernel->displayCommandDescription().
+### `help()`
+Display this command's help.  
+  Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 
-* ?string $name = null
+* `?string $name = null`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

@@ -48,162 +48,126 @@
 
 ## Static methods
 
-### formDefinition()
+### `formDefinition()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### formDefinition()
+### `formDefinition()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAction()
+### `getAction()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getMethod()
+### `getMethod()`
 
 
-#### Return type
+#### Return type : `Thor\Http\Request\HttpMethod`
 
-Thor\Http\Request\HttpMethod
-
-### setFields()
+### `setFields()`
 
 
 #### Parameters
 
-* array $data
+* `array $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setData()
+### `setData()`
 
 
 #### Parameters
 
-* mixed $data
+* `mixed $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getFields()
+### `getFields()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getField()
+### `getField()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?Thor\Web\Form\Field\FieldInterface`
 
-?Thor\Web\Form\Field\FieldInterface
-
-### getParent()
+### `getParent()`
 
 
-#### Return type
+#### Return type : `?Thor\Web\Node`
 
-?Thor\Web\Node
-
-### setAttribute()
+### `setAttribute()`
 
 
 #### Parameters
 
-* string $name
-* string|bool|null $value
+* `string $name`
+* `string|bool|null $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getAttributes()
+### `getAttributes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAttribute()
+### `getAttribute()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### addChild()
+### `addChild()`
 
 
 #### Parameters
 
-* Thor\Web\Node $node
+* `Thor\Web\Node $node`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getName()
+### `getName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setName()
+### `setName()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getData()
+### `getData()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getChildren()
+### `getChildren()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getHtml()
+### `getHtml()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

@@ -6,7 +6,7 @@ This class can be used to manage files uploaded by an HTML form.
 
 ## Static methods
 
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]    
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
 * [createUploadedFileFromSpec](#createUploadedFileFromSpec)() : 
@@ -18,7 +18,7 @@ to an $array[name] = UploadedFile(...).
 
 * [__construct](#__construct)() : 
 
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]    
+* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
 * [getStream](#getStream)() : 
@@ -36,114 +36,92 @@ to an $array[name] = UploadedFile(...).
 
 ## Static methods
 
-### normalizeFiles()
-Translate the original $_FILES[field][name] = [...]    
+### `normalizeFiles()`
+Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
 #### Parameters
 
-* array $files
+* `array $files`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### createUploadedFileFromSpec()
+### `createUploadedFileFromSpec()`
 
 
 #### Parameters
 
-* array $value
+* `array $value`
 
-#### Return type
+#### Return type : `Thor\Http\Request\UploadedFile|array`
 
-Thor\Http\Request\UploadedFile|array
-
-### normalizeNestedFileSpec()
+### `normalizeNestedFileSpec()`
 
 
 #### Parameters
 
-* array $files = []
+* `array $files = []`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $stream
-* ?int $size
-* Thor\Http\Request\UploadError $errorStatus
-* ?string $clientFilename = null
-* ?string $clientMediaType = null
+* `Thor\Stream\StreamInterface $stream`
+* `?int $size`
+* `Thor\Http\Request\UploadError $errorStatus`
+* `?string $clientFilename = null`
+* `?string $clientMediaType = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### normalizeFiles()
-Translate the original $_FILES[field][name] = [...]    
+### `normalizeFiles()`
+Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
 
 #### Parameters
 
-* array $files
+* `array $files`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getStream()
+### `getStream()`
 
 
-#### Return type
+#### Return type : `Thor\Stream\StreamInterface`
 
-Thor\Stream\StreamInterface
-
-### moveTo()
+### `moveTo()`
 
 
 #### Parameters
 
-* string $targetPath
+* `string $targetPath`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getSize()
+### `getSize()`
 
 
-#### Return type
+#### Return type : `?int`
 
-?int
-
-### getError()
+### `getError()`
 
 
-#### Return type
+#### Return type : `Thor\Http\Request\UploadError`
 
-Thor\Http\Request\UploadError
-
-### getClientFilename()
+### `getClientFilename()`
 
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### getClientMediaType()
+### `getClientMediaType()`
 
 
-#### Return type
-
-?string
+#### Return type : `?string`
 
 

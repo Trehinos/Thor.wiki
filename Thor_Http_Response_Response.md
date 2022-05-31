@@ -8,9 +8,8 @@ Describes a Response of an HTTP Request.
 
 * [create](#create)() : Creates a new Response with default parameters.
 
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.    
-    
-The body will be filled with the reason phrase corresponding the status.
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.  
+  The body will be filled with the reason phrase corresponding the status.
 
 
 ## Public methods
@@ -19,9 +18,8 @@ The body will be filled with the reason phrase corresponding the status.
 
 * [create](#create)() : Creates a new Response with default parameters.
 
-* [createFromStatus](#createFromStatus)() : Creates a Response from its status.    
-    
-The body will be filled with the reason phrase corresponding the status.
+* [createFromStatus](#createFromStatus)() : Creates a Response from its status.  
+  The body will be filled with the reason phrase corresponding the status.
 
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
 
@@ -58,229 +56,185 @@ The body will be filled with the reason phrase corresponding the status.
 
 ## Static methods
 
-### create()
+### `create()`
 Creates a new Response with default parameters.
 
 #### Parameters
 
-* string $body
-* Thor\Http\Response\HttpStatus $status = (...)
-* array $headers = []
-* Thor\Http\ProtocolVersion $version = (...)
+* `string $body`
+* `Thor\Http\Response\HttpStatus $status = (...)`
+* `array $headers = []`
+* `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### createFromStatus()
-Creates a Response from its status.    
-    
-The body will be filled with the reason phrase corresponding the status.
+### `createFromStatus()`
+Creates a Response from its status.  
+  The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 
-* Thor\Http\Response\HttpStatus $status
-* array $headers = []
-* Thor\Http\ProtocolVersion $version = (...)
+* `Thor\Http\Response\HttpStatus $status`
+* `array $headers = []`
+* `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Http\ProtocolVersion $version
-* array $headers
-* Thor\Stream\StreamInterface $body
-* Thor\Http\Response\HttpStatus $status
+* `Thor\Http\ProtocolVersion $version`
+* `array $headers`
+* `Thor\Stream\StreamInterface $body`
+* `Thor\Http\Response\HttpStatus $status`
 
-#### Return type
+#### Return type : ``
 
-
-
-### create()
+### `create()`
 Creates a new Response with default parameters.
 
 #### Parameters
 
-* string $body
-* Thor\Http\Response\HttpStatus $status = (...)
-* array $headers = []
-* Thor\Http\ProtocolVersion $version = (...)
+* `string $body`
+* `Thor\Http\Response\HttpStatus $status = (...)`
+* `array $headers = []`
+* `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### createFromStatus()
-Creates a Response from its status.    
-    
-The body will be filled with the reason phrase corresponding the status.
+### `createFromStatus()`
+Creates a Response from its status.  
+  The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 
-* Thor\Http\Response\HttpStatus $status
-* array $headers = []
-* Thor\Http\ProtocolVersion $version = (...)
+* `Thor\Http\Response\HttpStatus $status`
+* `array $headers = []`
+* `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### getRaw()
+### `getRaw()`
 Gets the string corresponding the current request.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getStatusCode()
+### `getStatusCode()`
 
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### withStatus()
+### `withStatus()`
 
 
 #### Parameters
 
-* Thor\Http\Response\HttpStatus $status
+* `Thor\Http\Response\HttpStatus $status`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getReasonPhrase()
+### `getReasonPhrase()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getStatus()
+### `getStatus()`
 
 
-#### Return type
+#### Return type : `Thor\Http\Response\HttpStatus`
 
-Thor\Http\Response\HttpStatus
-
-### getProtocolVersion()
+### `getProtocolVersion()`
 
 
-#### Return type
+#### Return type : `Thor\Http\ProtocolVersion`
 
-Thor\Http\ProtocolVersion
-
-### withProtocolVersion()
+### `withProtocolVersion()`
 
 
 #### Parameters
 
-* Thor\Http\ProtocolVersion $version
+* `Thor\Http\ProtocolVersion $version`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getHeaders()
+### `getHeaders()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getHeaderLine()
+### `getHeaderLine()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getHeader()
+### `getHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### hasHeader()
+### `hasHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### withHeader()
+### `withHeader()`
 
 
 #### Parameters
 
-* string $name
-* array|string $value
+* `string $name`
+* `array|string $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withAddedHeader()
+### `withAddedHeader()`
 
 
 #### Parameters
 
-* string $name
-* array|string $value
+* `string $name`
+* `array|string $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withoutHeader()
+### `withoutHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getBody()
+### `getBody()`
 
 
-#### Return type
+#### Return type : `Thor\Stream\StreamInterface`
 
-Thor\Stream\StreamInterface
-
-### withBody()
+### `withBody()`
 
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $body
+* `Thor\Stream\StreamInterface $body`
 
-#### Return type
-
-static
+#### Return type : `static`
 
 

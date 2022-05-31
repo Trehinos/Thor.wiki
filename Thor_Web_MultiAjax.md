@@ -46,201 +46,167 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Web\WebServer $webServer
+* `Thor\Web\WebServer $webServer`
 
-#### Return type
+#### Return type : ``
 
-
-
-### hasMessages()
+### `hasMessages()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### error()
+### `error()`
 
 
 #### Parameters
 
-* string $languageKey
-* string $hint = ""
+* `string $languageKey`
+* `string $hint = ""`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getServer()
+### `getServer()`
 
 
-#### Return type
+#### Return type : `Thor\Web\WebServer`
 
-Thor\Web\WebServer
-
-### addMessage()
+### `addMessage()`
 
 
 #### Parameters
 
-* string $message
-* string $title = ""
-* string $type = "info"
-* string $muted = ""
+* `string $message`
+* `string $title = ""`
+* `string $type = "info"`
+* `string $muted = ""`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getMessages()
+### `getMessages()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### twigResponse()
+### `twigResponse()`
 Returns a Response with twig rendering.
 
 #### Parameters
 
-* string $fileName
-* array $params = []
-* Thor\Http\Response\HttpStatus $status = (...)
-* array $headers = []
-* bool $retrieveMessages = false
+* `string $fileName`
+* `array $params = []`
+* `Thor\Http\Response\HttpStatus $status = (...)`
+* `array $headers = []`
+* `bool $retrieveMessages = false`
 
-#### Return type
+#### Return type : `Thor\Http\Response\Response`
 
-Thor\Http\Response\Response
-
-### getRequest()
+### `getRequest()`
 Gets the request send by the client.
 
-#### Return type
+#### Return type : `Thor\Http\Request\ServerRequestInterface`
 
-Thor\Http\Request\ServerRequestInterface
-
-### attribute()
+### `attribute()`
 Gets an attribute from the request.
 
 #### Parameters
 
-* string $name
-* mixed $default = null
+* `string $name`
+* `mixed $default = null`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### get()
+### `get()`
 Gets a query parameter from the request.
 
 #### Parameters
 
-* string $name
-* array|string|null $default = null
+* `string $name`
+* `array|string|null $default = null`
 
-#### Return type
+#### Return type : `array|string|null`
 
-array|string|null
-
-### post()
+### `post()`
 Gets a POST parameter from the request.
 
 #### Parameters
 
-* string $name
-* array|string|null $default = null
+* `string $name`
+* `array|string|null $default = null`
 
-#### Return type
+#### Return type : `array|string|null`
 
-array|string|null
-
-### server()
+### `server()`
 Gets a SERVER attribute from the request.
 
 #### Parameters
 
-* string $name
-* array|string|null $default = null
+* `string $name`
+* `array|string|null $default = null`
 
-#### Return type
+#### Return type : `array|string|null`
 
-array|string|null
-
-### cookie()
+### `cookie()`
 Gets a cookie value.
 
 #### Parameters
 
-* string $name
-* array|string|null $default = null
+* `string $name`
+* `array|string|null $default = null`
 
-#### Return type
+#### Return type : `array|string|null`
 
-array|string|null
-
-### header()
+### `header()`
 Gets a header from the request.
 
 #### Parameters
 
-* string $name
-* array|string|null $default = null
+* `string $name`
+* `array|string|null $default = null`
 
-#### Return type
+#### Return type : `array|string|null`
 
-array|string|null
-
-### file()
+### `file()`
 Gets an uploaded file from the request.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?Thor\Http\Request\UploadedFileInterface`
 
-?Thor\Http\Request\UploadedFileInterface
-
-### redirect()
+### `redirect()`
 Sends a redirect response with an Uri corresponding the route name.
 
 #### Parameters
 
-* string $routeName
-* array $params = []
-* array $query = []
-* Thor\Http\Response\HttpStatus $status = (...)
+* `string $routeName`
+* `array $params = []`
+* `array $query = []`
+* `Thor\Http\Response\HttpStatus $status = (...)`
 
-#### Return type
-
-Thor\Http\Response\ResponseInterface
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
 
 ## Protected methods
 
-### ajaxResponse()
+### `ajaxResponse()`
 
 
 #### Parameters
 
-* array $data = []
-* Thor\Http\Response\HttpStatus $status = (...)
+* `array $data = []`
+* `Thor\Http\Response\HttpStatus $status = (...)`
 
-#### Return type
-
-Thor\Http\Response\Response
+#### Return type : `Thor\Http\Response\Response`
 
 
 ## Public properties
 
-### method:Thor\Http\Request\HttpMethod
-### uri:Thor\Http\UriInterface
+### `method:Thor\Http\Request\HttpMethod`
+### `uri:Thor\Http\UriInterface`
 

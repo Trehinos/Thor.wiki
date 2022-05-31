@@ -166,827 +166,673 @@
 
 ## Static methods
 
-### combine()
+### `combine()`
 
 
 #### Parameters
 
-* self $keys
-* self $values
+* `self $keys`
+* `self $values`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### fillKeys()
+### `fillKeys()`
 
 
 #### Parameters
 
-* self $keys
-* mixed $value
+* `self $keys`
+* `mixed $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### fill()
+### `fill()`
 
 
 #### Parameters
 
-* int $start = 0
-* int $count = 1
-* mixed $value = ""
+* `int $start = 0`
+* `int $count = 1`
+* `mixed $value = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### range()
+### `range()`
 
 
 #### Parameters
 
-* string|int|float $start
-* string|int|float $end
-* int|float $step = 1
+* `string|int|float $start`
+* `string|int|float $end`
+* `int|float $step = 1`
 
-#### Return type
-
-static
+#### Return type : `static`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* array $data = []
+* `array $data = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### combine()
+### `combine()`
 
 
 #### Parameters
 
-* self $keys
-* self $values
+* `self $keys`
+* `self $values`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### fillKeys()
+### `fillKeys()`
 
 
 #### Parameters
 
-* self $keys
-* mixed $value
+* `self $keys`
+* `mixed $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### fill()
+### `fill()`
 
 
 #### Parameters
 
-* int $start = 0
-* int $count = 1
-* mixed $value = ""
+* `int $start = 0`
+* `int $count = 1`
+* `mixed $value = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### range()
+### `range()`
 
 
 #### Parameters
 
-* string|int|float $start
-* string|int|float $end
-* int|float $step = 1
+* `string|int|float $start`
+* `string|int|float $end`
+* `int|float $step = 1`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### __serialize()
+### `__serialize()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### __unserialize()
+### `__unserialize()`
 
 
 #### Parameters
 
-* array $data
+* `array $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### toArray()
+### `toArray()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### offsetExists()
+### `offsetExists()`
 
 
 #### Parameters
 
-* mixed $offset
+* `mixed $offset`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### offsetGet()
+### `offsetGet()`
 
 
 #### Parameters
 
-* mixed $offset
+* `mixed $offset`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### offsetSet()
+### `offsetSet()`
 
 
 #### Parameters
 
-* mixed $offset
-* mixed $value
+* `mixed $offset`
+* `mixed $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### offsetUnset()
+### `offsetUnset()`
 
 
 #### Parameters
 
-* mixed $offset
+* `mixed $offset`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### count()
+### `count()`
 
 
 #### Parameters
 
-* bool $recursive = false
+* `bool $recursive = false`
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### current()
+### `current()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### next()
+### `next()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### key()
+### `key()`
 
 
-#### Return type
+#### Return type : `string|int`
 
-string|int
-
-### valid()
+### `valid()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### rewind()
+### `rewind()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### changeKeyCase()
+### `changeKeyCase()`
 
 
 #### Parameters
 
-* Thor\Structures\Collection\KeyCase $case
+* `Thor\Structures\Collection\KeyCase $case`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### chunk()
+### `chunk()`
 
 
 #### Parameters
 
-* int $length
-* bool $preserveKeys = false
+* `int $length`
+* `bool $preserveKeys = false`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### column()
+### `column()`
 
 
 #### Parameters
 
-* string|int|null $columnKey
-* string|int|null $indexKey = null
+* `string|int|null $columnKey`
+* `string|int|null $indexKey = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### countValues()
+### `countValues()`
 
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### filter()
+### `filter()`
 
 
 #### Parameters
 
-* ?callable $filterFunction = null
-* Thor\Structures\Collection\FilterMode $mode = (...)
+* `?callable $filterFunction = null`
+* `Thor\Structures\Collection\FilterMode $mode = (...)`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### flip()
+### `flip()`
 
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### keys()
+### `keys()`
 
 
 #### Parameters
 
-* mixed $searchValue = null
-* bool $strict = false
+* `mixed $searchValue = null`
+* `bool $strict = false`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### map()
+### `map()`
 
 
 #### Parameters
 
-* ?callable $function
-* self $arrays = ""
+* `?callable $function`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### merge()
+### `merge()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### mergeRecursive()
+### `mergeRecursive()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### pad()
+### `pad()`
 
 
 #### Parameters
 
-* int $length
-* mixed $value
+* `int $length`
+* `mixed $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### replace()
+### `replace()`
 
 
 #### Parameters
 
-* self $replacements = ""
+* `self $replacements = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### replaceRecursive()
+### `replaceRecursive()`
 
 
 #### Parameters
 
-* self $replacements = ""
+* `self $replacements = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### reverse()
+### `reverse()`
 
 
 #### Parameters
 
-* bool $preserveKeys = false
+* `bool $preserveKeys = false`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### slice()
+### `slice()`
 
 
 #### Parameters
 
-* int $offset
-* ?int $length = null
-* bool $preserveKeys = false
+* `int $offset`
+* `?int $length = null`
+* `bool $preserveKeys = false`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### splice()
+### `splice()`
 
 
 #### Parameters
 
-* int $offset
-* ?int $length = null
-* self $replacement = (...)
+* `int $offset`
+* `?int $length = null`
+* `self $replacement = (...)`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### unique()
+### `unique()`
 
 
 #### Parameters
 
-* Thor\Structures\Collection\UniqueSortFlag $sortFlag = (...)
+* `Thor\Structures\Collection\UniqueSortFlag $sortFlag = (...)`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### values()
+### `values()`
 
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### diff()
+### `diff()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### uDiff()
+### `uDiff()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### diffAssoc()
+### `diffAssoc()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### diffUAssoc()
+### `diffUAssoc()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### uDiffAssoc()
+### `uDiffAssoc()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### uDiffUAssoc()
+### `uDiffUAssoc()`
 
 
 #### Parameters
 
-* callable $compareKey
-* callable $compareValue
-* self $arrays = ""
+* `callable $compareKey`
+* `callable $compareValue`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### diffKey()
+### `diffKey()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### diffUKey()
+### `diffUKey()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### intersect()
+### `intersect()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### uIntersect()
+### `uIntersect()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### intersectAssoc()
+### `intersectAssoc()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### uIntersectAssoc()
+### `uIntersectAssoc()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### intersectKey()
+### `intersectKey()`
 
 
 #### Parameters
 
-* self $arrays = ""
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### intersectUAssoc()
+### `intersectUAssoc()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### uIntersectUAssoc()
+### `uIntersectUAssoc()`
 
 
 #### Parameters
 
-* callable $compareKey
-* callable $compareValue
-* self $arrays = ""
+* `callable $compareKey`
+* `callable $compareValue`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### intersectUKey()
+### `intersectUKey()`
 
 
 #### Parameters
 
-* callable $compare
-* self $arrays = ""
+* `callable $compare`
+* `self $arrays = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### rand()
+### `rand()`
 
 
 #### Parameters
 
-* int $num = 1
+* `int $num = 1`
 
-#### Return type
+#### Return type : `static|string|int`
 
-static|string|int
-
-### search()
+### `search()`
 
 
 #### Parameters
 
-* mixed $needle
-* bool $strict = false
+* `mixed $needle`
+* `bool $strict = false`
 
-#### Return type
+#### Return type : `string|int|false`
 
-string|int|false
-
-### isList()
+### `isList()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### keyExists()
+### `keyExists()`
 
 
 #### Parameters
 
-* string|int $key
+* `string|int $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### keyFirst()
+### `keyFirst()`
 
 
-#### Return type
+#### Return type : `string|int|null`
 
-string|int|null
-
-### keyLast()
+### `keyLast()`
 
 
-#### Return type
+#### Return type : `string|int|null`
 
-string|int|null
-
-### product()
+### `product()`
 
 
-#### Return type
+#### Return type : `int|float`
 
-int|float
-
-### sum()
+### `sum()`
 
 
-#### Return type
+#### Return type : `int|float`
 
-int|float
-
-### reduce()
+### `reduce()`
 
 
 #### Parameters
 
-* callable $callback
-* mixed $initial = null
+* `callable $callback`
+* `mixed $initial = null`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### in()
+### `in()`
 
 
 #### Parameters
 
-* mixed $needle
-* bool $strict = false
+* `mixed $needle`
+* `bool $strict = false`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### multiSort()
+### `multiSort()`
 
 
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder $sortOrder = (...)
-* Thor\Structures\Collection\SortFlag $sortFlag = (...)
+* `Thor\Structures\Collection\SortOrder $sortOrder = (...)`
+* `Thor\Structures\Collection\SortFlag $sortFlag = (...)`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### pop()
+### `pop()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### push()
+### `push()`
 
 
 #### Parameters
 
-* mixed $values = ""
+* `mixed $values = ""`
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### shift()
+### `shift()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### unshift()
+### `unshift()`
 
 
 #### Parameters
 
-* mixed $values = ""
+* `mixed $values = ""`
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### walk()
+### `walk()`
 
 
 #### Parameters
 
-* callable $callback
-* mixed $arg = null
+* `callable $callback`
+* `mixed $arg = null`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### shuffle()
+### `shuffle()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### sort()
+### `sort()`
 
 
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder $order = (...)
-* Thor\Structures\Collection\SortFlag $flag = (...)
-* bool $preserveKeys = false
+* `Thor\Structures\Collection\SortOrder $order = (...)`
+* `Thor\Structures\Collection\SortFlag $flag = (...)`
+* `bool $preserveKeys = false`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### kSort()
+### `kSort()`
 
 
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder $order = (...)
-* Thor\Structures\Collection\SortFlag $flag = (...)
+* `Thor\Structures\Collection\SortOrder $order = (...)`
+* `Thor\Structures\Collection\SortFlag $flag = (...)`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### natSort()
+### `natSort()`
 
 
 #### Parameters
 
-* bool $caseInsensitive = false
+* `bool $caseInsensitive = false`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### uSort()
+### `uSort()`
 
 
 #### Parameters
 
-* callable $compare
-* bool $sortKeys = false
-* bool $preserveKeys = false
+* `callable $compare`
+* `bool $sortKeys = false`
+* `bool $preserveKeys = false`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 

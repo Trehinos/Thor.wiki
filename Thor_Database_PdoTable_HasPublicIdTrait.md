@@ -13,18 +13,14 @@ Adds a "public_id" column to a PdoRowInterface.
 
 ## Public methods
 
-### getPublicId()
+### `getPublicId()`
 Gets the public_id of this class.
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### generatePublicId()
+### `generatePublicId()`
 Generates a new GUID formatted public_id..
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

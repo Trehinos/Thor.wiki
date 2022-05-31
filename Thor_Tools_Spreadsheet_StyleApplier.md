@@ -11,15 +11,13 @@
 
 ## Public methods
 
-### apply()
+### `apply()`
 
 
 #### Parameters
 
-* PhpOffice\PhpSpreadsheet\Cell\Cell $cell
+* `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

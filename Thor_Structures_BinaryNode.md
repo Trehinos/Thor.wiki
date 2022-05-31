@@ -40,148 +40,120 @@
 
 ## Static methods
 
-### depthArray()
+### `depthArray()`
 
 
 #### Parameters
 
-* ?Thor\Structures\BinaryNode $tree
-* Thor\Structures\BinaryOrder $order = (...)
+* `?Thor\Structures\BinaryNode $tree`
+* `Thor\Structures\BinaryOrder $order = (...)`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### breadthArray()
+### `breadthArray()`
 
 
 #### Parameters
 
-* ?Thor\Structures\BinaryNode $tree
+* `?Thor\Structures\BinaryNode $tree`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* mixed $value
+* `mixed $value`
 
-#### Return type
+#### Return type : ``
 
-
-
-### left()
+### `left()`
 
 
 #### Parameters
 
-* mixed $left = null
+* `mixed $left = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### right()
+### `right()`
 
 
 #### Parameters
 
-* mixed $right = null
+* `mixed $right = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### leftNode()
+### `leftNode()`
 
 
-#### Return type
+#### Return type : `?static`
 
-?static
-
-### rightNode()
+### `rightNode()`
 
 
-#### Return type
+#### Return type : `?static`
 
-?static
-
-### hasLeft()
+### `hasLeft()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### hasRight()
+### `hasRight()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### isLeaf()
+### `isLeaf()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### has()
+### `has()`
 
 
 #### Parameters
 
-* mixed $value
+* `mixed $value`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### each()
+### `each()`
 
 
 #### Parameters
 
-* callable $callback
-* Thor\Structures\BinaryOrder $order = (...)
+* `callable $callback`
+* `Thor\Structures\BinaryOrder $order = (...)`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### depthArray()
+### `depthArray()`
 
 
 #### Parameters
 
-* ?Thor\Structures\BinaryNode $tree
-* Thor\Structures\BinaryOrder $order = (...)
+* `?Thor\Structures\BinaryNode $tree`
+* `Thor\Structures\BinaryOrder $order = (...)`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### breadthArray()
+### `breadthArray()`
 
 
 #### Parameters
 
-* ?Thor\Structures\BinaryNode $tree
+* `?Thor\Structures\BinaryNode $tree`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public properties
 
-### value:mixed
+### `value:mixed`
 

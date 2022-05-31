@@ -19,45 +19,35 @@ Represents an table index.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* array $columnNames
-* bool $isUnique = false
-* ?string $name = null
+* `array $columnNames`
+* `bool $isUnique = false`
+* `?string $name = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getName()
+### `getName()`
 Gets the index's name.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getColumnNames()
+### `getColumnNames()`
 Gets the column names of this index.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### isUnique()
+### `isUnique()`
 Returns true if the index is an unique index.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getSql()
+### `getSql()`
 Gets the constraint's SQL.
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

@@ -2,517 +2,388 @@
 
 **Namesepace** : `Thor\Http\UriInterface`
 
-Value object representing a URI.    
-    
-This interface is meant to represent URIs according to RFC 3986 and to    
-provide methods for most common operations. Additional functionality for    
-working with URIs can be provided on top of the interface or externally.    
-Its primary use is for HTTP requests, but may also be used in other    
-contexts.    
-    
-Instances of this interface are considered immutable; all methods that    
-might change state MUST be implemented such that they retain the internal    
-state of the current instance and return an instance that contains the    
-changed state.    
-    
-Typically the Host header will be also be present in the request message.    
-For server-side requests, the scheme will typically be discoverable in the    
+Value object representing a URI.  
+  This interface is meant to represent URIs according to RFC 3986 and to
+provide methods for most common operations. Additional functionality for
+working with URIs can be provided on top of the interface or externally.
+Its primary use is for HTTP requests, but may also be used in other
+contexts.  
+  Instances of this interface are considered immutable; all methods that
+might change state MUST be implemented such that they retain the internal
+state of the current instance and return an instance that contains the
+changed state.  
+  Typically the Host header will be also be present in the request message.
+For server-side requests, the scheme will typically be discoverable in the
 server parameters.
 
 ## Public methods
 
-* [getScheme](#getScheme)() : Retrieve the scheme component of the URI.    
-    
-If no scheme is present, this method MUST return an empty string.    
-    
-The value returned MUST be normalized to lowercase, per RFC 3986    
-Section 3.1.    
-    
-The trailing ":" character is not part of the scheme and MUST NOT be    
+* [getScheme](#getScheme)() : Retrieve the scheme component of the URI.  
+  If no scheme is present, this method MUST return an empty string.  
+  The value returned MUST be normalized to lowercase, per RFC 3986
+Section 3.1.  
+  The trailing ":" character is not part of the scheme and MUST NOT be
 added.
 
-* [getAuthority](#getAuthority)() : Retrieve the authority component of the URI.    
-    
-If no authority information is present, this method MUST return an empty    
-string.    
-    
-The authority syntax of the URI is:    
-    
-<pre>    
-[user-info@]host[:port]    
-</pre>    
-    
-If the port component is not set or is the standard port for the current    
+* [getAuthority](#getAuthority)() : Retrieve the authority component of the URI.  
+  If no authority information is present, this method MUST return an empty
+string.  
+  The authority syntax of the URI is:  
+  <pre>
+[user-info@]host[:port]
+</pre>  
+  If the port component is not set or is the standard port for the current
 scheme, it SHOULD NOT be included.
 
-* [getUserInfo](#getUserInfo)() : Retrieve the user information component of the URI.    
-    
-If no user information is present, this method MUST return an empty    
-string.    
-    
-If a user is present in the URI, this will return that value;    
-additionally, if the password is also present, it will be appended to the    
-user value, with a colon (":") separating the values.    
-    
-The trailing "@" character is not part of the user information and MUST    
+* [getUserInfo](#getUserInfo)() : Retrieve the user information component of the URI.  
+  If no user information is present, this method MUST return an empty
+string.  
+  If a user is present in the URI, this will return that value;
+additionally, if the password is also present, it will be appended to the
+user value, with a colon (":") separating the values.  
+  The trailing "@" character is not part of the user information and MUST
 NOT be added.
 
-* [getHost](#getHost)() : Retrieve the host component of the URI.    
-    
-If no host is present, this method MUST return an empty string.    
-    
-The value returned MUST be normalized to lowercase, per RFC 3986    
+* [getHost](#getHost)() : Retrieve the host component of the URI.  
+  If no host is present, this method MUST return an empty string.  
+  The value returned MUST be normalized to lowercase, per RFC 3986
 Section 3.2.2.
 
-* [getPort](#getPort)() : Retrieve the port component of the URI.    
-    
-If a port is present, and it is non-standard for the current scheme,    
-this method MUST return it as an integer. If the port is the standard port    
-used with the current scheme, this method SHOULD return null.    
-    
-If no port is present, and no scheme is present, this method MUST return    
-a null value.    
-    
-If no port is present, but a scheme is present, this method MAY return    
+* [getPort](#getPort)() : Retrieve the port component of the URI.  
+  If a port is present, and it is non-standard for the current scheme,
+this method MUST return it as an integer. If the port is the standard port
+used with the current scheme, this method SHOULD return null.  
+  If no port is present, and no scheme is present, this method MUST return
+a null value.  
+  If no port is present, but a scheme is present, this method MAY return
 the standard port for that scheme, but SHOULD return null.
 
-* [getPath](#getPath)() : Retrieve the path component of the URI.    
-    
-The path can either be empty or absolute (starting with a slash) or    
-rootless (not starting with a slash). Implementations MUST support all    
-three syntaxes.    
-    
-Normally, the empty path "" and absolute path "/" are considered equal as    
-defined in RFC 7230 Section 2.7.3. But this method MUST NOT automatically    
-do this normalization because in contexts with a trimmed base path, e.g.    
-the front controller, this difference becomes significant. It's the task    
-of the user to handle both "" and "/".    
-    
-The value returned MUST be percent-encoded, but MUST NOT double-encode    
-any characters. To determine what characters to encode, please refer to    
-RFC 3986, Sections 2 and 3.3.    
-    
-As an example, if the value should include a slash ("/") not intended as    
-delimiter between path segments, that value MUST be passed in encoded    
+* [getPath](#getPath)() : Retrieve the path component of the URI.  
+  The path can either be empty or absolute (starting with a slash) or
+rootless (not starting with a slash). Implementations MUST support all
+three syntaxes.  
+  Normally, the empty path "" and absolute path "/" are considered equal as
+defined in RFC 7230 Section 2.7.3. But this method MUST NOT automatically
+do this normalization because in contexts with a trimmed base path, e.g.
+the front controller, this difference becomes significant. It's the task
+of the user to handle both "" and "/".  
+  The value returned MUST be percent-encoded, but MUST NOT double-encode
+any characters. To determine what characters to encode, please refer to
+RFC 3986, Sections 2 and 3.3.  
+  As an example, if the value should include a slash ("/") not intended as
+delimiter between path segments, that value MUST be passed in encoded
 form (e.g., "%2F") to the instance.
 
-* [getQuery](#getQuery)() : Retrieve the query string of the URI.    
-    
-If no query string is present, this method MUST return an empty string.    
-    
-The leading "?" character is not part of the query and MUST NOT be    
-added.    
-    
-The value returned MUST be percent-encoded, but MUST NOT double-encode    
-any characters. To determine what characters to encode, please refer to    
-RFC 3986, Sections 2 and 3.4.    
-    
-As an example, if a value in a key/value pair of the query string should    
-include an ampersand ("&") not intended as a delimiter between values,    
+* [getQuery](#getQuery)() : Retrieve the query string of the URI.  
+  If no query string is present, this method MUST return an empty string.  
+  The leading "?" character is not part of the query and MUST NOT be
+added.  
+  The value returned MUST be percent-encoded, but MUST NOT double-encode
+any characters. To determine what characters to encode, please refer to
+RFC 3986, Sections 2 and 3.4.  
+  As an example, if a value in a key/value pair of the query string should
+include an ampersand ("&") not intended as a delimiter between values,
 that value MUST be passed in encoded form (e.g., "%26") to the instance.
 
-* [getFragment](#getFragment)() : Retrieve the fragment component of the URI.    
-    
-If no fragment is present, this method MUST return an empty string.    
-    
-The leading "#" character is not part of the fragment and MUST NOT be    
-added.    
-    
-The value returned MUST be percent-encoded, but MUST NOT double-encode    
-any characters. To determine what characters to encode, please refer to    
+* [getFragment](#getFragment)() : Retrieve the fragment component of the URI.  
+  If no fragment is present, this method MUST return an empty string.  
+  The leading "#" character is not part of the fragment and MUST NOT be
+added.  
+  The value returned MUST be percent-encoded, but MUST NOT double-encode
+any characters. To determine what characters to encode, please refer to
 RFC 3986, Sections 2 and 3.5.
 
-* [withScheme](#withScheme)() : Return an instance with the specified scheme.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified scheme.    
-    
-Implementations MUST support the schemes "http" and "https" case    
-insensitively, and MAY accommodate other schemes if required.    
-    
-An empty scheme is equivalent to removing the scheme.
+* [withScheme](#withScheme)() : Return an instance with the specified scheme.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified scheme.  
+  Implementations MUST support the schemes "http" and "https" case
+insensitively, and MAY accommodate other schemes if required.  
+  An empty scheme is equivalent to removing the scheme.
 
-* [withUserInfo](#withUserInfo)() : Return an instance with the specified user information.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified user information.    
-    
-Password is optional, but the user information MUST include the    
-user; an empty string for the user is equivalent to removing user    
+* [withUserInfo](#withUserInfo)() : Return an instance with the specified user information.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified user information.  
+  Password is optional, but the user information MUST include the
+user; an empty string for the user is equivalent to removing user
 information.
 
-* [withHost](#withHost)() : Return an instance with the specified host.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified host.    
-    
-An empty host value is equivalent to removing the host.
+* [withHost](#withHost)() : Return an instance with the specified host.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified host.  
+  An empty host value is equivalent to removing the host.
 
-* [withPort](#withPort)() : Return an instance with the specified port.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified port.    
-    
-Implementations MUST raise an exception for ports outside the    
-established TCP and UDP port ranges.    
-    
-A null value provided for the port is equivalent to removing the port    
-information.    
-    
-removes the port information.
+* [withPort](#withPort)() : Return an instance with the specified port.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified port.  
+  Implementations MUST raise an exception for ports outside the
+established TCP and UDP port ranges.  
+  A null value provided for the port is equivalent to removing the port
+information.  
+  removes the port information.
 
-* [withPath](#withPath)() : Return an instance with the specified path.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified path.    
-    
-The path can either be empty or absolute (starting with a slash) or    
-rootless (not starting with a slash). Implementations MUST support all    
-three syntaxes.    
-    
-If the path is intended to be domain-relative rather than path relative then    
-it must begin with a slash ("/"). Paths not starting with a slash ("/")    
-are assumed to be relative to some base path known to the application or    
-consumer.    
-    
-Users can provide both encoded and decoded path characters.    
+* [withPath](#withPath)() : Return an instance with the specified path.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified path.  
+  The path can either be empty or absolute (starting with a slash) or
+rootless (not starting with a slash). Implementations MUST support all
+three syntaxes.  
+  If the path is intended to be domain-relative rather than path relative then
+it must begin with a slash ("/"). Paths not starting with a slash ("/")
+are assumed to be relative to some base path known to the application or
+consumer.  
+  Users can provide both encoded and decoded path characters.
 Implementations ensure the correct encoding as outlined in getPath().
 
-* [withQuery](#withQuery)() : Return an instance with the specified query string.    
-    
-This method MUST retain the state of the current instance, and return    
+* [withQuery](#withQuery)() : Return an instance with the specified query string.  
+  This method MUST retain the state of the current instance, and return
 an instance that contains the specified query string.
 
-* [withFragment](#withFragment)() : Return an instance with the specified URI fragment.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified URI fragment.    
-    
-Users can provide both encoded and decoded fragment characters.    
-Implementations ensure the correct encoding as outlined in getFragment().    
-    
-An empty fragment value is equivalent to removing the fragment.
+* [withFragment](#withFragment)() : Return an instance with the specified URI fragment.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified URI fragment.  
+  Users can provide both encoded and decoded fragment characters.
+Implementations ensure the correct encoding as outlined in getFragment().  
+  An empty fragment value is equivalent to removing the fragment.
 
-* [__toString](#__toString)() : Return the string representation as a URI reference.    
-    
-Depending on which components of the URI are present, the resulting    
-string is either a full URI or relative reference according to RFC 3986,    
-Section 4.1. The method concatenates the various components of the URI,    
-using the appropriate delimiters:    
-    
-- If a scheme is present, it MUST be suffixed by ":".    
-- If an authority is present, it MUST be prefixed by "//".    
-- The path can be concatenated without delimiters. But there are two    
-cases where the path has to be adjusted to make the URI reference    
-valid as PHP does not allow to throw an exception in __toString():    
-- If the path is rootless and an authority is present, the path MUST    
-be prefixed by "/".    
-- If the path is starting with more than one "/" and no authority is    
-present, the starting slashes MUST be reduced to one.    
-- If a query is present, it MUST be prefixed by "?".    
+* [__toString](#__toString)() : Return the string representation as a URI reference.  
+  Depending on which components of the URI are present, the resulting
+string is either a full URI or relative reference according to RFC 3986,
+Section 4.1. The method concatenates the various components of the URI,
+using the appropriate delimiters:  
+  - If a scheme is present, it MUST be suffixed by ":".
+- If an authority is present, it MUST be prefixed by "//".
+- The path can be concatenated without delimiters. But there are two
+cases where the path has to be adjusted to make the URI reference
+valid as PHP does not allow to throw an exception in __toString():
+- If the path is rootless and an authority is present, the path MUST
+be prefixed by "/".
+- If the path is starting with more than one "/" and no authority is
+present, the starting slashes MUST be reduced to one.
+- If a query is present, it MUST be prefixed by "?".
 - If a fragment is present, it MUST be prefixed by "#".
 
 
 ## Public methods
 
-### getScheme()
-Retrieve the scheme component of the URI.    
-    
-If no scheme is present, this method MUST return an empty string.    
-    
-The value returned MUST be normalized to lowercase, per RFC 3986    
-Section 3.1.    
-    
-The trailing ":" character is not part of the scheme and MUST NOT be    
+### `getScheme()`
+Retrieve the scheme component of the URI.  
+  If no scheme is present, this method MUST return an empty string.  
+  The value returned MUST be normalized to lowercase, per RFC 3986
+Section 3.1.  
+  The trailing ":" character is not part of the scheme and MUST NOT be
 added.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getAuthority()
-Retrieve the authority component of the URI.    
-    
-If no authority information is present, this method MUST return an empty    
-string.    
-    
-The authority syntax of the URI is:    
-    
-<pre>    
-[user-info@]host[:port]    
-</pre>    
-    
-If the port component is not set or is the standard port for the current    
+### `getAuthority()`
+Retrieve the authority component of the URI.  
+  If no authority information is present, this method MUST return an empty
+string.  
+  The authority syntax of the URI is:  
+  <pre>
+[user-info@]host[:port]
+</pre>  
+  If the port component is not set or is the standard port for the current
 scheme, it SHOULD NOT be included.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getUserInfo()
-Retrieve the user information component of the URI.    
-    
-If no user information is present, this method MUST return an empty    
-string.    
-    
-If a user is present in the URI, this will return that value;    
-additionally, if the password is also present, it will be appended to the    
-user value, with a colon (":") separating the values.    
-    
-The trailing "@" character is not part of the user information and MUST    
+### `getUserInfo()`
+Retrieve the user information component of the URI.  
+  If no user information is present, this method MUST return an empty
+string.  
+  If a user is present in the URI, this will return that value;
+additionally, if the password is also present, it will be appended to the
+user value, with a colon (":") separating the values.  
+  The trailing "@" character is not part of the user information and MUST
 NOT be added.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getHost()
-Retrieve the host component of the URI.    
-    
-If no host is present, this method MUST return an empty string.    
-    
-The value returned MUST be normalized to lowercase, per RFC 3986    
+### `getHost()`
+Retrieve the host component of the URI.  
+  If no host is present, this method MUST return an empty string.  
+  The value returned MUST be normalized to lowercase, per RFC 3986
 Section 3.2.2.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getPort()
-Retrieve the port component of the URI.    
-    
-If a port is present, and it is non-standard for the current scheme,    
-this method MUST return it as an integer. If the port is the standard port    
-used with the current scheme, this method SHOULD return null.    
-    
-If no port is present, and no scheme is present, this method MUST return    
-a null value.    
-    
-If no port is present, but a scheme is present, this method MAY return    
+### `getPort()`
+Retrieve the port component of the URI.  
+  If a port is present, and it is non-standard for the current scheme,
+this method MUST return it as an integer. If the port is the standard port
+used with the current scheme, this method SHOULD return null.  
+  If no port is present, and no scheme is present, this method MUST return
+a null value.  
+  If no port is present, but a scheme is present, this method MAY return
 the standard port for that scheme, but SHOULD return null.
 
-#### Return type
+#### Return type : `?int`
 
-?int
-
-### getPath()
-Retrieve the path component of the URI.    
-    
-The path can either be empty or absolute (starting with a slash) or    
-rootless (not starting with a slash). Implementations MUST support all    
-three syntaxes.    
-    
-Normally, the empty path "" and absolute path "/" are considered equal as    
-defined in RFC 7230 Section 2.7.3. But this method MUST NOT automatically    
-do this normalization because in contexts with a trimmed base path, e.g.    
-the front controller, this difference becomes significant. It's the task    
-of the user to handle both "" and "/".    
-    
-The value returned MUST be percent-encoded, but MUST NOT double-encode    
-any characters. To determine what characters to encode, please refer to    
-RFC 3986, Sections 2 and 3.3.    
-    
-As an example, if the value should include a slash ("/") not intended as    
-delimiter between path segments, that value MUST be passed in encoded    
+### `getPath()`
+Retrieve the path component of the URI.  
+  The path can either be empty or absolute (starting with a slash) or
+rootless (not starting with a slash). Implementations MUST support all
+three syntaxes.  
+  Normally, the empty path "" and absolute path "/" are considered equal as
+defined in RFC 7230 Section 2.7.3. But this method MUST NOT automatically
+do this normalization because in contexts with a trimmed base path, e.g.
+the front controller, this difference becomes significant. It's the task
+of the user to handle both "" and "/".  
+  The value returned MUST be percent-encoded, but MUST NOT double-encode
+any characters. To determine what characters to encode, please refer to
+RFC 3986, Sections 2 and 3.3.  
+  As an example, if the value should include a slash ("/") not intended as
+delimiter between path segments, that value MUST be passed in encoded
 form (e.g., "%2F") to the instance.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getQuery()
-Retrieve the query string of the URI.    
-    
-If no query string is present, this method MUST return an empty string.    
-    
-The leading "?" character is not part of the query and MUST NOT be    
-added.    
-    
-The value returned MUST be percent-encoded, but MUST NOT double-encode    
-any characters. To determine what characters to encode, please refer to    
-RFC 3986, Sections 2 and 3.4.    
-    
-As an example, if a value in a key/value pair of the query string should    
-include an ampersand ("&") not intended as a delimiter between values,    
+### `getQuery()`
+Retrieve the query string of the URI.  
+  If no query string is present, this method MUST return an empty string.  
+  The leading "?" character is not part of the query and MUST NOT be
+added.  
+  The value returned MUST be percent-encoded, but MUST NOT double-encode
+any characters. To determine what characters to encode, please refer to
+RFC 3986, Sections 2 and 3.4.  
+  As an example, if a value in a key/value pair of the query string should
+include an ampersand ("&") not intended as a delimiter between values,
 that value MUST be passed in encoded form (e.g., "%26") to the instance.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getFragment()
-Retrieve the fragment component of the URI.    
-    
-If no fragment is present, this method MUST return an empty string.    
-    
-The leading "#" character is not part of the fragment and MUST NOT be    
-added.    
-    
-The value returned MUST be percent-encoded, but MUST NOT double-encode    
-any characters. To determine what characters to encode, please refer to    
+### `getFragment()`
+Retrieve the fragment component of the URI.  
+  If no fragment is present, this method MUST return an empty string.  
+  The leading "#" character is not part of the fragment and MUST NOT be
+added.  
+  The value returned MUST be percent-encoded, but MUST NOT double-encode
+any characters. To determine what characters to encode, please refer to
 RFC 3986, Sections 2 and 3.5.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### withScheme()
-Return an instance with the specified scheme.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified scheme.    
-    
-Implementations MUST support the schemes "http" and "https" case    
-insensitively, and MAY accommodate other schemes if required.    
-    
-An empty scheme is equivalent to removing the scheme.
+### `withScheme()`
+Return an instance with the specified scheme.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified scheme.  
+  Implementations MUST support the schemes "http" and "https" case
+insensitively, and MAY accommodate other schemes if required.  
+  An empty scheme is equivalent to removing the scheme.
 
 #### Parameters
 
-* string $scheme
+* `string $scheme`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withUserInfo()
-Return an instance with the specified user information.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified user information.    
-    
-Password is optional, but the user information MUST include the    
-user; an empty string for the user is equivalent to removing user    
+### `withUserInfo()`
+Return an instance with the specified user information.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified user information.  
+  Password is optional, but the user information MUST include the
+user; an empty string for the user is equivalent to removing user
 information.
 
 #### Parameters
 
-* string $user
-* ?string $password = null
+* `string $user`
+* `?string $password = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withHost()
-Return an instance with the specified host.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified host.    
-    
-An empty host value is equivalent to removing the host.
+### `withHost()`
+Return an instance with the specified host.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified host.  
+  An empty host value is equivalent to removing the host.
 
 #### Parameters
 
-* string $host
+* `string $host`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withPort()
-Return an instance with the specified port.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified port.    
-    
-Implementations MUST raise an exception for ports outside the    
-established TCP and UDP port ranges.    
-    
-A null value provided for the port is equivalent to removing the port    
-information.    
-    
-removes the port information.
+### `withPort()`
+Return an instance with the specified port.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified port.  
+  Implementations MUST raise an exception for ports outside the
+established TCP and UDP port ranges.  
+  A null value provided for the port is equivalent to removing the port
+information.  
+  removes the port information.
 
 #### Parameters
 
-* ?int $port
+* `?int $port`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withPath()
-Return an instance with the specified path.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified path.    
-    
-The path can either be empty or absolute (starting with a slash) or    
-rootless (not starting with a slash). Implementations MUST support all    
-three syntaxes.    
-    
-If the path is intended to be domain-relative rather than path relative then    
-it must begin with a slash ("/"). Paths not starting with a slash ("/")    
-are assumed to be relative to some base path known to the application or    
-consumer.    
-    
-Users can provide both encoded and decoded path characters.    
+### `withPath()`
+Return an instance with the specified path.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified path.  
+  The path can either be empty or absolute (starting with a slash) or
+rootless (not starting with a slash). Implementations MUST support all
+three syntaxes.  
+  If the path is intended to be domain-relative rather than path relative then
+it must begin with a slash ("/"). Paths not starting with a slash ("/")
+are assumed to be relative to some base path known to the application or
+consumer.  
+  Users can provide both encoded and decoded path characters.
 Implementations ensure the correct encoding as outlined in getPath().
 
 #### Parameters
 
-* string $path
+* `string $path`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withQuery()
-Return an instance with the specified query string.    
-    
-This method MUST retain the state of the current instance, and return    
+### `withQuery()`
+Return an instance with the specified query string.  
+  This method MUST retain the state of the current instance, and return
 an instance that contains the specified query string.
 
 #### Parameters
 
-* array $queryArguments
+* `array $queryArguments`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withFragment()
-Return an instance with the specified URI fragment.    
-    
-This method MUST retain the state of the current instance, and return    
-an instance that contains the specified URI fragment.    
-    
-Users can provide both encoded and decoded fragment characters.    
-Implementations ensure the correct encoding as outlined in getFragment().    
-    
-An empty fragment value is equivalent to removing the fragment.
+### `withFragment()`
+Return an instance with the specified URI fragment.  
+  This method MUST retain the state of the current instance, and return
+an instance that contains the specified URI fragment.  
+  Users can provide both encoded and decoded fragment characters.
+Implementations ensure the correct encoding as outlined in getFragment().  
+  An empty fragment value is equivalent to removing the fragment.
 
 #### Parameters
 
-* string $fragment
+* `string $fragment`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### __toString()
-Return the string representation as a URI reference.    
-    
-Depending on which components of the URI are present, the resulting    
-string is either a full URI or relative reference according to RFC 3986,    
-Section 4.1. The method concatenates the various components of the URI,    
-using the appropriate delimiters:    
-    
-- If a scheme is present, it MUST be suffixed by ":".    
-- If an authority is present, it MUST be prefixed by "//".    
-- The path can be concatenated without delimiters. But there are two    
-cases where the path has to be adjusted to make the URI reference    
-valid as PHP does not allow to throw an exception in __toString():    
-- If the path is rootless and an authority is present, the path MUST    
-be prefixed by "/".    
-- If the path is starting with more than one "/" and no authority is    
-present, the starting slashes MUST be reduced to one.    
-- If a query is present, it MUST be prefixed by "?".    
+### `__toString()`
+Return the string representation as a URI reference.  
+  Depending on which components of the URI are present, the resulting
+string is either a full URI or relative reference according to RFC 3986,
+Section 4.1. The method concatenates the various components of the URI,
+using the appropriate delimiters:  
+  - If a scheme is present, it MUST be suffixed by ":".
+- If an authority is present, it MUST be prefixed by "//".
+- The path can be concatenated without delimiters. But there are two
+cases where the path has to be adjusted to make the URI reference
+valid as PHP does not allow to throw an exception in __toString():
+- If the path is rootless and an authority is present, the path MUST
+be prefixed by "/".
+- If the path is starting with more than one "/" and no authority is
+present, the starting slashes MUST be reduced to one.
+- If a query is present, it MUST be prefixed by "?".
 - If a fragment is present, it MUST be prefixed by "#".
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

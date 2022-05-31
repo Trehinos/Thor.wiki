@@ -19,54 +19,44 @@ Bridge for DataTables and PdoTable.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $className
-* Thor\Database\PdoExtension\PdoHandler $handler
-* array $columns = []
-* array $formatters = []
+* `string $className`
+* `Thor\Database\PdoExtension\PdoHandler $handler`
+* `array $columns = []`
+* `array $formatters = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### process()
+### `process()`
 
 
 #### Parameters
 
-* array $toProcess
+* `array $toProcess`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getDatabase()
+### `getDatabase()`
 
 
-#### Return type
+#### Return type : `DataTables\Database`
 
-DataTables\Database
-
-### getColumns()
+### `getColumns()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getDataTable()
+### `getDataTable()`
 
 
 #### Parameters
 
-* array $labels = []
+* `array $labels = []`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

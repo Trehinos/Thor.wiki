@@ -8,9 +8,8 @@
 
 * [get](#get)() : 
 
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.    
-    
-If true, search in the res/static/ folder.
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
+  If true, search in the res/static/ folder.
 
 * [loadYml](#loadYml)() : 
 
@@ -23,9 +22,8 @@ If true, search in the res/static/ folder.
 
 * [get](#get)() : 
 
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.    
-    
-If true, search in the res/static/ folder.
+* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder.  
+  If true, search in the res/static/ folder.
 
 * [loadYml](#loadYml)() : 
 
@@ -84,350 +82,280 @@ If true, search in the res/static/ folder.
 
 ## Static methods
 
-### get()
+### `get()`
 
 
 #### Parameters
 
-* mixed $args = ""
+* `mixed $args = ""`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### fromFile()
-Gets the configuration from a file in the resources' folder.    
-    
-If true, search in the res/static/ folder.
+### `fromFile()`
+Gets the configuration from a file in the resources' folder.  
+  If true, search in the res/static/ folder.
 
 #### Parameters
 
-* string $name
-* bool $staticResource = false
+* `string $name`
+* `bool $staticResource = false`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### loadYml()
+### `loadYml()`
 
 
 #### Parameters
 
-* string $name
-* bool $staticResource = false
+* `string $name`
+* `bool $staticResource = false`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### writeTo()
+### `writeTo()`
 
 
 #### Parameters
 
-* Thor\Configuration\Configuration $configuration
-* string $name
-* bool $staticResource = false
+* `Thor\Configuration\Configuration $configuration`
+* `string $name`
+* `bool $staticResource = false`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
-#### Return type
+#### Return type : ``
 
-
-
-### get()
-
-
-#### Parameters
-
-* mixed $args = ""
-
-#### Return type
-
-static
-
-### fromFile()
-Gets the configuration from a file in the resources' folder.    
-    
-If true, search in the res/static/ folder.
-
-#### Parameters
-
-* string $name
-* bool $staticResource = false
-
-#### Return type
-
-static
-
-### loadYml()
+### `get()`
 
 
 #### Parameters
 
-* string $name
-* bool $staticResource = false
+* `mixed $args = ""`
 
-#### Return type
+#### Return type : `static`
 
-array
+### `fromFile()`
+Gets the configuration from a file in the resources' folder.  
+  If true, search in the res/static/ folder.
 
-### writeTo()
+#### Parameters
+
+* `string $name`
+* `bool $staticResource = false`
+
+#### Return type : `static`
+
+### `loadYml()`
 
 
 #### Parameters
 
-* Thor\Configuration\Configuration $configuration
-* string $name
-* bool $staticResource = false
+* `string $name`
+* `bool $staticResource = false`
 
-#### Return type
+#### Return type : `array`
 
-bool
-
-### merge()
+### `writeTo()`
 
 
 #### Parameters
 
-* Thor\Configuration\Configuration $configuration
+* `Thor\Configuration\Configuration $configuration`
+* `string $name`
+* `bool $staticResource = false`
 
-#### Return type
+#### Return type : `bool`
 
-static
-
-### offsetExists()
-
-
-#### Parameters
-
-* mixed $key
-
-#### Return type
-
-
-
-### offsetGet()
+### `merge()`
 
 
 #### Parameters
 
-* mixed $key
+* `Thor\Configuration\Configuration $configuration`
 
-#### Return type
+#### Return type : `static`
 
-
-
-### offsetSet()
+### `offsetExists()`
 
 
 #### Parameters
 
-* mixed $key
-* mixed $value
+* `mixed $key`
 
-#### Return type
+#### Return type : ``
 
-
-
-### offsetUnset()
+### `offsetGet()`
 
 
 #### Parameters
 
-* mixed $key
+* `mixed $key`
 
-#### Return type
+#### Return type : ``
 
-
-
-### append()
+### `offsetSet()`
 
 
 #### Parameters
 
-* mixed $value
+* `mixed $key`
+* `mixed $value`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getArrayCopy()
-
-
-#### Return type
-
-
-
-### count()
-
-
-#### Return type
-
-
-
-### getFlags()
-
-
-#### Return type
-
-
-
-### setFlags()
+### `offsetUnset()`
 
 
 #### Parameters
 
-* int $flags
+* `mixed $key`
 
-#### Return type
+#### Return type : ``
 
-
-
-### asort()
+### `append()`
 
 
 #### Parameters
 
-* int $flags = 0
+* `mixed $value`
 
-#### Return type
+#### Return type : ``
 
-
-
-### ksort()
+### `getArrayCopy()`
 
 
-#### Parameters
+#### Return type : ``
 
-* int $flags = 0
-
-#### Return type
+### `count()`
 
 
+#### Return type : ``
 
-### uasort()
-
-
-#### Parameters
-
-* callable $callback
-
-#### Return type
+### `getFlags()`
 
 
+#### Return type : ``
 
-### uksort()
+### `setFlags()`
 
 
 #### Parameters
 
-* callable $callback
+* `int $flags`
 
-#### Return type
+#### Return type : ``
 
-
-
-### natsort()
-
-
-#### Return type
-
-
-
-### natcasesort()
-
-
-#### Return type
-
-
-
-### unserialize()
+### `asort()`
 
 
 #### Parameters
 
-* string $data
+* `int $flags = 0`
 
-#### Return type
+#### Return type : ``
 
-
-
-### serialize()
-
-
-#### Return type
-
-
-
-### __serialize()
-
-
-#### Return type
-
-
-
-### __unserialize()
+### `ksort()`
 
 
 #### Parameters
 
-* array $data
+* `int $flags = 0`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getIterator()
-
-
-#### Return type
-
-
-
-### exchangeArray()
+### `uasort()`
 
 
 #### Parameters
 
-* object|array $array
+* `callable $callback`
 
-#### Return type
+#### Return type : ``
 
-
-
-### setIteratorClass()
+### `uksort()`
 
 
 #### Parameters
 
-* string $iteratorClass
+* `callable $callback`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getIteratorClass()
+### `natsort()`
 
 
-#### Return type
+#### Return type : ``
+
+### `natcasesort()`
 
 
+#### Return type : ``
 
-### __debugInfo()
-
-
-#### Return type
+### `unserialize()`
 
 
+#### Parameters
+
+* `string $data`
+
+#### Return type : ``
+
+### `serialize()`
+
+
+#### Return type : ``
+
+### `__serialize()`
+
+
+#### Return type : ``
+
+### `__unserialize()`
+
+
+#### Parameters
+
+* `array $data`
+
+#### Return type : ``
+
+### `getIterator()`
+
+
+#### Return type : ``
+
+### `exchangeArray()`
+
+
+#### Parameters
+
+* `object|array $array`
+
+#### Return type : ``
+
+### `setIteratorClass()`
+
+
+#### Parameters
+
+* `string $iteratorClass`
+
+#### Return type : ``
+
+### `getIteratorClass()`
+
+
+#### Return type : ``
+
+### `__debugInfo()`
+
+
+#### Return type : ``
 
 

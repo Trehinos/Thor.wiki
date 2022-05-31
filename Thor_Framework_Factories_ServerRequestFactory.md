@@ -16,21 +16,17 @@ A factory to create a ServerRequest from globals.
 
 ## Static methods
 
-### createFromGlobals()
+### `createFromGlobals()`
 
 
-#### Return type
-
-Thor\Http\Request\ServerRequestInterface
+#### Return type : `Thor\Http\Request\ServerRequestInterface`
 
 
 ## Public methods
 
-### createFromGlobals()
+### `createFromGlobals()`
 
 
-#### Return type
-
-Thor\Http\Request\ServerRequestInterface
+#### Return type : `Thor\Http\Request\ServerRequestInterface`
 
 

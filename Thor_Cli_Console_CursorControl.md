@@ -38,140 +38,114 @@
 
 ## Static methods
 
-### moveUp()
+### `moveUp()`
 Moves the cursor up.
 
 #### Parameters
 
-* int $y
+* `int $y`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### moveDown()
+### `moveDown()`
 Moves the cursor down.
 
 #### Parameters
 
-* int $y
+* `int $y`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### moveLeft()
+### `moveLeft()`
 Moves the cursor left.
 
 #### Parameters
 
-* int $x
+* `int $x`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### moveRight()
+### `moveRight()`
 Moves the cursors right.
 
 #### Parameters
 
-* int $x
+* `int $x`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### locate()
+### `locate()`
 Locate the cursor at the specified row ($y) and column ($x).
 
 #### Parameters
 
-* int $y
-* int $x
+* `int $y`
+* `int $x`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### home()
+### `home()`
 Locate the cursor at the specified row ($y) and column ($x).
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public methods
 
-### resolves()
+### `resolves()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### moveUp()
+### `moveUp()`
 Moves the cursor up.
 
 #### Parameters
 
-* int $y
+* `int $y`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### moveDown()
+### `moveDown()`
 Moves the cursor down.
 
 #### Parameters
 
-* int $y
+* `int $y`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### moveLeft()
+### `moveLeft()`
 Moves the cursor left.
 
 #### Parameters
 
-* int $x
+* `int $x`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### moveRight()
+### `moveRight()`
 Moves the cursors right.
 
 #### Parameters
 
-* int $x
+* `int $x`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### locate()
+### `locate()`
 Locate the cursor at the specified row ($y) and column ($x).
 
 #### Parameters
 
-* int $y
-* int $x
+* `int $y`
+* `int $x`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### home()
+### `home()`
 Locate the cursor at the specified row ($y) and column ($x).
 
-#### Return type
-
-self
+#### Return type : `self`
 
 

@@ -13,26 +13,22 @@ Gives a way to look for an Identity in multiple Providers.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* array $providers
+* `array $providers`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getIdentity()
+### `getIdentity()`
 
 
 #### Parameters
 
-* string $identifier
+* `string $identifier`
 
-#### Return type
-
-?Thor\Security\Identity\IdentityInterface
+#### Return type : `?Thor\Security\Identity\IdentityInterface`
 
 

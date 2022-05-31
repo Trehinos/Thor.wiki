@@ -10,43 +10,37 @@
 
 * [toXlsx](#toXlsx)() : 
 
-* [build](#build)() : <ul>    
-<li>OPTION_NO_HEADERS</li>    
+* [build](#build)() : <ul>
+<li>OPTION_NO_HEADERS</li>
 </ul>
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Structures\Collection\Collection $pdoArray
-* ?Thor\Tools\Spreadsheet\Builder $builder = null
+* `Thor\Structures\Collection\Collection $pdoArray`
+* `?Thor\Tools\Spreadsheet\Builder $builder = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### toXlsx()
+### `toXlsx()`
 
 
-#### Return type
+#### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
 
-PhpOffice\PhpSpreadsheet\Spreadsheet
-
-### build()
-<ul>    
-<li>OPTION_NO_HEADERS</li>    
+### `build()`
+<ul>
+<li>OPTION_NO_HEADERS</li>
 </ul>
 
 #### Parameters
 
-* int $options = 0
+* `int $options = 0`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

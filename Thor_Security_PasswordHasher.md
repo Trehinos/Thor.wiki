@@ -24,80 +24,68 @@ A utility class to generate and test hashed passwords.
 
 ## Static methods
 
-### hashPassword()
+### `hashPassword()`
 Hash a password and returns the hash.
 
 #### Parameters
 
-* string $password
-* string $algo = "argon2id"
-* array $options = []
+* `string $password`
+* `string $algo = "argon2id"`
+* `array $options = []`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### verify()
+### `verify()`
 Verify if a password correspond a hash.
 
 #### Parameters
 
-* string $password
-* string $hash
+* `string $password`
+* `string $hash`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $algo = "argon2id"
-* array $options = []
+* `string $algo = "argon2id"`
+* `array $options = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### hashPassword()
+### `hashPassword()`
 Hash a password and returns the hash.
 
 #### Parameters
 
-* string $password
-* string $algo = "argon2id"
-* array $options = []
+* `string $password`
+* `string $algo = "argon2id"`
+* `array $options = []`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### verify()
+### `verify()`
 Verify if a password correspond a hash.
 
 #### Parameters
 
-* string $password
-* string $hash
+* `string $password`
+* `string $hash`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### hash()
+### `hash()`
 Hash a password and returns it.
 
 #### Parameters
 
-* string $password
+* `string $password`
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

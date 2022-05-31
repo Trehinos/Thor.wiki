@@ -64,276 +64,224 @@ A class too create Json APIs.
 
 ## Static methods
 
-### encode()
+### `encode()`
 Encodes specified data to JSON.
 
 #### Parameters
 
-* mixed $data
+* `mixed $data`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### decode()
+### `decode()`
 Decodes the specified JSON string to a scalar or an array.
 
 #### Parameters
 
-* string $json
+* `string $json`
 
-#### Return type
+#### Return type : `array|string|int|float|bool|null`
 
-array|string|int|float|bool|null
-
-### create()
+### `create()`
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod $method
-* thor\Http\UriInterface $target
-* string $data = ""
-* array $headers = []
-* Thor\Http\ProtocolVersion $version = (...)
+* `Thor\Http\Request\HttpMethod $method`
+* `thor\Http\UriInterface $target`
+* `string $data = ""`
+* `array $headers = []`
+* `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod $method
-* string $target
-* mixed $data = null
-* array $headers = []
-* Thor\Http\ProtocolVersion $version = (...)
+* `Thor\Http\Request\HttpMethod $method`
+* `string $target`
+* `mixed $data = null`
+* `array $headers = []`
+* `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type
+#### Return type : ``
 
-
-
-### encode()
+### `encode()`
 Encodes specified data to JSON.
 
 #### Parameters
 
-* mixed $data
+* `mixed $data`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getData()
+### `getData()`
 Get data as a decoded JSON (it can be any scalar or array).
 
-#### Return type
+#### Return type : `array|string|int|float|bool|null`
 
-array|string|int|float|bool|null
-
-### decode()
+### `decode()`
 Decodes the specified JSON string to a scalar or an array.
 
 #### Parameters
 
-* string $json
+* `string $json`
 
-#### Return type
+#### Return type : `array|string|int|float|bool|null`
 
-array|string|int|float|bool|null
-
-### create()
+### `create()`
 Creates a new Request with some parameters as optionals.
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod $method
-* thor\Http\UriInterface $target
-* string $data = ""
-* array $headers = []
-* Thor\Http\ProtocolVersion $version = (...)
+* `Thor\Http\Request\HttpMethod $method`
+* `thor\Http\UriInterface $target`
+* `string $data = ""`
+* `array $headers = []`
+* `Thor\Http\ProtocolVersion $version = (...)`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### getRaw()
+### `getRaw()`
 Gets the string corresponding the current request.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getRequestTarget()
+### `getRequestTarget()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### withRequestTarget()
+### `withRequestTarget()`
 
 
 #### Parameters
 
-* string $requestTarget
+* `string $requestTarget`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getMethod()
+### `getMethod()`
 
 
-#### Return type
+#### Return type : `Thor\Http\Request\HttpMethod`
 
-Thor\Http\Request\HttpMethod
-
-### withMethod()
+### `withMethod()`
 
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod $method
+* `Thor\Http\Request\HttpMethod $method`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getUri()
+### `getUri()`
 
 
-#### Return type
+#### Return type : `thor\Http\UriInterface`
 
-thor\Http\UriInterface
-
-### withUri()
+### `withUri()`
 
 
 #### Parameters
 
-* thor\Http\UriInterface $uri
-* bool $preserveHost = false
+* `thor\Http\UriInterface $uri`
+* `bool $preserveHost = false`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getProtocolVersion()
+### `getProtocolVersion()`
 
 
-#### Return type
+#### Return type : `Thor\Http\ProtocolVersion`
 
-Thor\Http\ProtocolVersion
-
-### withProtocolVersion()
+### `withProtocolVersion()`
 
 
 #### Parameters
 
-* Thor\Http\ProtocolVersion $version
+* `Thor\Http\ProtocolVersion $version`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getHeaders()
+### `getHeaders()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getHeaderLine()
+### `getHeaderLine()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getHeader()
+### `getHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### hasHeader()
+### `hasHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### withHeader()
+### `withHeader()`
 
 
 #### Parameters
 
-* string $name
-* array|string $value
+* `string $name`
+* `array|string $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withAddedHeader()
+### `withAddedHeader()`
 
 
 #### Parameters
 
-* string $name
-* array|string $value
+* `string $name`
+* `array|string $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withoutHeader()
+### `withoutHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getBody()
+### `getBody()`
 
 
-#### Return type
+#### Return type : `Thor\Stream\StreamInterface`
 
-Thor\Stream\StreamInterface
-
-### withBody()
+### `withBody()`
 
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $body
+* `Thor\Stream\StreamInterface $body`
 
-#### Return type
-
-static
+#### Return type : `static`
 
 

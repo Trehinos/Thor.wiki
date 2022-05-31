@@ -37,137 +37,109 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $name
-* bool $multiple
-* array $options = []
-* bool $readOnly = false
-* bool $required = false
-* ?string $htmlClass = null
-* ?string $value = null
+* `string $name`
+* `bool $multiple`
+* `array $options = []`
+* `bool $readOnly = false`
+* `bool $required = false`
+* `?string $htmlClass = null`
+* `?string $value = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getName()
+### `getName()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getValue()
+### `getValue()`
 
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### setValue()
+### `setValue()`
 
 
 #### Parameters
 
-* mixed $value
+* `mixed $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getParent()
+### `getParent()`
 
 
-#### Return type
+#### Return type : `?Thor\Web\Node`
 
-?Thor\Web\Node
-
-### setAttribute()
+### `setAttribute()`
 
 
 #### Parameters
 
-* string $name
-* string|bool|null $value
+* `string $name`
+* `string|bool|null $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getAttributes()
+### `getAttributes()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAttribute()
+### `getAttribute()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### addChild()
+### `addChild()`
 
 
 #### Parameters
 
-* Thor\Web\Node $node
+* `Thor\Web\Node $node`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setName()
+### `setName()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getData()
+### `getData()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getChildren()
+### `getChildren()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getHtml()
+### `getHtml()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setData()
+### `setData()`
 
 
 #### Parameters
 
-* mixed $data
+* `mixed $data`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

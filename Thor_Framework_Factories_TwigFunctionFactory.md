@@ -48,173 +48,137 @@ A factory to create twig Functions.
 
 ## Static methods
 
-### toast()
+### `toast()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
-
-### asset()
-
-
-#### Parameters
-
-* array $assetsList
-
-#### Return type
-
-Twig\TwigFunction
-
-### option()
-
-
-#### Return type
-
-Twig\TwigFunction
-
-### authorized()
+### `asset()`
 
 
 #### Parameters
 
-* ?Thor\Security\SecurityInterface $security = null
+* `array $assetsList`
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
-
-### url()
+### `option()`
 
 
-#### Parameters
+#### Return type : `Twig\TwigFunction`
 
-* Thor\Http\Routing\Router $router
-
-#### Return type
-
-Twig\TwigFunction
-
-### icon()
-
-
-#### Return type
-
-Twig\TwigFunction
-
-### render()
+### `authorized()`
 
 
 #### Parameters
 
-* Thor\Web\WebServer $server
+* `?Thor\Security\SecurityInterface $security = null`
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
-
-### dump()
-
-
-#### Return type
-
-Twig\TwigFunction
-
-### uuid()
+### `url()`
 
 
 #### Parameters
 
-* int $defaultSize = 8
+* `Thor\Http\Routing\Router $router`
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
+### `icon()`
+
+
+#### Return type : `Twig\TwigFunction`
+
+### `render()`
+
+
+#### Parameters
+
+* `Thor\Web\WebServer $server`
+
+#### Return type : `Twig\TwigFunction`
+
+### `dump()`
+
+
+#### Return type : `Twig\TwigFunction`
+
+### `uuid()`
+
+
+#### Parameters
+
+* `int $defaultSize = 8`
+
+#### Return type : `Twig\TwigFunction`
 
 
 ## Public methods
 
-### toast()
+### `toast()`
 
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
-
-### asset()
-
-
-#### Parameters
-
-* array $assetsList
-
-#### Return type
-
-Twig\TwigFunction
-
-### option()
-
-
-#### Return type
-
-Twig\TwigFunction
-
-### authorized()
+### `asset()`
 
 
 #### Parameters
 
-* ?Thor\Security\SecurityInterface $security = null
+* `array $assetsList`
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
-
-### url()
+### `option()`
 
 
-#### Parameters
+#### Return type : `Twig\TwigFunction`
 
-* Thor\Http\Routing\Router $router
-
-#### Return type
-
-Twig\TwigFunction
-
-### icon()
-
-
-#### Return type
-
-Twig\TwigFunction
-
-### render()
+### `authorized()`
 
 
 #### Parameters
 
-* Thor\Web\WebServer $server
+* `?Thor\Security\SecurityInterface $security = null`
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
-
-### dump()
-
-
-#### Return type
-
-Twig\TwigFunction
-
-### uuid()
+### `url()`
 
 
 #### Parameters
 
-* int $defaultSize = 8
+* `Thor\Http\Routing\Router $router`
 
-#### Return type
+#### Return type : `Twig\TwigFunction`
 
-Twig\TwigFunction
+### `icon()`
+
+
+#### Return type : `Twig\TwigFunction`
+
+### `render()`
+
+
+#### Parameters
+
+* `Thor\Web\WebServer $server`
+
+#### Return type : `Twig\TwigFunction`
+
+### `dump()`
+
+
+#### Return type : `Twig\TwigFunction`
+
+### `uuid()`
+
+
+#### Parameters
+
+* `int $defaultSize = 8`
+
+#### Return type : `Twig\TwigFunction`
 
 

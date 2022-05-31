@@ -14,142 +14,112 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 * [table](#table)() : Gets the table name.
 
-* [read](#read)() : Gets one/some/all column(s) of one row.    
-    
-Returns `null` if the row has not been found.
+* [read](#read)() : Gets one/some/all column(s) of one row.  
+  Returns `null` if the row has not been found.
 
-* [readOne](#readOne)() : Gets one row from its primary keys.    
-    
-Returns `null` if the row has not been found.
+* [readOne](#readOne)() : Gets one row from its primary keys.  
+  Returns `null` if the row has not been found.
 
-* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.    
-    
-Returns `null` if the row has not been found.
+* [readOneBy](#readOneBy)() : Gets one row from the specified criteria.  
+  Returns `null` if the row has not been found.
 
 * [readMultipleBy](#readMultipleBy)() : Gets multiple rows from the specified criteria.
 
-* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+* [updateOne](#updateOne)() : Updates all column of the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
-* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+* [deleteOne](#deleteOne)() : Delete the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
 
 ## Public methods
 
-### listAll()
+### `listAll()`
 List all rows of the entity managed by this Crud.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### createOne()
+### `createOne()`
 Create one row in DB.
 
 #### Parameters
 
-* object $row
+* `object $row`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### createMultiple()
+### `createMultiple()`
 Creates multiple rows in DB.
 
 #### Parameters
 
-* array $rows
+* `array $rows`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### table()
+### `table()`
 Gets the table name.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### read()
-Gets one/some/all column(s) of one row.    
-    
-Returns `null` if the row has not been found.
+### `read()`
+Gets one/some/all column(s) of one row.  
+  Returns `null` if the row has not been found.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
-* array|string|null $columns = null
+* `Thor\Database\PdoTable\Criteria $criteria`
+* `array|string|null $columns = null`
 
-#### Return type
+#### Return type : `?array`
 
-?array
-
-### readOne()
-Gets one row from its primary keys.    
-    
-Returns `null` if the row has not been found.
+### `readOne()`
+Gets one row from its primary keys.  
+  Returns `null` if the row has not been found.
 
 #### Parameters
 
-* array $primaries
+* `array $primaries`
 
-#### Return type
+#### Return type : `?object`
 
-?object
-
-### readOneBy()
-Gets one row from the specified criteria.    
-    
-Returns `null` if the row has not been found.
+### `readOneBy()`
+Gets one row from the specified criteria.  
+  Returns `null` if the row has not been found.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
+* `Thor\Database\PdoTable\Criteria $criteria`
 
-#### Return type
+#### Return type : `?object`
 
-?object
-
-### readMultipleBy()
+### `readMultipleBy()`
 Gets multiple rows from the specified criteria.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria $criteria
+* `Thor\Database\PdoTable\Criteria $criteria`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### updateOne()
-Updates all column of the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+### `updateOne()`
+Updates all column of the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object $row
+* `object $row`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### deleteOne()
-Delete the corresponding row in DB.    
-    
-Returns true if the statement has correctly been executed.
+### `deleteOne()`
+Delete the corresponding row in DB.  
+  Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object $row
+* `object $row`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 

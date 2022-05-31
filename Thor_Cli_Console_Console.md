@@ -33,129 +33,105 @@ A class to control Cli output.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 Constructs a new Console with default mode.
 
-#### Return type
+#### Return type : ``
 
-
-
-### mode()
+### `mode()`
 Changes Foreground and Background colors.
 
 #### Parameters
 
-* Thor\Cli\Console\Mode $mode = (...)
+* `Thor\Cli\Console\Mode $mode = (...)`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### __destruct()
+### `__destruct()`
 Reset the cursor
 
-#### Return type
+#### Return type : ``
 
-
-
-### color()
+### `color()`
 Change Foreground color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color $color = (...)
-* ?Thor\Cli\Console\Mode $mode = null
+* `Thor\Cli\Console\Color $color = (...)`
+* `?Thor\Cli\Console\Mode $mode = null`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### fColor()
+### `fColor()`
 Change Foreground color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color $fc = (...)
-* ?Thor\Cli\Console\Mode $mode = null
+* `Thor\Cli\Console\Color $fc = (...)`
+* `?Thor\Cli\Console\Mode $mode = null`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### bColor()
+### `bColor()`
 Change Background color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color $bc = (...)
-* ?Thor\Cli\Console\Mode $mode = null
+* `Thor\Cli\Console\Color $bc = (...)`
+* `?Thor\Cli\Console\Mode $mode = null`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### clear()
+### `clear()`
 Clear the screen
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### write()
+### `write()`
 Print a text on the screen.
 
 #### Parameters
 
-* string $text
+* `string $text`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### writeFix()
+### `writeFix()`
 Print a text on the screen.
 
 #### Parameters
 
-* string $text
-* int $minSize
-* int $direction = 1
+* `string $text`
+* `int $minSize`
+* `int $direction = 1`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### writeInline()
+### `writeInline()`
 Print a text on the screen. And locate the cursor at the beginning of the same line.
 
 #### Parameters
 
-* string $text
+* `string $text`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### writeln()
+### `writeln()`
 Print a text on the screen. Then, print a new line.
 
 #### Parameters
 
-* string $text = ""
+* `string $text = ""`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### echoes()
+### `echoes()`
 Write all the texts with specified modes/colors.
 
 #### Parameters
 
-* Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string $elements = ""
+* `Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string $elements = ""`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 

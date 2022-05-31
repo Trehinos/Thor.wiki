@@ -2,17 +2,14 @@
 
 **Namesepace** : `Thor\Http\Client\NetworkExceptionInterface`
 
-Thrown when the request cannot be completed because of network issues.    
-    
-There is no response object as this exception is thrown when no response has been received.    
-    
-Example: the target host name can not be resolved or the connection failed.
+Thrown when the request cannot be completed because of network issues.  
+  There is no response object as this exception is thrown when no response has been received.  
+  Example: the target host name can not be resolved or the connection failed.
 
 ## Public methods
 
-* [getRequest](#getRequest)() : Returns the request.    
-    
-The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
+* [getRequest](#getRequest)() : Returns the request.  
+  The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 * [getMessage](#getMessage)() : 
 
@@ -33,69 +30,50 @@ The request object MAY be a different object from the one passed to ClientInterf
 
 ## Public methods
 
-### getRequest()
-Returns the request.    
-    
-The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
+### `getRequest()`
+Returns the request.  
+  The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
-#### Return type
+#### Return type : `Thor\Http\Request\RequestInterface`
 
-Thor\Http\Request\RequestInterface
-
-### getMessage()
+### `getMessage()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getCode()
+### `getCode()`
 
 
-#### Return type
+#### Return type : ``
+
+### `getFile()`
 
 
+#### Return type : `string`
 
-### getFile()
-
-
-#### Return type
-
-string
-
-### getLine()
+### `getLine()`
 
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### getTrace()
+### `getTrace()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrevious()
+### `getPrevious()`
 
 
-#### Return type
+#### Return type : `?Throwable`
 
-?Throwable
-
-### getTraceAsString()
+### `getTraceAsString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### __toString()
+### `__toString()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

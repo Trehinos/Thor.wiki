@@ -2,7 +2,7 @@
 
 **Namesepace** : `Thor\Application`
 
-Main class of the framework. It loads the global configuration, sets the logger level    
+Main class of the framework. It loads the global configuration, sets the logger level
 and executes the kernel corresponding the calling entry point.
 
 ## Static methods
@@ -28,120 +28,96 @@ and executes the kernel corresponding the calling entry point.
 
 * [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string.
 
-* [execute](#execute)() : Executes the kernel.    
-    
-This function catches any Throwable not cached by a nested function to log it and displays it if    
-    
-`Thor::isDev() === true`
+* [execute](#execute)() : Executes the kernel.  
+  This function catches any Throwable not cached by a nested function to log it and displays it if  
+  `Thor::isDev() === true`
 
 
 ## Static methods
 
-### create()
+### `create()`
 Creates the application with the configuration.
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 Creates the application with given configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### setLoggerLevel()
+### `setLoggerLevel()`
 Sets the static logger level.
 
 #### Parameters
 
-* Thor\Debug\LogLevel $logLevel
-* string $logPath
+* `Thor\Debug\LogLevel $logLevel`
+* `string $logPath`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getKernel()
+### `getKernel()`
 Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
 
-* ?string $thor_kernel = null
+* `?string $thor_kernel = null`
 
-#### Return type
-
-?Thor\KernelInterface
+#### Return type : `?Thor\KernelInterface`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* ?Thor\KernelInterface $kernel = null
+* `?Thor\KernelInterface $kernel = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### create()
+### `create()`
 Creates the application with the configuration.
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### createFromConfiguration()
+### `createFromConfiguration()`
 Creates the application with given configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration $config
+* `Thor\Configuration\Configuration $config`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### setLoggerLevel()
+### `setLoggerLevel()`
 Sets the static logger level.
 
 #### Parameters
 
-* Thor\Debug\LogLevel $logLevel
-* string $logPath
+* `Thor\Debug\LogLevel $logLevel`
+* `string $logPath`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getKernel()
+### `getKernel()`
 Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
 
-* ?string $thor_kernel = null
+* `?string $thor_kernel = null`
 
-#### Return type
+#### Return type : `?Thor\KernelInterface`
 
-?Thor\KernelInterface
+### `execute()`
+Executes the kernel.  
+  This function catches any Throwable not cached by a nested function to log it and displays it if  
+  `Thor::isDev() === true`
 
-### execute()
-Executes the kernel.    
-    
-This function catches any Throwable not cached by a nested function to log it and displays it if    
-    
-`Thor::isDev() === true`
-
-#### Return type
-
-void
+#### Return type : `void`
 
 

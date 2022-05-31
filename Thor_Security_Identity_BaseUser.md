@@ -35,135 +35,109 @@ This implementation of identity provide a simple User with username as identity 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $username
-* string $clearPassword
-* array $permissions = []
-* array $parameters = []
+* `string $username`
+* `string $clearPassword`
+* `array $permissions = []`
+* `array $parameters = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getIdentifier()
+### `getIdentifier()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### setUsername()
+### `setUsername()`
 
 
 #### Parameters
 
-* string $username
+* `string $username`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### isPassword()
+### `isPassword()`
 Returns true if the specified clear password correspond this user's password.
 
 #### Parameters
 
-* string $clearPassword
+* `string $clearPassword`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### hasPassword()
+### `hasPassword()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### hasPermission()
+### `hasPermission()`
 
 
 #### Parameters
 
-* string $permission
+* `string $permission`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### addPermission()
+### `addPermission()`
 
 
 #### Parameters
 
-* string $permission
+* `string $permission`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### removePermission()
+### `removePermission()`
 
 
 #### Parameters
 
-* string $permission
+* `string $permission`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getPermissions()
+### `getPermissions()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### setPermissions()
+### `setPermissions()`
 
 
 #### Parameters
 
-* array $permissions
+* `array $permissions`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setParameter()
+### `setParameter()`
 
 
 #### Parameters
 
-* string $key
-* mixed $value
+* `string $key`
+* `mixed $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getParameter()
+### `getParameter()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### getParameters()
+### `getParameters()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

@@ -15,30 +15,24 @@ Container's item default implementation.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $key
-* mixed $value
+* `string $key`
+* `mixed $value`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getKey()
+### `getKey()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getValue()
+### `getValue()`
 
 
-#### Return type
-
-mixed
+#### Return type : `mixed`
 
 

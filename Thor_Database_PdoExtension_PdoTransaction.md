@@ -2,12 +2,10 @@
 
 **Namesepace** : `Thor\Database\PdoExtension\PdoTransaction`
 
-A PdoRequester with transactions. The queries are only executed at this object destruction or when    
-commit() is explicitly called.    
-    
-If $autoTransaction is set to false, it will not perform the queries at destruction but only with commit().    
-    
-The DBMS MUST be compatible with transactions.
+A PdoRequester with transactions. The queries are only executed at this object destruction or when
+commit() is explicitly called.  
+  If $autoTransaction is set to false, it will not perform the queries at destruction but only with commit().  
+  The DBMS MUST be compatible with transactions.
 
 ## Public methods
 
@@ -32,88 +30,70 @@ The DBMS MUST be compatible with transactions.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoHandler $handler
-* bool $autoTransaction = true
+* `Thor\Database\PdoExtension\PdoHandler $handler`
+* `bool $autoTransaction = true`
 
-#### Return type
+#### Return type : ``
 
-
-
-### __destruct()
+### `__destruct()`
 
 
-#### Return type
+#### Return type : ``
 
-
-
-### begin()
+### `begin()`
 Sends a beginTransaction() to PDO.
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### commit()
+### `commit()`
 Sends a commit() to PDO.
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### rollback()
+### `rollback()`
 Sends a rollBack() to PDO.
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### execute()
+### `execute()`
 Executes a parameterized SQL-query with the PdoHandler.
 
 #### Parameters
 
-* string $sql
-* array $parameters = []
+* `string $sql`
+* `array $parameters = []`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### executeMultiple()
+### `executeMultiple()`
 Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
 
 #### Parameters
 
-* string $sql
-* array $parameters
-* bool $continueIfError = false
+* `string $sql`
+* `array $parameters`
+* `bool $continueIfError = false`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### request()
+### `request()`
 Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
 
 #### Parameters
 
-* string $sql
-* array $parameters = []
+* `string $sql`
+* `array $parameters = []`
 
-#### Return type
+#### Return type : `PDOStatement`
 
-PDOStatement
-
-### getPdoHandler()
+### `getPdoHandler()`
 Gets the PdoHandler of this requester.
 
-#### Return type
-
-Thor\Database\PdoExtension\PdoHandler
+#### Return type : `Thor\Database\PdoExtension\PdoHandler`
 
 

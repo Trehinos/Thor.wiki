@@ -28,107 +28,91 @@
 
 ## Static methods
 
-### icon()
+### `icon()`
 
 
 #### Parameters
 
-* string $iconName
-* string $iconCollection = "fas"
+* `string $iconName`
+* `string $iconCollection = "fas"`
 
-#### Return type
+#### Return type : `Thor\Web\Node`
 
-Thor\Web\Node
-
-### node()
+### `node()`
 
 
 #### Parameters
 
-* string $tag
-* array $attrs = []
-* array $content = []
+* `string $tag`
+* `array $attrs = []`
+* `array $content = []`
 
-#### Return type
+#### Return type : `Thor\Web\Node`
 
-Thor\Web\Node
-
-### button()
+### `button()`
 
 
 #### Parameters
 
-* ?Thor\Web\Node $icon
-* string $label
-* array $attrs = []
+* `?Thor\Web\Node $icon`
+* `string $label`
+* `array $attrs = []`
 
-#### Return type
+#### Return type : `Thor\Web\Node`
 
-Thor\Web\Node
-
-### div()
+### `div()`
 
 
 #### Parameters
 
-* array $attrs = []
-* array $content = [...]
+* `array $attrs = []`
+* `array $content = [...]`
 
-#### Return type
-
-Thor\Web\Node
+#### Return type : `Thor\Web\Node`
 
 
 ## Public methods
 
-### icon()
+### `icon()`
 
 
 #### Parameters
 
-* string $iconName
-* string $iconCollection = "fas"
+* `string $iconName`
+* `string $iconCollection = "fas"`
 
-#### Return type
+#### Return type : `Thor\Web\Node`
 
-Thor\Web\Node
-
-### node()
+### `node()`
 
 
 #### Parameters
 
-* string $tag
-* array $attrs = []
-* array $content = []
+* `string $tag`
+* `array $attrs = []`
+* `array $content = []`
 
-#### Return type
+#### Return type : `Thor\Web\Node`
 
-Thor\Web\Node
-
-### button()
+### `button()`
 
 
 #### Parameters
 
-* ?Thor\Web\Node $icon
-* string $label
-* array $attrs = []
+* `?Thor\Web\Node $icon`
+* `string $label`
+* `array $attrs = []`
 
-#### Return type
+#### Return type : `Thor\Web\Node`
 
-Thor\Web\Node
-
-### div()
+### `div()`
 
 
 #### Parameters
 
-* array $attrs = []
-* array $content = [...]
+* `array $attrs = []`
+* `array $content = [...]`
 
-#### Return type
-
-Thor\Web\Node
+#### Return type : `Thor\Web\Node`
 
 

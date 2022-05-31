@@ -13,22 +13,18 @@
 
 ## Public methods
 
-### pop()
+### `pop()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### push()
+### `push()`
 
 
 #### Parameters
 
-* mixed $value = ""
+* `mixed $value = ""`
 
-#### Return type
-
-int
+#### Return type : `int`
 
 

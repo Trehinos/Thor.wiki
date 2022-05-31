@@ -13,27 +13,23 @@ This class provides a way to retrieve a DbUser from DB.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\CrudHelper $userCrud
-* string $usernameField
+* `Thor\Database\PdoTable\CrudHelper $userCrud`
+* `string $usernameField`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getIdentity()
+### `getIdentity()`
 
 
 #### Parameters
 
-* string $identifier
+* `string $identifier`
 
-#### Return type
-
-?Thor\Framework\Security\DbUser
+#### Return type : `?Thor\Framework\Security\DbUser`
 
 

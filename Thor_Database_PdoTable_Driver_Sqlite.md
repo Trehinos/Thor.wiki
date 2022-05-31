@@ -19,61 +19,51 @@
 
 ## Public methods
 
-### createTable()
+### `createTable()`
 
 
 #### Parameters
 
-* string $className
+* `string $className`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### addColumn()
+### `addColumn()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn $column
-* ?string $autoKey = null
+* `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn $column`
+* `?string $autoKey = null`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### primaryKeys()
+### `primaryKeys()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $table
-* ?string $autoKey = null
+* `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $table`
+* `?string $autoKey = null`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### createIndexes()
+### `createIndexes()`
 
 
 #### Parameters
 
-* string $className
+* `string $className`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### addIndex()
+### `addIndex()`
 
 
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index
+* `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index`
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

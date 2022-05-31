@@ -19,47 +19,37 @@ Authenticator interface of Thor security contexts.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $key = "identity"
+* `string $key = "identity"`
 
-#### Return type
+#### Return type : ``
 
-
-
-### authenticate()
+### `authenticate()`
 
 
 #### Parameters
 
-* Thor\Security\Identity\IdentityInterface $identity
+* `Thor\Security\Identity\IdentityInterface $identity`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### quash()
+### `quash()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### isAuthenticated()
+### `isAuthenticated()`
 
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### current()
+### `current()`
 
 
-#### Return type
-
-?string
+#### Return type : `?string`
 
 

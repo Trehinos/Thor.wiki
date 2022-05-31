@@ -24,87 +24,75 @@
 
 ## Static methods
 
-### withAutoContext()
+### `withAutoContext()`
 
 
 #### Parameters
 
-* string $filename
-* ?string $key = null
-* ?callable $selector = null
-* Thor\Tools\PlaceholderFormat $format = (...)
+* `string $filename`
+* `?string $key = null`
+* `?callable $selector = null`
+* `Thor\Tools\PlaceholderFormat $format = (...)`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### fromFile()
+### `fromFile()`
 
 
 #### Parameters
 
-* string $filename
-* callable|array $context = []
-* Thor\Tools\PlaceholderFormat $format = (...)
+* `string $filename`
+* `callable|array $context = []`
+* `Thor\Tools\PlaceholderFormat $format = (...)`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### interpolateData()
+### `interpolateData()`
 
 
 #### Parameters
 
-* array $data
-* array $context
-* Thor\Tools\PlaceholderFormat $format
+* `array $data`
+* `array $context`
+* `Thor\Tools\PlaceholderFormat $format`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### interpolate()
+### `interpolate()`
 
 
 #### Parameters
 
-* string $string
-* array $context
-* Thor\Tools\PlaceholderFormat $placeholder
+* `string $string`
+* `array $context`
+* `Thor\Tools\PlaceholderFormat $placeholder`
 
-#### Return type
-
-array|string
+#### Return type : `array|string`
 
 
 ## Public methods
 
-### withAutoContext()
+### `withAutoContext()`
 
 
 #### Parameters
 
-* string $filename
-* ?string $key = null
-* ?callable $selector = null
-* Thor\Tools\PlaceholderFormat $format = (...)
+* `string $filename`
+* `?string $key = null`
+* `?callable $selector = null`
+* `Thor\Tools\PlaceholderFormat $format = (...)`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### fromFile()
+### `fromFile()`
 
 
 #### Parameters
 
-* string $filename
-* callable|array $context = []
-* Thor\Tools\PlaceholderFormat $format = (...)
+* `string $filename`
+* `callable|array $context = []`
+* `Thor\Tools\PlaceholderFormat $format = (...)`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

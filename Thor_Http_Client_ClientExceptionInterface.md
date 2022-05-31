@@ -25,60 +25,44 @@ Every HTTP client related exception MUST implement this interface.
 
 ## Public methods
 
-### getMessage()
+### `getMessage()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getCode()
+### `getCode()`
 
 
-#### Return type
+#### Return type : ``
+
+### `getFile()`
 
 
+#### Return type : `string`
 
-### getFile()
-
-
-#### Return type
-
-string
-
-### getLine()
+### `getLine()`
 
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### getTrace()
+### `getTrace()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrevious()
+### `getPrevious()`
 
 
-#### Return type
+#### Return type : `?Throwable`
 
-?Throwable
-
-### getTraceAsString()
+### `getTraceAsString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### __toString()
+### `__toString()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

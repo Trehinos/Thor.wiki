@@ -22,58 +22,48 @@
 
 ## Static methods
 
-### produce()
+### `produce()`
 
 
 #### Parameters
 
-* Thor\Configuration\Configuration $assetsDataList
+* `Thor\Configuration\Configuration $assetsDataList`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getAsset()
+### `getAsset()`
 
 
 #### Parameters
 
-* string $path
-* Thor\Http\UriInterface $uri
-* string $name
-* array|string $file
-* ?string $type = null
+* `string $path`
+* `Thor\Http\UriInterface $uri`
+* `string $name`
+* `array|string $file`
+* `?string $type = null`
 
-#### Return type
+#### Return type : `Thor\Web\Assets\AssetInterface`
 
-Thor\Web\Assets\AssetInterface
-
-### listFromConfiguration()
+### `listFromConfiguration()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### produce()
+### `produce()`
 
 
 #### Parameters
 
-* Thor\Configuration\Configuration $assetsDataList
+* `Thor\Configuration\Configuration $assetsDataList`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### listFromConfiguration()
+### `listFromConfiguration()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

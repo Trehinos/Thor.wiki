@@ -37,110 +37,82 @@
 
 ## Public methods
 
-### penultimate()
+### `penultimate()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### second()
+### `second()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### first()
+### `first()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### last()
+### `last()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### dequeue()
+### `dequeue()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### queue()
+### `queue()`
 
 
 #### Parameters
 
-* mixed $value
+* `mixed $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### previous()
+### `previous()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### current()
+### `current()`
 
 
-#### Return type
+#### Return type : ``
+
+### `next()`
 
 
+#### Return type : ``
 
-### next()
-
-
-#### Return type
+### `key()`
 
 
+#### Return type : ``
 
-### key()
-
-
-#### Return type
+### `valid()`
 
 
+#### Return type : ``
 
-### valid()
-
-
-#### Return type
+### `rewind()`
 
 
+#### Return type : ``
 
-### rewind()
-
-
-#### Return type
+### `pop()`
 
 
+#### Return type : `mixed`
 
-### pop()
-
-
-#### Return type
-
-mixed
-
-### push()
+### `push()`
 
 
 #### Parameters
 
-* mixed $value = ""
+* `mixed $value = ""`
 
-#### Return type
-
-int
+#### Return type : `int`
 
 

@@ -24,12 +24,12 @@ Static utilities to control filesystem.
 
 * [chmod](#chmod)() : Sets a file's permissions.
 
-* [read](#read)() : Reads from a file.    
+* [read](#read)() : Reads from a file.
 Returns null if the file doesn't exist.
 
 * [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
 
-* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.    
+* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
 
 * [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
@@ -59,12 +59,12 @@ Returns null if no '.' is found.
 
 * [chmod](#chmod)() : Sets a file's permissions.
 
-* [read](#read)() : Reads from a file.    
+* [read](#read)() : Reads from a file.
 Returns null if the file doesn't exist.
 
 * [hasPermission](#hasPermission)() : Returns true if the file as the exact specified permissions.
 
-* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.    
+* [getExtension](#getExtension)() : Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
 
 * [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
@@ -74,350 +74,292 @@ Returns null if no '.' is found.
 
 ## Static methods
 
-### isDir()
+### `isDir()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### deleteIfExists()
+### `deleteIfExists()`
 Deletes a file if it exists. Do nothing otherwise.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### readable()
+### `readable()`
 
 
 #### Parameters
 
-* string $filename
+* `string $filename`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### writable()
+### `writable()`
 
 
 #### Parameters
 
-* string $filename
+* `string $filename`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### exists()
+### `exists()`
 Returns if a file exists.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### appendIfExists()
+### `appendIfExists()`
 Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Parameters
 
-* string $name
-* string $data
+* `string $name`
+* `string $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### write()
+### `write()`
 Writes in a file.
 
 #### Parameters
 
-* string $name
-* string $data
-* bool $append = false
+* `string $name`
+* `string $data`
+* `bool $append = false`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### chown()
+### `chown()`
 Sets owner (and group) of a file.
 
 #### Parameters
 
-* string $name
-* string $user
-* ?string $group = null
+* `string $name`
+* `string $user`
+* `?string $group = null`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### chmod()
+### `chmod()`
 Sets a file's permissions.
 
 #### Parameters
 
-* string $name
-* int $permissions
+* `string $name`
+* `int $permissions`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### read()
-Reads from a file.    
+### `read()`
+Reads from a file.
 Returns null if the file doesn't exist.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### hasPermission()
+### `hasPermission()`
 Returns true if the file as the exact specified permissions.
 
 #### Parameters
 
-* string $name
-* int $permission
+* `string $name`
+* `int $permission`
 
-#### Return type
+#### Return type : `?bool`
 
-?bool
-
-### getExtension()
-Returns the last part of a (*.{ext}) string.    
+### `getExtension()`
+Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
 
 #### Parameters
 
-* string $filename
+* `string $filename`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### permissions()
+### `permissions()`
 Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `int|false|null`
 
-int|false|null
-
-### permissionsString()
+### `permissionsString()`
 Returns a permissions string like in a `ls -la` command.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### permissionsStringFor()
+### `permissionsStringFor()`
 
 
 #### Parameters
 
-* int $permission
-* int $read
-* int $write
-* int $exec
-* int $special
-* string $special_exec
-* string $special_notExec
+* `int $permission`
+* `int $read`
+* `int $write`
+* `int $exec`
+* `int $special`
+* `string $special_exec`
+* `string $special_notExec`
 
-#### Return type
-
-string
+#### Return type : `string`
 
 
 ## Public methods
 
-### isDir()
+### `isDir()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### deleteIfExists()
+### `deleteIfExists()`
 Deletes a file if it exists. Do nothing otherwise.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### readable()
+### `readable()`
 
 
 #### Parameters
 
-* string $filename
+* `string $filename`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### writable()
+### `writable()`
 
 
 #### Parameters
 
-* string $filename
+* `string $filename`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### exists()
+### `exists()`
 Returns if a file exists.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### appendIfExists()
+### `appendIfExists()`
 Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Parameters
 
-* string $name
-* string $data
+* `string $name`
+* `string $data`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### write()
+### `write()`
 Writes in a file.
 
 #### Parameters
 
-* string $name
-* string $data
-* bool $append = false
+* `string $name`
+* `string $data`
+* `bool $append = false`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### chown()
+### `chown()`
 Sets owner (and group) of a file.
 
 #### Parameters
 
-* string $name
-* string $user
-* ?string $group = null
+* `string $name`
+* `string $user`
+* `?string $group = null`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### chmod()
+### `chmod()`
 Sets a file's permissions.
 
 #### Parameters
 
-* string $name
-* int $permissions
+* `string $name`
+* `int $permissions`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### read()
-Reads from a file.    
+### `read()`
+Reads from a file.
 Returns null if the file doesn't exist.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### hasPermission()
+### `hasPermission()`
 Returns true if the file as the exact specified permissions.
 
 #### Parameters
 
-* string $name
-* int $permission
+* `string $name`
+* `int $permission`
 
-#### Return type
+#### Return type : `?bool`
 
-?bool
-
-### getExtension()
-Returns the last part of a (*.{ext}) string.    
+### `getExtension()`
+Returns the last part of a (*.{ext}) string.
 Returns null if no '.' is found.
 
 #### Parameters
 
-* string $filename
+* `string $filename`
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### permissions()
+### `permissions()`
 Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `int|false|null`
 
-int|false|null
-
-### permissionsString()
+### `permissionsString()`
 Returns a permissions string like in a `ls -la` command.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
-
-?string
+#### Return type : `?string`
 
 

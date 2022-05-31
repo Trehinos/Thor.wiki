@@ -11,15 +11,13 @@
 
 ## Public methods
 
-### hasPermission()
+### `hasPermission()`
 
 
 #### Parameters
 
-* string $permission
+* `string $permission`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 

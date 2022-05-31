@@ -2,14 +2,13 @@
 
 **Namesepace** : `Thor\Framework\Factories\Configurations`
 
-This class loads configuration files from thor/res/{static/config}/*yml files    
+This class loads configuration files from thor/res/{static/config}/*yml files
 and keep their in memory accessible statically.
 
 ## Static methods
 
-* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.    
-    
-If no filename is given, loads all daemons configurations.
+* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.  
+  If no filename is given, loads all daemons configurations.
 
 * [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
 
@@ -22,9 +21,8 @@ If no filename is given, loads all daemons configurations.
 
 ## Public methods
 
-* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.    
-    
-If no filename is given, loads all daemons configurations.
+* [getDaemonsConfig](#getDaemonsConfig)() : Gets the configuration of a daemon.  
+  If no filename is given, loads all daemons configurations.
 
 * [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
 
@@ -37,89 +35,67 @@ If no filename is given, loads all daemons configurations.
 
 ## Static methods
 
-### getDaemonsConfig()
-Gets the configuration of a daemon.    
-    
-If no filename is given, loads all daemons configurations.
+### `getDaemonsConfig()`
+Gets the configuration of a daemon.  
+  If no filename is given, loads all daemons configurations.
 
 #### Parameters
 
-* ?string $fileName = null
+* `?string $fileName = null`
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getWebConfiguration()
+### `getWebConfiguration()`
 Loads the configuration for Web context (index.php entry point).
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getHttpConfiguration()
+### `getHttpConfiguration()`
 Loads the configuration for Http context (api.php entry point).
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getBaseConfiguration()
+### `getBaseConfiguration()`
 
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getConsoleConfiguration()
+### `getConsoleConfiguration()`
 Loads the configuration for Console context (thor.php entry point).
 
-#### Return type
-
-Thor\Configuration\Configuration
+#### Return type : `Thor\Configuration\Configuration`
 
 
 ## Public methods
 
-### getDaemonsConfig()
-Gets the configuration of a daemon.    
-    
-If no filename is given, loads all daemons configurations.
+### `getDaemonsConfig()`
+Gets the configuration of a daemon.  
+  If no filename is given, loads all daemons configurations.
 
 #### Parameters
 
-* ?string $fileName = null
+* `?string $fileName = null`
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getWebConfiguration()
+### `getWebConfiguration()`
 Loads the configuration for Web context (index.php entry point).
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getHttpConfiguration()
+### `getHttpConfiguration()`
 Loads the configuration for Http context (api.php entry point).
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getBaseConfiguration()
+### `getBaseConfiguration()`
 
 
-#### Return type
+#### Return type : `Thor\Configuration\Configuration`
 
-Thor\Configuration\Configuration
-
-### getConsoleConfiguration()
+### `getConsoleConfiguration()`
 Loads the configuration for Console context (thor.php entry point).
 
-#### Return type
-
-Thor\Configuration\Configuration
+#### Return type : `Thor\Configuration\Configuration`
 
 

@@ -2,9 +2,8 @@
 
 **Namesepace** : `Thor\Web\WebServer`
 
-Handles a ServerRequestInterface and send a ResponseInterface.    
-    
-In comparison with an HttpServer, this server handles a Twig Environment.
+Handles a ServerRequestInterface and send a ResponseInterface.  
+  In comparison with an HttpServer, this server handles a Twig Environment.
 
 ## Public methods
 
@@ -18,13 +17,11 @@ In comparison with an HttpServer, this server handles a Twig Environment.
 
 * [getRouter](#getRouter)() : Gets the router of this server.
 
-* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.    
-    
-If no PdoHandler is found, returns `null`.
+* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.  
+  If no PdoHandler is found, returns `null`.
 
-* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.    
-    
-If no PdoHandler is found, returns `null`.
+* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection.  
+  If no PdoHandler is found, returns `null`.
 
 * [getPdos](#getPdos)() : Gets the PdoCollection.
 
@@ -48,166 +45,134 @@ If no PdoHandler is found, returns `null`.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Http\Routing\Router $router
-* ?Thor\Security\SecurityInterface $security
-* Thor\Database\PdoExtension\PdoCollection $pdoCollection
-* Thor\Configuration\Configuration $language
-* ?Twig\Environment $twig = null
+* `Thor\Http\Routing\Router $router`
+* `?Thor\Security\SecurityInterface $security`
+* `Thor\Database\PdoExtension\PdoCollection $pdoCollection`
+* `Thor\Configuration\Configuration $language`
+* `?Twig\Environment $twig = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getTwig()
+### `getTwig()`
 Gets the Twig Environment of the server.
 
-#### Return type
+#### Return type : `Twig\Environment`
 
-Twig\Environment
-
-### getRequest()
+### `getRequest()`
 Gets the served request.
 
-#### Return type
+#### Return type : `?Thor\Http\Request\ServerRequestInterface`
 
-?Thor\Http\Request\ServerRequestInterface
-
-### handle()
+### `handle()`
 
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $request
+* `Thor\Http\Request\ServerRequestInterface $request`
 
-#### Return type
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
-Thor\Http\Response\ResponseInterface
-
-### getRouter()
+### `getRouter()`
 Gets the router of this server.
 
-#### Return type
+#### Return type : `Thor\Http\Routing\Router`
 
-Thor\Http\Routing\Router
-
-### getRequester()
-Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.    
-    
-If no PdoHandler is found, returns `null`.
+### `getRequester()`
+Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.  
+  If no PdoHandler is found, returns `null`.
 
 #### Parameters
 
-* string $name = "default"
+* `string $name = "default"`
 
-#### Return type
+#### Return type : `?Thor\Database\PdoExtension\PdoRequester`
 
-?Thor\Database\PdoExtension\PdoRequester
-
-### getHandler()
-Gets the handler from $name in this server's PdoCollection.    
-    
-If no PdoHandler is found, returns `null`.
+### `getHandler()`
+Gets the handler from $name in this server's PdoCollection.  
+  If no PdoHandler is found, returns `null`.
 
 #### Parameters
 
-* string $name = "default"
+* `string $name = "default"`
 
-#### Return type
+#### Return type : `?Thor\Database\PdoExtension\PdoHandler`
 
-?Thor\Database\PdoExtension\PdoHandler
-
-### getPdos()
+### `getPdos()`
 Gets the PdoCollection.
 
-#### Return type
+#### Return type : `Thor\Database\PdoExtension\PdoCollection`
 
-Thor\Database\PdoExtension\PdoCollection
-
-### setSecurity()
+### `setSecurity()`
 Sets the security context of the server.
 
 #### Parameters
 
-* ?Thor\Security\SecurityInterface $security
+* `?Thor\Security\SecurityInterface $security`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getSecurity()
+### `getSecurity()`
 Returns the security context of the server.
 
-#### Return type
+#### Return type : `?Thor\Security\SecurityInterface`
 
-?Thor\Security\SecurityInterface
-
-### getLanguage()
+### `getLanguage()`
 Gets the dictionary of the server.
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### redirect()
+### `redirect()`
 Returns a redirect Response depending on the routeName.
 
 #### Parameters
 
-* string $routeName
-* array $params = []
-* array $query = []
-* Thor\Http\Response\HttpStatus $status = (...)
+* `string $routeName`
+* `array $params = []`
+* `array $query = []`
+* `Thor\Http\Response\HttpStatus $status = (...)`
 
-#### Return type
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
-Thor\Http\Response\ResponseInterface
-
-### redirectTo()
+### `redirectTo()`
 Returns a redirect Response to the specified Uri.
 
 #### Parameters
 
-* Thor\Http\UriInterface $uri
-* Thor\Http\Response\HttpStatus $status = (...)
+* `Thor\Http\UriInterface $uri`
+* `Thor\Http\Response\HttpStatus $status = (...)`
 
-#### Return type
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
-Thor\Http\Response\ResponseInterface
-
-### generateUrl()
+### `generateUrl()`
 Generates an Uri from the routeName.
 
 #### Parameters
 
-* string $routeName
-* array $params = []
-* array $query = []
+* `string $routeName`
+* `array $params = []`
+* `array $query = []`
 
-#### Return type
-
-Thor\Http\UriInterface
+#### Return type : `Thor\Http\UriInterface`
 
 
 ## Protected methods
 
-### route()
+### `route()`
 
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $request
+* `Thor\Http\Request\ServerRequestInterface $request`
 
-#### Return type
-
-Thor\Http\Routing\Route|false|null
+#### Return type : `Thor\Http\Routing\Route|false|null`
 
 
 ## Public properties
 
-### twig:?Twig\Environment
+### `twig:?Twig\Environment`
 

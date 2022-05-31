@@ -17,40 +17,32 @@
 
 ## Public methods
 
-### phpType()
+### `phpType()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### sqlType()
+### `sqlType()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### toPhpValue()
+### `toPhpValue()`
 
 
 #### Parameters
 
-* mixed $sqlValue
+* `mixed $sqlValue`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### toSqlValue()
+### `toSqlValue()`
 
 
 #### Parameters
 
-* mixed $phpValue
+* `mixed $phpValue`
 
-#### Return type
-
-mixed
+#### Return type : `mixed`
 
 

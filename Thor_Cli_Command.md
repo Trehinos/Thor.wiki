@@ -2,9 +2,8 @@
 
 **Namesepace** : `Thor\Cli\Command`
 
-Base class for any Thor command.    
-    
-The command MUST extends this class and be defined in ``thor/res/static/commands.yml`.
+Base class for any Thor command.  
+  The command MUST extends this class and be defined in ``thor/res/static/commands.yml`.
 
 ## Static methods
 
@@ -23,118 +22,98 @@ The command MUST extends this class and be defined in ``thor/res/static/commands
 
 * [error](#error)() : Displays an error and stops the execution of the program.
 
-* [usage](#usage)() : Display this command's usage.    
-    
-Uses CliKernel->displayCommandUsage().
+* [usage](#usage)() : Display this command's usage.  
+  Uses CliKernel->displayCommandUsage().
 
-* [help](#help)() : Display this command's help.    
-    
-Uses CliKernel->displayCommandDescription().
+* [help](#help)() : Display this command's help.  
+  Uses CliKernel->displayCommandDescription().
 
 
 ## Static methods
 
-### getArgs()
+### `getArgs()`
 Get arguments of this command with values from the command line.
 
 #### Parameters
 
-* array $argumentsFromCommandLine
-* array $argsSpec
+* `array $argumentsFromCommandLine`
+* `array $argsSpec`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 Construct a new Command in a CliKernel.
 
 #### Parameters
 
-* string $name
-* array $args
-* Thor\Cli\CliKernel $cli
+* `string $name`
+* `array $args`
+* `Thor\Cli\CliKernel $cli`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getArgs()
+### `getArgs()`
 Get arguments of this command with values from the command line.
 
 #### Parameters
 
-* array $argumentsFromCommandLine
-* array $argsSpec
+* `array $argumentsFromCommandLine`
+* `array $argsSpec`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### set()
+### `set()`
 Set an argument of this command.
 
 #### Parameters
 
-* string $arg
-* string|bool $value = true
+* `string $arg`
+* `string|bool $value = true`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### get()
+### `get()`
 Get an argument of this command.
 
 #### Parameters
 
-* string $arg
+* `string $arg`
 
-#### Return type
+#### Return type : `string|bool|null`
 
-string|bool|null
-
-### error()
+### `error()`
 Displays an error and stops the execution of the program.
 
 #### Parameters
 
-* string $title
-* string $message
-* bool $displayUsage = false
-* bool $displayHelp = false
+* `string $title`
+* `string $message`
+* `bool $displayUsage = false`
+* `bool $displayHelp = false`
 
-#### Return type
+#### Return type : `never`
 
-never
-
-### usage()
-Display this command's usage.    
-    
-Uses CliKernel->displayCommandUsage().
+### `usage()`
+Display this command's usage.  
+  Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
-* ?string $name = null
+* `?string $name = null`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### help()
-Display this command's help.    
-    
-Uses CliKernel->displayCommandDescription().
+### `help()`
+Display this command's help.  
+  Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 
-* ?string $name = null
+* `?string $name = null`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

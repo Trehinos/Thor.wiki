@@ -2,11 +2,9 @@
 
 **Namesepace** : `Thor\Structures\Container`
 
-This is NOT the PSR's interface of Container.    
-    
-This file defines a container & composite implementation.    
-    
-A composite can contains Items and other composites (as a composite IS an item).
+This is NOT the PSR's interface of Container.  
+  This file defines a container & composite implementation.  
+  A composite can contains Items and other composites (as a composite IS an item).
 
 ## Public methods
 
@@ -31,98 +29,80 @@ A composite can contains Items and other composites (as a composite IS an item).
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $key
-* Thor\Structures\Collection\Collection $data = (...)
+* `string $key`
+* `Thor\Structures\Collection\Collection $data = (...)`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getValue()
+### `getValue()`
 Gets the container items.
 
-#### Return type
+#### Return type : `Thor\Structures\Collection\Collection`
 
-Thor\Structures\Collection\Collection
-
-### setItem()
+### `setItem()`
 
 
 #### Parameters
 
-* Thor\Structures\ItemInterface $child
+* `Thor\Structures\ItemInterface $child`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getItem()
+### `getItem()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `?Thor\Structures\ItemInterface`
 
-?Thor\Structures\ItemInterface
-
-### hasItem()
+### `hasItem()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### eachItem()
+### `eachItem()`
 
 
 #### Parameters
 
-* callable $operation
-* ?array $keys = null
+* `callable $operation`
+* `?array $keys = null`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### copyInto()
+### `copyInto()`
 
 
 #### Parameters
 
-* Thor\Structures\ContainerInterface $container
-* ?array $keys = null
+* `Thor\Structures\ContainerInterface $container`
+* `?array $keys = null`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### removeItem()
+### `removeItem()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getKey()
+### `getKey()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

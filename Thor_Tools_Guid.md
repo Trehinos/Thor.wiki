@@ -28,83 +28,67 @@
 
 ## Static methods
 
-### hex()
+### `hex()`
 
 
 #### Parameters
 
-* int $size = 16
+* `int $size = 16`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### base64()
+### `base64()`
 
 
 #### Parameters
 
-* int $size = 16
+* `int $size = 16`
 
-#### Return type
-
-string
+#### Return type : `string`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* int $size = 16
+* `int $size = 16`
 
-#### Return type
+#### Return type : ``
 
-
-
-### get()
+### `get()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### __toString()
+### `__toString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getBase64()
+### `getBase64()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### hex()
+### `hex()`
 
 
 #### Parameters
 
-* int $size = 16
+* `int $size = 16`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### base64()
+### `base64()`
 
 
 #### Parameters
 
-* int $size = 16
+* `int $size = 16`
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

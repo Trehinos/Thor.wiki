@@ -13,24 +13,20 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $text = ""
-* int $size = 10
-* int $direction = 1
+* `string $text = ""`
+* `int $size = 10`
+* `int $direction = 1`
 
-#### Return type
+#### Return type : ``
 
-
-
-### __toString()
+### `__toString()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

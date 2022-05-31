@@ -13,22 +13,18 @@
 
 ## Public methods
 
-### dequeue()
+### `dequeue()`
 
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### queue()
+### `queue()`
 
 
 #### Parameters
 
-* mixed $value
+* `mixed $value`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

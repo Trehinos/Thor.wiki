@@ -17,51 +17,43 @@
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Http\Client\CurlClient $curl
-* string $baseUrl
+* `Thor\Http\Client\CurlClient $curl`
+* `string $baseUrl`
 
-#### Return type
+#### Return type : ``
 
-
-
-### operation()
+### `operation()`
 
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod $method
-* string $operation
-* array $queryParameters = []
-* array|string|null $data = null
-* Thor\Web\Headers $headers = (...)
-* bool $isJson = true
-* bool $isAuthenticated = false
+* `Thor\Http\Request\HttpMethod $method`
+* `string $operation`
+* `array $queryParameters = []`
+* `array|string|null $data = null`
+* `Thor\Web\Headers $headers = (...)`
+* `bool $isJson = true`
+* `bool $isAuthenticated = false`
 
-#### Return type
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
-Thor\Http\Response\ResponseInterface
-
-### getAuthenticationToken()
+### `getAuthenticationToken()`
 
 
-#### Return type
+#### Return type : `?string`
 
-?string
-
-### sendRequest()
+### `sendRequest()`
 
 
 #### Parameters
 
-* Thor\Http\Request\RequestInterface $request
+* `Thor\Http\Request\RequestInterface $request`
 
-#### Return type
-
-Thor\Http\Response\ResponseInterface
+#### Return type : `Thor\Http\Response\ResponseInterface`
 
 

@@ -2,12 +2,12 @@
 
 **Namesepace** : `Thor\Framework\Commands\CoreCommand`
 
-This Command class Contains main commands of Thor-Api commands :    
-- clear/cache    
-- clear/logs    
-- core/setup    
-- core/update    
-- route/set    
+This Command class Contains main commands of Thor-Api commands :
+- clear/cache
+- clear/logs
+- core/setup
+- core/update
+- route/set
 - route/list
 
 ## Static methods
@@ -43,174 +43,138 @@ This Command class Contains main commands of Thor-Api commands :
 
 * [error](#error)() : Displays an error and stops the execution of the program.
 
-* [usage](#usage)() : Display this command's usage.    
-    
-Uses CliKernel->displayCommandUsage().
+* [usage](#usage)() : Display this command's usage.  
+  Uses CliKernel->displayCommandUsage().
 
-* [help](#help)() : Display this command's help.    
-    
-Uses CliKernel->displayCommandDescription().
+* [help](#help)() : Display this command's help.  
+  Uses CliKernel->displayCommandDescription().
 
 
 ## Static methods
 
-### loadDaemons()
+### `loadDaemons()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getArgs()
+### `getArgs()`
 Get arguments of this command with values from the command line.
 
 #### Parameters
 
-* array $argumentsFromCommandLine
-* array $argsSpec
+* `array $argumentsFromCommandLine`
+* `array $argsSpec`
 
-#### Return type
-
-array
+#### Return type : `array`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $command
-* array $args
-* Thor\Cli\CliKernel $kernel
+* `string $command`
+* `array $args`
+* `Thor\Cli\CliKernel $kernel`
 
-#### Return type
+#### Return type : ``
 
-
-
-### routeSet()
+### `routeSet()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setEnv()
+### `setEnv()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### setup()
+### `setup()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### routeList()
+### `routeList()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### clearCache()
+### `clearCache()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### clearLogs()
+### `clearLogs()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### update()
+### `update()`
 
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getArgs()
+### `getArgs()`
 Get arguments of this command with values from the command line.
 
 #### Parameters
 
-* array $argumentsFromCommandLine
-* array $argsSpec
+* `array $argumentsFromCommandLine`
+* `array $argsSpec`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### set()
+### `set()`
 Set an argument of this command.
 
 #### Parameters
 
-* string $arg
-* string|bool $value = true
+* `string $arg`
+* `string|bool $value = true`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### get()
+### `get()`
 Get an argument of this command.
 
 #### Parameters
 
-* string $arg
+* `string $arg`
 
-#### Return type
+#### Return type : `string|bool|null`
 
-string|bool|null
-
-### error()
+### `error()`
 Displays an error and stops the execution of the program.
 
 #### Parameters
 
-* string $title
-* string $message
-* bool $displayUsage = false
-* bool $displayHelp = false
+* `string $title`
+* `string $message`
+* `bool $displayUsage = false`
+* `bool $displayHelp = false`
 
-#### Return type
+#### Return type : `never`
 
-never
-
-### usage()
-Display this command's usage.    
-    
-Uses CliKernel->displayCommandUsage().
+### `usage()`
+Display this command's usage.  
+  Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
-* ?string $name = null
+* `?string $name = null`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### help()
-Display this command's help.    
-    
-Uses CliKernel->displayCommandDescription().
+### `help()`
+Display this command's help.  
+  Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 
-* ?string $name = null
+* `?string $name = null`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

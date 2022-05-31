@@ -23,66 +23,52 @@ Default HTTP security context.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoRequester $requester
-* array $firewalls = []
+* `Thor\Database\PdoExtension\PdoRequester $requester`
+* `array $firewalls = []`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getFirewalls()
+### `getFirewalls()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### addFirewall()
+### `addFirewall()`
 
 
 #### Parameters
 
-* Thor\Security\Firewall $firewall
+* `Thor\Security\Firewall $firewall`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getAuthenticator()
+### `getAuthenticator()`
 
 
-#### Return type
+#### Return type : `Thor\Security\Authentication\AuthenticatorInterface`
 
-Thor\Security\Authentication\AuthenticatorInterface
-
-### getProvider()
+### `getProvider()`
 
 
-#### Return type
+#### Return type : `Thor\Security\Identity\ProviderInterface`
 
-Thor\Security\Identity\ProviderInterface
-
-### getCurrentIdentity()
+### `getCurrentIdentity()`
 
 
-#### Return type
+#### Return type : `?Thor\Security\Identity\IdentityInterface`
 
-?Thor\Security\Identity\IdentityInterface
-
-### protect()
+### `protect()`
 
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface $request
+* `Thor\Http\Request\ServerRequestInterface $request`
 
-#### Return type
-
-?Thor\Http\Response\ResponseInterface
+#### Return type : `?Thor\Http\Response\ResponseInterface`
 
 

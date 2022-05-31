@@ -2,17 +2,15 @@
 
 **Namesepace** : `Thor\Http\Client\RequestExceptionInterface`
 
-Exception for when a request failed.    
-    
-Examples:    
-- Request is invalid (e.g. method is missing)    
+Exception for when a request failed.  
+  Examples:
+- Request is invalid (e.g. method is missing)
 - Runtime request errors (e.g. the body stream is not seekable)
 
 ## Public methods
 
-* [getRequest](#getRequest)() : Returns the request.    
-    
-The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
+* [getRequest](#getRequest)() : Returns the request.  
+  The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 * [getMessage](#getMessage)() : 
 
@@ -33,69 +31,50 @@ The request object MAY be a different object from the one passed to ClientInterf
 
 ## Public methods
 
-### getRequest()
-Returns the request.    
-    
-The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
+### `getRequest()`
+Returns the request.  
+  The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
-#### Return type
+#### Return type : `Thor\Http\Request\RequestInterface`
 
-Thor\Http\Request\RequestInterface
-
-### getMessage()
+### `getMessage()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getCode()
+### `getCode()`
 
 
-#### Return type
+#### Return type : ``
+
+### `getFile()`
 
 
+#### Return type : `string`
 
-### getFile()
-
-
-#### Return type
-
-string
-
-### getLine()
+### `getLine()`
 
 
-#### Return type
+#### Return type : `int`
 
-int
-
-### getTrace()
+### `getTrace()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getPrevious()
+### `getPrevious()`
 
 
-#### Return type
+#### Return type : `?Throwable`
 
-?Throwable
-
-### getTraceAsString()
+### `getTraceAsString()`
 
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### __toString()
+### `__toString()`
 
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

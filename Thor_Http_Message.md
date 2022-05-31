@@ -33,128 +33,104 @@ Default base implementation of MessageInterface.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Http\ProtocolVersion $version
-* array $headers
-* Thor\Stream\StreamInterface $body
+* `Thor\Http\ProtocolVersion $version`
+* `array $headers`
+* `Thor\Stream\StreamInterface $body`
 
-#### Return type
+#### Return type : ``
 
-
-
-### getProtocolVersion()
+### `getProtocolVersion()`
 
 
-#### Return type
+#### Return type : `Thor\Http\ProtocolVersion`
 
-Thor\Http\ProtocolVersion
-
-### withProtocolVersion()
+### `withProtocolVersion()`
 
 
 #### Parameters
 
-* Thor\Http\ProtocolVersion $version
+* `Thor\Http\ProtocolVersion $version`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getHeaders()
+### `getHeaders()`
 
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### getHeaderLine()
+### `getHeaderLine()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getHeader()
+### `getHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### hasHeader()
+### `hasHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### withHeader()
+### `withHeader()`
 
 
 #### Parameters
 
-* string $name
-* array|string $value
+* `string $name`
+* `array|string $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withAddedHeader()
+### `withAddedHeader()`
 
 
 #### Parameters
 
-* string $name
-* array|string $value
+* `string $name`
+* `array|string $value`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### withoutHeader()
+### `withoutHeader()`
 
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
+#### Return type : `static`
 
-static
-
-### getBody()
+### `getBody()`
 
 
-#### Return type
+#### Return type : `Thor\Stream\StreamInterface`
 
-Thor\Stream\StreamInterface
-
-### withBody()
+### `withBody()`
 
 
 #### Parameters
 
-* Thor\Stream\StreamInterface $body
+* `Thor\Stream\StreamInterface $body`
 
-#### Return type
-
-static
+#### Return type : `static`
 
 

@@ -36,128 +36,104 @@
 
 ## Static methods
 
-### create()
+### `create()`
 
 
 #### Parameters
 
-* array $headers = []
+* `array $headers = []`
 
-#### Return type
-
-self
+#### Return type : `self`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
-#### Return type
+#### Return type : ``
 
-
-
-### create()
-
-
-#### Parameters
-
-* array $headers = []
-
-#### Return type
-
-self
-
-### clear()
-
-
-#### Return type
-
-self
-
-### get()
-
-
-#### Return type
-
-array
-
-### host()
+### `create()`
 
 
 #### Parameters
 
-* string $host
+* `array $headers = []`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### merge()
+### `clear()`
 
 
-#### Parameters
+#### Return type : `self`
 
-* array $headersToAdd
+### `get()`
 
-#### Return type
 
-self
+#### Return type : `array`
 
-### date()
+### `host()`
 
 
 #### Parameters
 
-* DateTimeInterface $dateTime = (...)
+* `string $host`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### userAgent()
+### `merge()`
 
 
 #### Parameters
 
-* string $userAgent
+* `array $headersToAdd`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### contentType()
+### `date()`
 
 
 #### Parameters
 
-* string $mimeType
+* `DateTimeInterface $dateTime = (...)`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### contentLength()
+### `userAgent()`
 
 
 #### Parameters
 
-* int $length
+* `string $userAgent`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### authorization()
+### `contentType()`
 
 
 #### Parameters
 
-* string $type
-* array $data
+* `string $mimeType`
 
-#### Return type
+#### Return type : `self`
 
-self
+### `contentLength()`
+
+
+#### Parameters
+
+* `int $length`
+
+#### Return type : `self`
+
+### `authorization()`
+
+
+#### Parameters
+
+* `string $type`
+* `array $data`
+
+#### Return type : `self`
 
 

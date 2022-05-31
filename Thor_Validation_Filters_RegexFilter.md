@@ -13,26 +13,22 @@ Filters strings corresponding a regular expression.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $regExp = ".*"
+* `string $regExp = ".*"`
 
-#### Return type
+#### Return type : ``
 
-
-
-### filter()
+### `filter()`
 
 
 #### Parameters
 
-* mixed $value
+* `mixed $value`
 
-#### Return type
-
-array|string|null
+#### Return type : `array|string|null`
 
 

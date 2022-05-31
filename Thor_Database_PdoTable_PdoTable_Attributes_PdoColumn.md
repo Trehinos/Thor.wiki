@@ -2,7 +2,7 @@
 
 **Namesepace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn`
 
-Describe a PdoColumn attribute. Use this attribute on a PdoRowInterface implementor    
+Describe a PdoColumn attribute. Use this attribute on a PdoRowInterface implementor
 to specify a column from which read and which to write data in the database.
 
 ## Public methods
@@ -26,75 +26,59 @@ to specify a column from which read and which to write data in the database.
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* string $name
-* Thor\Database\PdoTable\TableType\TableTypeInterface $type
-* bool $nullable = true
-* mixed $defaultValue = null
+* `string $name`
+* `Thor\Database\PdoTable\TableType\TableTypeInterface $type`
+* `bool $nullable = true`
+* `mixed $defaultValue = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### toPhp()
+### `toPhp()`
 Transforms the $sqlValue to a PHP value with this object callable.
 
 #### Parameters
 
-* mixed $sqlValue
+* `mixed $sqlValue`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### toSql()
+### `toSql()`
 Transforms the $phpValue to an SQL value with this object callable.
 
 #### Parameters
 
-* mixed $phpValue
+* `mixed $phpValue`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### getPhpType()
+### `getPhpType()`
 Gets the defined PHP type.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### isNullable()
+### `isNullable()`
 Returns true if this column is nullable.
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### getDefault()
+### `getDefault()`
 The default value of this column.
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### getName()
+### `getName()`
 Gets the name of the SQL column.
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### getSqlType()
+### `getSqlType()`
 Gets the defined SQL type.
 
-#### Return type
-
-string
+#### Return type : `string`
 
 

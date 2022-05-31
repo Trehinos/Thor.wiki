@@ -2,7 +2,7 @@
 
 **Namesepace** : `Thor\Debug\Logger`
 
-Logger class for Thor.    
+Logger class for Thor.
 Provides a static context to have a unique global Logger object.
 
 ## Static methods
@@ -11,7 +11,7 @@ Provides a static context to have a unique global Logger object.
 
 * [getLogLevel](#getLogLevel)() : 
 
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.    
+* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
 * [write](#write)() : Writes a message with the static Logger.
@@ -29,7 +29,7 @@ The details are written with the LogLevel::DEBUG level.
 
 * [getLogLevel](#getLogLevel)() : 
 
-* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.    
+* [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
 * [write](#write)() : Writes a message with the static Logger.
@@ -59,274 +59,230 @@ The details are written with the LogLevel::DEBUG level.
 
 ## Static methods
 
-### setDefaultLogger()
+### `setDefaultLogger()`
 Sets the static Logger.
 
 #### Parameters
 
-* Thor\Debug\LogLevel $level = (...)
-* string $basePath = "/home/seb/thor2/thor/Debug/../"
-* string $dateFormat = "Y-m-d H:i:s.v"
+* `Thor\Debug\LogLevel $level = (...)`
+* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $dateFormat = "Y-m-d H:i:s.v"`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### getLogLevel()
+### `getLogLevel()`
 
 
-#### Return type
+#### Return type : `Thor\Debug\LogLevel`
 
-Thor\Debug\LogLevel
-
-### logThrowable()
-Logs a Throwable : the message is written with an LogLevel::ERROR level.    
+### `logThrowable()`
+Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
 #### Parameters
 
-* Throwable $e
+* `Throwable $e`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### write()
+### `write()`
 Writes a message with the static Logger.
 
 #### Parameters
 
-* Stringable|string $message
-* Thor\Debug\LogLevel $level = (...)
-* array $context = []
-* bool $print = false
+* `Stringable|string $message`
+* `Thor\Debug\LogLevel $level = (...)`
+* `array $context = []`
+* `bool $print = false`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### get()
+### `get()`
 Gets the current static Logger.
 
 #### Parameters
 
-* Thor\Debug\LogLevel $level = (...)
-* string $basePath = "/home/seb/thor2/thor/Debug/../"
-* string $dateFormat = "Y-m-d H:i:s.v"
+* `Thor\Debug\LogLevel $level = (...)`
+* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $dateFormat = "Y-m-d H:i:s.v"`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### writeDebug()
+### `writeDebug()`
 Writes data encoded into JSON with the static Logger.
 
 #### Parameters
 
-* string $label
-* mixed $data
-* Thor\Debug\LogLevel $level = (...)
+* `string $label`
+* `mixed $data`
+* `Thor\Debug\LogLevel $level = (...)`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 
 ## Public methods
 
-### __construct()
+### `__construct()`
 
 
 #### Parameters
 
-* Thor\Debug\LogLevel $logLevel = (...)
-* string $basePath = "/home/seb/thor2/thor/Debug/../"
-* string $dateFormat = ""
-* ?string $filename = null
+* `Thor\Debug\LogLevel $logLevel = (...)`
+* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $dateFormat = ""`
+* `?string $filename = null`
 
-#### Return type
+#### Return type : ``
 
-
-
-### setDefaultLogger()
+### `setDefaultLogger()`
 Sets the static Logger.
 
 #### Parameters
 
-* Thor\Debug\LogLevel $level = (...)
-* string $basePath = "/home/seb/thor2/thor/Debug/../"
-* string $dateFormat = "Y-m-d H:i:s.v"
+* `Thor\Debug\LogLevel $level = (...)`
+* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $dateFormat = "Y-m-d H:i:s.v"`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### getLogLevel()
+### `getLogLevel()`
 
 
-#### Return type
+#### Return type : `Thor\Debug\LogLevel`
 
-Thor\Debug\LogLevel
-
-### logThrowable()
-Logs a Throwable : the message is written with an LogLevel::ERROR level.    
+### `logThrowable()`
+Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 
 #### Parameters
 
-* Throwable $e
+* `Throwable $e`
 
-#### Return type
+#### Return type : `string`
 
-string
-
-### write()
+### `write()`
 Writes a message with the static Logger.
 
 #### Parameters
 
-* Stringable|string $message
-* Thor\Debug\LogLevel $level = (...)
-* array $context = []
-* bool $print = false
+* `Stringable|string $message`
+* `Thor\Debug\LogLevel $level = (...)`
+* `array $context = []`
+* `bool $print = false`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### log()
+### `log()`
 
 
 #### Parameters
 
-* Thor\Debug\LogLevel $level
-* Stringable|string $message
-* array $context = []
+* `Thor\Debug\LogLevel $level`
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### get()
+### `get()`
 Gets the current static Logger.
 
 #### Parameters
 
-* Thor\Debug\LogLevel $level = (...)
-* string $basePath = "/home/seb/thor2/thor/Debug/../"
-* string $dateFormat = "Y-m-d H:i:s.v"
+* `Thor\Debug\LogLevel $level = (...)`
+* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $dateFormat = "Y-m-d H:i:s.v"`
 
-#### Return type
+#### Return type : `self`
 
-self
-
-### writeDebug()
+### `writeDebug()`
 Writes data encoded into JSON with the static Logger.
 
 #### Parameters
 
-* string $label
-* mixed $data
-* Thor\Debug\LogLevel $level = (...)
+* `string $label`
+* `mixed $data`
+* `Thor\Debug\LogLevel $level = (...)`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### emergency()
+### `emergency()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### alert()
+### `alert()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### critical()
+### `critical()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### error()
+### `error()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### warning()
+### `warning()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### notice()
+### `notice()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### info()
+### `info()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### debug()
+### `debug()`
 
 
 #### Parameters
 
-* Stringable|string $message
-* array $context = []
+* `Stringable|string $message`
+* `array $context = []`
 
-#### Return type
-
-void
+#### Return type : `void`
 
 

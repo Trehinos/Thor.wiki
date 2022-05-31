@@ -15,34 +15,28 @@
 
 ## Public methods
 
-### setParameter()
+### `setParameter()`
 
 
 #### Parameters
 
-* string $key
-* mixed $value
+* `string $key`
+* `mixed $value`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### getParameter()
+### `getParameter()`
 
 
 #### Parameters
 
-* string $key
+* `string $key`
 
-#### Return type
+#### Return type : `mixed`
 
-mixed
-
-### getParameters()
+### `getParameters()`
 
 
-#### Return type
-
-array
+#### Return type : `array`
 
 

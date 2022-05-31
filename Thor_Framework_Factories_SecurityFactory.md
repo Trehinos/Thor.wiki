@@ -20,57 +20,49 @@ A factory to create the security context and firewalls from configuration.
 
 ## Static methods
 
-### produceSecurity()
+### `produceSecurity()`
 
 
 #### Parameters
 
-* Thor\Http\Server\HttpServer $server
-* Thor\Framework\Configurations\SecurityConfiguration $config
+* `Thor\Http\Server\HttpServer $server`
+* `Thor\Framework\Configurations\SecurityConfiguration $config`
 
-#### Return type
+#### Return type : `?Thor\Security\SecurityInterface`
 
-?Thor\Security\SecurityInterface
-
-### produceFirewall()
+### `produceFirewall()`
 
 
 #### Parameters
 
-* Thor\Security\SecurityInterface $security
-* Thor\Http\Routing\Router $router
-* Thor\Configuration\Configuration $firewallConfig
+* `Thor\Security\SecurityInterface $security`
+* `Thor\Http\Routing\Router $router`
+* `Thor\Configuration\Configuration $firewallConfig`
 
-#### Return type
-
-Thor\Security\Firewall
+#### Return type : `Thor\Security\Firewall`
 
 
 ## Public methods
 
-### produceSecurity()
+### `produceSecurity()`
 
 
 #### Parameters
 
-* Thor\Http\Server\HttpServer $server
-* Thor\Framework\Configurations\SecurityConfiguration $config
+* `Thor\Http\Server\HttpServer $server`
+* `Thor\Framework\Configurations\SecurityConfiguration $config`
 
-#### Return type
+#### Return type : `?Thor\Security\SecurityInterface`
 
-?Thor\Security\SecurityInterface
-
-### produceFirewall()
+### `produceFirewall()`
 
 
 #### Parameters
 
-* Thor\Security\SecurityInterface $security
-* Thor\Http\Routing\Router $router
-* Thor\Configuration\Configuration $firewallConfig
+* `Thor\Security\SecurityInterface $security`
+* `Thor\Http\Routing\Router $router`
+* `Thor\Configuration\Configuration $firewallConfig`
 
-#### Return type
-
-Thor\Security\Firewall
+#### Return type : `Thor\Security\Firewall`
 
 

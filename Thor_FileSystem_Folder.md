@@ -18,9 +18,8 @@ Static utilities to perform operations on folders.
 
 * [fileList](#fileList)() : 
 
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.    
-    
-Returns true if the folder is effectively deleted.
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
+  Returns true if the folder is effectively deleted.
 
 
 ## Public methods
@@ -35,179 +34,150 @@ Returns true if the folder is effectively deleted.
 
 * [fileList](#fileList)() : 
 
-* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.    
-    
-Returns true if the folder is effectively deleted.
+* [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
+  Returns true if the folder is effectively deleted.
 
 
 ## Static methods
 
-### removeTree()
+### `removeTree()`
 Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
 
-* string $path
-* string|false $mask = false
-* bool $removeDirs = true
-* bool $removeFirst = true
-* ?callable $removeCondition = null
+* `string $path`
+* `string|false $mask = false`
+* `bool $removeDirs = true`
+* `bool $removeFirst = true`
+* `?callable $removeCondition = null`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### isSpecial()
+### `isSpecial()`
 
 
 #### Parameters
 
-* string $file
+* `string $file`
 
-#### Return type
+#### Return type : `bool`
 
-bool
-
-### copyTree()
+### `copyTree()`
 Copies the specified path to $dest.
 
 #### Parameters
 
-* string $path
-* string $dest
+* `string $path`
+* `string $dest`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### mapFiles()
+### `mapFiles()`
 Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
 
-* string $path
-* callable $mappedFunction
-* mixed $functionArguments = ""
+* `string $path`
+* `callable $mappedFunction`
+* `mixed $functionArguments = ""`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### createIfNotExists()
+### `createIfNotExists()`
 Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
 
-* string $name
-* int $permissions = 511
-* ?string $user = null
+* `string $name`
+* `int $permissions = 511`
+* `?string $user = null`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### fileList()
+### `fileList()`
 
 
 #### Parameters
 
-* string $path
+* `string $path`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### removeIfEmpty()
-Removes a folder if it is empty.    
-    
-Returns true if the folder is effectively deleted.
+### `removeIfEmpty()`
+Removes a folder if it is empty.  
+  Returns true if the folder is effectively deleted.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 
 ## Public methods
 
-### removeTree()
+### `removeTree()`
 Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
 
 #### Parameters
 
-* string $path
-* string|false $mask = false
-* bool $removeDirs = true
-* bool $removeFirst = true
-* ?callable $removeCondition = null
+* `string $path`
+* `string|false $mask = false`
+* `bool $removeDirs = true`
+* `bool $removeFirst = true`
+* `?callable $removeCondition = null`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### copyTree()
+### `copyTree()`
 Copies the specified path to $dest.
 
 #### Parameters
 
-* string $path
-* string $dest
+* `string $path`
+* `string $dest`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### mapFiles()
+### `mapFiles()`
 Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
 
-* string $path
-* callable $mappedFunction
-* mixed $functionArguments = ""
+* `string $path`
+* `callable $mappedFunction`
+* `mixed $functionArguments = ""`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### createIfNotExists()
+### `createIfNotExists()`
 Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
 
-* string $name
-* int $permissions = 511
-* ?string $user = null
+* `string $name`
+* `int $permissions = 511`
+* `?string $user = null`
 
-#### Return type
+#### Return type : `void`
 
-void
-
-### fileList()
+### `fileList()`
 
 
 #### Parameters
 
-* string $path
+* `string $path`
 
-#### Return type
+#### Return type : `array`
 
-array
-
-### removeIfEmpty()
-Removes a folder if it is empty.    
-    
-Returns true if the folder is effectively deleted.
+### `removeIfEmpty()`
+Removes a folder if it is empty.  
+  Returns true if the folder is effectively deleted.
 
 #### Parameters
 
-* string $name
+* `string $name`
 
-#### Return type
-
-bool
+#### Return type : `bool`
 
 
