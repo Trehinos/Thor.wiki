@@ -21,6 +21,8 @@ Bridge for DataTables and PdoTable...
 * `array $columns = []`
 * `array $formatters = []`
 
+<hr>
+
 ### `process()`
 #### Parameters
 
@@ -28,11 +30,17 @@ Bridge for DataTables and PdoTable...
 
 #### Return type : `string`
 
+<hr>
+
 ### `getDatabase()`
 #### Return type : `DataTables\Database`
 
+<hr>
+
 ### `getColumns()`
 #### Return type : `array`
+
+<hr>
 
 ### `getDataTable()`
 #### Parameters
@@ -40,5 +48,7 @@ Bridge for DataTables and PdoTable...
 * `array $labels = []`
 
 #### Return type : `array`
+
+<hr>
 
 

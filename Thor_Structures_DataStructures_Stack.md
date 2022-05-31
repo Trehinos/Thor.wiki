@@ -12,11 +12,15 @@
 ### `pop()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `push()`
 #### Parameters
 
 * `mixed $value = ""`
 
 #### Return type : `int`
+
+<hr>
 
 

@@ -60,8 +60,11 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `fromFile()`
 Gets the configuration from a file in the resources' folder.
+
 If true, search in the res/static/ folder.
 
 #### Parameters
@@ -71,6 +74,8 @@ If true, search in the res/static/ folder.
 
 #### Return type : `static`
 
+<hr>
+
 ### `loadYml()`
 #### Parameters
 
@@ -78,6 +83,8 @@ If true, search in the res/static/ folder.
 * `bool $staticResource = false`
 
 #### Return type : `array`
+
+<hr>
 
 ### `writeTo()`
 #### Parameters
@@ -87,6 +94,8 @@ If true, search in the res/static/ folder.
 * `bool $staticResource = false`
 
 #### Return type : `bool`
+
+<hr>
 
 
 ## Public methods
@@ -96,32 +105,52 @@ If true, search in the res/static/ folder.
 
 * `?string $thorKernel = null`
 
+<hr>
+
 ### `thorKernel()`
 #### Return type : `?string`
+
+<hr>
 
 ### `appVendor()`
 #### Return type : `string`
 
+<hr>
+
 ### `appName()`
 #### Return type : `string`
+
+<hr>
 
 ### `appVersion()`
 #### Return type : `string`
 
+<hr>
+
 ### `appVersionName()`
 #### Return type : `string`
+
+<hr>
 
 ### `env()`
 #### Return type : `?Thor\Env`
 
+<hr>
+
 ### `lang()`
 #### Return type : `string`
+
+<hr>
 
 ### `timezone()`
 #### Return type : `string`
 
+<hr>
+
 ### `logPath()`
 #### Return type : `string`
+
+<hr>
 
 ### `get()`
 #### Parameters
@@ -130,8 +159,11 @@ If true, search in the res/static/ folder.
 
 #### Return type : `static`
 
+<hr>
+
 ### `fromFile()`
 Gets the configuration from a file in the resources' folder.
+
 If true, search in the res/static/ folder.
 
 #### Parameters
@@ -141,6 +173,8 @@ If true, search in the res/static/ folder.
 
 #### Return type : `static`
 
+<hr>
+
 ### `loadYml()`
 #### Parameters
 
@@ -148,6 +182,8 @@ If true, search in the res/static/ folder.
 * `bool $staticResource = false`
 
 #### Return type : `array`
+
+<hr>
 
 ### `writeTo()`
 #### Parameters
@@ -158,6 +194,8 @@ If true, search in the res/static/ folder.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `merge()`
 #### Parameters
 
@@ -165,15 +203,21 @@ If true, search in the res/static/ folder.
 
 #### Return type : `static`
 
+<hr>
+
 ### `offsetExists()`
 #### Parameters
 
 * `mixed $key`
 
+<hr>
+
 ### `offsetGet()`
 #### Parameters
 
 * `mixed $key`
+
+<hr>
 
 ### `offsetSet()`
 #### Parameters
@@ -181,69 +225,113 @@ If true, search in the res/static/ folder.
 * `mixed $key`
 * `mixed $value`
 
+<hr>
+
 ### `offsetUnset()`
 #### Parameters
 
 * `mixed $key`
+
+<hr>
 
 ### `append()`
 #### Parameters
 
 * `mixed $value`
 
+<hr>
+
 ### `getArrayCopy()`
+<hr>
+
 ### `count()`
+<hr>
+
 ### `getFlags()`
+<hr>
+
 ### `setFlags()`
 #### Parameters
 
 * `int $flags`
+
+<hr>
 
 ### `asort()`
 #### Parameters
 
 * `int $flags = 0`
 
+<hr>
+
 ### `ksort()`
 #### Parameters
 
 * `int $flags = 0`
+
+<hr>
 
 ### `uasort()`
 #### Parameters
 
 * `callable $callback`
 
+<hr>
+
 ### `uksort()`
 #### Parameters
 
 * `callable $callback`
 
+<hr>
+
 ### `natsort()`
+<hr>
+
 ### `natcasesort()`
+<hr>
+
 ### `unserialize()`
 #### Parameters
 
 * `string $data`
 
+<hr>
+
 ### `serialize()`
+<hr>
+
 ### `__serialize()`
+<hr>
+
 ### `__unserialize()`
 #### Parameters
 
 * `array $data`
 
+<hr>
+
 ### `getIterator()`
+<hr>
+
 ### `exchangeArray()`
 #### Parameters
 
 * `object|array $array`
+
+<hr>
 
 ### `setIteratorClass()`
 #### Parameters
 
 * `string $iteratorClass`
 
+<hr>
+
 ### `getIteratorClass()`
+<hr>
+
 ### `__debugInfo()`
+<hr>
+
 

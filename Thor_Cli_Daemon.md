@@ -25,6 +25,7 @@ Describes a Thor Daemon defined in `thor/res/static/daemons/*`...
 
 ### `instantiate()`
 Instantiate a Daemon from an array.
+
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 #### Parameters
@@ -32,6 +33,8 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 * `array $info`
 
 #### Return type : `Thor\Cli\Daemon`
+
+<hr>
 
 
 ## Public methods
@@ -47,8 +50,11 @@ Construct a new Daemon.
 * `string $endHi = "235959"`
 * `bool $enabled = false`
 
+<hr>
+
 ### `instantiate()`
 Instantiate a Daemon from an array.
+
 The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 #### Parameters
@@ -57,21 +63,30 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 #### Return type : `Thor\Cli\Daemon`
 
+<hr>
+
 ### `getName()`
 Returns the daemon name (MUST match the filename)
 
 #### Return type : `string`
+
+<hr>
 
 ### `getPeriodicity()`
 Get daemon periodicity.
 
 #### Return type : `int`
 
+<hr>
+
 ### `isActive()`
 Returns true if it is active.
+
 A daemon is active if it is enabled and during it's activation period.
 
 #### Return type : `bool`
+
+<hr>
 
 ### `isNowRunnable()`
 Returns true if it is active and lastTime + periodicity > now.
@@ -82,25 +97,33 @@ Returns true if it is active and lastTime + periodicity > now.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `isEnabled()`
 Returns true if the daemon is enabled.
 
 #### Return type : `bool`
+
+<hr>
 
 ### `getStartToday()`
 Gets the start of the active period of the daemon today.
 
 #### Return type : `DateTime`
 
+<hr>
+
 ### `getEndToday()`
 Gets the end of the active period of the daemon today.
 
 #### Return type : `DateTime`
 
+<hr>
+
 ### `executeIfRunnable()`
 Execute the daemon if it is runnable.
-In case of a Throwable is caught, it writes it in the state file
 
+In case of a Throwable is caught, it writes it in the state file
 and throws it again.
 
 #### Parameters
@@ -108,7 +131,11 @@ and throws it again.
 * `Thor\Cli\DaemonState $state`
 * `bool $force = false`
 
+<hr>
+
 ### `execute()`
 Executes the process.
+
+<hr>
 
 

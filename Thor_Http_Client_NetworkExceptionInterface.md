@@ -19,30 +19,49 @@ Thrown when the request cannot be completed because of network issues...
 
 ### `getRequest()`
 Returns the request.
+
 The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 #### Return type : `Thor\Http\Request\RequestInterface`
 
+<hr>
+
 ### `getMessage()`
 #### Return type : `string`
 
+<hr>
+
 ### `getCode()`
+<hr>
+
 ### `getFile()`
 #### Return type : `string`
+
+<hr>
 
 ### `getLine()`
 #### Return type : `int`
 
+<hr>
+
 ### `getTrace()`
 #### Return type : `array`
+
+<hr>
 
 ### `getPrevious()`
 #### Return type : `?Throwable`
 
+<hr>
+
 ### `getTraceAsString()`
 #### Return type : `string`
 
+<hr>
+
 ### `__toString()`
 #### Return type : `string`
+
+<hr>
 
 

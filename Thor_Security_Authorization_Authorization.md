@@ -14,11 +14,15 @@
 
 * `string $permissions = ""`
 
+<hr>
+
 ### `isAuthorized()`
 #### Parameters
 
 * `Thor\Security\Authorization\HasPermissions $hasPermissions`
 
 #### Return type : `bool`
+
+<hr>
 
 

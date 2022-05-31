@@ -34,6 +34,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Return type : `string`
 
+<hr>
+
 ### `interpolate()`
 #### Parameters
 
@@ -42,6 +44,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * `Thor\Tools\PlaceholderFormat $placeholder = (...)`
 
 #### Return type : `string`
+
+<hr>
 
 ### `prefix()`
 - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
@@ -54,6 +58,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Return type : `string`
 
+<hr>
+
 ### `suffix()`
 - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
 - otherwise : returns `''`.
@@ -64,6 +70,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * `string $suffix`
 
 #### Return type : `string`
+
+<hr>
 
 
 ## Public methods
@@ -79,6 +87,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Return type : `string`
 
+<hr>
+
 ### `interpolate()`
 #### Parameters
 
@@ -87,6 +97,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * `Thor\Tools\PlaceholderFormat $placeholder = (...)`
 
 #### Return type : `string`
+
+<hr>
 
 ### `prefix()`
 - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
@@ -99,6 +111,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Return type : `string`
 
+<hr>
+
 ### `suffix()`
 - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
 - otherwise : returns `''`.
@@ -109,5 +123,7 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 * `string $suffix`
 
 #### Return type : `string`
+
+<hr>
 
 

@@ -50,6 +50,8 @@ Copy the content of the Stream into the returned string.
 
 #### Return type : `string`
 
+<hr>
+
 ### `copyToStream()`
 Copy a Stream into another Stream.
 
@@ -60,6 +62,8 @@ Copy a Stream into another Stream.
 * `int $maxLen = -1`
 * `int $bufferSize = 8192`
 
+<hr>
+
 ### `createFromResource()`
 Creates a new Stream object from resource.
 
@@ -69,6 +73,8 @@ Creates a new Stream object from resource.
 
 #### Return type : `self`
 
+<hr>
+
 ### `create()`
 Creates a new readable Stream on `php://temp` with specified data.
 
@@ -77,6 +83,8 @@ Creates a new readable Stream on `php://temp` with specified data.
 * `string $data`
 
 #### Return type : `self`
+
+<hr>
 
 ### `createFromFile()`
 Opens a file and returns the corresponding Stream.
@@ -88,14 +96,19 @@ Opens a file and returns the corresponding Stream.
 
 #### Return type : `self`
 
+<hr>
+
 ### `openFile()`
 Open a file and returns the resource stream.
+
 This is a utility function.
 
 #### Parameters
 
 * `string $filename`
 * `string $mode`
+
+<hr>
 
 
 ## Public methods
@@ -105,6 +118,8 @@ This is a utility function.
 
 * ` $stream`
 * `array $options = []`
+
+<hr>
 
 ### `copyToString()`
 Copy the content of the Stream into the returned string.
@@ -116,8 +131,12 @@ Copy the content of the Stream into the returned string.
 
 #### Return type : `string`
 
+<hr>
+
 ### `eof()`
 #### Return type : `bool`
+
+<hr>
 
 ### `read()`
 #### Parameters
@@ -126,8 +145,12 @@ Copy the content of the Stream into the returned string.
 
 #### Return type : `string`
 
+<hr>
+
 ### `isReadable()`
 #### Return type : `bool`
+
+<hr>
 
 ### `getMetadata()`
 #### Parameters
@@ -135,6 +158,8 @@ Copy the content of the Stream into the returned string.
 * `?string $key = null`
 
 #### Return type : `mixed`
+
+<hr>
 
 ### `copyToStream()`
 Copy a Stream into another Stream.
@@ -146,6 +171,8 @@ Copy a Stream into another Stream.
 * `int $maxLen = -1`
 * `int $bufferSize = 8192`
 
+<hr>
+
 ### `write()`
 #### Parameters
 
@@ -153,8 +180,12 @@ Copy a Stream into another Stream.
 
 #### Return type : `int`
 
+<hr>
+
 ### `isWritable()`
 #### Return type : `bool`
+
+<hr>
 
 ### `createFromResource()`
 Creates a new Stream object from resource.
@@ -165,6 +196,8 @@ Creates a new Stream object from resource.
 
 #### Return type : `self`
 
+<hr>
+
 ### `create()`
 Creates a new readable Stream on `php://temp` with specified data.
 
@@ -173,6 +206,8 @@ Creates a new readable Stream on `php://temp` with specified data.
 * `string $data`
 
 #### Return type : `self`
+
+<hr>
 
 ### `createFromFile()`
 Opens a file and returns the corresponding Stream.
@@ -184,8 +219,11 @@ Opens a file and returns the corresponding Stream.
 
 #### Return type : `self`
 
+<hr>
+
 ### `openFile()`
 Open a file and returns the resource stream.
+
 This is a utility function.
 
 #### Parameters
@@ -193,29 +231,51 @@ This is a utility function.
 * `string $filename`
 * `string $mode`
 
+<hr>
+
 ### `rewind()`
+<hr>
+
 ### `seek()`
 #### Parameters
 
 * `int $offset`
 * `int $whence = 0`
 
+<hr>
+
 ### `isSeekable()`
 #### Return type : `bool`
 
+<hr>
+
 ### `__destruct()`
+<hr>
+
 ### `close()`
+<hr>
+
 ### `detach()`
+<hr>
+
 ### `__toString()`
 #### Return type : `string`
+
+<hr>
 
 ### `getContents()`
 #### Return type : `string`
 
+<hr>
+
 ### `getSize()`
 #### Return type : `?int`
 
+<hr>
+
 ### `tell()`
 #### Return type : `int`
+
+<hr>
 
 

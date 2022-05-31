@@ -27,8 +27,12 @@ Default base implementation of MessageInterface...
 * `array $headers`
 * `Thor\Stream\StreamInterface $body`
 
+<hr>
+
 ### `getProtocolVersion()`
 #### Return type : `Thor\Http\ProtocolVersion`
+
+<hr>
 
 ### `withProtocolVersion()`
 #### Parameters
@@ -37,8 +41,12 @@ Default base implementation of MessageInterface...
 
 #### Return type : `static`
 
+<hr>
+
 ### `getHeaders()`
 #### Return type : `array`
+
+<hr>
 
 ### `getHeaderLine()`
 #### Parameters
@@ -47,6 +55,8 @@ Default base implementation of MessageInterface...
 
 #### Return type : `string`
 
+<hr>
+
 ### `getHeader()`
 #### Parameters
 
@@ -54,12 +64,16 @@ Default base implementation of MessageInterface...
 
 #### Return type : `array`
 
+<hr>
+
 ### `hasHeader()`
 #### Parameters
 
 * `string $name`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `withHeader()`
 #### Parameters
@@ -69,6 +83,8 @@ Default base implementation of MessageInterface...
 
 #### Return type : `static`
 
+<hr>
+
 ### `withAddedHeader()`
 #### Parameters
 
@@ -77,6 +93,8 @@ Default base implementation of MessageInterface...
 
 #### Return type : `static`
 
+<hr>
+
 ### `withoutHeader()`
 #### Parameters
 
@@ -84,8 +102,12 @@ Default base implementation of MessageInterface...
 
 #### Return type : `static`
 
+<hr>
+
 ### `getBody()`
 #### Return type : `Thor\Stream\StreamInterface`
+
+<hr>
 
 ### `withBody()`
 #### Parameters
@@ -93,5 +115,7 @@ Default base implementation of MessageInterface...
 * `Thor\Stream\StreamInterface $body`
 
 #### Return type : `static`
+
+<hr>
 
 

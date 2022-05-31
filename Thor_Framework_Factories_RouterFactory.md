@@ -27,6 +27,8 @@ The router from configuration...
 
 #### Return type : `Thor\Http\Routing\Router`
 
+<hr>
+
 ### `createRouterFromRoutes()`
 #### Parameters
 
@@ -34,12 +36,16 @@ The router from configuration...
 
 #### Return type : `Thor\Http\Routing\Router`
 
+<hr>
+
 ### `createRoutesFromConfiguration()`
 #### Parameters
 
 * `Thor\Framework\Configurations\RoutesConfiguration $routes`
 
 #### Return type : `array`
+
+<hr>
 
 ### `createRoute()`
 #### Parameters
@@ -54,6 +60,8 @@ The router from configuration...
 
 #### Return type : `array`
 
+<hr>
+
 ### `loadRouteAttr()`
 #### Parameters
 
@@ -61,6 +69,8 @@ The router from configuration...
 * `array $pathsList`
 
 #### Return type : `array`
+
+<hr>
 
 
 ## Public methods
@@ -72,6 +82,8 @@ The router from configuration...
 
 #### Return type : `Thor\Http\Routing\Router`
 
+<hr>
+
 ### `createRouterFromRoutes()`
 #### Parameters
 
@@ -79,12 +91,16 @@ The router from configuration...
 
 #### Return type : `Thor\Http\Routing\Router`
 
+<hr>
+
 ### `createRoutesFromConfiguration()`
 #### Parameters
 
 * `Thor\Framework\Configurations\RoutesConfiguration $routes`
 
 #### Return type : `array`
+
+<hr>
 
 ### `createRoute()`
 #### Parameters
@@ -98,5 +114,7 @@ The router from configuration...
 * `?Thor\Security\Authorization\Authorization $authorization = null`
 
 #### Return type : `array`
+
+<hr>
 
 

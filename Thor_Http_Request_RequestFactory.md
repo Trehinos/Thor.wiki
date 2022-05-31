@@ -36,10 +36,12 @@
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `http11Request()`
 Performs a Request::create() with some default headers
-Host: $uri->getHost()
 
+Host: $uri->getHost()
 Content-length: strlen($data)
 
 #### Parameters
@@ -52,6 +54,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `head()`
 #### Parameters
 
@@ -59,6 +63,8 @@ Content-length: strlen($data)
 * `array $headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
+
+<hr>
 
 ### `post()`
 #### Parameters
@@ -68,6 +74,8 @@ Content-length: strlen($data)
 * `array $headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
+
+<hr>
 
 ### `formPost()`
 #### Parameters
@@ -79,6 +87,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `multipart()`
 #### Parameters
 
@@ -87,6 +97,8 @@ Content-length: strlen($data)
 * `string $contentDisposition = "form-data"`
 
 #### Return type : `string`
+
+<hr>
 
 ### `jsonPost()`
 #### Parameters
@@ -97,6 +109,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `put()`
 #### Parameters
 
@@ -106,6 +120,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `jsonPut()`
 #### Parameters
 
@@ -114,6 +130,8 @@ Content-length: strlen($data)
 * `array $headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
+
+<hr>
 
 
 ## Public methods
@@ -126,10 +144,12 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `http11Request()`
 Performs a Request::create() with some default headers
-Host: $uri->getHost()
 
+Host: $uri->getHost()
 Content-length: strlen($data)
 
 #### Parameters
@@ -142,6 +162,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `head()`
 #### Parameters
 
@@ -149,6 +171,8 @@ Content-length: strlen($data)
 * `array $headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
+
+<hr>
 
 ### `post()`
 #### Parameters
@@ -158,6 +182,8 @@ Content-length: strlen($data)
 * `array $headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
+
+<hr>
 
 ### `formPost()`
 #### Parameters
@@ -169,6 +195,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `multipart()`
 #### Parameters
 
@@ -177,6 +205,8 @@ Content-length: strlen($data)
 * `string $contentDisposition = "form-data"`
 
 #### Return type : `string`
+
+<hr>
 
 ### `jsonPost()`
 #### Parameters
@@ -187,6 +217,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `put()`
 #### Parameters
 
@@ -196,6 +228,8 @@ Content-length: strlen($data)
 
 #### Return type : `Thor\Http\Request\Request`
 
+<hr>
+
 ### `jsonPut()`
 #### Parameters
 
@@ -204,6 +238,8 @@ Content-length: strlen($data)
 * `array $headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
+
+<hr>
 
 
 ## Public properties

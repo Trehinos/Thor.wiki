@@ -19,6 +19,8 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `addColumn()`
 #### Parameters
 
@@ -26,6 +28,8 @@
 * `?string $autoKey = null`
 
 #### Return type : `string`
+
+<hr>
 
 ### `primaryKeys()`
 #### Parameters
@@ -35,6 +39,8 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `createIndexes()`
 #### Parameters
 
@@ -42,11 +48,15 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `addIndex()`
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index`
 
 #### Return type : `string`
+
+<hr>
 
 

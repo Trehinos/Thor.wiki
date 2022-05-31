@@ -32,12 +32,16 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `breadthArray()`
 #### Parameters
 
 * `?Thor\Structures\BinaryNode $tree`
 
 #### Return type : `array`
+
+<hr>
 
 
 ## Public methods
@@ -47,12 +51,16 @@
 
 * `mixed $value`
 
+<hr>
+
 ### `left()`
 #### Parameters
 
 * `mixed $left = null`
 
 #### Return type : `static`
+
+<hr>
 
 ### `right()`
 #### Parameters
@@ -61,20 +69,32 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `leftNode()`
 #### Return type : `?static`
+
+<hr>
 
 ### `rightNode()`
 #### Return type : `?static`
 
+<hr>
+
 ### `hasLeft()`
 #### Return type : `bool`
+
+<hr>
 
 ### `hasRight()`
 #### Return type : `bool`
 
+<hr>
+
 ### `isLeaf()`
 #### Return type : `bool`
+
+<hr>
 
 ### `has()`
 #### Parameters
@@ -82,6 +102,8 @@
 * `mixed $value`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `each()`
 #### Parameters
@@ -91,6 +113,8 @@
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `depthArray()`
 #### Parameters
 
@@ -99,12 +123,16 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `breadthArray()`
 #### Parameters
 
 * `?Thor\Structures\BinaryNode $tree`
 
 #### Return type : `array`
+
+<hr>
 
 
 ## Public properties

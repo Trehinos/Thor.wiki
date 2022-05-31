@@ -19,23 +19,39 @@ Every HTTP client related exception MUST implement this interface...
 ### `getMessage()`
 #### Return type : `string`
 
+<hr>
+
 ### `getCode()`
+<hr>
+
 ### `getFile()`
 #### Return type : `string`
+
+<hr>
 
 ### `getLine()`
 #### Return type : `int`
 
+<hr>
+
 ### `getTrace()`
 #### Return type : `array`
+
+<hr>
 
 ### `getPrevious()`
 #### Return type : `?Throwable`
 
+<hr>
+
 ### `getTraceAsString()`
 #### Return type : `string`
 
+<hr>
+
 ### `__toString()`
 #### Return type : `string`
+
+<hr>
 
 

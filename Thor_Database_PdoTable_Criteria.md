@@ -12,7 +12,7 @@ Describes a where SQL statement...
 ## Public methods
 
 * [__construct](#__construct)() : **An example of criteria** :
-['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' ...
+  ['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID...
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria...
 * [getSql](#getSql)() : Get the SQL statement...
 * [compile](#compile)() : Static method to generate SQL without a Criteria instantiation...
@@ -29,8 +29,11 @@ Returns a WHERE statement for the specified Criteria.
 
 #### Return type : `string`
 
+<hr>
+
 ### `compile()`
 Static method to generate SQL without a Criteria instantiation.
+
 'fieldName' =>  ''  -> DIRECT VALUE
 
 'fieldName' => []  -> IN
@@ -46,6 +49,8 @@ Static method to generate SQL without a Criteria instantiation.
 
 #### Return type : `array`
 
+<hr>
+
 ### `parseValue()`
 #### Parameters
 
@@ -53,11 +58,14 @@ Static method to generate SQL without a Criteria instantiation.
 
 #### Return type : `array`
 
+<hr>
+
 
 ## Public methods
 
 ### `__construct()`
 **An example of criteria** :
+
 ['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]
 
 'fieldName' => value  -> DIRECT VALUE
@@ -93,6 +101,8 @@ Write '=operator' to test the equality with one of these special operators.
 * `array $criteria = []`
 * `string $glue = "AND"`
 
+<hr>
+
 ### `getWhere()`
 Returns a WHERE statement for the specified Criteria.
 
@@ -102,13 +112,18 @@ Returns a WHERE statement for the specified Criteria.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getSql()`
 Get the SQL statement. Without "WHERE".
 
 #### Return type : `string`
 
+<hr>
+
 ### `compile()`
 Static method to generate SQL without a Criteria instantiation.
+
 'fieldName' =>  ''  -> DIRECT VALUE
 
 'fieldName' => []  -> IN
@@ -124,10 +139,14 @@ Static method to generate SQL without a Criteria instantiation.
 
 #### Return type : `array`
 
+<hr>
+
 ### `getParams()`
 Returns the parameters of the SQL statement.
 
 #### Return type : `array`
+
+<hr>
 
 
 ## Public properties

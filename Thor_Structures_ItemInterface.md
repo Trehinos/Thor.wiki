@@ -15,9 +15,13 @@ Gets the key of the Item.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getValue()`
 Gets the item's value.
 
 #### Return type : `mixed`
+
+<hr>
 
 

@@ -22,6 +22,8 @@ A factory to create the WebServer...
 
 #### Return type : `Thor\Web\WebServer`
 
+<hr>
+
 ### `produce()`
 #### Parameters
 
@@ -32,6 +34,8 @@ A factory to create the WebServer...
 * `?Thor\Configuration\Configuration $twig_config = null`
 
 #### Return type : `Thor\Web\WebServer`
+
+<hr>
 
 
 ## Public methods
@@ -43,6 +47,8 @@ A factory to create the WebServer...
 
 #### Return type : `Thor\Web\WebServer`
 
+<hr>
+
 ### `produce()`
 #### Parameters
 
@@ -53,5 +59,7 @@ A factory to create the WebServer...
 * `?Thor\Configuration\Configuration $twig_config = null`
 
 #### Return type : `Thor\Web\WebServer`
+
+<hr>
 
 

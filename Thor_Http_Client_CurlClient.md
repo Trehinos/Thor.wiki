@@ -32,10 +32,14 @@ Transforms a ['Header' => value] array to an array :
 
 #### Return type : `array`
 
+<hr>
+
 
 ## Public methods
 
 ### `__construct()`
+<hr>
+
 ### `sendRequest()`
 Sends the specified request and returns the server's response.
 
@@ -45,10 +49,14 @@ Sends the specified request and returns the server's response.
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `execute()`
 Sends the request to the server.
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 ### `prepare()`
 Prepares a request to be sent with `execute()`.
@@ -58,6 +66,8 @@ Prepares a request to be sent with `execute()`.
 * `Thor\Http\Request\RequestInterface $request`
 
 #### Return type : `self`
+
+<hr>
 
 ### `toHeadersLines()`
 Transforms a ['Header' => value] array to an array :
@@ -70,10 +80,16 @@ Transforms a ['Header' => value] array to an array :
 
 #### Return type : `array`
 
+<hr>
+
 ### `getCurlHandle()`
 Returns the CurlHandle of this client.
 
 #### Return type : `CurlHandle`
 
+<hr>
+
 ### `__destruct()`
+<hr>
+
 

@@ -32,10 +32,14 @@ Describes a route...
 * `?string $controllerMethod = null`
 * `?Thor\Security\Authorization\Authorization $authorization = null`
 
+<hr>
+
 ### `getRouteName()`
 The name of this route.
 
 #### Return type : `?string`
+
+<hr>
 
 ### `setControllerClass()`
 Sets the class to instantiate when this route matches the request.
@@ -44,12 +48,16 @@ Sets the class to instantiate when this route matches the request.
 
 * `?string $controllerClass`
 
+<hr>
+
 ### `setControllerMethod()`
 Sets the method to execute when this route matches the request.
 
 #### Parameters
 
 * `?string $controllerMethod`
+
+<hr>
 
 ### `matches()`
 Returns true if this route matches the specified path.
@@ -60,6 +68,8 @@ Returns true if this route matches the specified path.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `url()`
 Gets a URL corresponding this route with provided parameters.
 
@@ -69,40 +79,56 @@ Gets a URL corresponding this route with provided parameters.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getPath()`
 Gets this route's path.
 
 #### Return type : `?string`
+
+<hr>
 
 ### `getMethod()`
 Gets the HttpMethod(s) which matches this route.
 
 #### Return type : `Thor\Http\Request\HttpMethod|array`
 
+<hr>
+
 ### `getAllowedMethods()`
 Gets the allowed methods names.
 
 #### Return type : `array`
+
+<hr>
 
 ### `getParameters()`
 Gets the route parameters.
 
 #### Return type : `array`
 
+<hr>
+
 ### `getFilledParams()`
 Gets the route parameters with their values from the matched Request.
 
 #### Return type : `array`
+
+<hr>
 
 ### `getControllerClass()`
 Gets the class to instantiate when this route matches the request.
 
 #### Return type : `?string`
 
+<hr>
+
 ### `getControllerMethod()`
 Gets the method to execute when this route matches the request.
 
 #### Return type : `?string`
+
+<hr>
 
 
 ## Public properties

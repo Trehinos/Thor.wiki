@@ -19,14 +19,20 @@ This class provides methods to execute DQL statements from a PdoAttributesR...
 * `string $className`
 * `bool $isDebug = false`
 
+<hr>
+
 ### `createTable()`
 Create the table in the database.
 
 #### Return type : `string|bool`
 
+<hr>
+
 ### `dropTable()`
 Drop the table in the database.
 
 #### Return type : `string|bool`
+
+<hr>
 
 

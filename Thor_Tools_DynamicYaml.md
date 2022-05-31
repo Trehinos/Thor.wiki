@@ -26,6 +26,8 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `fromFile()`
 #### Parameters
 
@@ -34,6 +36,8 @@
 * `Thor\Tools\PlaceholderFormat $format = (...)`
 
 #### Return type : `array`
+
+<hr>
 
 ### `interpolateData()`
 #### Parameters
@@ -44,6 +48,8 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `interpolate()`
 #### Parameters
 
@@ -52,6 +58,8 @@
 * `Thor\Tools\PlaceholderFormat $placeholder`
 
 #### Return type : `array|string`
+
+<hr>
 
 
 ## Public methods
@@ -66,6 +74,8 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `fromFile()`
 #### Parameters
 
@@ -74,5 +84,7 @@
 * `Thor\Tools\PlaceholderFormat $format = (...)`
 
 #### Return type : `array`
+
+<hr>
 
 

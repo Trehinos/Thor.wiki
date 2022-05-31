@@ -28,12 +28,17 @@ HttpKernel of Thor...
 
 ### `create()`
 This function return a new kernel.
+
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type : `static`
 
+<hr>
+
 ### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
+
+<hr>
 
 ### `createFromConfiguration()`
 This static function returns a new HttpKernel with specified configuration.
@@ -43,6 +48,8 @@ This static function returns a new HttpKernel with specified configuration.
 * `Thor\Configuration\Configuration $config`
 
 #### Return type : `static`
+
+<hr>
 
 
 ## Public methods
@@ -52,14 +59,21 @@ This static function returns a new HttpKernel with specified configuration.
 
 * `Thor\Http\Server\HttpServer $server`
 
+<hr>
+
 ### `create()`
 This function return a new kernel.
+
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type : `static`
 
+<hr>
+
 ### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
+
+<hr>
 
 ### `createFromConfiguration()`
 This static function returns a new HttpKernel with specified configuration.
@@ -70,11 +84,15 @@ This static function returns a new HttpKernel with specified configuration.
 
 #### Return type : `static`
 
+<hr>
+
 ### `execute()`
 This method executes the HttpKernel :
 1. Load a ServerRequestInterface from the globals,
 2. Let the HttpServer handle it (security, controller, etc),
 3. Uses the returned ResponseInterface to send the response.
+
+<hr>
 
 ### `handle()`
 Makes the HttpServer handle the ServerRequestInterface and returns its ResponseInterface.
@@ -84,6 +102,8 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 * `Thor\Http\Request\ServerRequestInterface $serverRequest`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 
 ## Protected methods
@@ -95,11 +115,15 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `alterRequest()`
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
+
+<hr>
 
 

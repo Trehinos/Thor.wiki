@@ -45,6 +45,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 
 ## Public methods
 
@@ -53,12 +55,16 @@
 
 * `array $configArray = []`
 
+<hr>
+
 ### `merge()`
 #### Parameters
 
 * `Thor\Configuration\Configuration $configuration`
 
 #### Return type : `static`
+
+<hr>
 
 ### `get()`
 #### Parameters
@@ -67,15 +73,21 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `offsetExists()`
 #### Parameters
 
 * `mixed $key`
 
+<hr>
+
 ### `offsetGet()`
 #### Parameters
 
 * `mixed $key`
+
+<hr>
 
 ### `offsetSet()`
 #### Parameters
@@ -83,69 +95,113 @@
 * `mixed $key`
 * `mixed $value`
 
+<hr>
+
 ### `offsetUnset()`
 #### Parameters
 
 * `mixed $key`
+
+<hr>
 
 ### `append()`
 #### Parameters
 
 * `mixed $value`
 
+<hr>
+
 ### `getArrayCopy()`
+<hr>
+
 ### `count()`
+<hr>
+
 ### `getFlags()`
+<hr>
+
 ### `setFlags()`
 #### Parameters
 
 * `int $flags`
+
+<hr>
 
 ### `asort()`
 #### Parameters
 
 * `int $flags = 0`
 
+<hr>
+
 ### `ksort()`
 #### Parameters
 
 * `int $flags = 0`
+
+<hr>
 
 ### `uasort()`
 #### Parameters
 
 * `callable $callback`
 
+<hr>
+
 ### `uksort()`
 #### Parameters
 
 * `callable $callback`
 
+<hr>
+
 ### `natsort()`
+<hr>
+
 ### `natcasesort()`
+<hr>
+
 ### `unserialize()`
 #### Parameters
 
 * `string $data`
 
+<hr>
+
 ### `serialize()`
+<hr>
+
 ### `__serialize()`
+<hr>
+
 ### `__unserialize()`
 #### Parameters
 
 * `array $data`
 
+<hr>
+
 ### `getIterator()`
+<hr>
+
 ### `exchangeArray()`
 #### Parameters
 
 * `object|array $array`
+
+<hr>
 
 ### `setIteratorClass()`
 #### Parameters
 
 * `string $iteratorClass`
 
+<hr>
+
 ### `getIteratorClass()`
+<hr>
+
 ### `__debugInfo()`
+<hr>
+
 

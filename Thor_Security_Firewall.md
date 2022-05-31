@@ -26,6 +26,8 @@ Thor firewall...
 * `array $excludedRoutes = []`
 * `array $excludedPaths = []`
 
+<hr>
+
 ### `redirect()`
 True if the Request will cause a redirection.
 
@@ -34,6 +36,8 @@ True if the Request will cause a redirection.
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `pathIsExcluded()`
 True if the Request is excluded with its path.
@@ -44,10 +48,14 @@ True if the Request is excluded with its path.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `routeIsExcluded()`
 True if the matched route of the router is in this firewall's excluded routes.
 
 #### Return type : `bool`
+
+<hr>
 
 ### `handle()`
 #### Parameters
@@ -55,6 +63,8 @@ True if the matched route of the router is in this firewall's excluded routes.
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 
 ## Public properties

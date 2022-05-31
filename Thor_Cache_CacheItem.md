@@ -23,20 +23,30 @@ Constructs a new CacheItem.
 * `mixed $value`
 * `DateInterval|int|null $ttl = null`
 
+<hr>
+
 ### `expires()`
 Returns false if this item can't expire.
 
 #### Return type : `DateTimeImmutable|false`
+
+<hr>
 
 ### `hasExpired()`
 Returns true if the item has expired.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `getKey()`
 #### Return type : `string`
 
+<hr>
+
 ### `getValue()`
 #### Return type : `mixed`
+
+<hr>
 
 

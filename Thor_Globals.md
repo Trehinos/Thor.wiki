@@ -15,8 +15,8 @@ Defines some of Thor's common paths...
 
 ### `path()`
 Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Globals::CONST_NAME_DIR`.
-### Example :
 
+### Example :
 ```php
 Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/export.xlsx'
 ```
@@ -26,14 +26,16 @@ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/ex
 * `string $pathString`
 
 #### Return type : `string`
+
+<hr>
 
 
 ## Public methods
 
 ### `path()`
 Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Globals::CONST_NAME_DIR`.
-### Example :
 
+### Example :
 ```php
 Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/export.xlsx'
 ```
@@ -43,5 +45,7 @@ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/ex
 * `string $pathString`
 
 #### Return type : `string`
+
+<hr>
 
 

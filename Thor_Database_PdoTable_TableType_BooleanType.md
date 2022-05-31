@@ -19,12 +19,16 @@
 * `string $sqlTrue = "1"`
 * `string $sqlFalse = "0"`
 
+<hr>
+
 ### `toPhpValue()`
 #### Parameters
 
 * `mixed $sqlValue`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `toSqlValue()`
 #### Parameters
@@ -33,10 +37,16 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `phpType()`
 #### Return type : `string`
 
+<hr>
+
 ### `sqlType()`
 #### Return type : `string`
+
+<hr>
 
 

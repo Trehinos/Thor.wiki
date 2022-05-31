@@ -12,9 +12,13 @@
 ### `dequeue()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `queue()`
 #### Parameters
 
 * `mixed $value`
+
+<hr>
 
 

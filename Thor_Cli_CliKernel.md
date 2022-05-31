@@ -33,6 +33,7 @@ This class is the Kernel launched by the `thor...
 
 ### `executeBackgroundProgram()`
 Run the terminal command specified in the background.
+
 An output file can be specified to catch echoes.
 
 #### Parameters
@@ -40,16 +41,24 @@ An output file can be specified to catch echoes.
 * `string $cmd`
 * `?string $outputFile = null`
 
+<hr>
+
 ### `isWindows()`
 Returns true if PHP is run by q Windows system, false otherwise.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `create()`
 #### Return type : `static`
 
+<hr>
+
 ### `guardCli()`
 This function exit the program if PHP is not run from Cli context.
+
+<hr>
 
 ### `createFromConfiguration()`
 Construct a CliKernel with database and commands configuration.
@@ -60,6 +69,8 @@ Construct a CliKernel with database and commands configuration.
 
 #### Return type : `static`
 
+<hr>
+
 ### `executeCommand()`
 Run the Thor command specified in a terminal with its specified arguments values.
 
@@ -68,6 +79,8 @@ Run the Thor command specified in a terminal with its specified arguments values
 * `string $commandName`
 * `array $args = []`
 
+<hr>
+
 ### `executeProgram()`
 Run the terminal command specified in a terminal.
 
@@ -75,8 +88,12 @@ Run the terminal command specified in a terminal.
 
 * `string $cmd`
 
+<hr>
+
 ### `getArgs()`
 #### Return type : `array`
+
+<hr>
 
 
 ## Public methods
@@ -88,8 +105,11 @@ Construct a CliKernel with database and commands configuration.
 
 * `Thor\Configuration\Configuration $configuration`
 
+<hr>
+
 ### `executeBackgroundProgram()`
 Run the terminal command specified in the background.
+
 An output file can be specified to catch echoes.
 
 #### Parameters
@@ -97,16 +117,24 @@ An output file can be specified to catch echoes.
 * `string $cmd`
 * `?string $outputFile = null`
 
+<hr>
+
 ### `isWindows()`
 Returns true if PHP is run by q Windows system, false otherwise.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `create()`
 #### Return type : `static`
 
+<hr>
+
 ### `guardCli()`
 This function exit the program if PHP is not run from Cli context.
+
+<hr>
 
 ### `createFromConfiguration()`
 Construct a CliKernel with database and commands configuration.
@@ -117,6 +145,8 @@ Construct a CliKernel with database and commands configuration.
 
 #### Return type : `static`
 
+<hr>
+
 ### `executeCommand()`
 Run the Thor command specified in a terminal with its specified arguments values.
 
@@ -125,6 +155,8 @@ Run the Thor command specified in a terminal with its specified arguments values
 * `string $commandName`
 * `array $args = []`
 
+<hr>
+
 ### `executeProgram()`
 Run the terminal command specified in a terminal.
 
@@ -132,11 +164,17 @@ Run the terminal command specified in a terminal.
 
 * `string $cmd`
 
+<hr>
+
 ### `execute()`
 Executes a command from the command line.
 
+<hr>
+
 ### `getArgs()`
 #### Return type : `array`
+
+<hr>
 
 ### `displayCommandDescription()`
 This method prints a command description in a terminal.
@@ -149,6 +187,8 @@ This method prints a command description in a terminal.
 
 #### Return type : `self`
 
+<hr>
+
 ### `displayCommandUsage()`
 This method prints a command usage in a terminal.
 
@@ -158,6 +198,8 @@ This method prints a command usage in a terminal.
 * `array $args = []`
 
 #### Return type : `self`
+
+<hr>
 
 
 ## Public properties

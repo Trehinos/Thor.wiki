@@ -29,11 +29,14 @@ This class represents a memory cache and a container...
 
 ### `__construct()`
 Construct a memory cache.
+
 The container will be named "Memory Cache".
 
 #### Parameters
 
 * `DateInterval|int|null $defaultTtl = null`
+
+<hr>
 
 ### `get()`
 #### Parameters
@@ -43,12 +46,16 @@ The container will be named "Memory Cache".
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `has()`
 #### Parameters
 
 * `string $key`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `hasExpired()`
 Returns true if the cache item has expired.
@@ -58,6 +65,8 @@ Returns true if the cache item has expired.
 * `string $key`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `multiple()`
 Executes the callable for each element in $items.
@@ -69,6 +78,8 @@ Executes the callable for each element in $items.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `set()`
 #### Parameters
 
@@ -78,6 +89,8 @@ Executes the callable for each element in $items.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `delete()`
 #### Parameters
 
@@ -85,8 +98,12 @@ Executes the callable for each element in $items.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `clear()`
 #### Return type : `bool`
+
+<hr>
 
 ### `getMultiple()`
 #### Parameters
@@ -96,6 +113,8 @@ Executes the callable for each element in $items.
 
 #### Return type : `iterable`
 
+<hr>
+
 ### `setMultiple()`
 #### Parameters
 
@@ -104,6 +123,8 @@ Executes the callable for each element in $items.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `deleteMultiple()`
 #### Parameters
 
@@ -111,10 +132,14 @@ Executes the callable for each element in $items.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `getValue()`
 Gets the container items.
 
 #### Return type : `Thor\Structures\Collection\Collection`
+
+<hr>
 
 ### `setItem()`
 #### Parameters
@@ -123,6 +148,8 @@ Gets the container items.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getItem()`
 #### Parameters
 
@@ -130,12 +157,16 @@ Gets the container items.
 
 #### Return type : `?Thor\Structures\ItemInterface`
 
+<hr>
+
 ### `hasItem()`
 #### Parameters
 
 * `string $key`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `eachItem()`
 #### Parameters
@@ -145,6 +176,8 @@ Gets the container items.
 
 #### Return type : `array`
 
+<hr>
+
 ### `copyInto()`
 #### Parameters
 
@@ -153,6 +186,8 @@ Gets the container items.
 
 #### Return type : `static`
 
+<hr>
+
 ### `removeItem()`
 #### Parameters
 
@@ -160,7 +195,11 @@ Gets the container items.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `getKey()`
 #### Return type : `string`
+
+<hr>
 
 

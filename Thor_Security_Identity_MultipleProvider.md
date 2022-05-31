@@ -15,11 +15,15 @@ Gives a way to look for an Identity in multiple Providers...
 
 * `array $providers`
 
+<hr>
+
 ### `getIdentity()`
 #### Parameters
 
 * `string $identifier`
 
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
+
+<hr>
 
 

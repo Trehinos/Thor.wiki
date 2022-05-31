@@ -29,10 +29,14 @@
 
 #### Return type : `self`
 
+<hr>
+
 
 ## Public methods
 
 ### `__construct()`
+<hr>
+
 ### `create()`
 #### Parameters
 
@@ -40,11 +44,17 @@
 
 #### Return type : `self`
 
+<hr>
+
 ### `clear()`
 #### Return type : `self`
 
+<hr>
+
 ### `get()`
 #### Return type : `array`
+
+<hr>
 
 ### `host()`
 #### Parameters
@@ -53,12 +63,16 @@
 
 #### Return type : `self`
 
+<hr>
+
 ### `merge()`
 #### Parameters
 
 * `array $headersToAdd`
 
 #### Return type : `self`
+
+<hr>
 
 ### `date()`
 #### Parameters
@@ -67,12 +81,16 @@
 
 #### Return type : `self`
 
+<hr>
+
 ### `userAgent()`
 #### Parameters
 
 * `string $userAgent`
 
 #### Return type : `self`
+
+<hr>
 
 ### `contentType()`
 #### Parameters
@@ -81,12 +99,16 @@
 
 #### Return type : `self`
 
+<hr>
+
 ### `contentLength()`
 #### Parameters
 
 * `int $length`
 
 #### Return type : `self`
+
+<hr>
 
 ### `authorization()`
 #### Parameters
@@ -95,5 +117,7 @@
 * `array $data`
 
 #### Return type : `self`
+
+<hr>
 
 

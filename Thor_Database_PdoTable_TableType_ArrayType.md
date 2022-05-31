@@ -18,12 +18,16 @@
 * `int $sqlStringSize = 4096`
 * `string $sqlStringType = "VARCHAR"`
 
+<hr>
+
 ### `toPhpValue()`
 #### Parameters
 
 * `mixed $sqlValue`
 
 #### Return type : `array`
+
+<hr>
 
 ### `toSqlValue()`
 #### Parameters
@@ -32,10 +36,16 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `phpType()`
 #### Return type : `string`
 
+<hr>
+
 ### `sqlType()`
 #### Return type : `string`
+
+<hr>
 
 

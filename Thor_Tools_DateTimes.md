@@ -26,6 +26,8 @@ Provides some Date and Time utilities...
 
 #### Return type : `string`
 
+<hr>
+
 ### `getRelativeDateTime()`
 Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
@@ -42,8 +44,11 @@ between $relativeTo (default is now) and $date :
 
 #### Return type : `string`
 
+<hr>
+
 ### `period()`
 Returns a DatePeriod between $start and $end with $interval interval.
+
 Il $end is not specified, it will be the last day of $start's month.
 
 #### Parameters
@@ -53,6 +58,8 @@ Il $end is not specified, it will be the last day of $start's month.
 * `string $interval = "P1D"`
 
 #### Return type : `DatePeriod`
+
+<hr>
 
 
 ## Public methods
@@ -66,6 +73,8 @@ Il $end is not specified, it will be the last day of $start's month.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getRelativeDateTime()`
 Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
@@ -82,8 +91,11 @@ between $relativeTo (default is now) and $date :
 
 #### Return type : `string`
 
+<hr>
+
 ### `period()`
 Returns a DatePeriod between $start and $end with $interval interval.
+
 Il $end is not specified, it will be the last day of $start's month.
 
 #### Parameters
@@ -93,5 +105,7 @@ Il $end is not specified, it will be the last day of $start's month.
 * `string $interval = "P1D"`
 
 #### Return type : `DatePeriod`
+
+<hr>
 
 

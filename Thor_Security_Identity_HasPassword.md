@@ -14,8 +14,11 @@ Return true if this identity has a password.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `isPassword()`
 Returns true if the specified clear password correspond this identity's password.
+
 If hasPassword() === false, this method MUST return true.
 
 #### Parameters
@@ -23,5 +26,7 @@ If hasPassword() === false, this method MUST return true.
 * `string $clearPassword`
 
 #### Return type : `bool`
+
+<hr>
 
 

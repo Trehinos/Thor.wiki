@@ -23,6 +23,8 @@
 
 #### Return type : `int|float`
 
+<hr>
+
 
 ## Public methods
 
@@ -32,12 +34,16 @@
 * `int|float $min`
 * `int|float $max`
 
+<hr>
+
 ### `__invoke()`
 #### Parameters
 
 * `int|float $value`
 
 #### Return type : `int|float`
+
+<hr>
 
 ### `guard()`
 #### Parameters
@@ -47,6 +53,8 @@
 * `int|float $max`
 
 #### Return type : `int|float`
+
+<hr>
 
 
 ## Public properties

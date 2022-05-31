@@ -26,6 +26,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 
 ## Public methods
 
@@ -35,6 +37,8 @@
 * `string $filename`
 * `Thor\Stream\Stream|string|null $content = null`
 
+<hr>
+
 ### `readFromDisk()`
 #### Parameters
 
@@ -42,17 +46,27 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `isSynced()`
 #### Return type : `bool`
 
+<hr>
+
 ### `writeToDisk()`
+<hr>
+
 ### `size()`
 #### Return type : `int`
+
+<hr>
 
 ### `append()`
 #### Parameters
 
 * `string $data`
+
+<hr>
 
 ### `read()`
 #### Parameters
@@ -61,7 +75,11 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `readAll()`
 #### Return type : `string`
+
+<hr>
 
 

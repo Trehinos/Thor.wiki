@@ -18,18 +18,25 @@ Gets the firewalls of the security context.
 
 #### Return type : `array`
 
+<hr>
+
 ### `getAuthenticator()`
 Gets the authenticator of this context.
 
 #### Return type : `Thor\Security\Authentication\AuthenticatorInterface`
+
+<hr>
 
 ### `getProvider()`
 Gets the provider of this context.
 
 #### Return type : `Thor\Security\Identity\ProviderInterface`
 
+<hr>
+
 ### `protect()`
 Protect the server from a Request.
+
 Returns null or a redirect response.
 
 #### Parameters
@@ -38,9 +45,13 @@ Returns null or a redirect response.
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `getCurrentIdentity()`
 Gets the current authenticated identity.
 
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
+
+<hr>
 
 

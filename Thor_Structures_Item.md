@@ -17,10 +17,16 @@ Container's item default implementation...
 * `string $key`
 * `mixed $value`
 
+<hr>
+
 ### `getKey()`
 #### Return type : `string`
 
+<hr>
+
 ### `getValue()`
 #### Return type : `mixed`
+
+<hr>
 
 

@@ -16,4 +16,6 @@ Default implementation of SecurityInterface::protect()...
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 

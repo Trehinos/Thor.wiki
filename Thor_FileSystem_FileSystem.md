@@ -47,6 +47,8 @@ Static utilities to control filesystem...
 
 #### Return type : `bool`
 
+<hr>
+
 ### `deleteIfExists()`
 Deletes a file if it exists. Do nothing otherwise.
 
@@ -56,6 +58,8 @@ Deletes a file if it exists. Do nothing otherwise.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `readable()`
 #### Parameters
 
@@ -63,12 +67,16 @@ Deletes a file if it exists. Do nothing otherwise.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `writable()`
 #### Parameters
 
 * `string $filename`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `exists()`
 Returns if a file exists.
@@ -79,6 +87,8 @@ Returns if a file exists.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `appendIfExists()`
 Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
@@ -86,6 +96,8 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 * `string $name`
 * `string $data`
+
+<hr>
 
 ### `write()`
 Writes in a file.
@@ -95,6 +107,8 @@ Writes in a file.
 * `string $name`
 * `string $data`
 * `bool $append = false`
+
+<hr>
 
 ### `chown()`
 Sets owner (and group) of a file.
@@ -107,6 +121,8 @@ Sets owner (and group) of a file.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `chmod()`
 Sets a file's permissions.
 
@@ -116,6 +132,8 @@ Sets a file's permissions.
 * `int $permissions`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `read()`
 Reads from a file.
@@ -127,6 +145,8 @@ Returns null if the file doesn't exist.
 
 #### Return type : `?string`
 
+<hr>
+
 ### `hasPermission()`
 Returns true if the file as the exact specified permissions.
 
@@ -136,6 +156,8 @@ Returns true if the file as the exact specified permissions.
 * `int $permission`
 
 #### Return type : `?bool`
+
+<hr>
 
 ### `getExtension()`
 Returns the last part of a (*.{ext}) string.
@@ -147,6 +169,8 @@ Returns null if no '.' is found.
 
 #### Return type : `?string`
 
+<hr>
+
 ### `permissions()`
 Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
@@ -156,6 +180,8 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 
 #### Return type : `int|false|null`
 
+<hr>
+
 ### `permissionsString()`
 Returns a permissions string like in a `ls -la` command.
 
@@ -164,6 +190,8 @@ Returns a permissions string like in a `ls -la` command.
 * `string $name`
 
 #### Return type : `?string`
+
+<hr>
 
 ### `permissionsStringFor()`
 #### Parameters
@@ -178,6 +206,8 @@ Returns a permissions string like in a `ls -la` command.
 
 #### Return type : `string`
 
+<hr>
+
 
 ## Public methods
 
@@ -188,6 +218,8 @@ Returns a permissions string like in a `ls -la` command.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `deleteIfExists()`
 Deletes a file if it exists. Do nothing otherwise.
 
@@ -197,6 +229,8 @@ Deletes a file if it exists. Do nothing otherwise.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `readable()`
 #### Parameters
 
@@ -204,12 +238,16 @@ Deletes a file if it exists. Do nothing otherwise.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `writable()`
 #### Parameters
 
 * `string $filename`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `exists()`
 Returns if a file exists.
@@ -220,6 +258,8 @@ Returns if a file exists.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `appendIfExists()`
 Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
@@ -227,6 +267,8 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 * `string $name`
 * `string $data`
+
+<hr>
 
 ### `write()`
 Writes in a file.
@@ -236,6 +278,8 @@ Writes in a file.
 * `string $name`
 * `string $data`
 * `bool $append = false`
+
+<hr>
 
 ### `chown()`
 Sets owner (and group) of a file.
@@ -248,6 +292,8 @@ Sets owner (and group) of a file.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `chmod()`
 Sets a file's permissions.
 
@@ -257,6 +303,8 @@ Sets a file's permissions.
 * `int $permissions`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `read()`
 Reads from a file.
@@ -268,6 +316,8 @@ Returns null if the file doesn't exist.
 
 #### Return type : `?string`
 
+<hr>
+
 ### `hasPermission()`
 Returns true if the file as the exact specified permissions.
 
@@ -277,6 +327,8 @@ Returns true if the file as the exact specified permissions.
 * `int $permission`
 
 #### Return type : `?bool`
+
+<hr>
 
 ### `getExtension()`
 Returns the last part of a (*.{ext}) string.
@@ -288,6 +340,8 @@ Returns null if no '.' is found.
 
 #### Return type : `?string`
 
+<hr>
+
 ### `permissions()`
 Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
@@ -297,6 +351,8 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 
 #### Return type : `int|false|null`
 
+<hr>
+
 ### `permissionsString()`
 Returns a permissions string like in a `ls -la` command.
 
@@ -305,5 +361,7 @@ Returns a permissions string like in a `ls -la` command.
 * `string $name`
 
 #### Return type : `?string`
+
+<hr>
 
 

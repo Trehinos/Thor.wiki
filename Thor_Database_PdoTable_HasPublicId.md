@@ -12,4 +12,6 @@ Adds a "public_id" column to a PdoRowInterface...
 ### `getPublicId()`
 #### Return type : `?string`
 
+<hr>
+
 

@@ -23,16 +23,24 @@
 ### `getName()`
 #### Return type : `string`
 
+<hr>
+
 ### `getValue()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `setValue()`
 #### Parameters
 
 * `mixed $value`
 
+<hr>
+
 ### `getParent()`
 #### Return type : `?Thor\Web\Node`
+
+<hr>
 
 ### `setAttribute()`
 #### Parameters
@@ -40,8 +48,12 @@
 * `string $name`
 * `string|bool|null $value`
 
+<hr>
+
 ### `getAttributes()`
 #### Return type : `array`
+
+<hr>
 
 ### `getAttribute()`
 #### Parameters
@@ -50,28 +62,42 @@
 
 #### Return type : `?string`
 
+<hr>
+
 ### `addChild()`
 #### Parameters
 
 * `Thor\Web\Node $node`
+
+<hr>
 
 ### `setName()`
 #### Parameters
 
 * `string $name`
 
+<hr>
+
 ### `getData()`
 #### Return type : `string`
+
+<hr>
 
 ### `getChildren()`
 #### Return type : `array`
 
+<hr>
+
 ### `getHtml()`
 #### Return type : `string`
+
+<hr>
 
 ### `setData()`
 #### Parameters
 
 * `mixed $data`
+
+<hr>
 
 

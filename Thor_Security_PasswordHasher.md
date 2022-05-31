@@ -28,6 +28,8 @@ Hash a password and returns the hash.
 
 #### Return type : `string`
 
+<hr>
+
 ### `verify()`
 Verify if a password correspond a hash.
 
@@ -38,6 +40,8 @@ Verify if a password correspond a hash.
 
 #### Return type : `bool`
 
+<hr>
+
 
 ## Public methods
 
@@ -46,6 +50,8 @@ Verify if a password correspond a hash.
 
 * `string $algo = "argon2id"`
 * `array $options = []`
+
+<hr>
 
 ### `hashPassword()`
 Hash a password and returns the hash.
@@ -58,6 +64,8 @@ Hash a password and returns the hash.
 
 #### Return type : `string`
 
+<hr>
+
 ### `verify()`
 Verify if a password correspond a hash.
 
@@ -68,6 +76,8 @@ Verify if a password correspond a hash.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `hash()`
 Hash a password and returns it.
 
@@ -76,5 +86,7 @@ Hash a password and returns it.
 * `string $password`
 
 #### Return type : `string`
+
+<hr>
 
 

@@ -24,6 +24,8 @@
 
 #### Return type : `self`
 
+<hr>
+
 
 ## Public methods
 
@@ -34,8 +36,12 @@
 * `Thor\Tools\Spreadsheet\FileType $type = (...)`
 * `Thor\Tools\Spreadsheet\StyleCollection $styles = (...)`
 
+<hr>
+
 ### `spreadsheet()`
 #### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
+
+<hr>
 
 ### `cell()`
 #### Parameters
@@ -47,10 +53,14 @@
 
 #### Return type : `self`
 
+<hr>
+
 ### `write()`
 #### Parameters
 
 * `string $filename`
+
+<hr>
 
 ### `read()`
 #### Parameters
@@ -59,6 +69,8 @@
 * `Thor\Tools\Spreadsheet\FileType $type`
 
 #### Return type : `self`
+
+<hr>
 
 
 ## Public properties

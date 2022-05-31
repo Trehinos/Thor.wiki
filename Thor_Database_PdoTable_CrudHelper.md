@@ -34,6 +34,8 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows...
 
 #### Return type : `object`
 
+<hr>
+
 
 ## Public methods
 
@@ -46,13 +48,19 @@ Creates a new CRUD requester to manage PdoRows
 * `string $className`
 * `Thor\Database\PdoExtension\PdoRequester $requester`
 
+<hr>
+
 ### `listAll()`
 List all rows of the entity managed by this Crud.
 
 #### Return type : `array`
 
+<hr>
+
 ### `table()`
 #### Return type : `string`
+
+<hr>
 
 ### `createOne()`
 Create one row in DB.
@@ -63,6 +71,8 @@ Create one row in DB.
 
 #### Return type : `string`
 
+<hr>
+
 ### `createMultiple()`
 Creates multiple rows in DB.
 
@@ -72,8 +82,11 @@ Creates multiple rows in DB.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `readOne()`
 Gets one row from its primary keys.
+
 Returns `null` if the row has not been found.
 
 #### Parameters
@@ -82,8 +95,11 @@ Returns `null` if the row has not been found.
 
 #### Return type : `?object`
 
+<hr>
+
 ### `read()`
 Gets one/some/all column(s) of one row.
+
 Returns `null` if the row has not been found.
 
 #### Parameters
@@ -93,8 +109,11 @@ Returns `null` if the row has not been found.
 
 #### Return type : `?array`
 
+<hr>
+
 ### `readOneBy()`
 Gets one row from the specified criteria.
+
 Returns `null` if the row has not been found.
 
 #### Parameters
@@ -102,6 +121,8 @@ Returns `null` if the row has not been found.
 * `Thor\Database\PdoTable\Criteria $criteria`
 
 #### Return type : `?object`
+
+<hr>
 
 ### `readMultipleBy()`
 Gets multiple rows from the specified criteria.
@@ -112,8 +133,11 @@ Gets multiple rows from the specified criteria.
 
 #### Return type : `array`
 
+<hr>
+
 ### `updateOne()`
 Updates all column of the corresponding row in DB.
+
 Returns true if the statement has correctly been executed.
 
 #### Parameters
@@ -121,9 +145,12 @@ Returns true if the statement has correctly been executed.
 * `object $row`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `deleteOne()`
 Delete the corresponding row in DB.
+
 Returns true if the statement has correctly been executed.
 
 #### Parameters
@@ -131,6 +158,8 @@ Returns true if the statement has correctly been executed.
 * `object $row`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `instantiateFromRow()`
 #### Parameters
@@ -141,5 +170,7 @@ Returns true if the statement has correctly been executed.
 * `mixed $constructorArguments = ""`
 
 #### Return type : `object`
+
+<hr>
 
 

@@ -15,4 +15,6 @@
 
 #### Return type : `bool`
 
+<hr>
+
 

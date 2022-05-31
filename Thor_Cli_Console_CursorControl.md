@@ -32,6 +32,8 @@ Moves the cursor up.
 
 #### Return type : `self`
 
+<hr>
+
 ### `moveDown()`
 Moves the cursor down.
 
@@ -40,6 +42,8 @@ Moves the cursor down.
 * `int $y`
 
 #### Return type : `self`
+
+<hr>
 
 ### `moveLeft()`
 Moves the cursor left.
@@ -50,6 +54,8 @@ Moves the cursor left.
 
 #### Return type : `self`
 
+<hr>
+
 ### `moveRight()`
 Moves the cursors right.
 
@@ -58,6 +64,8 @@ Moves the cursors right.
 * `int $x`
 
 #### Return type : `self`
+
+<hr>
 
 ### `locate()`
 Locate the cursor at the specified row ($y) and column ($x).
@@ -69,15 +77,21 @@ Locate the cursor at the specified row ($y) and column ($x).
 
 #### Return type : `self`
 
+<hr>
+
 ### `home()`
 Locate the cursor at the specified row ($y) and column ($x).
 
 #### Return type : `self`
 
+<hr>
+
 
 ## Public methods
 
 ### `resolves()`
+<hr>
+
 ### `moveUp()`
 Moves the cursor up.
 
@@ -87,6 +101,8 @@ Moves the cursor up.
 
 #### Return type : `self`
 
+<hr>
+
 ### `moveDown()`
 Moves the cursor down.
 
@@ -95,6 +111,8 @@ Moves the cursor down.
 * `int $y`
 
 #### Return type : `self`
+
+<hr>
 
 ### `moveLeft()`
 Moves the cursor left.
@@ -105,6 +123,8 @@ Moves the cursor left.
 
 #### Return type : `self`
 
+<hr>
+
 ### `moveRight()`
 Moves the cursors right.
 
@@ -113,6 +133,8 @@ Moves the cursors right.
 * `int $x`
 
 #### Return type : `self`
+
+<hr>
 
 ### `locate()`
 Locate the cursor at the specified row ($y) and column ($x).
@@ -124,9 +146,13 @@ Locate the cursor at the specified row ($y) and column ($x).
 
 #### Return type : `self`
 
+<hr>
+
 ### `home()`
 Locate the cursor at the specified row ($y) and column ($x).
 
 #### Return type : `self`
+
+<hr>
 
 

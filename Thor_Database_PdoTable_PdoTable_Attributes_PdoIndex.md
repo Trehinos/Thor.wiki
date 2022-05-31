@@ -20,24 +20,34 @@ Represents an table index...
 * `bool $isUnique = false`
 * `?string $name = null`
 
+<hr>
+
 ### `getName()`
 Gets the index's name.
 
 #### Return type : `string`
+
+<hr>
 
 ### `getColumnNames()`
 Gets the column names of this index.
 
 #### Return type : `array`
 
+<hr>
+
 ### `isUnique()`
 Returns true if the index is an unique index.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `getSql()`
 Gets the constraint's SQL.
 
 #### Return type : `string`
+
+<hr>
 
 

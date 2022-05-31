@@ -15,12 +15,18 @@ Gets the file content
 
 #### Return type : `string`
 
+<hr>
+
 ### `getFilename()`
 Gets the file name
 
 #### Return type : `string`
 
+<hr>
+
 ### `getType()`
 #### Return type : `Thor\Web\Assets\AssetType`
+
+<hr>
 
 

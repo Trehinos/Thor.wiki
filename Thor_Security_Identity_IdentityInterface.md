@@ -14,4 +14,6 @@ Gets this identity identifier (a unique string identifying this identity).
 
 #### Return type : `string`
 
+<hr>
+
 

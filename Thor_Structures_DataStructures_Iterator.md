@@ -16,9 +16,21 @@
 ### `previous()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `current()`
+<hr>
+
 ### `next()`
+<hr>
+
 ### `key()`
+<hr>
+
 ### `valid()`
+<hr>
+
 ### `rewind()`
+<hr>
+
 

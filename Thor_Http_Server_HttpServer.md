@@ -33,10 +33,14 @@ Handles a ServerRequestInterface and send a ResponseInterface...
 * `Thor\Database\PdoExtension\PdoCollection $pdoCollection`
 * `Thor\Configuration\Configuration $language`
 
+<hr>
+
 ### `getRequest()`
 Gets the served request.
 
 #### Return type : `?Thor\Http\Request\ServerRequestInterface`
+
+<hr>
 
 ### `handle()`
 #### Parameters
@@ -45,13 +49,18 @@ Gets the served request.
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `getRouter()`
 Gets the router of this server.
 
 #### Return type : `Thor\Http\Routing\Router`
 
+<hr>
+
 ### `getRequester()`
 Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
+
 If no PdoHandler is found, returns `null`.
 
 #### Parameters
@@ -60,8 +69,11 @@ If no PdoHandler is found, returns `null`.
 
 #### Return type : `?Thor\Database\PdoExtension\PdoRequester`
 
+<hr>
+
 ### `getHandler()`
 Gets the handler from $name in this server's PdoCollection.
+
 If no PdoHandler is found, returns `null`.
 
 #### Parameters
@@ -70,10 +82,14 @@ If no PdoHandler is found, returns `null`.
 
 #### Return type : `?Thor\Database\PdoExtension\PdoHandler`
 
+<hr>
+
 ### `getPdos()`
 Gets the PdoCollection.
 
 #### Return type : `Thor\Database\PdoExtension\PdoCollection`
+
+<hr>
 
 ### `setSecurity()`
 Sets the security context of the server.
@@ -82,15 +98,21 @@ Sets the security context of the server.
 
 * `?Thor\Security\SecurityInterface $security`
 
+<hr>
+
 ### `getSecurity()`
 Returns the security context of the server.
 
 #### Return type : `?Thor\Security\SecurityInterface`
 
+<hr>
+
 ### `getLanguage()`
 Gets the dictionary of the server.
 
 #### Return type : `array`
+
+<hr>
 
 ### `redirect()`
 Returns a redirect Response depending on the routeName.
@@ -104,6 +126,8 @@ Returns a redirect Response depending on the routeName.
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `redirectTo()`
 Returns a redirect Response to the specified Uri.
 
@@ -113,6 +137,8 @@ Returns a redirect Response to the specified Uri.
 * `Thor\Http\Response\HttpStatus $status = (...)`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 ### `generateUrl()`
 Generates an Uri from the routeName.
@@ -125,16 +151,18 @@ Generates an Uri from the routeName.
 
 #### Return type : `Thor\Http\UriInterface`
 
+<hr>
+
 
 ## Protected methods
 
 ### `route()`
 Uses the router to return the Route corresponding the $request Request.
+
 Returns `false` if the HttpMethod is invalid.
-
 The route will be retrievable from outside context with `$server->getRouter()->errorRoute`.
-Returns `null` if no Route was found for this request.
 
+Returns `null` if no Route was found for this request.
 In this case, `$server->getRouter()->errorRoute` stays null.
 
 #### Parameters
@@ -142,5 +170,7 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `Thor\Http\Routing\Route|false|null`
+
+<hr>
 
 

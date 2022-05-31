@@ -32,6 +32,8 @@ A factory to create twig Functions...
 ### `toast()`
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `asset()`
 #### Parameters
 
@@ -39,8 +41,12 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `option()`
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 ### `authorized()`
 #### Parameters
@@ -49,6 +55,8 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `url()`
 #### Parameters
 
@@ -56,8 +64,12 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `icon()`
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 ### `render()`
 #### Parameters
@@ -66,8 +78,12 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `dump()`
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 ### `uuid()`
 #### Parameters
@@ -75,6 +91,8 @@ A factory to create twig Functions...
 * `int $defaultSize = 8`
 
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 
 ## Public methods
@@ -82,6 +100,8 @@ A factory to create twig Functions...
 ### `toast()`
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `asset()`
 #### Parameters
 
@@ -89,8 +109,12 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `option()`
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 ### `authorized()`
 #### Parameters
@@ -99,6 +123,8 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `url()`
 #### Parameters
 
@@ -106,8 +132,12 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `icon()`
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 ### `render()`
 #### Parameters
@@ -116,8 +146,12 @@ A factory to create twig Functions...
 
 #### Return type : `Twig\TwigFunction`
 
+<hr>
+
 ### `dump()`
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 ### `uuid()`
 #### Parameters
@@ -125,5 +159,7 @@ A factory to create twig Functions...
 * `int $defaultSize = 8`
 
 #### Return type : `Twig\TwigFunction`
+
+<hr>
 
 

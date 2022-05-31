@@ -26,6 +26,8 @@
 
 #### Return type : `Thor\Web\Node`
 
+<hr>
+
 ### `node()`
 #### Parameters
 
@@ -34,6 +36,8 @@
 * `array $content = []`
 
 #### Return type : `Thor\Web\Node`
+
+<hr>
 
 ### `button()`
 #### Parameters
@@ -44,6 +48,8 @@
 
 #### Return type : `Thor\Web\Node`
 
+<hr>
+
 ### `div()`
 #### Parameters
 
@@ -51,6 +57,8 @@
 * `array $content = [...]`
 
 #### Return type : `Thor\Web\Node`
+
+<hr>
 
 
 ## Public methods
@@ -63,6 +71,8 @@
 
 #### Return type : `Thor\Web\Node`
 
+<hr>
+
 ### `node()`
 #### Parameters
 
@@ -71,6 +81,8 @@
 * `array $content = []`
 
 #### Return type : `Thor\Web\Node`
+
+<hr>
 
 ### `button()`
 #### Parameters
@@ -81,6 +93,8 @@
 
 #### Return type : `Thor\Web\Node`
 
+<hr>
+
 ### `div()`
 #### Parameters
 
@@ -88,5 +102,7 @@
 * `array $content = [...]`
 
 #### Return type : `Thor\Web\Node`
+
+<hr>
 
 

@@ -32,6 +32,8 @@ to an $array[name] = UploadedFile(...).
 
 #### Return type : `array`
 
+<hr>
+
 ### `createUploadedFileFromSpec()`
 #### Parameters
 
@@ -39,12 +41,16 @@ to an $array[name] = UploadedFile(...).
 
 #### Return type : `Thor\Http\Request\UploadedFile|array`
 
+<hr>
+
 ### `normalizeNestedFileSpec()`
 #### Parameters
 
 * `array $files = []`
 
 #### Return type : `array`
+
+<hr>
 
 
 ## Public methods
@@ -58,6 +64,8 @@ to an $array[name] = UploadedFile(...).
 * `?string $clientFilename = null`
 * `?string $clientMediaType = null`
 
+<hr>
+
 ### `normalizeFiles()`
 Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
@@ -68,24 +76,38 @@ to an $array[name] = UploadedFile(...).
 
 #### Return type : `array`
 
+<hr>
+
 ### `getStream()`
 #### Return type : `Thor\Stream\StreamInterface`
+
+<hr>
 
 ### `moveTo()`
 #### Parameters
 
 * `string $targetPath`
 
+<hr>
+
 ### `getSize()`
 #### Return type : `?int`
+
+<hr>
 
 ### `getError()`
 #### Return type : `Thor\Http\Request\UploadError`
 
+<hr>
+
 ### `getClientFilename()`
 #### Return type : `?string`
 
+<hr>
+
 ### `getClientMediaType()`
 #### Return type : `?string`
+
+<hr>
 
 

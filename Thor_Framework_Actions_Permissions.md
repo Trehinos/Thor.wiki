@@ -32,17 +32,27 @@ User permissions view and action and list WebController...
 
 * `Thor\Web\WebServer $webServer`
 
+<hr>
+
 ### `permissionsForm()`
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 ### `permissionsAction()`
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `addPermissionLine()`
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `hasMessages()`
 #### Return type : `bool`
+
+<hr>
 
 ### `error()`
 #### Parameters
@@ -50,8 +60,12 @@ User permissions view and action and list WebController...
 * `string $languageKey`
 * `string $hint = ""`
 
+<hr>
+
 ### `getServer()`
 #### Return type : `Thor\Web\WebServer`
+
+<hr>
 
 ### `addMessage()`
 #### Parameters
@@ -61,8 +75,12 @@ User permissions view and action and list WebController...
 * `string $type = "info"`
 * `string $muted = ""`
 
+<hr>
+
 ### `getMessages()`
 #### Return type : `array`
+
+<hr>
 
 ### `twigResponse()`
 Returns a Response with twig rendering.
@@ -77,10 +95,14 @@ Returns a Response with twig rendering.
 
 #### Return type : `Thor\Http\Response\Response`
 
+<hr>
+
 ### `getRequest()`
 Gets the request send by the client.
 
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
+
+<hr>
 
 ### `attribute()`
 Gets an attribute from the request.
@@ -92,6 +114,8 @@ Gets an attribute from the request.
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `get()`
 Gets a query parameter from the request.
 
@@ -101,6 +125,8 @@ Gets a query parameter from the request.
 * `array|string|null $default = null`
 
 #### Return type : `array|string|null`
+
+<hr>
 
 ### `post()`
 Gets a POST parameter from the request.
@@ -112,6 +138,8 @@ Gets a POST parameter from the request.
 
 #### Return type : `array|string|null`
 
+<hr>
+
 ### `server()`
 Gets a SERVER attribute from the request.
 
@@ -121,6 +149,8 @@ Gets a SERVER attribute from the request.
 * `array|string|null $default = null`
 
 #### Return type : `array|string|null`
+
+<hr>
 
 ### `cookie()`
 Gets a cookie value.
@@ -132,6 +162,8 @@ Gets a cookie value.
 
 #### Return type : `array|string|null`
 
+<hr>
+
 ### `header()`
 Gets a header from the request.
 
@@ -142,6 +174,8 @@ Gets a header from the request.
 
 #### Return type : `array|string|null`
 
+<hr>
+
 ### `file()`
 Gets an uploaded file from the request.
 
@@ -150,6 +184,8 @@ Gets an uploaded file from the request.
 * `string $name`
 
 #### Return type : `?Thor\Http\Request\UploadedFileInterface`
+
+<hr>
 
 ### `redirect()`
 Sends a redirect response with an Uri corresponding the route name.
@@ -162,6 +198,8 @@ Sends a redirect response with an Uri corresponding the route name.
 * `Thor\Http\Response\HttpStatus $status = (...)`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 
 ## Public properties

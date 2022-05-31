@@ -46,6 +46,8 @@ Encodes specified data to JSON.
 
 #### Return type : `string`
 
+<hr>
+
 ### `decode()`
 Decodes the specified JSON string to a scalar or an array.
 
@@ -54,6 +56,8 @@ Decodes the specified JSON string to a scalar or an array.
 * `string $json`
 
 #### Return type : `array|string|int|float|bool|null`
+
+<hr>
 
 ### `create()`
 Creates a new Request with some parameters as optionals.
@@ -67,6 +71,8 @@ Creates a new Request with some parameters as optionals.
 * `Thor\Http\ProtocolVersion $version = (...)`
 
 #### Return type : `self`
+
+<hr>
 
 
 ## Public methods
@@ -80,6 +86,8 @@ Creates a new Request with some parameters as optionals.
 * `array $headers = []`
 * `Thor\Http\ProtocolVersion $version = (...)`
 
+<hr>
+
 ### `encode()`
 Encodes specified data to JSON.
 
@@ -89,10 +97,14 @@ Encodes specified data to JSON.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getData()`
 Get data as a decoded JSON (it can be any scalar or array).
 
 #### Return type : `array|string|int|float|bool|null`
+
+<hr>
 
 ### `decode()`
 Decodes the specified JSON string to a scalar or an array.
@@ -102,6 +114,8 @@ Decodes the specified JSON string to a scalar or an array.
 * `string $json`
 
 #### Return type : `array|string|int|float|bool|null`
+
+<hr>
 
 ### `create()`
 Creates a new Request with some parameters as optionals.
@@ -116,13 +130,19 @@ Creates a new Request with some parameters as optionals.
 
 #### Return type : `self`
 
+<hr>
+
 ### `getRaw()`
 Gets the string corresponding the current request.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getRequestTarget()`
 #### Return type : `string`
+
+<hr>
 
 ### `withRequestTarget()`
 #### Parameters
@@ -131,8 +151,12 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getMethod()`
 #### Return type : `Thor\Http\Request\HttpMethod`
+
+<hr>
 
 ### `withMethod()`
 #### Parameters
@@ -141,8 +165,12 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getUri()`
 #### Return type : `thor\Http\UriInterface`
+
+<hr>
 
 ### `withUri()`
 #### Parameters
@@ -152,8 +180,12 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getProtocolVersion()`
 #### Return type : `Thor\Http\ProtocolVersion`
+
+<hr>
 
 ### `withProtocolVersion()`
 #### Parameters
@@ -162,8 +194,12 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getHeaders()`
 #### Return type : `array`
+
+<hr>
 
 ### `getHeaderLine()`
 #### Parameters
@@ -172,6 +208,8 @@ Gets the string corresponding the current request.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getHeader()`
 #### Parameters
 
@@ -179,12 +217,16 @@ Gets the string corresponding the current request.
 
 #### Return type : `array`
 
+<hr>
+
 ### `hasHeader()`
 #### Parameters
 
 * `string $name`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `withHeader()`
 #### Parameters
@@ -194,6 +236,8 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `withAddedHeader()`
 #### Parameters
 
@@ -202,6 +246,8 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `withoutHeader()`
 #### Parameters
 
@@ -209,8 +255,12 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getBody()`
 #### Return type : `Thor\Stream\StreamInterface`
+
+<hr>
 
 ### `withBody()`
 #### Parameters
@@ -218,5 +268,7 @@ Gets the string corresponding the current request.
 * `Thor\Stream\StreamInterface $body`
 
 #### Return type : `static`
+
+<hr>
 
 

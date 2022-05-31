@@ -35,6 +35,8 @@ Get arguments of this command with values from the command line.
 
 #### Return type : `array`
 
+<hr>
+
 
 ## Public methods
 
@@ -45,12 +47,26 @@ Get arguments of this command with values from the command line.
 * `array $args`
 * `Thor\Cli\CliKernel $kernel`
 
+<hr>
+
 ### `daemonStart()`
+<hr>
+
 ### `daemonReset()`
+<hr>
+
 ### `daemonRun()`
+<hr>
+
 ### `daemonStop()`
+<hr>
+
 ### `daemonStatus()`
+<hr>
+
 ### `daemonKill()`
+<hr>
+
 ### `getArgs()`
 Get arguments of this command with values from the command line.
 
@@ -61,6 +77,8 @@ Get arguments of this command with values from the command line.
 
 #### Return type : `array`
 
+<hr>
+
 ### `set()`
 Set an argument of this command.
 
@@ -68,6 +86,8 @@ Set an argument of this command.
 
 * `string $arg`
 * `string|bool $value = true`
+
+<hr>
 
 ### `get()`
 Get an argument of this command.
@@ -77,6 +97,8 @@ Get an argument of this command.
 * `string $arg`
 
 #### Return type : `string|bool|null`
+
+<hr>
 
 ### `error()`
 Displays an error and stops the execution of the program.
@@ -90,20 +112,28 @@ Displays an error and stops the execution of the program.
 
 #### Return type : `never`
 
+<hr>
+
 ### `usage()`
 Display this command's usage.
+
 Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
 * `?string $name = null`
 
+<hr>
+
 ### `help()`
 Display this command's help.
+
 Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 
 * `?string $name = null`
+
+<hr>
 
 

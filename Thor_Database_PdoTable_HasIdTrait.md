@@ -14,4 +14,6 @@ Gets the public_id of this class.
 
 #### Return type : `?int`
 
+<hr>
+
 

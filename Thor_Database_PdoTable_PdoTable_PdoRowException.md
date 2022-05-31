@@ -25,27 +25,47 @@ This class describes a RuntimeException thrown by the Thor's PdoTable modul...
 * ` $code = 0`
 * `?Throwable $previous = null`
 
+<hr>
+
 ### `__wakeup()`
+<hr>
+
 ### `getMessage()`
 #### Return type : `string`
 
+<hr>
+
 ### `getCode()`
+<hr>
+
 ### `getFile()`
 #### Return type : `string`
+
+<hr>
 
 ### `getLine()`
 #### Return type : `int`
 
+<hr>
+
 ### `getTrace()`
 #### Return type : `array`
+
+<hr>
 
 ### `getPrevious()`
 #### Return type : `?Throwable`
 
+<hr>
+
 ### `getTraceAsString()`
 #### Return type : `string`
 
+<hr>
+
 ### `__toString()`
 #### Return type : `string`
+
+<hr>
 
 

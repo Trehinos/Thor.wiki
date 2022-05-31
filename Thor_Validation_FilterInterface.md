@@ -18,4 +18,6 @@ Returns the value if the data passes the filter or `false` if the filter fails.
 
 #### Return type : `mixed`
 
+<hr>
+
 

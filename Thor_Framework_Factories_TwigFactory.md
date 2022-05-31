@@ -24,6 +24,8 @@ A factory to create the Twig Environment from configuration...
 
 #### Return type : `Twig\Environment`
 
+<hr>
+
 ### `createTwigFromConfiguration()`
 #### Parameters
 
@@ -31,6 +33,8 @@ A factory to create the Twig Environment from configuration...
 * `Thor\Configuration\Configuration $twig_config`
 
 #### Return type : `Twig\Environment`
+
+<hr>
 
 
 ## Public methods
@@ -40,6 +44,8 @@ A factory to create the Twig Environment from configuration...
 
 * `Thor\Configuration\Configuration $twigConfig`
 
+<hr>
+
 ### `createTwigFromConfiguration()`
 #### Parameters
 
@@ -48,8 +54,12 @@ A factory to create the Twig Environment from configuration...
 
 #### Return type : `Twig\Environment`
 
+<hr>
+
 ### `produce()`
 #### Return type : `Twig\Environment`
+
+<hr>
 
 ### `addDefaults()`
 #### Parameters
@@ -58,5 +68,7 @@ A factory to create the Twig Environment from configuration...
 * `Thor\Http\Routing\Router $router`
 
 #### Return type : `self`
+
+<hr>
 
 

@@ -16,7 +16,11 @@
 * `int $size = 10`
 * `int $direction = 1`
 
+<hr>
+
 ### `__toString()`
 #### Return type : `string`
+
+<hr>
 
 

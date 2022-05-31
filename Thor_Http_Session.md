@@ -32,8 +32,12 @@ Common operations on session with an autostart...
 ### `abort()`
 Rollbacks changes and terminate the session.
 
+<hr>
+
 ### `rollback()`
 Rollbacks changes without terminate the session.
+
+<hr>
 
 ### `start()`
 Starts a session if not started. If $regenerateId is true, it creates a new session ID.
@@ -42,16 +46,24 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 
 * `bool $regenerateId = false`
 
+<hr>
+
 ### `delete()`
 Deletes all data in session, commit, and delete the session cookie.
 Then start a session with a new ID.
+
+<hr>
 
 ### `clear()`
 Clears the current session.
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
+<hr>
+
 ### `commit()`
 Writes changes in SESSION and terminate the session.
+
+<hr>
 
 ### `remove()`
 Removes and unsets one element in session.
@@ -59,6 +71,8 @@ Removes and unsets one element in session.
 #### Parameters
 
 * `string $name`
+
+<hr>
 
 ### `write()`
 Sets an element in session
@@ -68,8 +82,11 @@ Sets an element in session
 * `string $name`
 * `mixed $value`
 
+<hr>
+
 ### `read()`
 Reads an element from session.
+
 Returns $default if the element is not found.
 
 #### Parameters
@@ -78,6 +95,8 @@ Returns $default if the element is not found.
 * `mixed $default = null`
 
 #### Return type : `mixed`
+
+<hr>
 
 
 ## Public methods
@@ -85,8 +104,12 @@ Returns $default if the element is not found.
 ### `abort()`
 Rollbacks changes and terminate the session.
 
+<hr>
+
 ### `rollback()`
 Rollbacks changes without terminate the session.
+
+<hr>
 
 ### `start()`
 Starts a session if not started. If $regenerateId is true, it creates a new session ID.
@@ -95,16 +118,24 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 
 * `bool $regenerateId = false`
 
+<hr>
+
 ### `delete()`
 Deletes all data in session, commit, and delete the session cookie.
 Then start a session with a new ID.
+
+<hr>
 
 ### `clear()`
 Clears the current session.
 Does not invalidate the cookie, so a start() may retrieve the original data.
 
+<hr>
+
 ### `commit()`
 Writes changes in SESSION and terminate the session.
+
+<hr>
 
 ### `remove()`
 Removes and unsets one element in session.
@@ -112,6 +143,8 @@ Removes and unsets one element in session.
 #### Parameters
 
 * `string $name`
+
+<hr>
 
 ### `write()`
 Sets an element in session
@@ -121,8 +154,11 @@ Sets an element in session
 * `string $name`
 * `mixed $value`
 
+<hr>
+
 ### `read()`
 Reads an element from session.
+
 Returns $default if the element is not found.
 
 #### Parameters
@@ -131,5 +167,7 @@ Returns $default if the element is not found.
 * `mixed $default = null`
 
 #### Return type : `mixed`
+
+<hr>
 
 

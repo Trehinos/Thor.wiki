@@ -25,11 +25,15 @@
 
 #### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
 
+<hr>
+
 ### `setColor()`
 #### Parameters
 
 * `string $name`
 * `PhpOffice\PhpSpreadsheet\Style\Color $color`
+
+<hr>
 
 ### `createStyle()`
 #### Parameters
@@ -46,6 +50,8 @@
 * `?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null`
 
 #### Return type : `self`
+
+<hr>
 
 
 ## Public methods
@@ -57,6 +63,8 @@
 * `?PhpOffice\PhpSpreadsheet\Style\Fill $fill = null`
 * `?PhpOffice\PhpSpreadsheet\Style\Borders $borders = null`
 
+<hr>
+
 ### `color()`
 #### Parameters
 
@@ -64,16 +72,22 @@
 
 #### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
 
+<hr>
+
 ### `setColor()`
 #### Parameters
 
 * `string $name`
 * `PhpOffice\PhpSpreadsheet\Style\Color $color`
 
+<hr>
+
 ### `apply()`
 #### Parameters
 
 * `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
+
+<hr>
 
 ### `createStyle()`
 #### Parameters
@@ -90,6 +104,8 @@
 * `?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null`
 
 #### Return type : `self`
+
+<hr>
 
 
 ## Public properties

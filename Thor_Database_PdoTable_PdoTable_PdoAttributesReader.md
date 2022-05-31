@@ -24,6 +24,8 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface...
 
 #### Return type : `array`
 
+<hr>
+
 ### `_merge()`
 #### Parameters
 
@@ -38,6 +40,8 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface...
 
 #### Return type : `array`
 
+<hr>
+
 ### `pdoTableInformation()`
 Returns attributes of the specified class.
 
@@ -46,6 +50,8 @@ Returns attributes of the specified class.
 * `string $className`
 
 #### Return type : `array`
+
+<hr>
 
 
 ## Public methods
@@ -55,10 +61,14 @@ Returns attributes of the specified class.
 
 * `string $classname`
 
+<hr>
+
 ### `getAttributes()`
 Returns attributes of the read class.
 
 #### Return type : `array`
+
+<hr>
 
 ### `pdoTableInformation()`
 Returns attributes of the specified class.
@@ -68,5 +78,7 @@ Returns attributes of the specified class.
 * `string $className`
 
 #### Return type : `array`
+
+<hr>
 
 

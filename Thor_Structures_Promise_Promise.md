@@ -16,8 +16,12 @@
 
 * `mixed $value = null`
 
+<hr>
+
 ### `getState()`
 #### Return type : `Thor\Structures\Promise\PromiseState`
+
+<hr>
 
 ### `then()`
 #### Parameters
@@ -27,9 +31,13 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `wait()`
 #### Parameters
 
 * `bool $unwrap = true`
+
+<hr>
 
 

@@ -17,4 +17,6 @@ Sends a PSR-7 request and returns a PSR-7 response.
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 

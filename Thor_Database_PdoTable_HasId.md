@@ -12,4 +12,6 @@ Adds an "id" column to a PdoRowInterface...
 ### `getId()`
 #### Return type : `?int`
 
+<hr>
+
 

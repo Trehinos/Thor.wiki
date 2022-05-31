@@ -20,12 +20,16 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `addIndex()`
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index`
 
 #### Return type : `string`
+
+<hr>
 
 ### `primaryKeys()`
 #### Parameters
@@ -35,6 +39,8 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `createTable()`
 #### Parameters
 
@@ -42,11 +48,15 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `createIndexes()`
 #### Parameters
 
 * `string $className`
 
 #### Return type : `array`
+
+<hr>
 
 

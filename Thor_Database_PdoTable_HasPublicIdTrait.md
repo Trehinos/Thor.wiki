@@ -15,7 +15,11 @@ Gets the public_id of this class.
 
 #### Return type : `?string`
 
+<hr>
+
 ### `generatePublicId()`
 Generates a new GUID formatted public_id..
+
+<hr>
 
 

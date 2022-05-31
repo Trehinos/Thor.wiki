@@ -25,12 +25,16 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `base64()`
 #### Parameters
 
 * `int $size = 16`
 
 #### Return type : `string`
+
+<hr>
 
 
 ## Public methods
@@ -40,14 +44,22 @@
 
 * `int $size = 16`
 
+<hr>
+
 ### `get()`
 #### Return type : `string`
+
+<hr>
 
 ### `__toString()`
 #### Return type : `string`
 
+<hr>
+
 ### `getBase64()`
 #### Return type : `string`
+
+<hr>
 
 ### `hex()`
 #### Parameters
@@ -56,11 +68,15 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `base64()`
 #### Parameters
 
 * `int $size = 16`
 
 #### Return type : `string`
+
+<hr>
 
 

@@ -37,12 +37,16 @@ Removes all elements in the corresponding $path and returns an array of all file
 
 #### Return type : `array`
 
+<hr>
+
 ### `isSpecial()`
 #### Parameters
 
 * `string $file`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `copyTree()`
 Copies the specified path to $dest.
@@ -51,6 +55,8 @@ Copies the specified path to $dest.
 
 * `string $path`
 * `string $dest`
+
+<hr>
 
 ### `mapFiles()`
 Performs an operation on each file in the $path folder. Recursively.
@@ -61,6 +67,8 @@ Performs an operation on each file in the $path folder. Recursively.
 * `callable $mappedFunction`
 * `mixed $functionArguments = ""`
 
+<hr>
+
 ### `createIfNotExists()`
 Creates (a) folder(s) recursively if the path does not exist.
 
@@ -70,6 +78,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 * `int $permissions = 511`
 * `?string $user = null`
 
+<hr>
+
 ### `fileList()`
 #### Parameters
 
@@ -77,8 +87,11 @@ Creates (a) folder(s) recursively if the path does not exist.
 
 #### Return type : `array`
 
+<hr>
+
 ### `removeIfEmpty()`
 Removes a folder if it is empty.
+
 Returns true if the folder is effectively deleted.
 
 #### Parameters
@@ -86,6 +99,8 @@ Returns true if the folder is effectively deleted.
 * `string $name`
 
 #### Return type : `bool`
+
+<hr>
 
 
 ## Public methods
@@ -103,6 +118,8 @@ Removes all elements in the corresponding $path and returns an array of all file
 
 #### Return type : `array`
 
+<hr>
+
 ### `copyTree()`
 Copies the specified path to $dest.
 
@@ -110,6 +127,8 @@ Copies the specified path to $dest.
 
 * `string $path`
 * `string $dest`
+
+<hr>
 
 ### `mapFiles()`
 Performs an operation on each file in the $path folder. Recursively.
@@ -120,6 +139,8 @@ Performs an operation on each file in the $path folder. Recursively.
 * `callable $mappedFunction`
 * `mixed $functionArguments = ""`
 
+<hr>
+
 ### `createIfNotExists()`
 Creates (a) folder(s) recursively if the path does not exist.
 
@@ -129,6 +150,8 @@ Creates (a) folder(s) recursively if the path does not exist.
 * `int $permissions = 511`
 * `?string $user = null`
 
+<hr>
+
 ### `fileList()`
 #### Parameters
 
@@ -136,8 +159,11 @@ Creates (a) folder(s) recursively if the path does not exist.
 
 #### Return type : `array`
 
+<hr>
+
 ### `removeIfEmpty()`
 Removes a folder if it is empty.
+
 Returns true if the folder is effectively deleted.
 
 #### Parameters
@@ -145,5 +171,7 @@ Returns true if the folder is effectively deleted.
 * `string $name`
 
 #### Return type : `bool`
+
+<hr>
 
 

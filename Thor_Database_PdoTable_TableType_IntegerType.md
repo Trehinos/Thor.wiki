@@ -17,12 +17,16 @@
 
 * `int $size = 10`
 
+<hr>
+
 ### `toPhpValue()`
 #### Parameters
 
 * `mixed $sqlValue`
 
 #### Return type : `int`
+
+<hr>
 
 ### `toSqlValue()`
 #### Parameters
@@ -31,11 +35,17 @@
 
 #### Return type : `int`
 
+<hr>
+
 ### `phpType()`
 #### Return type : `string`
 
+<hr>
+
 ### `sqlType()`
 #### Return type : `string`
+
+<hr>
 
 
 ## Public properties

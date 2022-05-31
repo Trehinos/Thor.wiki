@@ -24,6 +24,8 @@ A factory to create HttpServers...
 
 #### Return type : `Thor\Http\Server\HttpServer`
 
+<hr>
+
 ### `produceSecurity()`
 #### Parameters
 
@@ -31,6 +33,8 @@ A factory to create HttpServers...
 * `Thor\Framework\Configurations\SecurityConfiguration $config`
 
 #### Return type : `?Thor\Security\SecurityInterface`
+
+<hr>
 
 ### `produce()`
 #### Parameters
@@ -41,6 +45,8 @@ A factory to create HttpServers...
 * `Thor\Configuration\Configuration $language`
 
 #### Return type : `Thor\Http\Server\HttpServer`
+
+<hr>
 
 
 ## Public methods
@@ -52,6 +58,8 @@ A factory to create HttpServers...
 
 #### Return type : `Thor\Http\Server\HttpServer`
 
+<hr>
+
 ### `produceSecurity()`
 #### Parameters
 
@@ -59,6 +67,8 @@ A factory to create HttpServers...
 * `Thor\Framework\Configurations\SecurityConfiguration $config`
 
 #### Return type : `?Thor\Security\SecurityInterface`
+
+<hr>
 
 ### `produce()`
 #### Parameters
@@ -69,5 +79,7 @@ A factory to create HttpServers...
 * `Thor\Configuration\Configuration $language`
 
 #### Return type : `Thor\Http\Server\HttpServer`
+
+<hr>
 
 

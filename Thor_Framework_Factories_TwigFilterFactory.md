@@ -32,23 +32,37 @@ A factory to create twig Filters...
 
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `classname()`
 #### Return type : `Twig\TwigFilter`
+
+<hr>
 
 ### `datetimeRelative()`
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `date2date()`
 #### Return type : `Twig\TwigFilter`
+
+<hr>
 
 ### `toUtf8()`
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `fromUtf8()`
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `format()`
 #### Return type : `Twig\TwigFilter`
+
+<hr>
 
 
 ## Public methods
@@ -60,22 +74,36 @@ A factory to create twig Filters...
 
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `classname()`
 #### Return type : `Twig\TwigFilter`
+
+<hr>
 
 ### `datetimeRelative()`
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `date2date()`
 #### Return type : `Twig\TwigFilter`
+
+<hr>
 
 ### `toUtf8()`
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `fromUtf8()`
 #### Return type : `Twig\TwigFilter`
 
+<hr>
+
 ### `format()`
 #### Return type : `Twig\TwigFilter`
+
+<hr>
 
 

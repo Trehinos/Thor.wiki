@@ -18,6 +18,8 @@ Defines a class which performs SQL queries on a PDO connection wrapped in a...
 
 * `Thor\Database\PdoExtension\PdoHandler $handler`
 
+<hr>
+
 ### `execute()`
 Executes a parameterized SQL-query with the PdoHandler.
 
@@ -27,6 +29,8 @@ Executes a parameterized SQL-query with the PdoHandler.
 * `array $parameters = []`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `executeMultiple()`
 Executes a parameterized SQL-query with the PdoHandler multiple times (one time for each array in $parameters).
@@ -39,6 +43,8 @@ Executes a parameterized SQL-query with the PdoHandler multiple times (one time 
 
 #### Return type : `bool`
 
+<hr>
+
 ### `request()`
 Executes a parameterized SQL-query with the PdoHandler and returns the result as a PDOStatement object.
 
@@ -49,9 +55,13 @@ Executes a parameterized SQL-query with the PdoHandler and returns the result as
 
 #### Return type : `PDOStatement`
 
+<hr>
+
 ### `getPdoHandler()`
 Gets the PdoHandler of this requester.
 
 #### Return type : `Thor\Database\PdoExtension\PdoHandler`
+
+<hr>
 
 

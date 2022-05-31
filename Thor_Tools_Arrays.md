@@ -38,6 +38,8 @@ into an array
 
 #### Return type : `array`
 
+<hr>
+
 
 ## Public methods
 
@@ -62,5 +64,7 @@ into an array
 * `array $input`
 
 #### Return type : `array`
+
+<hr>
 
 

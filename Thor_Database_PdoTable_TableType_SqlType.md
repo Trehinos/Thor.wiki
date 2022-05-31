@@ -17,12 +17,16 @@
 
 * `string $sqlType = "VARCHAR"`
 
+<hr>
+
 ### `toPhpValue()`
 #### Parameters
 
 * `mixed $sqlValue`
 
 #### Return type : `string`
+
+<hr>
 
 ### `toSqlValue()`
 #### Parameters
@@ -31,10 +35,16 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `phpType()`
 #### Return type : `string`
 
+<hr>
+
 ### `sqlType()`
 #### Return type : `string`
+
+<hr>
 
 

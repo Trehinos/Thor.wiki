@@ -102,6 +102,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `self`
 
+<hr>
+
 ### `combine()`
 #### Parameters
 
@@ -110,6 +112,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `fillKeys()`
 #### Parameters
 
@@ -117,6 +121,8 @@ Creates the PdoCollection from a configuration array.
 * `mixed $value`
 
 #### Return type : `static`
+
+<hr>
 
 ### `fill()`
 #### Parameters
@@ -127,6 +133,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `range()`
 #### Parameters
 
@@ -136,12 +144,17 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 
 ## Public methods
 
 ### `__construct()`
+<hr>
+
 ### `add()`
 Adds a new PdoHandler in the collection.
+
 Fluent method.
 
 #### Parameters
@@ -151,8 +164,11 @@ Fluent method.
 
 #### Return type : `self`
 
+<hr>
+
 ### `get()`
 Gets a PdoHandler from its name.
+
 If the PdoHandler is not found in the collection, this method returns null.
 
 #### Parameters
@@ -161,10 +177,14 @@ If the PdoHandler is not found in the collection, this method returns null.
 
 #### Return type : `?Thor\Database\PdoExtension\PdoHandler`
 
+<hr>
+
 ### `all()`
 Gets all PdoHandlers in this collection.
 
 #### Return type : `array`
+
+<hr>
 
 ### `createFromConfiguration()`
 Creates the PdoCollection from a configuration array.
@@ -175,6 +195,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `self`
 
+<hr>
+
 ### `combine()`
 #### Parameters
 
@@ -183,6 +205,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `fillKeys()`
 #### Parameters
 
@@ -190,6 +214,8 @@ Creates the PdoCollection from a configuration array.
 * `mixed $value`
 
 #### Return type : `static`
+
+<hr>
 
 ### `fill()`
 #### Parameters
@@ -200,6 +226,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `range()`
 #### Parameters
 
@@ -209,16 +237,24 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `__serialize()`
 #### Return type : `array`
+
+<hr>
 
 ### `__unserialize()`
 #### Parameters
 
 * `array $data`
 
+<hr>
+
 ### `toArray()`
 #### Return type : `array`
+
+<hr>
 
 ### `offsetExists()`
 #### Parameters
@@ -227,6 +263,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `offsetGet()`
 #### Parameters
 
@@ -234,16 +272,22 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `offsetSet()`
 #### Parameters
 
 * `mixed $offset`
 * `mixed $value`
 
+<hr>
+
 ### `offsetUnset()`
 #### Parameters
 
 * `mixed $offset`
+
+<hr>
 
 ### `count()`
 #### Parameters
@@ -252,23 +296,37 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `int`
 
+<hr>
+
 ### `current()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `next()`
+<hr>
+
 ### `key()`
 #### Return type : `string|int`
+
+<hr>
 
 ### `valid()`
 #### Return type : `bool`
 
+<hr>
+
 ### `rewind()`
+<hr>
+
 ### `changeKeyCase()`
 #### Parameters
 
 * `Thor\Structures\Collection\KeyCase $case`
 
 #### Return type : `static`
+
+<hr>
 
 ### `chunk()`
 #### Parameters
@@ -278,6 +336,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `column()`
 #### Parameters
 
@@ -286,8 +346,12 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `countValues()`
 #### Return type : `static`
+
+<hr>
 
 ### `filter()`
 #### Parameters
@@ -297,8 +361,12 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `flip()`
 #### Return type : `static`
+
+<hr>
 
 ### `keys()`
 #### Parameters
@@ -308,6 +376,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `map()`
 #### Parameters
 
@@ -316,6 +386,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `merge()`
 #### Parameters
 
@@ -323,12 +395,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `mergeRecursive()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `pad()`
 #### Parameters
@@ -338,12 +414,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `replace()`
 #### Parameters
 
 * `self $replacements = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `replaceRecursive()`
 #### Parameters
@@ -352,12 +432,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `reverse()`
 #### Parameters
 
 * `bool $preserveKeys = false`
 
 #### Return type : `static`
+
+<hr>
 
 ### `slice()`
 #### Parameters
@@ -368,6 +452,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `splice()`
 #### Parameters
 
@@ -377,6 +463,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `unique()`
 #### Parameters
 
@@ -384,8 +472,12 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `values()`
 #### Return type : `static`
+
+<hr>
 
 ### `diff()`
 #### Parameters
@@ -393,6 +485,8 @@ Creates the PdoCollection from a configuration array.
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uDiff()`
 #### Parameters
@@ -402,12 +496,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `diffAssoc()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `diffUAssoc()`
 #### Parameters
@@ -417,6 +515,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `uDiffAssoc()`
 #### Parameters
 
@@ -424,6 +524,8 @@ Creates the PdoCollection from a configuration array.
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uDiffUAssoc()`
 #### Parameters
@@ -434,12 +536,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `diffKey()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `diffUKey()`
 #### Parameters
@@ -449,12 +555,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersect()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uIntersect()`
 #### Parameters
@@ -464,12 +574,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersectAssoc()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uIntersectAssoc()`
 #### Parameters
@@ -479,12 +593,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersectKey()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `intersectUAssoc()`
 #### Parameters
@@ -493,6 +611,8 @@ Creates the PdoCollection from a configuration array.
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uIntersectUAssoc()`
 #### Parameters
@@ -503,6 +623,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersectUKey()`
 #### Parameters
 
@@ -511,12 +633,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `static`
 
+<hr>
+
 ### `rand()`
 #### Parameters
 
 * `int $num = 1`
 
 #### Return type : `static|string|int`
+
+<hr>
 
 ### `search()`
 #### Parameters
@@ -526,8 +652,12 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `string|int|false`
 
+<hr>
+
 ### `isList()`
 #### Return type : `bool`
+
+<hr>
 
 ### `keyExists()`
 #### Parameters
@@ -536,17 +666,27 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `keyFirst()`
 #### Return type : `string|int|null`
+
+<hr>
 
 ### `keyLast()`
 #### Return type : `string|int|null`
 
+<hr>
+
 ### `product()`
 #### Return type : `int|float`
 
+<hr>
+
 ### `sum()`
 #### Return type : `int|float`
+
+<hr>
 
 ### `reduce()`
 #### Parameters
@@ -556,6 +696,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `in()`
 #### Parameters
 
@@ -564,14 +706,20 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `multiSort()`
 #### Parameters
 
 * `Thor\Structures\Collection\SortOrder $sortOrder = (...)`
 * `Thor\Structures\Collection\SortFlag $sortFlag = (...)`
 
+<hr>
+
 ### `pop()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `push()`
 #### Parameters
@@ -580,8 +728,12 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `int`
 
+<hr>
+
 ### `shift()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `unshift()`
 #### Parameters
@@ -589,6 +741,8 @@ Creates the PdoCollection from a configuration array.
 * `mixed $values = ""`
 
 #### Return type : `int`
+
+<hr>
 
 ### `walk()`
 #### Parameters
@@ -598,8 +752,12 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `shuffle()`
 #### Return type : `bool`
+
+<hr>
 
 ### `sort()`
 #### Parameters
@@ -610,6 +768,8 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `kSort()`
 #### Parameters
 
@@ -618,12 +778,16 @@ Creates the PdoCollection from a configuration array.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `natSort()`
 #### Parameters
 
 * `bool $caseInsensitive = false`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `uSort()`
 #### Parameters
@@ -633,5 +797,7 @@ Creates the PdoCollection from a configuration array.
 * `bool $preserveKeys = false`
 
 #### Return type : `bool`
+
+<hr>
 
 

@@ -11,6 +11,7 @@ Handles a server request and produces a response...
 
 ### `handle()`
 Handles a request and produces a response.
+
 May call other collaborating code to generate the response.
 
 #### Parameters
@@ -18,5 +19,7 @@ May call other collaborating code to generate the response.
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 

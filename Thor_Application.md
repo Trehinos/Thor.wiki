@@ -26,6 +26,8 @@ Creates the application with the configuration.
 
 #### Return type : `static`
 
+<hr>
+
 ### `createFromConfiguration()`
 Creates the application with given configuration.
 
@@ -35,6 +37,8 @@ Creates the application with given configuration.
 
 #### Return type : `static`
 
+<hr>
+
 ### `setLoggerLevel()`
 Sets the static logger level.
 
@@ -42,6 +46,8 @@ Sets the static logger level.
 
 * `Thor\Debug\LogLevel $logLevel`
 * `string $logPath`
+
+<hr>
 
 ### `getKernel()`
 Gets the kernel corresponding the $thor_kernel string.
@@ -51,6 +57,8 @@ Gets the kernel corresponding the $thor_kernel string.
 * `?string $thor_kernel = null`
 
 #### Return type : `?Thor\KernelInterface`
+
+<hr>
 
 
 ## Public methods
@@ -60,10 +68,14 @@ Gets the kernel corresponding the $thor_kernel string.
 
 * `?Thor\KernelInterface $kernel = null`
 
+<hr>
+
 ### `create()`
 Creates the application with the configuration.
 
 #### Return type : `static`
+
+<hr>
 
 ### `createFromConfiguration()`
 Creates the application with given configuration.
@@ -74,6 +86,8 @@ Creates the application with given configuration.
 
 #### Return type : `static`
 
+<hr>
+
 ### `setLoggerLevel()`
 Sets the static logger level.
 
@@ -81,6 +95,8 @@ Sets the static logger level.
 
 * `Thor\Debug\LogLevel $logLevel`
 * `string $logPath`
+
+<hr>
 
 ### `getKernel()`
 Gets the kernel corresponding the $thor_kernel string.
@@ -91,10 +107,15 @@ Gets the kernel corresponding the $thor_kernel string.
 
 #### Return type : `?Thor\KernelInterface`
 
+<hr>
+
 ### `execute()`
 Executes the kernel.
+
 This function catches any Throwable not cached by a nested function to log it and displays it if
 
 `Thor::isDev() === true`
+
+<hr>
 
 

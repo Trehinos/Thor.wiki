@@ -22,6 +22,8 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `getAsset()`
 #### Parameters
 
@@ -33,8 +35,12 @@
 
 #### Return type : `Thor\Web\Assets\AssetInterface`
 
+<hr>
+
 ### `listFromConfiguration()`
 #### Return type : `array`
+
+<hr>
 
 
 ## Public methods
@@ -46,7 +52,11 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `listFromConfiguration()`
 #### Return type : `array`
+
+<hr>
 
 

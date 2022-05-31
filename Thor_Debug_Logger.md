@@ -44,8 +44,12 @@ Sets the static Logger.
 
 #### Return type : `self`
 
+<hr>
+
 ### `getLogLevel()`
 #### Return type : `Thor\Debug\LogLevel`
+
+<hr>
 
 ### `logThrowable()`
 Logs a Throwable : the message is written with an LogLevel::ERROR level.
@@ -57,6 +61,8 @@ The details are written with the LogLevel::DEBUG level.
 
 #### Return type : `string`
 
+<hr>
+
 ### `write()`
 Writes a message with the static Logger.
 
@@ -66,6 +72,8 @@ Writes a message with the static Logger.
 * `Thor\Debug\LogLevel $level = (...)`
 * `array $context = []`
 * `bool $print = false`
+
+<hr>
 
 ### `get()`
 Gets the current static Logger.
@@ -78,6 +86,8 @@ Gets the current static Logger.
 
 #### Return type : `self`
 
+<hr>
+
 ### `writeDebug()`
 Writes data encoded into JSON with the static Logger.
 
@@ -86,6 +96,8 @@ Writes data encoded into JSON with the static Logger.
 * `string $label`
 * `mixed $data`
 * `Thor\Debug\LogLevel $level = (...)`
+
+<hr>
 
 
 ## Public methods
@@ -98,6 +110,8 @@ Writes data encoded into JSON with the static Logger.
 * `string $dateFormat = ""`
 * `?string $filename = null`
 
+<hr>
+
 ### `setDefaultLogger()`
 Sets the static Logger.
 
@@ -109,8 +123,12 @@ Sets the static Logger.
 
 #### Return type : `self`
 
+<hr>
+
 ### `getLogLevel()`
 #### Return type : `Thor\Debug\LogLevel`
+
+<hr>
 
 ### `logThrowable()`
 Logs a Throwable : the message is written with an LogLevel::ERROR level.
@@ -122,6 +140,8 @@ The details are written with the LogLevel::DEBUG level.
 
 #### Return type : `string`
 
+<hr>
+
 ### `write()`
 Writes a message with the static Logger.
 
@@ -132,12 +152,16 @@ Writes a message with the static Logger.
 * `array $context = []`
 * `bool $print = false`
 
+<hr>
+
 ### `log()`
 #### Parameters
 
 * `Thor\Debug\LogLevel $level`
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 ### `get()`
 Gets the current static Logger.
@@ -150,6 +174,8 @@ Gets the current static Logger.
 
 #### Return type : `self`
 
+<hr>
+
 ### `writeDebug()`
 Writes data encoded into JSON with the static Logger.
 
@@ -159,11 +185,15 @@ Writes data encoded into JSON with the static Logger.
 * `mixed $data`
 * `Thor\Debug\LogLevel $level = (...)`
 
+<hr>
+
 ### `emergency()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 ### `alert()`
 #### Parameters
@@ -171,11 +201,15 @@ Writes data encoded into JSON with the static Logger.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `critical()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 ### `error()`
 #### Parameters
@@ -183,11 +217,15 @@ Writes data encoded into JSON with the static Logger.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `warning()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 ### `notice()`
 #### Parameters
@@ -195,16 +233,22 @@ Writes data encoded into JSON with the static Logger.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `info()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `debug()`
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 

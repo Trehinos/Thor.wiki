@@ -18,4 +18,6 @@ Returns true if the value is valid for this Validator.
 
 #### Return type : `bool`
 
+<hr>
+
 

@@ -26,10 +26,12 @@ System is unusable.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `alert()`
 Action must be taken immediately.
-Example: Entire website down, database unavailable, etc. This should
 
+Example: Entire website down, database unavailable, etc. This should
 trigger the SMS alerts and wake you up.
 
 #### Parameters
@@ -37,14 +39,19 @@ trigger the SMS alerts and wake you up.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `critical()`
 Critical conditions.
+
 Example: Application component unavailable, unexpected exception.
 
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 ### `error()`
 Runtime errors that do not require immediate action but should typically
@@ -55,16 +62,20 @@ be logged and monitored.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `warning()`
 Exceptional occurrences that are not errors.
-Example: Use of deprecated APIs, poor use of an API, undesirable things
 
+Example: Use of deprecated APIs, poor use of an API, undesirable things
 that are not necessarily wrong.
 
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 ### `notice()`
 Normal but significant events.
@@ -74,14 +85,19 @@ Normal but significant events.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `info()`
 Interesting events.
+
 Example: User logs in, SQL logs.
 
 #### Parameters
 
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 ### `debug()`
 Detailed debug information.
@@ -91,6 +107,8 @@ Detailed debug information.
 * `Stringable|string $message`
 * `array $context = []`
 
+<hr>
+
 ### `log()`
 Logs with an arbitrary level.
 
@@ -99,5 +117,7 @@ Logs with an arbitrary level.
 * `Thor\Debug\LogLevel $level`
 * `Stringable|string $message`
 * `array $context = []`
+
+<hr>
 
 

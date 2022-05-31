@@ -95,6 +95,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `fillKeys()`
 #### Parameters
 
@@ -102,6 +104,8 @@
 * `mixed $value`
 
 #### Return type : `static`
+
+<hr>
 
 ### `fill()`
 #### Parameters
@@ -112,6 +116,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `range()`
 #### Parameters
 
@@ -120,6 +126,8 @@
 * `int|float $step = 1`
 
 #### Return type : `static`
+
+<hr>
 
 
 ## Public methods
@@ -129,6 +137,8 @@
 
 * `array $data = []`
 
+<hr>
+
 ### `combine()`
 #### Parameters
 
@@ -137,6 +147,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `fillKeys()`
 #### Parameters
 
@@ -144,6 +156,8 @@
 * `mixed $value`
 
 #### Return type : `static`
+
+<hr>
 
 ### `fill()`
 #### Parameters
@@ -154,6 +168,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `range()`
 #### Parameters
 
@@ -163,16 +179,24 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `__serialize()`
 #### Return type : `array`
+
+<hr>
 
 ### `__unserialize()`
 #### Parameters
 
 * `array $data`
 
+<hr>
+
 ### `toArray()`
 #### Return type : `array`
+
+<hr>
 
 ### `offsetExists()`
 #### Parameters
@@ -181,6 +205,8 @@
 
 #### Return type : `bool`
 
+<hr>
+
 ### `offsetGet()`
 #### Parameters
 
@@ -188,16 +214,22 @@
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `offsetSet()`
 #### Parameters
 
 * `mixed $offset`
 * `mixed $value`
 
+<hr>
+
 ### `offsetUnset()`
 #### Parameters
 
 * `mixed $offset`
+
+<hr>
 
 ### `count()`
 #### Parameters
@@ -206,23 +238,37 @@
 
 #### Return type : `int`
 
+<hr>
+
 ### `current()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `next()`
+<hr>
+
 ### `key()`
 #### Return type : `string|int`
+
+<hr>
 
 ### `valid()`
 #### Return type : `bool`
 
+<hr>
+
 ### `rewind()`
+<hr>
+
 ### `changeKeyCase()`
 #### Parameters
 
 * `Thor\Structures\Collection\KeyCase $case`
 
 #### Return type : `static`
+
+<hr>
 
 ### `chunk()`
 #### Parameters
@@ -232,6 +278,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `column()`
 #### Parameters
 
@@ -240,8 +288,12 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `countValues()`
 #### Return type : `static`
+
+<hr>
 
 ### `filter()`
 #### Parameters
@@ -251,8 +303,12 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `flip()`
 #### Return type : `static`
+
+<hr>
 
 ### `keys()`
 #### Parameters
@@ -262,6 +318,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `map()`
 #### Parameters
 
@@ -270,6 +328,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `merge()`
 #### Parameters
 
@@ -277,12 +337,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `mergeRecursive()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `pad()`
 #### Parameters
@@ -292,12 +356,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `replace()`
 #### Parameters
 
 * `self $replacements = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `replaceRecursive()`
 #### Parameters
@@ -306,12 +374,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `reverse()`
 #### Parameters
 
 * `bool $preserveKeys = false`
 
 #### Return type : `static`
+
+<hr>
 
 ### `slice()`
 #### Parameters
@@ -322,6 +394,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `splice()`
 #### Parameters
 
@@ -331,6 +405,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `unique()`
 #### Parameters
 
@@ -338,8 +414,12 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `values()`
 #### Return type : `static`
+
+<hr>
 
 ### `diff()`
 #### Parameters
@@ -347,6 +427,8 @@
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uDiff()`
 #### Parameters
@@ -356,12 +438,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `diffAssoc()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `diffUAssoc()`
 #### Parameters
@@ -371,6 +457,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `uDiffAssoc()`
 #### Parameters
 
@@ -378,6 +466,8 @@
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uDiffUAssoc()`
 #### Parameters
@@ -388,12 +478,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `diffKey()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `diffUKey()`
 #### Parameters
@@ -403,12 +497,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersect()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uIntersect()`
 #### Parameters
@@ -418,12 +516,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersectAssoc()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uIntersectAssoc()`
 #### Parameters
@@ -433,12 +535,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersectKey()`
 #### Parameters
 
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `intersectUAssoc()`
 #### Parameters
@@ -447,6 +553,8 @@
 * `self $arrays = ""`
 
 #### Return type : `static`
+
+<hr>
 
 ### `uIntersectUAssoc()`
 #### Parameters
@@ -457,6 +565,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `intersectUKey()`
 #### Parameters
 
@@ -465,12 +575,16 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `rand()`
 #### Parameters
 
 * `int $num = 1`
 
 #### Return type : `static|string|int`
+
+<hr>
 
 ### `search()`
 #### Parameters
@@ -480,8 +594,12 @@
 
 #### Return type : `string|int|false`
 
+<hr>
+
 ### `isList()`
 #### Return type : `bool`
+
+<hr>
 
 ### `keyExists()`
 #### Parameters
@@ -490,17 +608,27 @@
 
 #### Return type : `bool`
 
+<hr>
+
 ### `keyFirst()`
 #### Return type : `string|int|null`
+
+<hr>
 
 ### `keyLast()`
 #### Return type : `string|int|null`
 
+<hr>
+
 ### `product()`
 #### Return type : `int|float`
 
+<hr>
+
 ### `sum()`
 #### Return type : `int|float`
+
+<hr>
 
 ### `reduce()`
 #### Parameters
@@ -510,6 +638,8 @@
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `in()`
 #### Parameters
 
@@ -518,14 +648,20 @@
 
 #### Return type : `bool`
 
+<hr>
+
 ### `multiSort()`
 #### Parameters
 
 * `Thor\Structures\Collection\SortOrder $sortOrder = (...)`
 * `Thor\Structures\Collection\SortFlag $sortFlag = (...)`
 
+<hr>
+
 ### `pop()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `push()`
 #### Parameters
@@ -534,8 +670,12 @@
 
 #### Return type : `int`
 
+<hr>
+
 ### `shift()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `unshift()`
 #### Parameters
@@ -543,6 +683,8 @@
 * `mixed $values = ""`
 
 #### Return type : `int`
+
+<hr>
 
 ### `walk()`
 #### Parameters
@@ -552,8 +694,12 @@
 
 #### Return type : `bool`
 
+<hr>
+
 ### `shuffle()`
 #### Return type : `bool`
+
+<hr>
 
 ### `sort()`
 #### Parameters
@@ -564,6 +710,8 @@
 
 #### Return type : `bool`
 
+<hr>
+
 ### `kSort()`
 #### Parameters
 
@@ -572,12 +720,16 @@
 
 #### Return type : `bool`
 
+<hr>
+
 ### `natSort()`
 #### Parameters
 
 * `bool $caseInsensitive = false`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `uSort()`
 #### Parameters
@@ -587,5 +739,7 @@
 * `bool $preserveKeys = false`
 
 #### Return type : `bool`
+
+<hr>
 
 

@@ -23,6 +23,8 @@ A class to control Cli output...
 ### `__construct()`
 Constructs a new Console with default mode.
 
+<hr>
+
 ### `mode()`
 Changes Foreground and Background colors.
 
@@ -32,8 +34,12 @@ Changes Foreground and Background colors.
 
 #### Return type : `self`
 
+<hr>
+
 ### `__destruct()`
 Reset the cursor
+
+<hr>
 
 ### `color()`
 Change Foreground color.
@@ -45,6 +51,8 @@ Change Foreground color.
 
 #### Return type : `self`
 
+<hr>
+
 ### `fColor()`
 Change Foreground color.
 
@@ -54,6 +62,8 @@ Change Foreground color.
 * `?Thor\Cli\Console\Mode $mode = null`
 
 #### Return type : `self`
+
+<hr>
 
 ### `bColor()`
 Change Background color.
@@ -65,10 +75,14 @@ Change Background color.
 
 #### Return type : `self`
 
+<hr>
+
 ### `clear()`
 Clear the screen
 
 #### Return type : `self`
+
+<hr>
 
 ### `write()`
 Print a text on the screen.
@@ -78,6 +92,8 @@ Print a text on the screen.
 * `string $text`
 
 #### Return type : `self`
+
+<hr>
 
 ### `writeFix()`
 Print a text on the screen.
@@ -90,6 +106,8 @@ Print a text on the screen.
 
 #### Return type : `self`
 
+<hr>
+
 ### `writeInline()`
 Print a text on the screen. And locate the cursor at the beginning of the same line.
 
@@ -98,6 +116,8 @@ Print a text on the screen. And locate the cursor at the beginning of the same l
 * `string $text`
 
 #### Return type : `self`
+
+<hr>
 
 ### `writeln()`
 Print a text on the screen. Then, print a new line.
@@ -108,6 +128,8 @@ Print a text on the screen. Then, print a new line.
 
 #### Return type : `self`
 
+<hr>
+
 ### `echoes()`
 Write all the texts with specified modes/colors.
 
@@ -116,5 +138,7 @@ Write all the texts with specified modes/colors.
 * `Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string $elements = ""`
 
 #### Return type : `self`
+
+<hr>
 
 

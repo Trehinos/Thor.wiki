@@ -11,6 +11,7 @@ This interface provides a way to retrieve an Identity from its identifier...
 
 ### `getIdentity()`
 Gets an Identity.
+
 If no identity is found from the specified identifier, this method MUST return null.
 
 #### Parameters
@@ -18,5 +19,7 @@ If no identity is found from the specified identifier, this method MUST return n
 * `string $identifier`
 
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
+
+<hr>
 
 

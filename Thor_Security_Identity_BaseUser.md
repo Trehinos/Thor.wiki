@@ -29,13 +29,19 @@ This implementation of identity provide a simple User with username as iden...
 * `array $permissions = []`
 * `array $parameters = []`
 
+<hr>
+
 ### `getIdentifier()`
 #### Return type : `string`
+
+<hr>
 
 ### `setUsername()`
 #### Parameters
 
 * `string $username`
+
+<hr>
 
 ### `isPassword()`
 Returns true if the specified clear password correspond this user's password.
@@ -46,8 +52,12 @@ Returns true if the specified clear password correspond this user's password.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `hasPassword()`
 #### Return type : `bool`
+
+<hr>
 
 ### `hasPermission()`
 #### Parameters
@@ -56,29 +66,41 @@ Returns true if the specified clear password correspond this user's password.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `addPermission()`
 #### Parameters
 
 * `string $permission`
+
+<hr>
 
 ### `removePermission()`
 #### Parameters
 
 * `string $permission`
 
+<hr>
+
 ### `getPermissions()`
 #### Return type : `array`
+
+<hr>
 
 ### `setPermissions()`
 #### Parameters
 
 * `array $permissions`
 
+<hr>
+
 ### `setParameter()`
 #### Parameters
 
 * `string $key`
 * `mixed $value`
+
+<hr>
 
 ### `getParameter()`
 #### Parameters
@@ -87,7 +109,11 @@ Returns true if the specified clear password correspond this user's password.
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `getParameters()`
 #### Return type : `array`
+
+<hr>
 
 

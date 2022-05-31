@@ -44,8 +44,11 @@ Creates a new Response with default parameters.
 
 #### Return type : `self`
 
+<hr>
+
 ### `createFromStatus()`
 Creates a Response from its status.
+
 The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
@@ -55,6 +58,8 @@ The body will be filled with the reason phrase corresponding the status.
 * `Thor\Http\ProtocolVersion $version = (...)`
 
 #### Return type : `self`
+
+<hr>
 
 
 ## Public methods
@@ -66,6 +71,8 @@ The body will be filled with the reason phrase corresponding the status.
 * `array $headers`
 * `Thor\Stream\StreamInterface $body`
 * `Thor\Http\Response\HttpStatus $status`
+
+<hr>
 
 ### `create()`
 Creates a new Response with default parameters.
@@ -79,8 +86,11 @@ Creates a new Response with default parameters.
 
 #### Return type : `self`
 
+<hr>
+
 ### `createFromStatus()`
 Creates a Response from its status.
+
 The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
@@ -91,13 +101,19 @@ The body will be filled with the reason phrase corresponding the status.
 
 #### Return type : `self`
 
+<hr>
+
 ### `getRaw()`
 Gets the string corresponding the current request.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getStatusCode()`
 #### Return type : `int`
+
+<hr>
 
 ### `withStatus()`
 #### Parameters
@@ -106,14 +122,22 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getReasonPhrase()`
 #### Return type : `string`
+
+<hr>
 
 ### `getStatus()`
 #### Return type : `Thor\Http\Response\HttpStatus`
 
+<hr>
+
 ### `getProtocolVersion()`
 #### Return type : `Thor\Http\ProtocolVersion`
+
+<hr>
 
 ### `withProtocolVersion()`
 #### Parameters
@@ -122,8 +146,12 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getHeaders()`
 #### Return type : `array`
+
+<hr>
 
 ### `getHeaderLine()`
 #### Parameters
@@ -132,6 +160,8 @@ Gets the string corresponding the current request.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getHeader()`
 #### Parameters
 
@@ -139,12 +169,16 @@ Gets the string corresponding the current request.
 
 #### Return type : `array`
 
+<hr>
+
 ### `hasHeader()`
 #### Parameters
 
 * `string $name`
 
 #### Return type : `bool`
+
+<hr>
 
 ### `withHeader()`
 #### Parameters
@@ -154,6 +188,8 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `withAddedHeader()`
 #### Parameters
 
@@ -162,6 +198,8 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `withoutHeader()`
 #### Parameters
 
@@ -169,8 +207,12 @@ Gets the string corresponding the current request.
 
 #### Return type : `static`
 
+<hr>
+
 ### `getBody()`
 #### Return type : `Thor\Stream\StreamInterface`
+
+<hr>
 
 ### `withBody()`
 #### Parameters
@@ -178,5 +220,7 @@ Gets the string corresponding the current request.
 * `Thor\Stream\StreamInterface $body`
 
 #### Return type : `static`
+
+<hr>
 
 

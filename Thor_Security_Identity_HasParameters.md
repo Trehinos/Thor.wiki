@@ -16,6 +16,8 @@
 * `string $key`
 * `mixed $value`
 
+<hr>
+
 ### `getParameter()`
 #### Parameters
 
@@ -23,7 +25,11 @@
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `getParameters()`
 #### Return type : `array`
+
+<hr>
 
 

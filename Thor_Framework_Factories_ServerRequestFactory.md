@@ -16,10 +16,14 @@ A factory to create a ServerRequest from globals...
 ### `createFromGlobals()`
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
 
+<hr>
+
 
 ## Public methods
 
 ### `createFromGlobals()`
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
+
+<hr>
 
 

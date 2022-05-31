@@ -24,25 +24,38 @@ Security constructor.
 * `Thor\Security\Authentication\AuthenticatorInterface $authenticator`
 * `array $firewalls = []`
 
+<hr>
+
 ### `getFirewalls()`
 #### Return type : `array`
+
+<hr>
 
 ### `addFirewall()`
 #### Parameters
 
 * `Thor\Security\Firewall $firewall`
 
+<hr>
+
 ### `getAuthenticator()`
 #### Return type : `Thor\Security\Authentication\AuthenticatorInterface`
+
+<hr>
 
 ### `getProvider()`
 #### Return type : `Thor\Security\Identity\ProviderInterface`
 
+<hr>
+
 ### `getCurrentIdentity()`
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
 
+<hr>
+
 ### `protect()`
 Protect the server from a Request.
+
 Returns null or a redirect response.
 
 #### Parameters
@@ -50,5 +63,7 @@ Returns null or a redirect response.
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 

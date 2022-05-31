@@ -14,8 +14,12 @@
 ### `phpType()`
 #### Return type : `string`
 
+<hr>
+
 ### `sqlType()`
 #### Return type : `string`
+
+<hr>
 
 ### `toPhpValue()`
 #### Parameters
@@ -24,11 +28,15 @@
 
 #### Return type : `mixed`
 
+<hr>
+
 ### `toSqlValue()`
 #### Parameters
 
 * `mixed $phpValue`
 
 #### Return type : `mixed`
+
+<hr>
 
 

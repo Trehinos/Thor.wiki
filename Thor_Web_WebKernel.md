@@ -28,9 +28,12 @@ WebKernel of Thor...
 
 ### `create()`
 This function return a new kernel.
+
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type : `static`
+
+<hr>
 
 ### `createFromConfiguration()`
 This static function returns a new WebKernel with specified configuration.
@@ -41,8 +44,12 @@ This static function returns a new WebKernel with specified configuration.
 
 #### Return type : `static`
 
+<hr>
+
 ### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
+
+<hr>
 
 
 ## Public methods
@@ -52,11 +59,16 @@ This function exit the program if PHP is run from Cli context.
 
 * `Thor\Web\WebServer $webServer`
 
+<hr>
+
 ### `create()`
 This function return a new kernel.
+
 It loads the configuration files and use it to instantiate the Kernel.
 
 #### Return type : `static`
+
+<hr>
 
 ### `createFromConfiguration()`
 This static function returns a new WebKernel with specified configuration.
@@ -66,6 +78,8 @@ This static function returns a new WebKernel with specified configuration.
 * `Thor\Configuration\Configuration $config`
 
 #### Return type : `static`
+
+<hr>
 
 ### `handle()`
 Makes the WebServer handle the ServerRequestInterface and returns its ResponseInterface.
@@ -76,14 +90,20 @@ Makes the WebServer handle the ServerRequestInterface and returns its ResponseIn
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `guardHttp()`
 This function exit the program if PHP is run from Cli context.
+
+<hr>
 
 ### `execute()`
 This method executes the HttpKernel :
 1. Load a ServerRequestInterface from the globals,
 2. Let the HttpServer handle it (security, controller, etc),
 3. Uses the returned ResponseInterface to send the response.
+
+<hr>
 
 
 ## Protected methods
@@ -95,11 +115,15 @@ This method executes the HttpKernel :
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `alterRequest()`
 #### Parameters
 
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
+
+<hr>
 
 

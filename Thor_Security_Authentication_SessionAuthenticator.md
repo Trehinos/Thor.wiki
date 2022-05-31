@@ -18,16 +18,26 @@ Authenticator interface of Thor security contexts...
 
 * `string $key = "identity"`
 
+<hr>
+
 ### `authenticate()`
 #### Parameters
 
 * `Thor\Security\Identity\IdentityInterface $identity`
 
+<hr>
+
 ### `quash()`
+<hr>
+
 ### `isAuthenticated()`
 #### Return type : `bool`
 
+<hr>
+
 ### `current()`
 #### Return type : `?string`
+
+<hr>
 
 

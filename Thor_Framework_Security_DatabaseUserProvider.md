@@ -16,11 +16,15 @@ This class provides a way to retrieve a DbUser from DB...
 * `Thor\Database\PdoTable\CrudHelper $userCrud`
 * `string $usernameField`
 
+<hr>
+
 ### `getIdentity()`
 #### Parameters
 
 * `string $identifier`
 
 #### Return type : `?Thor\Framework\Security\DbUser`
+
+<hr>
 
 

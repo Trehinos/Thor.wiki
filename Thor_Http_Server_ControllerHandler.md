@@ -16,6 +16,8 @@ Handles a request by instantiating a controller and sending its response...
 * `Thor\Http\Server\HttpServer $server`
 * `Thor\Http\Routing\Route $route`
 
+<hr>
+
 ### `handle()`
 Instantiate the controller class from the Route given in the constructor and returns its response.
 
@@ -24,5 +26,7 @@ Instantiate the controller class from the Route given in the constructor and ret
 * `Thor\Http\Request\ServerRequestInterface $request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 

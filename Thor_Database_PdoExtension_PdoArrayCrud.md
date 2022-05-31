@@ -31,6 +31,8 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 
 #### Return type : `array`
 
+<hr>
+
 
 ## Public methods
 
@@ -41,11 +43,17 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 * `array $primary`
 * `Thor\Database\PdoExtension\PdoRequester $requester`
 
+<hr>
+
 ### `listAll()`
 #### Return type : `array`
 
+<hr>
+
 ### `table()`
 #### Return type : `string`
+
+<hr>
 
 ### `createOne()`
 #### Parameters
@@ -54,6 +62,8 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 
 #### Return type : `string`
 
+<hr>
+
 ### `createMultiple()`
 #### Parameters
 
@@ -61,12 +71,16 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 
 #### Return type : `bool`
 
+<hr>
+
 ### `readOne()`
 #### Parameters
 
 * `array $primaries`
 
 #### Return type : `?array`
+
+<hr>
 
 ### `read()`
 #### Parameters
@@ -76,12 +90,16 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 
 #### Return type : `?array`
 
+<hr>
+
 ### `readOneBy()`
 #### Parameters
 
 * `Thor\Database\PdoTable\Criteria $criteria`
 
 #### Return type : `?array`
+
+<hr>
 
 ### `readOneFromPid()`
 #### Parameters
@@ -90,12 +108,16 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 
 #### Return type : `?array`
 
+<hr>
+
 ### `readMultipleBy()`
 #### Parameters
 
 * `Thor\Database\PdoTable\Criteria $criteria`
 
 #### Return type : `array`
+
+<hr>
 
 ### `updateOne()`
 #### Parameters
@@ -104,11 +126,15 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 
 #### Return type : `bool`
 
+<hr>
+
 ### `deleteOne()`
 #### Parameters
 
 * `array $row`
 
 #### Return type : `bool`
+
+<hr>
 
 

@@ -28,6 +28,8 @@ This class is made to convert various forms of data around PdoRowInterface...
 
 #### Return type : `self`
 
+<hr>
+
 ### `fromArray()`
 #### Parameters
 
@@ -37,6 +39,8 @@ This class is made to convert various forms of data around PdoRowInterface...
 
 #### Return type : `self`
 
+<hr>
+
 
 ## Public methods
 
@@ -44,6 +48,8 @@ This class is made to convert various forms of data around PdoRowInterface...
 #### Parameters
 
 * `Thor\Database\PdoTable\PdoTable\PdoRowInterface $pdoRow`
+
+<hr>
 
 ### `fromJson()`
 #### Parameters
@@ -54,6 +60,8 @@ This class is made to convert various forms of data around PdoRowInterface...
 
 #### Return type : `self`
 
+<hr>
+
 ### `fromArray()`
 #### Parameters
 
@@ -63,17 +71,25 @@ This class is made to convert various forms of data around PdoRowInterface...
 
 #### Return type : `self`
 
+<hr>
+
 ### `get()`
 Gets the instantiated PdoRow.
 
 #### Return type : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
+
+<hr>
 
 ### `toJson()`
 Gets the json string of the current PdoRow.
 
 #### Return type : `string`
 
+<hr>
+
 ### `toArray()`
 #### Return type : `array`
+
+<hr>
 
 

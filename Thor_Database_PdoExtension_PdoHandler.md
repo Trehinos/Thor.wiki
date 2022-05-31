@@ -23,18 +23,26 @@ Constructs a new PdoHandler.
 * `int $defaultCase = 0`
 * `array $customOptions = []`
 
+<hr>
+
 ### `getDriverName()`
 #### Return type : `?string`
+
+<hr>
 
 ### `isConnected()`
 Returns true if PDO object has been constructed, false otherwise.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `getPdo()`
 Returns the current PDO object or constructs it with the PdoHandler parameters.
 
 #### Return type : `PDO`
+
+<hr>
 
 
 ## Public properties

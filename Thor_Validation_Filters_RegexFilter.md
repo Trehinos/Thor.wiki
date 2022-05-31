@@ -15,11 +15,15 @@ Filters strings corresponding a regular expression...
 
 * `string $regExp = ".*"`
 
+<hr>
+
 ### `filter()`
 #### Parameters
 
 * `mixed $value`
 
 #### Return type : `array|string|null`
+
+<hr>
 
 

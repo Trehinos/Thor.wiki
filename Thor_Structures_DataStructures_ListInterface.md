@@ -24,33 +24,59 @@
 ### `penultimate()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `second()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `first()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `last()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `dequeue()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `queue()`
 #### Parameters
 
 * `mixed $value`
 
+<hr>
+
 ### `previous()`
 #### Return type : `mixed`
 
+<hr>
+
 ### `current()`
+<hr>
+
 ### `next()`
+<hr>
+
 ### `key()`
+<hr>
+
 ### `valid()`
+<hr>
+
 ### `rewind()`
+<hr>
+
 ### `pop()`
 #### Return type : `mixed`
+
+<hr>
 
 ### `push()`
 #### Parameters
@@ -58,5 +84,7 @@
 * `mixed $value = ""`
 
 #### Return type : `int`
+
+<hr>
 
 

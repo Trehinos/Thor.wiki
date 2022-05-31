@@ -23,6 +23,8 @@ A factory to create the security context and firewalls from configuration...
 
 #### Return type : `?Thor\Security\SecurityInterface`
 
+<hr>
+
 ### `produceFirewall()`
 #### Parameters
 
@@ -31,6 +33,8 @@ A factory to create the security context and firewalls from configuration...
 * `Thor\Configuration\Configuration $firewallConfig`
 
 #### Return type : `Thor\Security\Firewall`
+
+<hr>
 
 
 ## Public methods
@@ -43,6 +47,8 @@ A factory to create the security context and firewalls from configuration...
 
 #### Return type : `?Thor\Security\SecurityInterface`
 
+<hr>
+
 ### `produceFirewall()`
 #### Parameters
 
@@ -51,5 +57,7 @@ A factory to create the security context and firewalls from configuration...
 * `Thor\Configuration\Configuration $firewallConfig`
 
 #### Return type : `Thor\Security\Firewall`
+
+<hr>
 
 

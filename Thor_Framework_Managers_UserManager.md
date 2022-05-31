@@ -37,14 +37,22 @@ Generates a random password.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getPermissions()`
 #### Return type : `array`
+
+<hr>
 
 ### `getPermissionLabelsFunction()`
 #### Return type : `callable`
 
+<hr>
+
 ### `getLanguages()`
 #### Return type : `array`
+
+<hr>
 
 
 ## Public methods
@@ -53,6 +61,8 @@ Generates a random password.
 #### Parameters
 
 * `Thor\Database\PdoTable\CrudHelper $userCrud`
+
+<hr>
 
 ### `generatePassword()`
 Generates a random password.
@@ -63,14 +73,22 @@ Generates a random password.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getPermissions()`
 #### Return type : `array`
+
+<hr>
 
 ### `getPermissionLabelsFunction()`
 #### Return type : `callable`
 
+<hr>
+
 ### `getLanguages()`
 #### Return type : `array`
+
+<hr>
 
 ### `createUser()`
 Creates a user with specified username and password and returns public ID.
@@ -83,8 +101,11 @@ Creates a user with specified username and password and returns public ID.
 
 #### Return type : `string`
 
+<hr>
+
 ### `updateUser()`
 Updates a user in the database from its public ID.
+
 Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
@@ -95,8 +116,11 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `setPassword()`
 Sets the password of an existing user identified by the specified public ID.
+
 Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
@@ -106,8 +130,11 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `deleteOne()`
 Deletes a user from its public ID.
+
 Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
@@ -116,8 +143,11 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `getFromUsername()`
 Gets a user from Database from its username.
+
 Returns `null` if the user is not found.
 
 #### Parameters
@@ -126,8 +156,11 @@ Returns `null` if the user is not found.
 
 #### Return type : `?Thor\Framework\Security\DbUser`
 
+<hr>
+
 ### `verifyUserPassword()`
 Verify if the clear password specified corresponds the user found with the specified public ID.
+
 Returns true if it corresponds, false if not and null if the user is not found.
 
 #### Parameters
@@ -137,8 +170,11 @@ Returns true if it corresponds, false if not and null if the user is not found.
 
 #### Return type : `?bool`
 
+<hr>
+
 ### `getFromPublicId()`
 Gets a user from Database from its public ID.
+
 Returns `null` if the user is not found.
 
 #### Parameters
@@ -147,9 +183,13 @@ Returns `null` if the user is not found.
 
 #### Return type : `?Thor\Framework\Security\DbUser`
 
+<hr>
+
 ### `getUserCrud()`
 Gets the CrudHelper of this manager.
 
 #### Return type : `Thor\Database\PdoTable\CrudHelper`
+
+<hr>
 
 

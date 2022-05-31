@@ -30,6 +30,8 @@
 
 #### Return type : `string`
 
+<hr>
+
 
 ## Public methods
 
@@ -43,6 +45,8 @@
 * `array $headers = []`
 * `int $type = 1`
 
+<hr>
+
 ### `file()`
 #### Parameters
 
@@ -51,12 +55,16 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `from()`
 #### Parameters
 
 * `?string $from = null`
 
 #### Return type : `string`
+
+<hr>
 
 ### `subject()`
 #### Parameters
@@ -65,12 +73,16 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `rawMessage()`
 #### Parameters
 
 * `?string $rawMessage = null`
 
 #### Return type : `string`
+
+<hr>
 
 ### `set()`
 #### Parameters
@@ -80,6 +92,8 @@
 
 #### Return type : `static`
 
+<hr>
+
 ### `header()`
 #### Parameters
 
@@ -88,6 +102,8 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `to()`
 #### Parameters
 
@@ -95,8 +111,12 @@
 
 #### Return type : `array`
 
+<hr>
+
 ### `getMessage()`
 #### Return type : `string`
+
+<hr>
 
 ### `normalize()`
 #### Parameters
@@ -105,8 +125,12 @@
 
 #### Return type : `string`
 
+<hr>
+
 ### `send()`
 #### Return type : `bool`
+
+<hr>
 
 ### `addPart()`
 #### Parameters
@@ -115,5 +139,7 @@
 * `string $body`
 
 #### Return type : `string`
+
+<hr>
 
 

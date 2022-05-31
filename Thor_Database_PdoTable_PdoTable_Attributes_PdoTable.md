@@ -19,19 +19,27 @@ Describe a PdoTable attribute...
 * `array $primary = []`
 * `?string $auto = null`
 
+<hr>
+
 ### `getTableName()`
 Returns the SQL table name.
 
 #### Return type : `?string`
+
+<hr>
 
 ### `getPrimaryKeys()`
 Returns the primary keys of the class.
 
 #### Return type : `array`
 
+<hr>
+
 ### `getAutoColumnName()`
 Returns the auto-increment column name. Can be null if none is defined.
 
 #### Return type : `?string`
+
+<hr>
 
 

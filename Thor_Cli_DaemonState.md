@@ -27,16 +27,23 @@ Represents the current state of a Thor daemon...
 
 * `Thor\Cli\Daemon $daemon`
 
+<hr>
+
 ### `getFileName()`
 Gets the configuration filepath of the daemon bound with this state object.
 
 #### Return type : `string`
 
+<hr>
+
 ### `getPid()`
 Gets system PID of the daemon. Returns null if the daemon is not running.
+
 The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
 
 #### Return type : `?string`
+
+<hr>
 
 ### `setPid()`
 Sets the system PID. It does not **change** the PID :
@@ -46,11 +53,17 @@ this method is used to update the daemon state.
 
 * `?string $pid`
 
+<hr>
+
 ### `load()`
 Loads the current state of the daemon from state file.
 
+<hr>
+
 ### `write()`
 Writes the state of the daemon in the state file.
+
+<hr>
 
 ### `error()`
 Sets the error field. Set to null to disable error.
@@ -59,29 +72,42 @@ Sets the error field. Set to null to disable error.
 
 * `?string $errorMessage`
 
+<hr>
+
 ### `getError()`
 Gets the last error of this daemon.
 
 #### Return type : `?string`
 
+<hr>
+
 ### `setRunning()`
 Sets the running state of the daemon.
+
 If set to true, the lastRun field will also be set.
 
 #### Parameters
 
 * `bool $running`
 
+<hr>
+
 ### `isRunning()`
 Returns true if the daemon is now running.
 
 #### Return type : `bool`
 
+<hr>
+
 ### `getNextRun()`
 #### Return type : `?DateTime`
 
+<hr>
+
 ### `getLastRun()`
 #### Return type : `?DateTime`
+
+<hr>
 
 ### `setLastRun()`
 Sets the lastRun field.
@@ -90,11 +116,15 @@ Sets the lastRun field.
 
 * `?DateTime $lastRun`
 
+<hr>
+
 ### `setNextRun()`
 Sets the lastRun field.
 
 #### Parameters
 
 * `?DateTime $nextRun`
+
+<hr>
 
 

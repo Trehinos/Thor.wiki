@@ -20,6 +20,8 @@ Describes a router...
 
 * `array $routes`
 
+<hr>
+
 ### `getUrl()`
 #### Parameters
 
@@ -28,6 +30,8 @@ Describes a router...
 * `array $queryArguments = []`
 
 #### Return type : `Thor\Http\UriInterface`
+
+<hr>
 
 ### `getRoute()`
 Gets a route from its name.
@@ -38,13 +42,15 @@ Gets a route from its name.
 
 #### Return type : `?Thor\Http\Routing\Route`
 
+<hr>
+
 ### `match()`
 Returns the route corresponding the specified RequestInterface.
+
 Returns `false` if the HttpMethod is invalid.
-
 The route will be retrievable from outside context with `$router->errorRoute`.
-Returns `null` if no Route was found for this request.
 
+Returns `null` if no Route was found for this request.
 In this case, `$router->errorRoute` stays null.
 
 #### Parameters
@@ -54,20 +60,29 @@ In this case, `$router->errorRoute` stays null.
 
 #### Return type : `Thor\Http\Routing\Route|false|null`
 
+<hr>
+
 ### `getMatchedRouteName()`
 To be called after `$router->matches(...)`.
+
 Returns the matched route name or null if none matched.
 
 #### Return type : `?string`
+
+<hr>
 
 ### `getErrorRoute()`
 Returns the route which matches the request if the HttpMethod is invalid. Null otherwise.
 
 #### Return type : `?Thor\Http\Routing\Route`
 
+<hr>
+
 ### `getRoutes()`
 Gets all the routes of this Router.
 
 #### Return type : `array`
+
+<hr>
 
 

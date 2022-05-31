@@ -13,4 +13,6 @@
 
 * `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
 
+<hr>
+
 

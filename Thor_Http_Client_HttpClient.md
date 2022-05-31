@@ -17,6 +17,8 @@
 * `Thor\Http\Client\CurlClient $curl`
 * `string $baseUrl`
 
+<hr>
+
 ### `operation()`
 #### Parameters
 
@@ -30,8 +32,12 @@
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
+<hr>
+
 ### `getAuthenticationToken()`
 #### Return type : `?string`
+
+<hr>
 
 ### `sendRequest()`
 #### Parameters
@@ -39,5 +45,7 @@
 * `Thor\Http\Request\RequestInterface $request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
+
+<hr>
 
 
