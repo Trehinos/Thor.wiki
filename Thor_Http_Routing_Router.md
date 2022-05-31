@@ -7,8 +7,8 @@ Describes a router.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getUrl](#getUrl)()1
+* [__construct](#__construct)()
+* [getUrl](#getUrl)()
 * [getRoute](#getRoute)() : Gets a route from its name.
 * [match](#match)() : Returns the route corresponding the specified RequestInterface.  
   Returns `false` if the HttpMethod is invalid.

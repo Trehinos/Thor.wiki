@@ -4,19 +4,19 @@
 
 ## Public methods
 
-* [configView](#configView)()1
-* [saveConfig](#saveConfig)()1
-* [databaseView](#databaseView)()1
-* [saveDatabase](#saveDatabase)()1
-* [securityView](#securityView)()1
-* [saveSecurity](#saveSecurity)()1
-* [notImplemented](#notImplemented)()1
-* [__construct](#__construct)()1
-* [hasMessages](#hasMessages)()1
-* [error](#error)()1
-* [getServer](#getServer)()1
-* [addMessage](#addMessage)()1
-* [getMessages](#getMessages)()1
+* [configView](#configView)()
+* [saveConfig](#saveConfig)()
+* [databaseView](#databaseView)()
+* [saveDatabase](#saveDatabase)()
+* [securityView](#securityView)()
+* [saveSecurity](#saveSecurity)()
+* [notImplemented](#notImplemented)()
+* [__construct](#__construct)()
+* [hasMessages](#hasMessages)()
+* [error](#error)()
+* [getServer](#getServer)()
+* [addMessage](#addMessage)()
+* [getMessages](#getMessages)()
 * [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 * [getRequest](#getRequest)() : Gets the request send by the client.
 * [attribute](#attribute)() : Gets an attribute from the request.

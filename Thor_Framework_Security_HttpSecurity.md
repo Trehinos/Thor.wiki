@@ -6,13 +6,13 @@ Default HTTP security context.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getFirewalls](#getFirewalls)()1
-* [addFirewall](#addFirewall)()1
-* [getAuthenticator](#getAuthenticator)()1
-* [getProvider](#getProvider)()1
-* [getCurrentIdentity](#getCurrentIdentity)()1
-* [protect](#protect)()1
+* [__construct](#__construct)()
+* [getFirewalls](#getFirewalls)()
+* [addFirewall](#addFirewall)()
+* [getAuthenticator](#getAuthenticator)()
+* [getProvider](#getProvider)()
+* [getCurrentIdentity](#getCurrentIdentity)()
+* [protect](#protect)()
 
 ## Public methods
 

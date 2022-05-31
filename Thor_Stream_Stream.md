@@ -16,30 +16,30 @@ Provides an object-oriented style for stream operations.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [copyToString](#copyToString)() : Copy the content of the Stream into the returned string.
-* [eof](#eof)()1
-* [read](#read)()1
-* [isReadable](#isReadable)()1
-* [getMetadata](#getMetadata)()1
+* [eof](#eof)()
+* [read](#read)()
+* [isReadable](#isReadable)()
+* [getMetadata](#getMetadata)()
 * [copyToStream](#copyToStream)() : Copy a Stream into another Stream.
-* [write](#write)()1
-* [isWritable](#isWritable)()1
+* [write](#write)()
+* [isWritable](#isWritable)()
 * [createFromResource](#createFromResource)() : Creates a new Stream object from resource.
 * [create](#create)() : Creates a new readable Stream on `php://temp` with specified data.
 * [createFromFile](#createFromFile)() : Opens a file and returns the corresponding Stream.
 * [openFile](#openFile)() : Open a file and returns the resource stream.  
   This is a utility function.
-* [rewind](#rewind)()1
-* [seek](#seek)()1
-* [isSeekable](#isSeekable)()1
-* [__destruct](#__destruct)()1
-* [close](#close)()1
-* [detach](#detach)()1
-* [__toString](#__toString)()1
-* [getContents](#getContents)()1
-* [getSize](#getSize)()1
-* [tell](#tell)()1
+* [rewind](#rewind)()
+* [seek](#seek)()
+* [isSeekable](#isSeekable)()
+* [__destruct](#__destruct)()
+* [close](#close)()
+* [detach](#detach)()
+* [__toString](#__toString)()
+* [getContents](#getContents)()
+* [getSize](#getSize)()
+* [tell](#tell)()
 
 ## Static methods
 

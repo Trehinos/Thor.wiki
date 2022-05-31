@@ -4,17 +4,17 @@
 
 ## Static methods
 
-* [hex](#hex)()1
-* [base64](#base64)()1
+* [hex](#hex)()
+* [base64](#base64)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [get](#get)()1
-* [__toString](#__toString)()1
-* [getBase64](#getBase64)()1
-* [hex](#hex)()1
-* [base64](#base64)()1
+* [__construct](#__construct)()
+* [get](#get)()
+* [__toString](#__toString)()
+* [getBase64](#getBase64)()
+* [hex](#hex)()
+* [base64](#base64)()
 
 ## Static methods
 

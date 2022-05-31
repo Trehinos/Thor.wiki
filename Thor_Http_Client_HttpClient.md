@@ -4,10 +4,10 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [operation](#operation)()1
-* [getAuthenticationToken](#getAuthenticationToken)()1
-* [sendRequest](#sendRequest)()1
+* [__construct](#__construct)()
+* [operation](#operation)()
+* [getAuthenticationToken](#getAuthenticationToken)()
+* [sendRequest](#sendRequest)()
 
 ## Public methods
 

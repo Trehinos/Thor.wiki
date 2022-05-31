@@ -12,7 +12,7 @@ Provides an implementation of ClientInterface to send requests with Curl.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response.
 * [execute](#execute)() : Sends the request to the server.
 * [prepare](#prepare)() : Prepares a request to be sent with `execute()`.
@@ -20,7 +20,7 @@ Provides an implementation of ClientInterface to send requests with Curl.
 * ['Header: value'] if value is a string,
 * ['Header: value1, value2...'] if value is an array.
 * [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client.
-* [__destruct](#__destruct)()1
+* [__destruct](#__destruct)()
 
 ## Static methods
 

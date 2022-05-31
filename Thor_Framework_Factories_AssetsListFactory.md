@@ -4,14 +4,14 @@
 
 ## Static methods
 
-* [produce](#produce)()1
-* [getAsset](#getAsset)()1
-* [listFromConfiguration](#listFromConfiguration)()1
+* [produce](#produce)()
+* [getAsset](#getAsset)()
+* [listFromConfiguration](#listFromConfiguration)()
 
 ## Public methods
 
-* [produce](#produce)()1
-* [listFromConfiguration](#listFromConfiguration)()1
+* [produce](#produce)()
+* [listFromConfiguration](#listFromConfiguration)()
 
 ## Static methods
 

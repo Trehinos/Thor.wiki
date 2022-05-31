@@ -10,12 +10,12 @@ This class is the Kernel launched by the `thor.php` entry point.
 * [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.  
   An output file can be specified to catch echoes.
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
-* [create](#create)()1
+* [create](#create)()
 * [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
 * [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
 * [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with its specified arguments values.
 * [executeProgram](#executeProgram)() : Run the terminal command specified in a terminal.
-* [getArgs](#getArgs)()1
+* [getArgs](#getArgs)()
 
 ## Public methods
 
@@ -23,13 +23,13 @@ This class is the Kernel launched by the `thor.php` entry point.
 * [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background.  
   An output file can be specified to catch echoes.
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise.
-* [create](#create)()1
+* [create](#create)()
 * [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context.
 * [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration.
 * [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with its specified arguments values.
 * [executeProgram](#executeProgram)() : Run the terminal command specified in a terminal.
 * [execute](#execute)() : Executes a command from the command line.
-* [getArgs](#getArgs)()1
+* [getArgs](#getArgs)()
 * [displayCommandDescription](#displayCommandDescription)() : This method prints a command description in a terminal.
 * [displayCommandUsage](#displayCommandUsage)() : This method prints a command usage in a terminal.
 

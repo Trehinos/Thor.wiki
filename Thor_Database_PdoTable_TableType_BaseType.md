@@ -4,11 +4,11 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [phpType](#phpType)()1
-* [sqlType](#sqlType)()1
-* [toPhpValue](#toPhpValue)()1
-* [toSqlValue](#toSqlValue)()1
+* [__construct](#__construct)()
+* [phpType](#phpType)()
+* [sqlType](#sqlType)()
+* [toPhpValue](#toPhpValue)()
+* [toSqlValue](#toSqlValue)()
 
 ## Public methods
 

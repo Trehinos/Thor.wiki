@@ -9,8 +9,8 @@ commit() is explicitly called.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [__destruct](#__destruct)()1
+* [__construct](#__construct)()
+* [__destruct](#__destruct)()
 * [begin](#begin)() : Sends a beginTransaction() to PDO.
 * [commit](#commit)() : Sends a commit() to PDO.
 * [rollback](#rollback)() : Sends a rollBack() to PDO.

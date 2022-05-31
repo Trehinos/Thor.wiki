@@ -6,7 +6,7 @@ Represents an table index.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [getName](#getName)() : Gets the index's name.
 * [getColumnNames](#getColumnNames)() : Gets the column names of this index.
 * [isUnique](#isUnique)() : Returns true if the index is an unique index.

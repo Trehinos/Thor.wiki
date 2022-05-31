@@ -8,15 +8,15 @@ This is NOT the PSR's interface of Container.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [getValue](#getValue)() : Gets the container items.
-* [setItem](#setItem)()1
-* [getItem](#getItem)()1
-* [hasItem](#hasItem)()1
-* [eachItem](#eachItem)()1
-* [copyInto](#copyInto)()1
-* [removeItem](#removeItem)()1
-* [getKey](#getKey)()1
+* [setItem](#setItem)()
+* [getItem](#getItem)()
+* [hasItem](#hasItem)()
+* [eachItem](#eachItem)()
+* [copyInto](#copyInto)()
+* [removeItem](#removeItem)()
+* [getKey](#getKey)()
 
 ## Public methods
 

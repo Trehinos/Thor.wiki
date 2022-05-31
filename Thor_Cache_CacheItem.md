@@ -10,8 +10,8 @@ This class represent an element of a Thor\Cache\Cache object.
 .
 * [expires](#expires)() : Returns false if this item can't expire.
 * [hasExpired](#hasExpired)() : Returns true if the item has expired.
-* [getKey](#getKey)()1
-* [getValue](#getValue)()1
+* [getKey](#getKey)()
+* [getValue](#getValue)()
 
 ## Public methods
 

@@ -12,19 +12,19 @@ This Command class Contains main commands of Thor-Api commands :
 
 ## Static methods
 
-* [loadDaemons](#loadDaemons)()1
+* [loadDaemons](#loadDaemons)()
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [routeSet](#routeSet)()1
-* [setEnv](#setEnv)()1
-* [setup](#setup)()1
-* [routeList](#routeList)()1
-* [clearCache](#clearCache)()1
-* [clearLogs](#clearLogs)()1
-* [update](#update)()1
+* [__construct](#__construct)()
+* [routeSet](#routeSet)()
+* [setEnv](#setEnv)()
+* [setup](#setup)()
+* [routeList](#routeList)()
+* [clearCache](#clearCache)()
+* [clearLogs](#clearLogs)()
+* [update](#update)()
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 * [set](#set)() : Set an argument of this command.
 * [get](#get)() : Get an argument of this command.

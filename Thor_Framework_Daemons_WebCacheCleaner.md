@@ -9,7 +9,7 @@
 
 ## Public methods
 
-* [execute](#execute)()1
+* [execute](#execute)()
 * [__construct](#__construct)() : Construct a new Daemon.
 * [instantiate](#instantiate)() : Instantiate a Daemon from an array.  
   The array SHOULD be a Yaml::parseFile() result of a daemon YML file.

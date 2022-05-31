@@ -6,15 +6,15 @@ WebController of security routes (login, check and logout).
 
 ## Public methods
 
-* [login](#login)()1
-* [check](#check)()1
-* [logout](#logout)()1
-* [__construct](#__construct)()1
-* [hasMessages](#hasMessages)()1
-* [error](#error)()1
-* [getServer](#getServer)()1
-* [addMessage](#addMessage)()1
-* [getMessages](#getMessages)()1
+* [login](#login)()
+* [check](#check)()
+* [logout](#logout)()
+* [__construct](#__construct)()
+* [hasMessages](#hasMessages)()
+* [error](#error)()
+* [getServer](#getServer)()
+* [addMessage](#addMessage)()
+* [getMessages](#getMessages)()
 * [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 * [getRequest](#getRequest)() : Gets the request send by the client.
 * [attribute](#attribute)() : Gets an attribute from the request.

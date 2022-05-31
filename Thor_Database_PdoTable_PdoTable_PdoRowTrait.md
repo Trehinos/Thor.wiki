@@ -6,27 +6,27 @@ Trait PdoRowTrait: implements PdoRowInterface with Pdo Attributes.
 
 ## Static methods
 
-* [getIndexes](#getIndexes)()1
+* [getIndexes](#getIndexes)()
 * [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1
-* [getPrimaryKeys](#getPrimaryKeys)()1
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
+* [getPrimaryKeys](#getPrimaryKeys)()
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getIndexes](#getIndexes)()1
+* [__construct](#__construct)()
+* [getIndexes](#getIndexes)()
 * [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1
-* [getPrimaryKeys](#getPrimaryKeys)()1
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
+* [getPrimaryKeys](#getPrimaryKeys)()
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
   If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
-* [getPrimary](#getPrimary)()1
-* [getFormerPrimary](#getFormerPrimary)()1
+* [getPrimary](#getPrimary)()
+* [getFormerPrimary](#getFormerPrimary)()
 * [reset](#reset)() : Sets the PdoRowTrait SQL table row primary key  as synced with the DB
-* [getPrimaryString](#getPrimaryString)()1
+* [getPrimaryString](#getPrimaryString)()
 * [setPrimary](#setPrimary)() : Sets primary key(s).
 
 ## Static methods

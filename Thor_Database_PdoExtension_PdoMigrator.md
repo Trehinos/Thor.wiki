@@ -11,7 +11,7 @@ Defines a class which updates current schema with a set of DQL queries.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [migrate](#migrate)() : Migrates all databases to the specified migrationIndex.  
   If $nextIndex is explicitly null, it will migrate to the last index.
 * [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  

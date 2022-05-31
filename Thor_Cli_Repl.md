@@ -8,9 +8,9 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [repl](#repl)()1
-* [read](#read)()1
+* [__construct](#__construct)()
+* [repl](#repl)()
+* [read](#read)()
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 * [set](#set)() : Set an argument of this command.
 * [get](#get)() : Get an argument of this command.

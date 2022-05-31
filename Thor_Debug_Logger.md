@@ -8,7 +8,7 @@ Provides a static context to have a unique global Logger object.
 ## Static methods
 
 * [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger.
-* [getLogLevel](#getLogLevel)()1
+* [getLogLevel](#getLogLevel)()
 * [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 * [write](#write)() : Writes a message with the static Logger.
@@ -17,23 +17,23 @@ The details are written with the LogLevel::DEBUG level.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [setDefaultLogger](#setDefaultLogger)() : Sets the static Logger.
-* [getLogLevel](#getLogLevel)()1
+* [getLogLevel](#getLogLevel)()
 * [logThrowable](#logThrowable)() : Logs a Throwable : the message is written with an LogLevel::ERROR level.
 The details are written with the LogLevel::DEBUG level.
 * [write](#write)() : Writes a message with the static Logger.
-* [log](#log)()1
+* [log](#log)()
 * [get](#get)() : Gets the current static Logger.
 * [writeDebug](#writeDebug)() : Writes data encoded into JSON with the static Logger.
-* [emergency](#emergency)()1
-* [alert](#alert)()1
-* [critical](#critical)()1
-* [error](#error)()1
-* [warning](#warning)()1
-* [notice](#notice)()1
-* [info](#info)()1
-* [debug](#debug)()1
+* [emergency](#emergency)()
+* [alert](#alert)()
+* [critical](#critical)()
+* [error](#error)()
+* [warning](#warning)()
+* [notice](#notice)()
+* [info](#info)()
+* [debug](#debug)()
 
 ## Static methods
 

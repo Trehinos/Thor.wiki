@@ -6,7 +6,7 @@ Handles a request by instantiating a controller and sending its response.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [handle](#handle)() : Instantiate the controller class from the Route given in the constructor and returns its response.
 
 ## Public methods

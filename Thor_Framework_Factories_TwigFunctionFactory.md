@@ -6,27 +6,27 @@ A factory to create twig Functions.
 
 ## Static methods
 
-* [toast](#toast)()1
-* [asset](#asset)()1
-* [option](#option)()1
-* [authorized](#authorized)()1
-* [url](#url)()1
-* [icon](#icon)()1
-* [render](#render)()1
-* [dump](#dump)()1
-* [uuid](#uuid)()1
+* [toast](#toast)()
+* [asset](#asset)()
+* [option](#option)()
+* [authorized](#authorized)()
+* [url](#url)()
+* [icon](#icon)()
+* [render](#render)()
+* [dump](#dump)()
+* [uuid](#uuid)()
 
 ## Public methods
 
-* [toast](#toast)()1
-* [asset](#asset)()1
-* [option](#option)()1
-* [authorized](#authorized)()1
-* [url](#url)()1
-* [icon](#icon)()1
-* [render](#render)()1
-* [dump](#dump)()1
-* [uuid](#uuid)()1
+* [toast](#toast)()
+* [asset](#asset)()
+* [option](#option)()
+* [authorized](#authorized)()
+* [url](#url)()
+* [icon](#icon)()
+* [render](#render)()
+* [dump](#dump)()
+* [uuid](#uuid)()
 
 ## Static methods
 

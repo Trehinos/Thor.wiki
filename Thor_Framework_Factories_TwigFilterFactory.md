@@ -6,23 +6,23 @@ A factory to create twig Filters.
 
 ## Static methods
 
-* [_](#_)()1
-* [classname](#classname)()1
-* [datetimeRelative](#datetimeRelative)()1
-* [date2date](#date2date)()1
-* [toUtf8](#toUtf8)()1
-* [fromUtf8](#fromUtf8)()1
-* [format](#format)()1
+* [_](#_)()
+* [classname](#classname)()
+* [datetimeRelative](#datetimeRelative)()
+* [date2date](#date2date)()
+* [toUtf8](#toUtf8)()
+* [fromUtf8](#fromUtf8)()
+* [format](#format)()
 
 ## Public methods
 
-* [_](#_)()1
-* [classname](#classname)()1
-* [datetimeRelative](#datetimeRelative)()1
-* [date2date](#date2date)()1
-* [toUtf8](#toUtf8)()1
-* [fromUtf8](#fromUtf8)()1
-* [format](#format)()1
+* [_](#_)()
+* [classname](#classname)()
+* [datetimeRelative](#datetimeRelative)()
+* [date2date](#date2date)()
+* [toUtf8](#toUtf8)()
+* [fromUtf8](#fromUtf8)()
+* [format](#format)()
 
 ## Static methods
 

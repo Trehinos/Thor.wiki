@@ -13,7 +13,7 @@
 
 ## Public methods
 
-* [resolves](#resolves)()1
+* [resolves](#resolves)()
 * [moveUp](#moveUp)() : Moves the cursor up.
 * [moveDown](#moveDown)() : Moves the cursor down.
 * [moveLeft](#moveLeft)() : Moves the cursor left.

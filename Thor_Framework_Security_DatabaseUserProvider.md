@@ -6,8 +6,8 @@ This class provides a way to retrieve a DbUser from DB.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getIdentity](#getIdentity)()1
+* [__construct](#__construct)()
+* [getIdentity](#getIdentity)()
 
 ## Public methods
 

@@ -6,18 +6,18 @@ Default base implementation of MessageInterface.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getProtocolVersion](#getProtocolVersion)()1
-* [withProtocolVersion](#withProtocolVersion)()1
-* [getHeaders](#getHeaders)()1
-* [getHeaderLine](#getHeaderLine)()1
-* [getHeader](#getHeader)()1
-* [hasHeader](#hasHeader)()1
-* [withHeader](#withHeader)()1
-* [withAddedHeader](#withAddedHeader)()1
-* [withoutHeader](#withoutHeader)()1
-* [getBody](#getBody)()1
-* [withBody](#withBody)()1
+* [__construct](#__construct)()
+* [getProtocolVersion](#getProtocolVersion)()
+* [withProtocolVersion](#withProtocolVersion)()
+* [getHeaders](#getHeaders)()
+* [getHeaderLine](#getHeaderLine)()
+* [getHeader](#getHeader)()
+* [hasHeader](#hasHeader)()
+* [withHeader](#withHeader)()
+* [withAddedHeader](#withAddedHeader)()
+* [withoutHeader](#withoutHeader)()
+* [getBody](#getBody)()
+* [withBody](#withBody)()
 
 ## Public methods
 

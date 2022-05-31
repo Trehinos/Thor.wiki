@@ -8,7 +8,7 @@ This class offer a PDO wrapper, to differ the database connection from the objec
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new PdoHandler.
-* [getDriverName](#getDriverName)()1
+* [getDriverName](#getDriverName)()
 * [isConnected](#isConnected)() : Returns true if PDO object has been constructed, false otherwise.
 * [getPdo](#getPdo)() : Returns the current PDO object or constructs it with the PdoHandler parameters.
 

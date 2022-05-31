@@ -4,8 +4,8 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [toXlsx](#toXlsx)()1
+* [__construct](#__construct)()
+* [toXlsx](#toXlsx)()
 * [build](#build)() : <ul>
 <li>OPTION_NO_HEADERS</li>
 </ul>

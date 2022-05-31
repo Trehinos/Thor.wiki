@@ -6,15 +6,15 @@ A factory to create the Twig Environment from configuration.
 
 ## Static methods
 
-* [defaultTwigEnvironment](#defaultTwigEnvironment)()1
-* [createTwigFromConfiguration](#createTwigFromConfiguration)()1
+* [defaultTwigEnvironment](#defaultTwigEnvironment)()
+* [createTwigFromConfiguration](#createTwigFromConfiguration)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [createTwigFromConfiguration](#createTwigFromConfiguration)()1
-* [produce](#produce)()1
-* [addDefaults](#addDefaults)()1
+* [__construct](#__construct)()
+* [createTwigFromConfiguration](#createTwigFromConfiguration)()
+* [produce](#produce)()
+* [addDefaults](#addDefaults)()
 
 ## Static methods
 

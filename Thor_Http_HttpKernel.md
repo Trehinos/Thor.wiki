@@ -13,7 +13,7 @@ HttpKernel of Thor. It is by default instantiated with the `api.php` entry point
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [create](#create)() : This function return a new kernel.  
   It loads the configuration files and use it to instantiate the Kernel.
 * [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context.
@@ -26,8 +26,8 @@ HttpKernel of Thor. It is by default instantiated with the `api.php` entry point
 
 ## Protected methods
 
-* [alterResponse](#alterResponse)()1
-* [alterRequest](#alterRequest)()1
+* [alterResponse](#alterResponse)()
+* [alterRequest](#alterRequest)()
 
 ## Static methods
 

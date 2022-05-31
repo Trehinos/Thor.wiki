@@ -6,7 +6,7 @@ Represents the current state of a Thor daemon.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [getFileName](#getFileName)() : Gets the configuration filepath of the daemon bound with this state object.
 * [getPid](#getPid)() : Gets system PID of the daemon. Returns null if the daemon is not running.  
   The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
@@ -19,8 +19,8 @@ this method is used to update the daemon state.
 * [setRunning](#setRunning)() : Sets the running state of the daemon.  
   If set to true, the lastRun field will also be set.
 * [isRunning](#isRunning)() : Returns true if the daemon is now running.
-* [getNextRun](#getNextRun)()1
-* [getLastRun](#getLastRun)()1
+* [getNextRun](#getNextRun)()
+* [getLastRun](#getLastRun)()
 * [setLastRun](#setLastRun)() : Sets the lastRun field.
 * [setNextRun](#setNextRun)() : Sets the lastRun field.
 

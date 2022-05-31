@@ -4,8 +4,8 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [isAuthorized](#isAuthorized)()1
+* [__construct](#__construct)()
+* [isAuthorized](#isAuthorized)()
 
 ## Public methods
 

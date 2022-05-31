@@ -4,31 +4,31 @@
 
 ## Static methods
 
-* [formDefinition](#formDefinition)()1
+* [formDefinition](#formDefinition)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getAction](#getAction)()1
-* [getMethod](#getMethod)()1
-* [getFieldValues](#getFieldValues)()1
-* [getFieldValue](#getFieldValue)()1
-* [setFieldsData](#setFieldsData)()1
-* [setFields](#setFields)()1
-* [getField](#getField)()1
-* [getFields](#getFields)()1
-* [getParent](#getParent)()1
-* [setAttribute](#setAttribute)()1
-* [getAttributes](#getAttributes)()1
-* [getAttribute](#getAttribute)()1
-* [addChild](#addChild)()1
-* [getName](#getName)()1
-* [setName](#setName)()1
-* [getData](#getData)()1
-* [getChildren](#getChildren)()1
-* [getHtml](#getHtml)()1
-* [setData](#setData)()1
-* [formDefinition](#formDefinition)()1
+* [__construct](#__construct)()
+* [getAction](#getAction)()
+* [getMethod](#getMethod)()
+* [getFieldValues](#getFieldValues)()
+* [getFieldValue](#getFieldValue)()
+* [setFieldsData](#setFieldsData)()
+* [setFields](#setFields)()
+* [getField](#getField)()
+* [getFields](#getFields)()
+* [getParent](#getParent)()
+* [setAttribute](#setAttribute)()
+* [getAttributes](#getAttributes)()
+* [getAttribute](#getAttribute)()
+* [addChild](#addChild)()
+* [getName](#getName)()
+* [setName](#setName)()
+* [getData](#getData)()
+* [getChildren](#getChildren)()
+* [getHtml](#getHtml)()
+* [setData](#setData)()
+* [formDefinition](#formDefinition)()
 
 ## Static methods
 

@@ -7,7 +7,7 @@ Describes a route.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [getRouteName](#getRouteName)() : The name of this route.
 * [setControllerClass](#setControllerClass)() : Sets the class to instantiate when this route matches the request.
 * [setControllerMethod](#setControllerMethod)() : Sets the method to execute when this route matches the request.

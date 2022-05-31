@@ -4,7 +4,7 @@
 
 ## Public methods
 
-* [hasPermission](#hasPermission)()1
+* [hasPermission](#hasPermission)()
 
 ## Public methods
 

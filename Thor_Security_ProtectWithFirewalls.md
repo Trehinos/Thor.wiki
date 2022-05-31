@@ -6,7 +6,7 @@ Default implementation of SecurityInterface::protect().
 
 ## Public methods
 
-* [protect](#protect)()1
+* [protect](#protect)()
 
 ## Public methods
 

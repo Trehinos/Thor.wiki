@@ -14,10 +14,10 @@ This Command contains user management Thor-Api commands :
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [createUser](#createUser)() : Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
 * [editUser](#editUser)() : Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
-* [guardPid](#guardPid)()1
+* [guardPid](#guardPid)()
 * [deleteUser](#deleteUser)() : Thor\Framework user/delete -pid PID
 * [listUsers](#listUsers)() : Thor\Framework user/list [-search SEARCH_STRING]
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line.

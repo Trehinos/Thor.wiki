@@ -7,7 +7,7 @@ This abstract class is a base class for every controller of an HttpServer.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [getRequest](#getRequest)() : Gets the request send by the client.
 * [attribute](#attribute)() : Gets an attribute from the request.
 * [get](#get)() : Gets a query parameter from the request.

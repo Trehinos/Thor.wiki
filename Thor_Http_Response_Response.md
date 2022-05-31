@@ -12,26 +12,26 @@ Describes a Response of an HTTP Request.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [create](#create)() : Creates a new Response with default parameters.
 * [createFromStatus](#createFromStatus)() : Creates a Response from its status.  
   The body will be filled with the reason phrase corresponding the status.
 * [getRaw](#getRaw)() : Gets the string corresponding the current request.
-* [getStatusCode](#getStatusCode)()1
-* [withStatus](#withStatus)()1
-* [getReasonPhrase](#getReasonPhrase)()1
-* [getStatus](#getStatus)()1
-* [getProtocolVersion](#getProtocolVersion)()1
-* [withProtocolVersion](#withProtocolVersion)()1
-* [getHeaders](#getHeaders)()1
-* [getHeaderLine](#getHeaderLine)()1
-* [getHeader](#getHeader)()1
-* [hasHeader](#hasHeader)()1
-* [withHeader](#withHeader)()1
-* [withAddedHeader](#withAddedHeader)()1
-* [withoutHeader](#withoutHeader)()1
-* [getBody](#getBody)()1
-* [withBody](#withBody)()1
+* [getStatusCode](#getStatusCode)()
+* [withStatus](#withStatus)()
+* [getReasonPhrase](#getReasonPhrase)()
+* [getStatus](#getStatus)()
+* [getProtocolVersion](#getProtocolVersion)()
+* [withProtocolVersion](#withProtocolVersion)()
+* [getHeaders](#getHeaders)()
+* [getHeaderLine](#getHeaderLine)()
+* [getHeader](#getHeader)()
+* [hasHeader](#hasHeader)()
+* [withHeader](#withHeader)()
+* [withAddedHeader](#withAddedHeader)()
+* [withoutHeader](#withoutHeader)()
+* [getBody](#getBody)()
+* [withBody](#withBody)()
 
 ## Static methods
 

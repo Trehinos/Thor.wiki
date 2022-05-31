@@ -7,11 +7,11 @@ Static utilities to perform operations on folders.
 ## Static methods
 
 * [removeTree](#removeTree)() : Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
-* [isSpecial](#isSpecial)()1
+* [isSpecial](#isSpecial)()
 * [copyTree](#copyTree)() : Copies the specified path to $dest.
 * [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder. Recursively.
 * [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
-* [fileList](#fileList)()1
+* [fileList](#fileList)()
 * [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
   Returns true if the folder is effectively deleted.
 
@@ -21,7 +21,7 @@ Static utilities to perform operations on folders.
 * [copyTree](#copyTree)() : Copies the specified path to $dest.
 * [mapFiles](#mapFiles)() : Performs an operation on each file in the $path folder. Recursively.
 * [createIfNotExists](#createIfNotExists)() : Creates (a) folder(s) recursively if the path does not exist.
-* [fileList](#fileList)()1
+* [fileList](#fileList)()
 * [removeIfEmpty](#removeIfEmpty)() : Removes a folder if it is empty.  
   Returns true if the folder is effectively deleted.
 

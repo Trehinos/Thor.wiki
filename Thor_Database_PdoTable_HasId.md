@@ -6,7 +6,7 @@ Adds an "id" column to a PdoRowInterface.
 
 ## Public methods
 
-* [getId](#getId)()1
+* [getId](#getId)()
 
 ## Public methods
 

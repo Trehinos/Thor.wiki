@@ -15,13 +15,13 @@ This Command contains all daemons related Thor-Api commands :
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [daemonStart](#daemonStart)()1
-* [daemonReset](#daemonReset)()1
-* [daemonRun](#daemonRun)()1
-* [daemonStop](#daemonStop)()1
-* [daemonStatus](#daemonStatus)()1
-* [daemonKill](#daemonKill)()1
+* [__construct](#__construct)()
+* [daemonStart](#daemonStart)()
+* [daemonReset](#daemonReset)()
+* [daemonRun](#daemonRun)()
+* [daemonStop](#daemonStop)()
+* [daemonStatus](#daemonStatus)()
+* [daemonKill](#daemonKill)()
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line.
 * [set](#set)() : Set an argument of this command.
 * [get](#get)() : Get an argument of this command.

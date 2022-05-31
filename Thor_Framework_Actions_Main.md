@@ -6,20 +6,20 @@ WebController, this is the main controller to serve Responses for the main route
 
 ## Public methods
 
-* [index](#index)()1
-* [indexPage](#indexPage)()1
-* [help](#help)()1
-* [documentationPage](#documentationPage)()1
-* [menu](#menu)()1
-* [changelog](#changelog)()1
-* [about](#about)()1
-* [legal](#legal)()1
-* [__construct](#__construct)()1
-* [hasMessages](#hasMessages)()1
-* [error](#error)()1
-* [getServer](#getServer)()1
-* [addMessage](#addMessage)()1
-* [getMessages](#getMessages)()1
+* [index](#index)()
+* [indexPage](#indexPage)()
+* [help](#help)()
+* [documentationPage](#documentationPage)()
+* [menu](#menu)()
+* [changelog](#changelog)()
+* [about](#about)()
+* [legal](#legal)()
+* [__construct](#__construct)()
+* [hasMessages](#hasMessages)()
+* [error](#error)()
+* [getServer](#getServer)()
+* [addMessage](#addMessage)()
+* [getMessages](#getMessages)()
 * [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 * [getRequest](#getRequest)() : Gets the request send by the client.
 * [attribute](#attribute)() : Gets an attribute from the request.

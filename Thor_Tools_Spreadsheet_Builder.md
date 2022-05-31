@@ -4,15 +4,15 @@
 
 ## Static methods
 
-* [read](#read)()1
+* [read](#read)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [spreadsheet](#spreadsheet)()1
-* [cell](#cell)()1
-* [write](#write)()1
-* [read](#read)()1
+* [__construct](#__construct)()
+* [spreadsheet](#spreadsheet)()
+* [cell](#cell)()
+* [write](#write)()
+* [read](#read)()
 
 ## Static methods
 

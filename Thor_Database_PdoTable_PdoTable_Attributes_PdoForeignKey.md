@@ -6,7 +6,7 @@ Represents a foreign key between two classes describing SQL tables.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [getName](#getName)() : Gets the foreign key name.
 * [getClassName](#getClassName)() : Gets the bound PdoRowInterface implementor class name.
 * [getTargetColumns](#getTargetColumns)() : Gets a list of target column names.

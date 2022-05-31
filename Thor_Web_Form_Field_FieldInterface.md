@@ -4,19 +4,19 @@
 
 ## Public methods
 
-* [getName](#getName)()1
-* [getValue](#getValue)()1
-* [setValue](#setValue)()1
-* [getParent](#getParent)()1
-* [setAttribute](#setAttribute)()1
-* [getAttributes](#getAttributes)()1
-* [getAttribute](#getAttribute)()1
-* [addChild](#addChild)()1
-* [setName](#setName)()1
-* [getData](#getData)()1
-* [getChildren](#getChildren)()1
-* [getHtml](#getHtml)()1
-* [setData](#setData)()1
+* [getName](#getName)()
+* [getValue](#getValue)()
+* [setValue](#setValue)()
+* [getParent](#getParent)()
+* [setAttribute](#setAttribute)()
+* [getAttributes](#getAttributes)()
+* [getAttribute](#getAttribute)()
+* [addChild](#addChild)()
+* [setName](#setName)()
+* [getData](#getData)()
+* [getChildren](#getChildren)()
+* [getHtml](#getHtml)()
+* [setData](#setData)()
 
 ## Public methods
 

@@ -6,8 +6,8 @@ HttpController to test the api.php entry point.
 
 ## Public methods
 
-* [index](#index)()1
-* [__construct](#__construct)()1
+* [index](#index)()
+* [__construct](#__construct)()
 * [getRequest](#getRequest)() : Gets the request send by the client.
 * [attribute](#attribute)() : Gets an attribute from the request.
 * [get](#get)() : Gets a query parameter from the request.

@@ -8,20 +8,20 @@ This class can be used to manage files uploaded by an HTML form.
 
 * [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
-* [createUploadedFileFromSpec](#createUploadedFileFromSpec)()1
-* [normalizeNestedFileSpec](#normalizeNestedFileSpec)()1
+* [createUploadedFileFromSpec](#createUploadedFileFromSpec)()
+* [normalizeNestedFileSpec](#normalizeNestedFileSpec)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...]
 to an $array[name] = UploadedFile(...).
-* [getStream](#getStream)()1
-* [moveTo](#moveTo)()1
-* [getSize](#getSize)()1
-* [getError](#getError)()1
-* [getClientFilename](#getClientFilename)()1
-* [getClientMediaType](#getClientMediaType)()1
+* [getStream](#getStream)()
+* [moveTo](#moveTo)()
+* [getSize](#getSize)()
+* [getError](#getError)()
+* [getClientFilename](#getClientFilename)()
+* [getClientMediaType](#getClientMediaType)()
 
 ## Static methods
 

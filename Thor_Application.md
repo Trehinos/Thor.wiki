@@ -14,7 +14,7 @@ and executes the kernel corresponding the calling entry point.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [create](#create)() : Creates the application with the configuration.
 * [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration.
 * [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level.

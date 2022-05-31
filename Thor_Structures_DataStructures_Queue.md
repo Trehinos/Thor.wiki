@@ -4,8 +4,8 @@
 
 ## Public methods
 
-* [dequeue](#dequeue)()1
-* [queue](#queue)()1
+* [dequeue](#dequeue)()
+* [queue](#queue)()
 
 ## Public methods
 

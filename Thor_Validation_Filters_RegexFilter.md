@@ -6,8 +6,8 @@ Filters strings corresponding a regular expression.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [filter](#filter)()1
+* [__construct](#__construct)()
+* [filter](#filter)()
 
 ## Public methods
 

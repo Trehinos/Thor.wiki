@@ -4,9 +4,9 @@
 
 ## Public methods
 
-* [setParameter](#setParameter)()1
-* [getParameter](#getParameter)()1
-* [getParameters](#getParameters)()1
+* [setParameter](#setParameter)()
+* [getParameter](#getParameter)()
+* [getParameters](#getParameters)()
 
 ## Public methods
 

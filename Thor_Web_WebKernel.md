@@ -14,7 +14,7 @@ WebKernel of Thor. It is by default instantiated with the `index.php` entry poin
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [create](#create)() : This function return a new kernel.  
   It loads the configuration files and use it to instantiate the Kernel.
 * [createFromConfiguration](#createFromConfiguration)() : This static function returns a new WebKernel with specified configuration.
@@ -27,8 +27,8 @@ WebKernel of Thor. It is by default instantiated with the `index.php` entry poin
 
 ## Protected methods
 
-* [alterResponse](#alterResponse)()1
-* [alterRequest](#alterRequest)()1
+* [alterResponse](#alterResponse)()
+* [alterRequest](#alterRequest)()
 
 ## Static methods
 

@@ -6,10 +6,10 @@ Static utilities to control filesystem.
 
 ## Static methods
 
-* [isDir](#isDir)()1
+* [isDir](#isDir)()
 * [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
-* [readable](#readable)()1
-* [writable](#writable)()1
+* [readable](#readable)()
+* [writable](#writable)()
 * [exists](#exists)() : Returns if a file exists.
 * [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * [write](#write)() : Writes in a file.
@@ -22,14 +22,14 @@ Returns null if the file doesn't exist.
 Returns null if no '.' is found.
 * [permissions](#permissions)() : Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 * [permissionsString](#permissionsString)() : Returns a permissions string like in a `ls -la` command.
-* [permissionsStringFor](#permissionsStringFor)()1
+* [permissionsStringFor](#permissionsStringFor)()
 
 ## Public methods
 
-* [isDir](#isDir)()1
+* [isDir](#isDir)()
 * [deleteIfExists](#deleteIfExists)() : Deletes a file if it exists. Do nothing otherwise.
-* [readable](#readable)()1
-* [writable](#writable)()1
+* [readable](#readable)()
+* [writable](#writable)()
 * [exists](#exists)() : Returns if a file exists.
 * [appendIfExists](#appendIfExists)() : Appends in a file if it exists. Do nothing otherwise (no error thrown).
 * [write](#write)() : Writes in a file.

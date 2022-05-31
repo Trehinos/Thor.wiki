@@ -6,13 +6,13 @@ Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 
 ## Static methods
 
-* [parseAttributes](#parseAttributes)()1
-* [_merge](#_merge)()1
+* [parseAttributes](#parseAttributes)()
+* [_merge](#_merge)()
 * [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [getAttributes](#getAttributes)() : Returns attributes of the read class.
 * [pdoTableInformation](#pdoTableInformation)() : Returns attributes of the specified class.
 

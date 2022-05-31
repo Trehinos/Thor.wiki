@@ -4,11 +4,11 @@
 
 ## Public methods
 
-* [createTable](#createTable)()1
-* [addColumn](#addColumn)()1
-* [addIndex](#addIndex)()1
-* [primaryKeys](#primaryKeys)()1
-* [createIndexes](#createIndexes)()1
+* [createTable](#createTable)()
+* [addColumn](#addColumn)()
+* [addIndex](#addIndex)()
+* [primaryKeys](#primaryKeys)()
+* [createIndexes](#createIndexes)()
 
 ## Public methods
 

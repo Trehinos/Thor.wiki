@@ -4,37 +4,37 @@
 
 ## Static methods
 
-* [get](#get)()1
+* [get](#get)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [merge](#merge)()1
-* [get](#get)()1
-* [offsetExists](#offsetExists)()1
-* [offsetGet](#offsetGet)()1
-* [offsetSet](#offsetSet)()1
-* [offsetUnset](#offsetUnset)()1
-* [append](#append)()1
-* [getArrayCopy](#getArrayCopy)()1
-* [count](#count)()1
-* [getFlags](#getFlags)()1
-* [setFlags](#setFlags)()1
-* [asort](#asort)()1
-* [ksort](#ksort)()1
-* [uasort](#uasort)()1
-* [uksort](#uksort)()1
-* [natsort](#natsort)()1
-* [natcasesort](#natcasesort)()1
-* [unserialize](#unserialize)()1
-* [serialize](#serialize)()1
-* [__serialize](#__serialize)()1
-* [__unserialize](#__unserialize)()1
-* [getIterator](#getIterator)()1
-* [exchangeArray](#exchangeArray)()1
-* [setIteratorClass](#setIteratorClass)()1
-* [getIteratorClass](#getIteratorClass)()1
-* [__debugInfo](#__debugInfo)()1
+* [__construct](#__construct)()
+* [merge](#merge)()
+* [get](#get)()
+* [offsetExists](#offsetExists)()
+* [offsetGet](#offsetGet)()
+* [offsetSet](#offsetSet)()
+* [offsetUnset](#offsetUnset)()
+* [append](#append)()
+* [getArrayCopy](#getArrayCopy)()
+* [count](#count)()
+* [getFlags](#getFlags)()
+* [setFlags](#setFlags)()
+* [asort](#asort)()
+* [ksort](#ksort)()
+* [uasort](#uasort)()
+* [uksort](#uksort)()
+* [natsort](#natsort)()
+* [natcasesort](#natcasesort)()
+* [unserialize](#unserialize)()
+* [serialize](#serialize)()
+* [__serialize](#__serialize)()
+* [__unserialize](#__unserialize)()
+* [getIterator](#getIterator)()
+* [exchangeArray](#exchangeArray)()
+* [setIteratorClass](#setIteratorClass)()
+* [getIteratorClass](#getIteratorClass)()
+* [__debugInfo](#__debugInfo)()
 
 ## Static methods
 

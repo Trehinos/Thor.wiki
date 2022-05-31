@@ -11,7 +11,7 @@ and keep their in memory accessible statically.
   If no filename is given, loads all daemons configurations.
 * [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
 * [getHttpConfiguration](#getHttpConfiguration)() : Loads the configuration for Http context (api.php entry point).
-* [getBaseConfiguration](#getBaseConfiguration)()1
+* [getBaseConfiguration](#getBaseConfiguration)()
 * [getConsoleConfiguration](#getConsoleConfiguration)() : Loads the configuration for Console context (thor.php entry point).
 
 ## Public methods
@@ -20,7 +20,7 @@ and keep their in memory accessible statically.
   If no filename is given, loads all daemons configurations.
 * [getWebConfiguration](#getWebConfiguration)() : Loads the configuration for Web context (index.php entry point).
 * [getHttpConfiguration](#getHttpConfiguration)() : Loads the configuration for Http context (api.php entry point).
-* [getBaseConfiguration](#getBaseConfiguration)()1
+* [getBaseConfiguration](#getBaseConfiguration)()
 * [getConsoleConfiguration](#getConsoleConfiguration)() : Loads the configuration for Console context (thor.php entry point).
 
 ## Static methods

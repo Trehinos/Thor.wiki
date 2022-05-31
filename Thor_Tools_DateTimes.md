@@ -6,7 +6,7 @@ Provides some Date and Time utilities.
 
 ## Static methods
 
-* [format](#format)()1
+* [format](#format)()
 * [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"
@@ -17,7 +17,7 @@ between $relativeTo (default is now) and $date :
 
 ## Public methods
 
-* [format](#format)()1
+* [format](#format)()
 * [getRelativeDateTime](#getRelativeDateTime)() : Returns a string from a DateTimeInterface, accordingly to relative time
 between $relativeTo (default is now) and $date :
 - `< 24h` and **today** : "H:i"

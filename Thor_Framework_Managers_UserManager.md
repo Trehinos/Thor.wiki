@@ -7,17 +7,17 @@ User manager class.
 ## Static methods
 
 * [generatePassword](#generatePassword)() : Generates a random password.
-* [getPermissions](#getPermissions)()1
-* [getPermissionLabelsFunction](#getPermissionLabelsFunction)()1
-* [getLanguages](#getLanguages)()1
+* [getPermissions](#getPermissions)()
+* [getPermissionLabelsFunction](#getPermissionLabelsFunction)()
+* [getLanguages](#getLanguages)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [generatePassword](#generatePassword)() : Generates a random password.
-* [getPermissions](#getPermissions)()1
-* [getPermissionLabelsFunction](#getPermissionLabelsFunction)()1
-* [getLanguages](#getLanguages)()1
+* [getPermissions](#getPermissions)()
+* [getPermissionLabelsFunction](#getPermissionLabelsFunction)()
+* [getLanguages](#getLanguages)()
 * [createUser](#createUser)() : Creates a user with specified username and password and returns public ID.
 * [updateUser](#updateUser)() : Updates a user in the database from its public ID.  
   Returns `false` if the query fail or the user has not been persisted yet.

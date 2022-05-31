@@ -6,15 +6,15 @@ User permissions view and action and list WebController.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [permissionsForm](#permissionsForm)()1
-* [permissionsAction](#permissionsAction)()1
-* [addPermissionLine](#addPermissionLine)()1
-* [hasMessages](#hasMessages)()1
-* [error](#error)()1
-* [getServer](#getServer)()1
-* [addMessage](#addMessage)()1
-* [getMessages](#getMessages)()1
+* [__construct](#__construct)()
+* [permissionsForm](#permissionsForm)()
+* [permissionsAction](#permissionsAction)()
+* [addPermissionLine](#addPermissionLine)()
+* [hasMessages](#hasMessages)()
+* [error](#error)()
+* [getServer](#getServer)()
+* [addMessage](#addMessage)()
+* [getMessages](#getMessages)()
 * [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 * [getRequest](#getRequest)() : Gets the request send by the client.
 * [attribute](#attribute)() : Gets an attribute from the request.

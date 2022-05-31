@@ -4,10 +4,10 @@
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getState](#getState)()1
-* [then](#then)()1
-* [wait](#wait)()1
+* [__construct](#__construct)()
+* [getState](#getState)()
+* [then](#then)()
+* [wait](#wait)()
 
 ## Public methods
 

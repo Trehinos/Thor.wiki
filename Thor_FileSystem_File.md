@@ -4,18 +4,18 @@
 
 ## Static methods
 
-* [readFromDisk](#readFromDisk)()1
+* [readFromDisk](#readFromDisk)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [readFromDisk](#readFromDisk)()1
-* [isSynced](#isSynced)()1
-* [writeToDisk](#writeToDisk)()1
-* [size](#size)()1
-* [append](#append)()1
-* [read](#read)()1
-* [readAll](#readAll)()1
+* [__construct](#__construct)()
+* [readFromDisk](#readFromDisk)()
+* [isSynced](#isSynced)()
+* [writeToDisk](#writeToDisk)()
+* [size](#size)()
+* [append](#append)()
+* [read](#read)()
+* [readAll](#readAll)()
 
 ## Static methods
 

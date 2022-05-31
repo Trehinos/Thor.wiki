@@ -6,12 +6,12 @@ Base controller for web context.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [hasMessages](#hasMessages)()1
-* [error](#error)()1
-* [getServer](#getServer)()1
-* [addMessage](#addMessage)()1
-* [getMessages](#getMessages)()1
+* [__construct](#__construct)()
+* [hasMessages](#hasMessages)()
+* [error](#error)()
+* [getServer](#getServer)()
+* [addMessage](#addMessage)()
+* [getMessages](#getMessages)()
 * [twigResponse](#twigResponse)() : Returns a Response with twig rendering.
 * [getRequest](#getRequest)() : Gets the request send by the client.
 * [attribute](#attribute)() : Gets an attribute from the request.

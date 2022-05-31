@@ -6,14 +6,14 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Static methods
 
-* [instantiateFromRow](#instantiateFromRow)()1
+* [instantiateFromRow](#instantiateFromRow)()
 
 ## Public methods
 
 * [__construct](#__construct)() : CrudHelper constructor.
 Creates a new CRUD requester to manage PdoRows
 * [listAll](#listAll)() : List all rows of the entity managed by this Crud.
-* [table](#table)()1
+* [table](#table)()
 * [createOne](#createOne)() : Create one row in DB.
 * [createMultiple](#createMultiple)() : Creates multiple rows in DB.
 * [readOne](#readOne)() : Gets one row from its primary keys.  
@@ -27,7 +27,7 @@ Creates a new CRUD requester to manage PdoRows
   Returns true if the statement has correctly been executed.
 * [deleteOne](#deleteOne)() : Delete the corresponding row in DB.  
   Returns true if the statement has correctly been executed.
-* [instantiateFromRow](#instantiateFromRow)()1
+* [instantiateFromRow](#instantiateFromRow)()
 
 ## Static methods
 

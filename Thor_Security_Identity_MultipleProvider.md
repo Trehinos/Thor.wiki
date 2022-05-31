@@ -6,8 +6,8 @@ Gives a way to look for an Identity in multiple Providers.
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [getIdentity](#getIdentity)()1
+* [__construct](#__construct)()
+* [getIdentity](#getIdentity)()
 
 ## Public methods
 

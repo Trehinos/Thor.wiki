@@ -12,7 +12,7 @@ Describes a where SQL statement.
   'fieldName' => []  -> IN  
   'and' => [[], []]  
   'or' => [[], []]
-* [parseValue](#parseValue)()1
+* [parseValue](#parseValue)()
 
 ## Public methods
 

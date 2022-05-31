@@ -4,23 +4,23 @@
 
 ## Static methods
 
-* [depthArray](#depthArray)()1
-* [breadthArray](#breadthArray)()1
+* [depthArray](#depthArray)()
+* [breadthArray](#breadthArray)()
 
 ## Public methods
 
-* [__construct](#__construct)()1
-* [left](#left)()1
-* [right](#right)()1
-* [leftNode](#leftNode)()1
-* [rightNode](#rightNode)()1
-* [hasLeft](#hasLeft)()1
-* [hasRight](#hasRight)()1
-* [isLeaf](#isLeaf)()1
-* [has](#has)()1
-* [each](#each)()1
-* [depthArray](#depthArray)()1
-* [breadthArray](#breadthArray)()1
+* [__construct](#__construct)()
+* [left](#left)()
+* [right](#right)()
+* [leftNode](#leftNode)()
+* [rightNode](#rightNode)()
+* [hasLeft](#hasLeft)()
+* [hasRight](#hasRight)()
+* [isLeaf](#isLeaf)()
+* [has](#has)()
+* [each](#each)()
+* [depthArray](#depthArray)()
+* [breadthArray](#breadthArray)()
 
 ## Static methods
 

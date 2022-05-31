@@ -4,8 +4,8 @@
 
 ## Public methods
 
-* [pop](#pop)()1
-* [push](#push)()1
+* [pop](#pop)()
+* [push](#push)()
 
 ## Public methods
 

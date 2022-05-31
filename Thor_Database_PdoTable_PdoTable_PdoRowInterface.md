@@ -9,23 +9,23 @@ Represents a class describing an SQL table.
 ## Static methods
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1
-* [getPrimaryKeys](#getPrimaryKeys)()1
-* [getIndexes](#getIndexes)()1
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
+* [getPrimaryKeys](#getPrimaryKeys)()
+* [getIndexes](#getIndexes)()
 
 ## Public methods
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterface.
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()1
-* [getPrimaryKeys](#getPrimaryKeys)()1
-* [getIndexes](#getIndexes)()1
+* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
+* [getPrimaryKeys](#getPrimaryKeys)()
+* [getIndexes](#getIndexes)()
 * [toPdoArray](#toPdoArray)() : PDOStatement::fetch().
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array.  
   If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 * [reset](#reset)() : Copy formerPrimary on primary array
-* [getPrimary](#getPrimary)()1
-* [getFormerPrimary](#getFormerPrimary)()1
-* [getPrimaryString](#getPrimaryString)()1
+* [getPrimary](#getPrimary)()
+* [getFormerPrimary](#getFormerPrimary)()
+* [getPrimaryString](#getPrimaryString)()
 
 ## Static methods
 

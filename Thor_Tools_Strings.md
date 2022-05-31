@@ -7,7 +7,7 @@ Provides static methods to operate on strings.
 ## Static methods
 
 * [split](#split)() : Split a first element (head) and the rest of the string (tail) against a specified delimiter.
-* [interpolate](#interpolate)()1
+* [interpolate](#interpolate)()
 * [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
 - otherwise : returns `''`.
 * [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
@@ -16,7 +16,7 @@ Provides static methods to operate on strings.
 ## Public methods
 
 * [split](#split)() : Split a first element (head) and the rest of the string (tail) against a specified delimiter.
-* [interpolate](#interpolate)()1
+* [interpolate](#interpolate)()
 * [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
 - otherwise : returns `''`.
 * [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,

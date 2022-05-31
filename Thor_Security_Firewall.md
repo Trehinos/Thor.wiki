@@ -6,11 +6,11 @@ Thor firewall.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [redirect](#redirect)() : True if the Request will cause a redirection.
 * [pathIsExcluded](#pathIsExcluded)() : True if the Request is excluded with its path.
 * [routeIsExcluded](#routeIsExcluded)() : True if the matched route of the router is in this firewall's excluded routes.
-* [handle](#handle)()1
+* [handle](#handle)()
 
 ## Public methods
 

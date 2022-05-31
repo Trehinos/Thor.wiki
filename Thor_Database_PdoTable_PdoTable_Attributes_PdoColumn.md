@@ -7,7 +7,7 @@ to specify a column from which read and which to write data in the database.
 
 ## Public methods
 
-* [__construct](#__construct)()1
+* [__construct](#__construct)()
 * [toPhp](#toPhp)() : Transforms the $sqlValue to a PHP value with this object callable.
 * [toSql](#toSql)() : Transforms the $phpValue to an SQL value with this object callable.
 * [getPhpType](#getPhpType)() : Gets the defined PHP type.

@@ -4,7 +4,7 @@
 
 ## Public methods
 
-* [apply](#apply)()1
+* [apply](#apply)()
 
 ## Public methods
 

@@ -7,11 +7,11 @@ Default abstract implementation of a Thor's Security context.
 ## Public methods
 
 * [__construct](#__construct)() : Security constructor.
-* [getFirewalls](#getFirewalls)()1
-* [addFirewall](#addFirewall)()1
-* [getAuthenticator](#getAuthenticator)()1
-* [getProvider](#getProvider)()1
-* [getCurrentIdentity](#getCurrentIdentity)()1
+* [getFirewalls](#getFirewalls)()
+* [addFirewall](#addFirewall)()
+* [getAuthenticator](#getAuthenticator)()
+* [getProvider](#getProvider)()
+* [getCurrentIdentity](#getCurrentIdentity)()
 * [protect](#protect)() : Protect the server from a Request.  
   Returns null or a redirect response.
 

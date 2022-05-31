@@ -4,12 +4,12 @@
 
 ## Public methods
 
-* [previous](#previous)()1
-* [current](#current)()1
-* [next](#next)()1
-* [key](#key)()1
-* [valid](#valid)()1
-* [rewind](#rewind)()1
+* [previous](#previous)()
+* [current](#current)()
+* [next](#next)()
+* [key](#key)()
+* [valid](#valid)()
+* [rewind](#rewind)()
 
 ## Public methods
 
