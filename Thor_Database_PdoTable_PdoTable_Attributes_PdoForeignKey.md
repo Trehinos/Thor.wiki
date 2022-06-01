@@ -4,6 +4,9 @@
 
 Represents a foreign key between two classes describing SQL tables.
 
+## Attributes
+
+* `#[Attribute(73)]`
 ## Public methods
 
 * [__construct](#__construct)()

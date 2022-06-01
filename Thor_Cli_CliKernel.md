@@ -7,6 +7,12 @@ This class is the Kernel launched by the `thor.php` entry point.
 
 It is made to run the command defined in `thor/res/static/commands.yml` and specified in the command line.
 
+## Public properties
+
+* $pdos `:Thor\Database\PdoExtension\PdoCollection`
+* $console `:Thor\Cli\Console\Console`
+* $commands `:array`
+
 ## Static methods
 
 * [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background...
@@ -133,10 +139,4 @@ This method prints a command usage in a terminal.
 
 <hr>
 
-
-## Public properties
-
-### `pdos:Thor\Database\PdoExtension\PdoCollection`
-### `console:Thor\Cli\Console\Console`
-### `commands:array`
 

@@ -72,6 +72,11 @@ Every valid HTTP status code defined by the IANA is declared in this enumeration
 * `BANDWIDTH_LIMIT_EXCEEDED` = 509
 * `NOT_EXTENDED` = 510
 * `NETWORK_AUTHENTICATION_REQUIRED` = 511
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -115,9 +120,4 @@ Every valid HTTP status code defined by the IANA is declared in this enumeration
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

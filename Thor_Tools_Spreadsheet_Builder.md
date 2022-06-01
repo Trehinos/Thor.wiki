@@ -2,6 +2,11 @@
 
 > **Namespace** : `Thor\Tools\Spreadsheet\Builder`
 
+## Public properties
+
+* $type `:Thor\Tools\Spreadsheet\FileType`
+* $styles `:Thor\Tools\Spreadsheet\StyleCollection`
+
 ## Static methods
 
 * [read](#read)()
@@ -61,9 +66,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `type:Thor\Tools\Spreadsheet\FileType`
-### `styles:Thor\Tools\Spreadsheet\StyleCollection`
 

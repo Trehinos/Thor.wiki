@@ -9,6 +9,10 @@ Describes a where SQL statement.
 * `GLUE_AND` = AND
 * `GLUE_OR` = OR
 
+## Public properties
+
+* $criteria `:array`
+
 ## Static methods
 
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria...
@@ -41,6 +45,9 @@ Static method to generate SQL without a Criteria instantiation.
 * `array $criteria`
 * `string $glue = "AND"`
 
+#### Attributes
+
+* `#[ArrayShape({"sql":"string","params":"array"})]`
 #### Return type : `array`
 
 <hr>
@@ -74,8 +81,4 @@ Returns the parameters of the SQL statement.
 
 <hr>
 
-
-## Public properties
-
-### `criteria:array`
 

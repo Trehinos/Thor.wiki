@@ -41,6 +41,9 @@ Default base implementation of MessageInterface.
 
 * `Thor\Http\ProtocolVersion $version`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -55,6 +58,9 @@ Default base implementation of MessageInterface.
 
 * `string $name`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>
@@ -64,6 +70,9 @@ Default base implementation of MessageInterface.
 
 * `string $name`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `array`
 
 <hr>
@@ -83,6 +92,9 @@ Default base implementation of MessageInterface.
 * `string $name`
 * `array|string $value`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -93,6 +105,9 @@ Default base implementation of MessageInterface.
 * `string $name`
 * `array|string $value`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -116,6 +131,9 @@ Default base implementation of MessageInterface.
 
 * `Thor\Stream\StreamInterface $body`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>

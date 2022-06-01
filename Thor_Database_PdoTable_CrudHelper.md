@@ -59,6 +59,9 @@ List all rows of the entity managed by this Crud.
 <hr>
 
 ### `table()`
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>

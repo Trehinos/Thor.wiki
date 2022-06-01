@@ -52,6 +52,9 @@ Creates a new Request with some parameters as optionals.
 * `Thor\Http\Request\HttpMethod $method`
 * `thor\Http\UriInterface $target`
 
+#### Attributes
+
+* `#[Pure()]`
 <hr>
 
 ### `getRaw()`

@@ -23,6 +23,11 @@ trigger the SMS alerts and wake you up.
 * `CRITICAL` = 5
 * `ALERT` = 6
 * `EMERGENCY` = 7
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [fromEnv](#fromEnv)() : Returns **minimum** LogLevel according to Env :
@@ -71,9 +76,4 @@ Returns **minimum** LogLevel according to Env :
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

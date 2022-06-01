@@ -7,6 +7,11 @@
 
 * `ASC` = 4
 * `DESC` = 3
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -38,9 +43,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

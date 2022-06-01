@@ -6,6 +6,11 @@ This abstract class is a base class for every controller of an HttpServer.
 
 It defines shortcuts to access Server and Request objects.
 
+## Public properties
+
+* $method `:Thor\Http\Request\HttpMethod`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -32,6 +37,9 @@ It defines shortcuts to access Server and Request objects.
 ### `getRequest()`
 Gets the request send by the client.
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
 
 <hr>
@@ -140,9 +148,4 @@ Gets the server which has executed this Controller.
 
 <hr>
 
-
-## Public properties
-
-### `method:Thor\Http\Request\HttpMethod`
-### `uri:Thor\Http\UriInterface`
 

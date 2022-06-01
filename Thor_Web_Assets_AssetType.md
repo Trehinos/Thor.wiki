@@ -11,6 +11,10 @@
 * `IMAGE_GIF`
 * `IMAGE_BMP`
 * `IMAGE_JPEG`
+## Public properties
+
+* $name `:string`
+
 ## Static methods
 
 * [fromExtension](#fromExtension)()
@@ -52,12 +56,11 @@
 <hr>
 
 ### `getHtmlArguments()`
+#### Attributes
+
+* `#[ArrayShape({"tag":"string","src":"string","attrs":"array"})]`
 #### Return type : `array`
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
 

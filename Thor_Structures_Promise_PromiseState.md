@@ -8,6 +8,10 @@
 * `PENDING`
 * `FULFILLED`
 * `REJECTED`
+## Public properties
+
+* $name `:string`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -19,8 +23,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
 

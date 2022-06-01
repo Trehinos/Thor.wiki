@@ -48,6 +48,9 @@ Bridge for DataTables and PdoTable.
 
 * `array $labels = []`
 
+#### Attributes
+
+* `#[ArrayShape({"table":"Thor\\Web\\Node","data":"string"})]`
 #### Return type : `array`
 
 <hr>

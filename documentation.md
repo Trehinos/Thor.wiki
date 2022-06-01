@@ -1,22 +1,22 @@
-# Thor's classes documentation
+# Thor\'s classes documentation
 
 ## Summary
 
-* [Thor](#Thor-module) module
-* [Thor\Cache](#ThorCache-module) module
-* [Thor\Cli](#ThorCli-module) module
-* [Thor\Configuration](#ThorConfiguration-module) module
-* [Thor\Database](#ThorDatabase-module) module
-* [Thor\Debug](#ThorDebug-module) module
-* [Thor\FileSystem](#ThorFileSystem-module) module
-* [Thor\Framework](#ThorFramework-module) module
-* [Thor\Http](#ThorHttp-module) module
-* [Thor\Security](#ThorSecurity-module) module
-* [Thor\Stream](#ThorStream-module) module
-* [Thor\Structures](#ThorStructures-module) module
-* [Thor\Tools](#ThorTools-module) module
-* [Thor\Validation](#ThorValidation-module) module
-* [Thor\Web](#ThorWeb-module) module
+* [Thor](#Thor-module)
+* [Thor\Cache](#ThorCache-module)
+* [Thor\Cli](#ThorCli-module)
+* [Thor\Configuration](#ThorConfiguration-module)
+* [Thor\Database](#ThorDatabase-module)
+* [Thor\Debug](#ThorDebug-module)
+* [Thor\FileSystem](#ThorFileSystem-module)
+* [Thor\Framework](#ThorFramework-module)
+* [Thor\Http](#ThorHttp-module)
+* [Thor\Security](#ThorSecurity-module)
+* [Thor\Stream](#ThorStream-module)
+* [Thor\Structures](#ThorStructures-module)
+* [Thor\Tools](#ThorTools-module)
+* [Thor\Validation](#ThorValidation-module)
+* [Thor\Web](#ThorWeb-module)
 
 ## Modules
 

@@ -5,6 +5,9 @@
 Describe a PdoTable attribute. Use this attribute on a PdoRowInterface implementor
 to specify the corresponding table name, primary keys and auto-increment.
 
+## Attributes
+
+* `#[Attribute(1)]`
 ## Public methods
 
 * [__construct](#__construct)()

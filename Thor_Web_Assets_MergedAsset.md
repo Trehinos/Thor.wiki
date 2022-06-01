@@ -4,6 +4,13 @@
 > **Implements** : [AssetInterface](Thor_Web_Assets_AssetInterface), [NodeInterface](Thor_Web_NodeInterface)  
 > **Namespace** : `Thor\Web\Assets\MergedAsset`
 
+## Public properties
+
+* $type `:Thor\Web\Assets\AssetType`
+* $name `:string`
+* $filename `:string`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -20,11 +27,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `type:Thor\Web\Assets\AssetType`
-### `name:string`
-### `filename:string`
-### `uri:Thor\Http\UriInterface`
 

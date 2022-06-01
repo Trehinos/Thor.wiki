@@ -5,6 +5,11 @@
 
 Base controller for web context.
 
+## Public properties
+
+* $method `:Thor\Http\Request\HttpMethod`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -72,9 +77,4 @@ Returns a Response with twig rendering.
 
 <hr>
 
-
-## Public properties
-
-### `method:Thor\Http\Request\HttpMethod`
-### `uri:Thor\Http\UriInterface`
 

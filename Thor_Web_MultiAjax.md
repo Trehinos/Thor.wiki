@@ -3,6 +3,11 @@
 > **Extends** : [WebController](Thor\Web\WebController)  
 > **Namespace** : `Thor\Web\MultiAjax`
 
+## Public properties
+
+* $method `:Thor\Http\Request\HttpMethod`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -20,11 +25,6 @@
 
 <hr>
 
-
-## Public properties
-
-### `method:Thor\Http\Request\HttpMethod`
-### `uri:Thor\Http\UriInterface`
 
 ## Protected methods
 

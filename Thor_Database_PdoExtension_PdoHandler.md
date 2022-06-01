@@ -6,6 +6,14 @@ This class offer a PDO wrapper, to differ the database connection from the objec
 
 Use PdoHandler->getPdo() to get the PDO object and connect to the database.
 
+## Public properties
+
+* $dsn `:string`
+* $user `:?string`
+* $password `:?string`
+* $defaultCase `:int`
+* $customOptions `:array`
+
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new PdoHandler...
@@ -47,12 +55,4 @@ Returns the current PDO object or constructs it with the PdoHandler parameters.
 
 <hr>
 
-
-## Public properties
-
-### `dsn:string`
-### `user:?string`
-### `password:?string`
-### `defaultCase:int`
-### `customOptions:array`
 

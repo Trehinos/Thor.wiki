@@ -36,6 +36,9 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 <hr>
 
 ### `table()`
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>

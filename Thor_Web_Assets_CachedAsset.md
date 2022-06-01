@@ -4,6 +4,13 @@
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [AssetInterface](Thor_Web_Assets_AssetInterface)  
 > **Namespace** : `Thor\Web\Assets\CachedAsset`
 
+## Public properties
+
+* $type `:Thor\Web\Assets\AssetType`
+* $name `:string`
+* $filename `:string`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -47,11 +54,4 @@ Returns true if the item has expired.
 
 <hr>
 
-
-## Public properties
-
-### `type:Thor\Web\Assets\AssetType`
-### `name:string`
-### `filename:string`
-### `uri:Thor\Http\UriInterface`
 

@@ -12,6 +12,11 @@ This enumeration contains different valid versions of the HTTP protocol.
 * `HTTP11` = 1.1
 * `HTTP20` = 2.0
 * `HTTP30` = 3.0
+## Public properties
+
+* $name `:string`
+* $value `:string`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -43,9 +48,4 @@ This enumeration contains different valid versions of the HTTP protocol.
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:string`
 

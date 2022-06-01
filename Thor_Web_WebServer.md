@@ -8,6 +8,10 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 
 In comparison with an HttpServer, this server handles a Twig Environment.
 
+## Public properties
+
+* $twig `:?Twig\Environment`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -28,6 +32,9 @@ In comparison with an HttpServer, this server handles a Twig Environment.
 * `Thor\Configuration\Configuration $language`
 * `?Twig\Environment $twig = null`
 
+#### Attributes
+
+* `#[Pure()]`
 <hr>
 
 ### `getTwig()`
@@ -37,10 +44,6 @@ Gets the Twig Environment of the server.
 
 <hr>
 
-
-## Public properties
-
-### `twig:?Twig\Environment`
 
 ## Protected methods
 

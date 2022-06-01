@@ -2,6 +2,10 @@
 
 > **Namespace** : `Thor\Http\Request\RequestFactory`
 
+## Public properties
+
+* $userAgent `:string`
+
 ## Static methods
 
 * [get](#get)()
@@ -118,8 +122,4 @@ Performs a Request::create() with some default headers
 
 <hr>
 
-
-## Public properties
-
-### `userAgent:string`
 

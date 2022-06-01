@@ -6,6 +6,13 @@ Describes a route.
 
 This class is intended to recognize a request target and let the RequestHandler known it matches it.
 
+## Attributes
+
+* `#[Attribute(4)]`
+## Public properties
+
+* $authorization `:?Thor\Security\Authorization\Authorization`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -133,8 +140,4 @@ Gets the method to execute when this route matches the request.
 
 <hr>
 
-
-## Public properties
-
-### `authorization:?Thor\Security\Authorization\Authorization`
 

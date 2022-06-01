@@ -64,6 +64,9 @@ Creates an URI from the specified string.
 
 * `string $scheme`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -73,6 +76,9 @@ Creates an URI from the specified string.
 
 * `string $host`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -82,6 +88,9 @@ Creates an URI from the specified string.
 
 * `?int $port = null`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -91,6 +100,9 @@ Creates an URI from the specified string.
 
 * `string $path`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -100,6 +112,9 @@ Creates an URI from the specified string.
 
 * `array $queryArguments`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -110,6 +125,9 @@ Creates an URI from the specified string.
 * `string $user`
 * `?string $password = null`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
@@ -119,11 +137,17 @@ Creates an URI from the specified string.
 
 * `string $fragment`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `static`
 
 <hr>
 
 ### `__toString()`
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>
@@ -144,6 +168,9 @@ Creates an URI from the specified string.
 <hr>
 
 ### `getAuthority()`
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>
@@ -159,6 +186,9 @@ Creates an URI from the specified string.
 <hr>
 
 ### `getUserInfo()`
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>

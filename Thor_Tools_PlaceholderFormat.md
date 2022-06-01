@@ -20,6 +20,10 @@
 * `SHELL`
 * `BRACKETS`
 * `ESCAPE`
+## Public properties
+
+* $name `:string`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -68,8 +72,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
 

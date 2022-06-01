@@ -15,6 +15,11 @@ This enumeration lists all valid HTTP Methods as defined by RFC-7231.
 * `TRACE` = TRACE
 * `CONNECT` = CONNECT
 * `OPTIONS` = OPTIONS
+## Public properties
+
+* $name `:string`
+* $value `:string`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -88,9 +93,4 @@ This enumeration lists all valid HTTP Methods as defined by RFC-7231.
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:string`
 

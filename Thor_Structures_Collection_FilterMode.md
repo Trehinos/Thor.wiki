@@ -8,6 +8,11 @@
 * `USE_VALUE` = 0
 * `USE_BOTH` = 1
 * `USE_KEY` = 2
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -39,9 +44,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

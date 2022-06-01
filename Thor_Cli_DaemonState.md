@@ -37,6 +37,9 @@ Represents the current state of a Thor daemon.
 ### `getFileName()`
 Gets the configuration filepath of the daemon bound with this state object.
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>

@@ -2,6 +2,11 @@
 
 > **Namespace** : `Thor\Validation\Gap`
 
+## Public properties
+
+* $min `:int|float`
+* $max `:int|float`
+
 ## Static methods
 
 * [guard](#guard)()
@@ -44,9 +49,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `min:int|float`
-### `max:int|float`
 

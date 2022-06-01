@@ -5,6 +5,11 @@
 
 WebController of security routes (login, check and logout).
 
+## Public properties
+
+* $method `:Thor\Http\Request\HttpMethod`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [login](#login)()
@@ -14,23 +19,27 @@ WebController of security routes (login, check and logout).
 ## Public methods
 
 ### `login()`
+#### Attributes
+
+* `#[Route('login', '/login', HttpMethod "GET")]`
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 <hr>
 
 ### `check()`
+#### Attributes
+
+* `#[Route('check', '/check', HttpMethod "POST")]`
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 <hr>
 
 ### `logout()`
+#### Attributes
+
+* `#[Route('logout', '/logout', HttpMethod "GET")]`
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
 <hr>
 
-
-## Public properties
-
-### `method:Thor\Http\Request\HttpMethod`
-### `uri:Thor\Http\UriInterface`
 

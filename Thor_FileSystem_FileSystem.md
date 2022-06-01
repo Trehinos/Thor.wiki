@@ -138,6 +138,9 @@ Returns true if the file as the exact specified permissions.
 * `string $name`
 * `int $permission`
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `?bool`
 
 <hr>

@@ -6,6 +6,15 @@
 
 This extension of BaseUser gives a way to have an Identity stored in DB.
 
+## Attributes
+
+* `#[PdoTable('user', ["id"], 'id')]`
+* `#[PdoColumn('id', IntegerType {"size":10}, false)]`
+* `#[PdoColumn('username', StringType {"size":255}, false)]`
+* `#[PdoColumn('hash', StringType {"size":255}, false)]`
+* `#[PdoColumn('permissions', ArrayType {}, false)]`
+* `#[PdoColumn('parameters', ArrayType {}, false)]`
+* `#[PdoIndex(["username"], true)]`
 ## Static methods
 
 * [getIndexes](#getIndexes)()
@@ -39,6 +48,9 @@ This extension of BaseUser gives a way to have an Identity stored in DB.
 ### `getTableAttributes()`
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
+#### Attributes
+
+* `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
 #### Return type : `array`
 
 <hr>
@@ -122,6 +134,9 @@ Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 <hr>
 
 ### `getPrimaryString()`
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>

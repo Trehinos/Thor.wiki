@@ -5,6 +5,11 @@
 
 HttpController to test the api.php entry point.
 
+## Public properties
+
+* $method `:Thor\Http\Request\HttpMethod`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [index](#index)()
@@ -12,13 +17,11 @@ HttpController to test the api.php entry point.
 ## Public methods
 
 ### `index()`
+#### Attributes
+
+* `#[Route('api-index', '/', ["GET","POST"])]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
-
-## Public properties
-
-### `method:Thor\Http\Request\HttpMethod`
-### `uri:Thor\Http\UriInterface`
 

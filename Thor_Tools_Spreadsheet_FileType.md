@@ -9,6 +9,10 @@
 * `XLS2XLSX`
 * `XLSX`
 * `XLSX2XLS`
+## Public properties
+
+* $name `:string`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -42,8 +46,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
 

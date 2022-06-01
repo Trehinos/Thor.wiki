@@ -137,6 +137,9 @@
 <hr>
 
 ### `__serialize()`
+#### Attributes
+
+* `#[ArrayShape({"data":"array"})]`
 #### Return type : `array`
 
 <hr>

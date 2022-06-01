@@ -13,6 +13,11 @@ Developpement env...
 Debug env...
 * `PROD` = PROD
 Production env...
+## Public properties
+
+* $name `:string`
+* $value `:string`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -44,9 +49,4 @@ Production env...
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:string`
 

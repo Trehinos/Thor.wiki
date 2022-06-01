@@ -2,6 +2,9 @@
 
 > **Namespace** : `Thor\Security\Authorization\Authorization`
 
+## Attributes
+
+* `#[Attribute(4)]`
 ## Public methods
 
 * [__construct](#__construct)()

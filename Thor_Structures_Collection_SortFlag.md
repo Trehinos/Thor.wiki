@@ -12,6 +12,11 @@
 * `LOCALE_STRING` = 5
 * `NATURAL` = 6
 * `NATURAL_CI` = 14
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -43,9 +48,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

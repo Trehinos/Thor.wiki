@@ -2,6 +2,12 @@
 
 > **Namespace** : `Thor\Tools\Spreadsheet\Style`
 
+## Public properties
+
+* $font `:?PhpOffice\PhpSpreadsheet\Style\Font`
+* $fill `:?PhpOffice\PhpSpreadsheet\Style\Fill`
+* $borders `:?PhpOffice\PhpSpreadsheet\Style\Borders`
+
 ## Static methods
 
 * [color](#color)()
@@ -69,10 +75,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `font:?PhpOffice\PhpSpreadsheet\Style\Font`
-### `fill:?PhpOffice\PhpSpreadsheet\Style\Fill`
-### `borders:?PhpOffice\PhpSpreadsheet\Style\Borders`
 

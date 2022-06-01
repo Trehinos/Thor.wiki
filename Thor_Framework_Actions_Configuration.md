@@ -3,6 +3,11 @@
 > **Extends** : [WebController](Thor\Web\WebController)  
 > **Namespace** : `Thor\Framework\Actions\Configuration`
 
+## Public properties
+
+* $method `:Thor\Http\Request\HttpMethod`
+* $uri `:Thor\Http\UriInterface`
+
 ## Public methods
 
 * [configView](#configView)()
@@ -16,43 +21,59 @@
 ## Public methods
 
 ### `configView()`
+#### Attributes
+
+* `#[Route('config-config', '/config/general')]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
 ### `saveConfig()`
+#### Attributes
+
+* `#[Route('config-save', '/config-save/general', HttpMethod "POST")]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
 ### `databaseView()`
+#### Attributes
+
+* `#[Route('database-config', '/config/database')]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
 ### `saveDatabase()`
+#### Attributes
+
+* `#[Route('database-save', '/config-save/database', HttpMethod "POST")]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
 ### `securityView()`
+#### Attributes
+
+* `#[Route('security-config', '/config/security')]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
 ### `saveSecurity()`
+#### Attributes
+
+* `#[Route('security-save', '/config-save/security', HttpMethod "POST")]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
 ### `notImplemented()`
+#### Attributes
+
+* `#[Route('config-not-implemented', '/config/not-implemented')]`
 #### Return type : `Thor\Http\Response\Response`
 
 <hr>
 
-
-## Public properties
-
-### `method:Thor\Http\Request\HttpMethod`
-### `uri:Thor\Http\UriInterface`
 

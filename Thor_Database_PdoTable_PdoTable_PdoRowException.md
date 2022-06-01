@@ -19,6 +19,9 @@ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 * ` $code = 0`
 * `?Throwable $previous = null`
 
+#### Attributes
+
+* `#[Pure()]`
 <hr>
 
 

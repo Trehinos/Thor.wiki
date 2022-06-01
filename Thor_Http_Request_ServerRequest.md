@@ -40,6 +40,9 @@ Describes an HTTP Request send to a Server.
 * `array $serverParams = []`
 * `array $uploadedFiles = []`
 
+#### Attributes
+
+* `#[Pure()]`
 <hr>
 
 ### `getServerParams()`

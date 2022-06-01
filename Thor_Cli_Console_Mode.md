@@ -12,6 +12,11 @@
 * `BLINK` = 5
 * `REVERSE` = 7
 * `HIDDEN` = 8
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -43,9 +48,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

@@ -3,6 +3,10 @@
 > **Extends** : [Command](Thor\Cli\Command)  
 > **Namespace** : `Thor\Cli\Repl`
 
+## Public properties
+
+* $prompt `:string`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -28,8 +32,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `prompt:string`
 

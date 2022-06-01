@@ -15,6 +15,11 @@ This enumeration lists all possible file upload errors.
 * `NO_TMP_DIR` = 6
 * `CANT_WRITE` = 7
 * `EXTENSION` = 8
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -58,9 +63,4 @@ This enumeration lists all possible file upload errors.
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

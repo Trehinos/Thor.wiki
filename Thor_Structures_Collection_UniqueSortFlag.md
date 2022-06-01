@@ -9,6 +9,11 @@
 * `NUMERIC` = 1
 * `STRING` = 2
 * `LOCALE_STRING` = 5
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -40,9 +45,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

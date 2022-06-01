@@ -5,6 +5,17 @@
 
 Thor firewall.
 
+## Public properties
+
+* $isAuthenticated `:bool`
+* $pattern `:string`
+* $redirect `:?string`
+* $loginRoute `:?string`
+* $logoutRoute `:?string`
+* $checkRoute `:?string`
+* $excludedRoutes `:array`
+* $excludedPaths `:array`
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -68,15 +79,4 @@ True if the matched route of the router is in this firewall's excluded routes.
 
 <hr>
 
-
-## Public properties
-
-### `isAuthenticated:bool`
-### `pattern:string`
-### `redirect:?string`
-### `loginRoute:?string`
-### `logoutRoute:?string`
-### `checkRoute:?string`
-### `excludedRoutes:array`
-### `excludedPaths:array`
 

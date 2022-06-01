@@ -62,6 +62,9 @@ The body will be filled with the reason phrase corresponding the status.
 * `Thor\Stream\StreamInterface $body`
 * `Thor\Http\Response\HttpStatus $status`
 
+#### Attributes
+
+* `#[Pure()]`
 <hr>
 
 ### `getRaw()`

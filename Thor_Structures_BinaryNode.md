@@ -2,6 +2,10 @@
 
 > **Namespace** : `Thor\Structures\BinaryNode`
 
+## Public properties
+
+* $value `:mixed`
+
 ## Static methods
 
 * [depthArray](#depthArray)()
@@ -113,8 +117,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `value:mixed`
 

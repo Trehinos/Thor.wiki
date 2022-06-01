@@ -4,6 +4,9 @@
 
 Represents an table index.
 
+## Attributes
+
+* `#[Attribute(73)]`
 ## Public methods
 
 * [__construct](#__construct)()
@@ -47,6 +50,9 @@ Returns true if the index is an unique index.
 ### `getSql()`
 Gets the constraint's SQL.
 
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>

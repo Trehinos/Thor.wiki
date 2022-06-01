@@ -8,6 +8,10 @@
 * `PRE`
 * `POST`
 * `IN`
+## Public properties
+
+* $name `:string`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -19,8 +23,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
 

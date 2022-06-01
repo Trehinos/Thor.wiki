@@ -34,6 +34,9 @@ Default implementor of PdoRowInterface.
 ### `getTableAttributes()`
 Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
+#### Attributes
+
+* `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
 #### Return type : `array`
 
 <hr>
@@ -98,6 +101,9 @@ Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 <hr>
 
 ### `getPrimaryString()`
+#### Attributes
+
+* `#[Pure()]`
 #### Return type : `string`
 
 <hr>

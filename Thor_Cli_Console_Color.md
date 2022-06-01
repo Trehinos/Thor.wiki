@@ -29,6 +29,11 @@
 * `BG_MAGENTA` = 45
 * `BG_CYAN` = 46
 * `BG_GRAY` = 47
+## Public properties
+
+* $name `:string`
+* $value `:int`
+
 ## Static methods
 
 * [cases](#cases)()
@@ -78,9 +83,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `name:string`
-### `value:int`
 

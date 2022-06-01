@@ -22,6 +22,9 @@ Returns attributes of the specified class.
 
 * `string $className`
 
+#### Attributes
+
+* `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
 #### Return type : `array`
 
 <hr>
@@ -39,6 +42,9 @@ Returns attributes of the specified class.
 ### `getAttributes()`
 Returns attributes of the read class.
 
+#### Attributes
+
+* `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
 #### Return type : `array`
 
 <hr>
