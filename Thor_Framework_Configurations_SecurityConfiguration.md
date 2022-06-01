@@ -37,7 +37,7 @@
 
 * [HttpServer](Thor_Http_Server_HttpServer) `$server`
 
-#### Return type : `[SecurityInterface](?Thor_Security_SecurityInterface)`
+#### Return type : [SecurityInterface](?Thor_Security_SecurityInterface)
 
 <hr>
 

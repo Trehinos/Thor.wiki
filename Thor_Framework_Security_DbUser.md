@@ -68,7 +68,7 @@ Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 ### `getPdoTable()`
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type : `[PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable)`
+#### Return type : [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable)
 
 <hr>
 

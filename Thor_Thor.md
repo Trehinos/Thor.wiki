@@ -53,7 +53,7 @@ Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 ### `getEnv()`
 Gets the current Thor's environment.
 
-#### Return type : `[Env](Thor_Env)`
+#### Return type : [Env](Thor_Env)
 
 <hr>
 

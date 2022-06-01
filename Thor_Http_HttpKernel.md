@@ -75,7 +75,7 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$serverRequest`
 
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
@@ -87,7 +87,7 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 
 * [ResponseInterface](Thor_Http_Response_ResponseInterface) `$response`
 
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
@@ -96,7 +96,7 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `[ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)`
+#### Return type : [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)
 
 <hr>
 

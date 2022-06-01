@@ -46,7 +46,7 @@
 <hr>
 
 ### `getType()`
-#### Return type : `[AssetType](Thor_Web_Assets_AssetType)`
+#### Return type : [AssetType](Thor_Web_Assets_AssetType)
 
 <hr>
 

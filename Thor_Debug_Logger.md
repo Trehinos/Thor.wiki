@@ -45,7 +45,7 @@ Sets the static Logger.
 <hr>
 
 ### `getLogLevel()`
-#### Return type : `[LogLevel](Thor_Debug_LogLevel)`
+#### Return type : [LogLevel](Thor_Debug_LogLevel)
 
 <hr>
 

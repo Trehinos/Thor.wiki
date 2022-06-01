@@ -47,14 +47,14 @@ Sends the specified request and returns the server's response.
 
 * [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
 ### `execute()`
 Sends the request to the server.
 
-#### Return type : `[ResponseInterface](?Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](?Thor_Http_Response_ResponseInterface)
 
 <hr>
 

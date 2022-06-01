@@ -22,7 +22,7 @@ A factory to create the Twig Environment from configuration.
 * [WebServer](Thor_Web_WebServer) `$server`
 * [Configuration](Thor_Configuration_Configuration) `$twig_config`
 
-#### Return type : `[Environment](Twig_Environment)`
+#### Return type : [Environment](Twig_Environment)
 
 <hr>
 
@@ -37,7 +37,7 @@ A factory to create the Twig Environment from configuration.
 <hr>
 
 ### `produce()`
-#### Return type : `[Environment](Twig_Environment)`
+#### Return type : [Environment](Twig_Environment)
 
 <hr>
 

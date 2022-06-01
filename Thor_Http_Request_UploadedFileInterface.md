@@ -32,7 +32,7 @@ native PHP stream wrapper to work with such functions).
 If the moveTo() method has been called previously, this method MUST raise
 an exception.
 
-#### Return type : `[StreamInterface](Thor_Stream_StreamInterface)`
+#### Return type : [StreamInterface](Thor_Stream_StreamInterface)
 
 <hr>
 
@@ -89,7 +89,7 @@ UPLOAD_ERR_OK.
 Implementations SHOULD return the value stored in the "error" key of
 the file in the $_FILES array.
 
-#### Return type : `[UploadError](Thor_Http_Request_UploadError)`
+#### Return type : [UploadError](Thor_Http_Request_UploadError)
 
 <hr>
 

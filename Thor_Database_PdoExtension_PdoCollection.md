@@ -59,7 +59,7 @@ If the PdoHandler is not found in the collection, this method returns null.
 
 * string `$connectionName = "default"`
 
-#### Return type : `[PdoHandler](?Thor_Database_PdoExtension_PdoHandler)`
+#### Return type : [PdoHandler](?Thor_Database_PdoExtension_PdoHandler)
 
 <hr>
 

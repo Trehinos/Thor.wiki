@@ -31,7 +31,7 @@ User permissions view and action and list WebController.
 
 * `#[Authorization('manage-user')]`
 * `#[Route('manage-permissions', '/permissions/form')]`
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
@@ -40,7 +40,7 @@ User permissions view and action and list WebController.
 
 * `#[Authorization('manage-permissions')]`
 * `#[Route('permissions-update', '/permissions/action', HttpMethod "POST")]`
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
@@ -49,7 +49,7 @@ User permissions view and action and list WebController.
 
 * `#[Authorization('manage-permissions', 'create-user')]`
 * `#[Route('permission-line', '/permission/line', HttpMethod "GET")]`
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

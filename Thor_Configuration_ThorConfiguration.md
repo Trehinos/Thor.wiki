@@ -52,7 +52,7 @@
 <hr>
 
 ### `env()`
-#### Return type : `[Env](?Thor_Env)`
+#### Return type : [Env](?Thor_Env)
 
 <hr>
 

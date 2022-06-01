@@ -19,7 +19,7 @@
 <hr>
 
 ### `getState()`
-#### Return type : `[PromiseState](Thor_Structures_Promise_PromiseState)`
+#### Return type : [PromiseState](Thor_Structures_Promise_PromiseState)
 
 <hr>
 

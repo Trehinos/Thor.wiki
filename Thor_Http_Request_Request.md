@@ -105,7 +105,7 @@ changed request target.
 ### `getMethod()`
 Retrieves the HTTP method of the request.
 
-#### Return type : `[HttpMethod](Thor_Http_Request_HttpMethod)`
+#### Return type : [HttpMethod](Thor_Http_Request_HttpMethod)
 
 <hr>
 
@@ -133,7 +133,7 @@ Retrieves the URI instance.
 
 This method MUST return a UriInterface instance.
 
-#### Return type : `[UriInterface](thor_Http_UriInterface)`
+#### Return type : [UriInterface](thor_Http_UriInterface)
 
 <hr>
 

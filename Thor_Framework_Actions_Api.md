@@ -20,7 +20,7 @@ HttpController to test the api.php entry point.
 #### Attributes
 
 * `#[Route('api-index', '/', ["GET","POST"])]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 

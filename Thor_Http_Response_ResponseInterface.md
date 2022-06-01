@@ -29,7 +29,7 @@ message and return an instance that contains the changed state.
 ### `getStatus()`
 Gets the response status.
 
-#### Return type : `[HttpStatus](Thor_Http_Response_HttpStatus)`
+#### Return type : [HttpStatus](Thor_Http_Response_HttpStatus)
 
 <hr>
 

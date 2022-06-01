@@ -34,7 +34,7 @@
 
 * string `$name`
 
-#### Return type : `[Style](?Thor_Tools_Spreadsheet_Style)`
+#### Return type : [Style](?Thor_Tools_Spreadsheet_Style)
 
 <hr>
 

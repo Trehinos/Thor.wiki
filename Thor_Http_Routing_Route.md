@@ -101,7 +101,7 @@ Gets this route's path.
 ### `getMethod()`
 Gets the HttpMethod(s) which matches this route.
 
-#### Return type : `[HttpMethod|array](Thor_Http_Request_HttpMethod|array)`
+#### Return type : [HttpMethod|array](Thor_Http_Request_HttpMethod|array)
 
 <hr>
 

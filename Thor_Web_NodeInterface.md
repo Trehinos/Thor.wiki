@@ -19,7 +19,7 @@
 ## Public methods
 
 ### `getParent()`
-#### Return type : `[Node](?Thor_Web_Node)`
+#### Return type : [Node](?Thor_Web_Node)
 
 <hr>
 

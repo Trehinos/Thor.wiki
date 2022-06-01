@@ -57,7 +57,7 @@ Makes the WebServer handle the ServerRequestInterface and returns its ResponseIn
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$serverRequest`
 
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

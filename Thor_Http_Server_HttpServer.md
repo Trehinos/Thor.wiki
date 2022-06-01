@@ -40,7 +40,7 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 ### `getRequest()`
 Gets the served request.
 
-#### Return type : `[ServerRequestInterface](?Thor_Http_Request_ServerRequestInterface)`
+#### Return type : [ServerRequestInterface](?Thor_Http_Request_ServerRequestInterface)
 
 <hr>
 
@@ -53,14 +53,14 @@ May call other collaborating code to generate the response.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
 ### `getRouter()`
 Gets the router of this server.
 
-#### Return type : `[Router](Thor_Http_Routing_Router)`
+#### Return type : [Router](Thor_Http_Routing_Router)
 
 <hr>
 
@@ -73,7 +73,7 @@ If no PdoHandler is found, returns `null`.
 
 * string `$name = "default"`
 
-#### Return type : `[PdoRequester](?Thor_Database_PdoExtension_PdoRequester)`
+#### Return type : [PdoRequester](?Thor_Database_PdoExtension_PdoRequester)
 
 <hr>
 
@@ -86,14 +86,14 @@ If no PdoHandler is found, returns `null`.
 
 * string `$name = "default"`
 
-#### Return type : `[PdoHandler](?Thor_Database_PdoExtension_PdoHandler)`
+#### Return type : [PdoHandler](?Thor_Database_PdoExtension_PdoHandler)
 
 <hr>
 
 ### `getPdos()`
 Gets the PdoCollection.
 
-#### Return type : `[PdoCollection](Thor_Database_PdoExtension_PdoCollection)`
+#### Return type : [PdoCollection](Thor_Database_PdoExtension_PdoCollection)
 
 <hr>
 
@@ -109,7 +109,7 @@ Sets the security context of the server.
 ### `getSecurity()`
 Returns the security context of the server.
 
-#### Return type : `[SecurityInterface](?Thor_Security_SecurityInterface)`
+#### Return type : [SecurityInterface](?Thor_Security_SecurityInterface)
 
 <hr>
 
@@ -130,7 +130,7 @@ Returns a redirect Response depending on the routeName.
 * array `$query = []`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
@@ -142,7 +142,7 @@ Returns a redirect Response to the specified Uri.
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
-#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
@@ -155,7 +155,7 @@ Generates an Uri from the routeName.
 * array `$params = []`
 * array `$query = []`
 
-#### Return type : `[UriInterface](Thor_Http_UriInterface)`
+#### Return type : [UriInterface](Thor_Http_UriInterface)
 
 <hr>
 
@@ -175,7 +175,7 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `[Route|false|null](Thor_Http_Routing_Route|false|null)`
+#### Return type : [Route|false|null](Thor_Http_Routing_Route|false|null)
 
 <hr>
 

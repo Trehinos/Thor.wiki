@@ -24,7 +24,7 @@
 #### Attributes
 
 * `#[Route('config-config', '/config/general')]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -32,7 +32,7 @@
 #### Attributes
 
 * `#[Route('config-save', '/config-save/general', HttpMethod "POST")]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -40,7 +40,7 @@
 #### Attributes
 
 * `#[Route('database-config', '/config/database')]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -48,7 +48,7 @@
 #### Attributes
 
 * `#[Route('database-save', '/config-save/database', HttpMethod "POST")]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -56,7 +56,7 @@
 #### Attributes
 
 * `#[Route('security-config', '/config/security')]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -64,7 +64,7 @@
 #### Attributes
 
 * `#[Route('security-save', '/config-save/security', HttpMethod "POST")]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -72,7 +72,7 @@
 #### Attributes
 
 * `#[Route('config-not-implemented', '/config/not-implemented')]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 

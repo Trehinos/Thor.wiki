@@ -62,7 +62,7 @@ Generates a custom JSON Response from specified data.
 * array `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -76,7 +76,7 @@ Generates a custom plain text response.
 * array `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -90,7 +90,7 @@ Generates a custom HTML response.
 * array `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -104,7 +104,7 @@ OK response but respond with no content.
 * string `$body = ""`
 * array `$headers = []`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -119,7 +119,7 @@ OK response, a resource has been created and the response will point it.
 * string `$etag = ""`
 * ?DateTimeInterface `$lastModified = (...)`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -134,7 +134,7 @@ The payload MAY describe the request's status and point a status monitor.
 
 * string `$payload = ""`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -143,7 +143,7 @@ The payload MAY describe the request's status and point a status monitor.
 
 OK response but respond with no content.
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -152,7 +152,7 @@ OK response but respond with no content.
 
 OK response with no content but tell the user agent to reload the resource.
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -165,7 +165,7 @@ The resource has been moved permanently with no guaranty on the method and body 
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -178,7 +178,7 @@ Used for a temporary redirect with no guaranties on the method and body idempote
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -193,7 +193,7 @@ Always redirect to a GET request.
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -213,7 +213,7 @@ Always redirect to a GET request.
 * ?DateInterval `$expires = null`
 * array|string `$vary = "*"`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -226,7 +226,7 @@ Used for a temporary redirect with guaranties on the method and body idempotence
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -239,7 +239,7 @@ Used for a permanent redirect with guaranties on the method and body idempotence
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -252,7 +252,7 @@ Signal to the client that the request contains some client's errors (syntax, mes
 
 * string `$message = ""`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -267,7 +267,7 @@ Signal to the client that the request contains some client's errors (syntax, mes
 * ?string `$realm = null`
 * bool `$utf8 = true`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -276,7 +276,7 @@ Signal to the client that the request contains some client's errors (syntax, mes
 
 Signal to the client that the user has not the permission to access the resource.
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -289,7 +289,7 @@ Signal to the client that the resource is not found at this Uri.
 
 * string `$message = ""`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -302,7 +302,7 @@ Used to signal to a client that the request method is not valid for this resourc
 
 * array|string `$allow`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -315,7 +315,7 @@ Used to signal to a client that the request generate conflict with the current s
 
 * string `$payload`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -328,7 +328,7 @@ Indicates that the server encountered an unexpected condition.
 
 * string `$payload = ""`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -337,7 +337,7 @@ Indicates that the server encountered an unexpected condition.
 
 Indicates that the server does not support the functionality to fulfill the request.
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
@@ -350,7 +350,7 @@ Indicates that the server is not ready to respond. The response MUST contain a R
 
 * DateTimeInterface|int `$retryAfter`
 
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 

@@ -24,14 +24,14 @@ Gets the firewalls of the security context.
 ### `getAuthenticator()`
 Gets the authenticator of this context.
 
-#### Return type : `[AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)`
+#### Return type : [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)
 
 <hr>
 
 ### `getProvider()`
 Gets the provider of this context.
 
-#### Return type : `[ProviderInterface](Thor_Security_Identity_ProviderInterface)`
+#### Return type : [ProviderInterface](Thor_Security_Identity_ProviderInterface)
 
 <hr>
 
@@ -44,14 +44,14 @@ Returns null or a redirect response.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `[ResponseInterface](?Thor_Http_Response_ResponseInterface)`
+#### Return type : [ResponseInterface](?Thor_Http_Response_ResponseInterface)
 
 <hr>
 
 ### `getCurrentIdentity()`
 Gets the current authenticated identity.
 
-#### Return type : `[IdentityInterface](?Thor_Security_Identity_IdentityInterface)`
+#### Return type : [IdentityInterface](?Thor_Security_Identity_IdentityInterface)
 
 <hr>
 

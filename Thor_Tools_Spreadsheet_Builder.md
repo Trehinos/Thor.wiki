@@ -43,7 +43,7 @@
 <hr>
 
 ### `spreadsheet()`
-#### Return type : `[Spreadsheet](PhpOffice_PhpSpreadsheet_Spreadsheet)`
+#### Return type : [Spreadsheet](PhpOffice_PhpSpreadsheet_Spreadsheet)
 
 <hr>
 

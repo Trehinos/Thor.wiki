@@ -37,12 +37,12 @@
 
 * [Builder](Thor_Tools_Spreadsheet_Builder) `$builder`
 
-#### Return type : `[BaseWriter](PhpOffice_PhpSpreadsheet_Writer_BaseWriter)`
+#### Return type : [BaseWriter](PhpOffice_PhpSpreadsheet_Writer_BaseWriter)
 
 <hr>
 
 ### `getReader()`
-#### Return type : `[BaseReader](PhpOffice_PhpSpreadsheet_Reader_BaseReader)`
+#### Return type : [BaseReader](PhpOffice_PhpSpreadsheet_Reader_BaseReader)
 
 <hr>
 

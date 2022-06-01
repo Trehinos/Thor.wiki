@@ -20,7 +20,7 @@ Returns the request.
 
 The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
-#### Return type : `[RequestInterface](Thor_Http_Request_RequestInterface)`
+#### Return type : [RequestInterface](Thor_Http_Request_RequestInterface)
 
 <hr>
 

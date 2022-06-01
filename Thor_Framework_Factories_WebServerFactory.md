@@ -16,7 +16,7 @@ A factory to create the WebServer.
 
 * [Configuration](Thor_Configuration_Configuration) `$config`
 
-#### Return type : `[WebServer](Thor_Web_WebServer)`
+#### Return type : [WebServer](Thor_Web_WebServer)
 
 <hr>
 
@@ -29,7 +29,7 @@ A factory to create the WebServer.
 * [Configuration](Thor_Configuration_Configuration) `$language`
 * [Configuration](?Thor_Configuration_Configuration) `$twig_config = null`
 
-#### Return type : `[WebServer](Thor_Web_WebServer)`
+#### Return type : [WebServer](Thor_Web_WebServer)
 
 <hr>
 

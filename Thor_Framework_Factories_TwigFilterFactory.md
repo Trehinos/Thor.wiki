@@ -21,37 +21,37 @@ A factory to create twig Filters.
 
 * [WebServer](Thor_Web_WebServer) `$server`
 
-#### Return type : `[TwigFilter](Twig_TwigFilter)`
+#### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
 ### `classname()`
-#### Return type : `[TwigFilter](Twig_TwigFilter)`
+#### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
 ### `datetimeRelative()`
-#### Return type : `[TwigFilter](Twig_TwigFilter)`
+#### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
 ### `date2date()`
-#### Return type : `[TwigFilter](Twig_TwigFilter)`
+#### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
 ### `toUtf8()`
-#### Return type : `[TwigFilter](Twig_TwigFilter)`
+#### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
 ### `fromUtf8()`
-#### Return type : `[TwigFilter](Twig_TwigFilter)`
+#### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
 ### `format()`
-#### Return type : `[TwigFilter](Twig_TwigFilter)`
+#### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 

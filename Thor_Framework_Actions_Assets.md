@@ -30,7 +30,7 @@
 #### Attributes
 
 * `#[Route('load-asset', '/asset/$asset', {"asset":".+"})]`
-#### Return type : `[Response](Thor_Http_Response_Response)`
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 

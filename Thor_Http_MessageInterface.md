@@ -31,7 +31,7 @@ Retrieves the HTTP protocol version as a string.
 
 The string MUST contain only the HTTP version number (e.g., "1.1", "1.0").
 
-#### Return type : `[ProtocolVersion](Thor_Http_ProtocolVersion)`
+#### Return type : [ProtocolVersion](Thor_Http_ProtocolVersion)
 
 <hr>
 
@@ -187,7 +187,7 @@ the named header.
 ### `getBody()`
 Gets the body of the message.
 
-#### Return type : `[StreamInterface](Thor_Stream_StreamInterface)`
+#### Return type : [StreamInterface](Thor_Stream_StreamInterface)
 
 <hr>
 
