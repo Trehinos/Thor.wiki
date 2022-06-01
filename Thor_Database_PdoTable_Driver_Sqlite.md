@@ -16,7 +16,7 @@
 ### `createTable()`
 #### Parameters
 
-* string `$className`
+* `string` `$className`
 
 #### Return type : `string`
 
@@ -26,7 +26,7 @@
 #### Parameters
 
 * [PdoColumn](Thor_Database_PdoTable_PdoTable_Attributes_PdoColumn) `$column`
-* ?string `$autoKey = null`
+* `?string` `$autoKey = null`
 
 #### Return type : `string`
 
@@ -36,7 +36,7 @@
 #### Parameters
 
 * [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable) `$table`
-* ?string `$autoKey = null`
+* `?string` `$autoKey = null`
 
 #### Return type : `string`
 
@@ -45,7 +45,7 @@
 ### `createIndexes()`
 #### Parameters
 
-* string `$className`
+* `string` `$className`
 
 #### Return type : `array`
 

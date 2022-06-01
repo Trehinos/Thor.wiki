@@ -64,7 +64,7 @@ changed request target.
 
 #### Parameters
 
-* string `$requestTarget`
+* `string` `$requestTarget`
 
 #### Return type : `static`
 
@@ -133,7 +133,7 @@ new UriInterface instance.
 #### Parameters
 
 * [UriInterface](thor_Http_UriInterface) `$uri`
-* bool `$preserveHost = false`
+* `bool` `$preserveHost = false`
 
 #### Return type : `static`
 

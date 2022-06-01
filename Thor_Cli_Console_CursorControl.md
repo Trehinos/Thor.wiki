@@ -35,7 +35,7 @@ Moves the cursor up.
 
 #### Parameters
 
-* int `$y`
+* `int` `$y`
 
 #### Return type : `self`
 
@@ -46,7 +46,7 @@ Moves the cursor down.
 
 #### Parameters
 
-* int `$y`
+* `int` `$y`
 
 #### Return type : `self`
 
@@ -57,7 +57,7 @@ Moves the cursor left.
 
 #### Parameters
 
-* int `$x`
+* `int` `$x`
 
 #### Return type : `self`
 
@@ -68,7 +68,7 @@ Moves the cursors right.
 
 #### Parameters
 
-* int `$x`
+* `int` `$x`
 
 #### Return type : `self`
 
@@ -79,8 +79,8 @@ Locate the cursor at the specified row ($y) and column ($x).
 
 #### Parameters
 
-* int `$y`
-* int `$x`
+* `int` `$y`
+* `int` `$x`
 
 #### Return type : `self`
 

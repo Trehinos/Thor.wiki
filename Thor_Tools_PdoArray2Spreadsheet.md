@@ -14,7 +14,7 @@
 #### Parameters
 
 * [Collection](Thor_Structures_Collection_Collection) `$pdoArray`
-* [Builder](?Thor_Tools_Spreadsheet_Builder) `$builder = null`
+* [Builder](Thor_Tools_Spreadsheet_Builder) `$builder = null`
 
 <hr>
 
@@ -26,7 +26,7 @@
 ### `build()`
 #### Parameters
 
-* int `$options = 0`
+* `int` `$options = 0`
 
 <hr>
 

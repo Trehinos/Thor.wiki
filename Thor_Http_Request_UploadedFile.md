@@ -27,7 +27,7 @@ to an $array[name] = UploadedFile(...).
 
 #### Parameters
 
-* array `$files`
+* `array` `$files`
 
 #### Return type : `array`
 
@@ -40,10 +40,10 @@ to an $array[name] = UploadedFile(...).
 #### Parameters
 
 * [StreamInterface](Thor_Stream_StreamInterface) `$stream`
-* ?int `$size`
+* `?int` `$size`
 * [UploadError](Thor_Http_Request_UploadError) `$errorStatus`
-* ?string `$clientFilename = null`
-* ?string `$clientMediaType = null`
+* `?string` `$clientFilename = null`
+* `?string` `$clientMediaType = null`
 
 <hr>
 
@@ -90,7 +90,7 @@ cannot guarantee writing to stream destinations.
 
 #### Parameters
 
-* string `$targetPath`
+* `string` `$targetPath`
 
 <hr>
 

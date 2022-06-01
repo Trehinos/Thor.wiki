@@ -28,10 +28,10 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 ### `instantiateFromRow()`
 #### Parameters
 
-* string `$className`
-* array `$row`
-* bool `$fromDb = false`
-* mixed `$constructorArguments = ""`
+* `string` `$className`
+* `array` `$row`
+* `bool` `$fromDb = false`
+* `mixed` `$constructorArguments = ""`
 
 #### Return type : `object`
 
@@ -46,7 +46,7 @@ Creates a new CRUD requester to manage PdoRows
 
 #### Parameters
 
-* string `$className`
+* `string` `$className`
 * [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
 
 <hr>
@@ -73,7 +73,7 @@ Create one row in DB.
 
 #### Parameters
 
-* object `$row`
+* `object` `$row`
 
 #### Return type : `string`
 
@@ -84,7 +84,7 @@ Creates multiple rows in DB.
 
 #### Parameters
 
-* array `$rows`
+* `array` `$rows`
 
 #### Return type : `bool`
 
@@ -97,7 +97,7 @@ Returns `null` if the row has not been found.
 
 #### Parameters
 
-* array `$primaries`
+* `array` `$primaries`
 
 #### Return type : `?object`
 
@@ -111,7 +111,7 @@ Returns `null` if the row has not been found.
 #### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
-* array|string|null `$columns = null`
+* `array|string|null` `$columns = null`
 
 #### Return type : `?array`
 
@@ -148,7 +148,7 @@ Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object `$row`
+* `object` `$row`
 
 #### Return type : `bool`
 
@@ -161,7 +161,7 @@ Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object `$row`
+* `object` `$row`
 
 #### Return type : `bool`
 

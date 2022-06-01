@@ -29,16 +29,16 @@ Describes an HTTP Request send to a Server.
 #### Parameters
 
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
-* array `$headers`
+* `array` `$headers`
 * [StreamInterface](Thor_Stream_StreamInterface) `$body`
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * [UriInterface](thor_Http_UriInterface) `$target`
-* array `$attributes = []`
-* array `$cookies = []`
-* object|array|null `$parsedBody = null`
-* array `$queryParams = []`
-* array `$serverParams = []`
-* array `$uploadedFiles = []`
+* `array` `$attributes = []`
+* `array` `$cookies = []`
+* `object|array|null` `$parsedBody = null`
+* `array` `$queryParams = []`
+* `array` `$serverParams = []`
+* `array` `$uploadedFiles = []`
 
 #### Attributes
 
@@ -84,7 +84,7 @@ updated cookie values.
 
 #### Parameters
 
-* array `$cookies`
+* `array` `$cookies`
 
 #### Return type : `static`
 
@@ -124,7 +124,7 @@ updated query string arguments.
 
 #### Parameters
 
-* array `$query`
+* `array` `$query`
 
 #### Return type : `static`
 
@@ -152,7 +152,7 @@ updated body parameters.
 
 #### Parameters
 
-* array `$uploadedFiles`
+* `array` `$uploadedFiles`
 
 #### Return type : `static`
 
@@ -198,7 +198,7 @@ updated body parameters.
 
 #### Parameters
 
-* object|array|null `$data`
+* `object|array|null` `$data`
 
 #### Return type : `static`
 
@@ -229,8 +229,8 @@ specifying a default value to return if the attribute is not found.
 
 #### Parameters
 
-* string `$name`
-* mixed `$default = null`
+* `string` `$name`
+* `mixed` `$default = null`
 
 #### Return type : `mixed`
 
@@ -248,8 +248,8 @@ updated attribute.
 
 #### Parameters
 
-* string `$name`
-* mixed `$value`
+* `string` `$name`
+* `mixed` `$value`
 
 #### Return type : `static`
 
@@ -267,7 +267,7 @@ the attribute.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Return type : `static`
 

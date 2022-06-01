@@ -20,9 +20,9 @@ Represents an table index.
 ### `__construct()`
 #### Parameters
 
-* array `$columnNames`
-* bool `$isUnique = false`
-* ?string `$name = null`
+* `array` `$columnNames`
+* `bool` `$isUnique = false`
+* `?string` `$name = null`
 
 <hr>
 

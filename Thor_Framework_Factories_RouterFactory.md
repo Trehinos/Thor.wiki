@@ -25,7 +25,7 @@ The router from configuration.
 ### `createRouterFromRoutes()`
 #### Parameters
 
-* array `$routes`
+* `array` `$routes`
 
 #### Return type : [Router](Thor_Http_Routing_Router)
 
@@ -43,13 +43,13 @@ The router from configuration.
 ### `createRoute()`
 #### Parameters
 
-* string `$routeName`
-* string `$className`
-* ?string `$methodName = null`
-* ?string `$path = null`
-* ?string `$method = null`
-* ?array `$parameters = null`
-* [Authorization](?Thor_Security_Authorization_Authorization) `$authorization = null`
+* `string` `$routeName`
+* `string` `$className`
+* `?string` `$methodName = null`
+* `?string` `$path = null`
+* `?string` `$method = null`
+* `?array` `$parameters = null`
+* [Authorization](Thor_Security_Authorization_Authorization) `$authorization = null`
 
 #### Return type : `array`
 

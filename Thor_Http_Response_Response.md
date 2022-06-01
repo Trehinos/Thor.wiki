@@ -27,9 +27,9 @@ Creates a new Response with default parameters.
 
 #### Parameters
 
-* string `$body`
+* `string` `$body`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
-* array `$headers = []`
+* `array` `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `self`
@@ -44,7 +44,7 @@ The body will be filled with the reason phrase corresponding the status.
 #### Parameters
 
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status`
-* array `$headers = []`
+* `array` `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `self`
@@ -58,7 +58,7 @@ The body will be filled with the reason phrase corresponding the status.
 #### Parameters
 
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
-* array `$headers`
+* `array` `$headers`
 * [StreamInterface](Thor_Stream_StreamInterface) `$body`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status`
 

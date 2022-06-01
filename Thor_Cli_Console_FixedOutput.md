@@ -13,9 +13,9 @@
 ### `__construct()`
 #### Parameters
 
-* string `$text = ""`
-* int `$size = 10`
-* int `$direction = 1`
+* `string` `$text = ""`
+* `int` `$size = 10`
+* `int` `$direction = 1`
 
 <hr>
 

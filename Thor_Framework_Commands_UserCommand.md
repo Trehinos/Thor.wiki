@@ -23,8 +23,8 @@ This Command contains user management Thor-Api commands :
 ### `__construct()`
 #### Parameters
 
-* string `$command`
-* array `$args`
+* `string` `$command`
+* `array` `$args`
 * [CliKernel](Thor_Cli_CliKernel) `$kernel`
 
 <hr>
@@ -42,7 +42,7 @@ Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEA
 ### `guardPid()`
 #### Parameters
 
-* ?string `$pid`
+* `?string` `$pid`
 
 <hr>
 

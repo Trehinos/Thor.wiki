@@ -16,7 +16,7 @@
 #### Parameters
 
 * [CurlClient](Thor_Http_Client_CurlClient) `$curl`
-* string `$baseUrl`
+* `string` `$baseUrl`
 
 <hr>
 
@@ -24,12 +24,12 @@
 #### Parameters
 
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
-* string `$operation`
-* array `$queryParameters = []`
-* array|string|null `$data = null`
+* `string` `$operation`
+* `array` `$queryParameters = []`
+* `array|string|null` `$data = null`
 * [Headers](Thor_Web_Headers) `$headers = (...)`
-* bool `$isJson = true`
-* bool `$isAuthenticated = false`
+* `bool` `$isJson = true`
+* `bool` `$isAuthenticated = false`
 
 #### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 

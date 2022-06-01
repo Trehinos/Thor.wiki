@@ -20,8 +20,8 @@
 ### `__construct()`
 #### Parameters
 
-* string `$data`
-* [Node](?Thor_Web_Node) `$parent = null`
+* `string` `$data`
+* [Node](Thor_Web_Node) `$parent = null`
 
 <hr>
 
@@ -45,22 +45,22 @@
 ### `setAttribute()`
 #### Parameters
 
-* string `$name`
-* string|bool|null `$value`
+* `string` `$name`
+* `string|bool|null` `$value`
 
 <hr>
 
 ### `setName()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 <hr>
 
 ### `setData()`
 #### Parameters
 
-* mixed `$data`
+* `mixed` `$data`
 
 <hr>
 

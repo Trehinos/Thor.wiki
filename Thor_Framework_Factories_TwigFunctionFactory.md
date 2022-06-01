@@ -26,7 +26,7 @@ A factory to create twig Functions.
 ### `asset()`
 #### Parameters
 
-* array `$assetsList`
+* `array` `$assetsList`
 
 #### Return type : [TwigFunction](Twig_TwigFunction)
 
@@ -40,7 +40,7 @@ A factory to create twig Functions.
 ### `authorized()`
 #### Parameters
 
-* [SecurityInterface](?Thor_Security_SecurityInterface) `$security = null`
+* [SecurityInterface](Thor_Security_SecurityInterface) `$security = null`
 
 #### Return type : [TwigFunction](Twig_TwigFunction)
 
@@ -77,7 +77,7 @@ A factory to create twig Functions.
 ### `uuid()`
 #### Parameters
 
-* int `$defaultSize = 8`
+* `int` `$defaultSize = 8`
 
 #### Return type : [TwigFunction](Twig_TwigFunction)
 

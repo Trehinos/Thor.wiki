@@ -63,7 +63,7 @@ cannot guarantee writing to stream destinations.
 
 #### Parameters
 
-* string `$targetPath`
+* `string` `$targetPath`
 
 <hr>
 

@@ -40,8 +40,8 @@ An output file can be specified to catch echoes.
 
 #### Parameters
 
-* string `$cmd`
-* ?string `$outputFile = null`
+* `string` `$cmd`
+* `?string` `$outputFile = null`
 
 <hr>
 
@@ -81,8 +81,8 @@ Run the Thor command specified in a terminal with its specified arguments values
 
 #### Parameters
 
-* string `$commandName`
-* array `$args = []`
+* `string` `$commandName`
+* `array` `$args = []`
 
 <hr>
 
@@ -91,7 +91,7 @@ Run the terminal command specified in a terminal.
 
 #### Parameters
 
-* string `$cmd`
+* `string` `$cmd`
 
 <hr>
 
@@ -122,9 +122,9 @@ This method prints a command description in a terminal.
 
 #### Parameters
 
-* string `$command`
-* string `$description`
-* array `$args = []`
+* `string` `$command`
+* `string` `$description`
+* `array` `$args = []`
 
 #### Return type : `self`
 
@@ -135,8 +135,8 @@ This method prints a command usage in a terminal.
 
 #### Parameters
 
-* string `$command`
-* array `$args = []`
+* `string` `$command`
+* `array` `$args = []`
 
 #### Return type : `self`
 

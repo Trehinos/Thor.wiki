@@ -32,7 +32,7 @@ The container will be named "Memory Cache".
 
 #### Parameters
 
-* DateInterval|int|null `$defaultTtl = null`
+* `DateInterval|int|null` `$defaultTtl = null`
 
 <hr>
 
@@ -41,8 +41,8 @@ Fetches a value from the cache.
 
 #### Parameters
 
-* string `$key`
-* mixed `$default = null`
+* `string` `$key`
+* `mixed` `$default = null`
 
 #### Return type : `mixed`
 
@@ -58,7 +58,7 @@ another script can remove it, making the state of your app out of date.
 
 #### Parameters
 
-* string `$key`
+* `string` `$key`
 
 #### Return type : `bool`
 
@@ -69,7 +69,7 @@ Returns true if the cache item has expired.
 
 #### Parameters
 
-* string `$key`
+* `string` `$key`
 
 #### Return type : `bool`
 
@@ -80,8 +80,8 @@ Executes the callable for each element in $items.
 
 #### Parameters
 
-* iterable `$items`
-* callable `$operation`
+* `iterable` `$items`
+* `callable` `$operation`
 
 #### Return type : `bool`
 
@@ -92,9 +92,9 @@ Persists data in the cache, uniquely referenced by a key with an optional expira
 
 #### Parameters
 
-* string `$key`
-* mixed `$value`
-* DateInterval|int|null `$ttl = null`
+* `string` `$key`
+* `mixed` `$value`
+* `DateInterval|int|null` `$ttl = null`
 
 #### Return type : `bool`
 
@@ -105,7 +105,7 @@ Delete an item from the cache by its unique key.
 
 #### Parameters
 
-* string `$key`
+* `string` `$key`
 
 #### Return type : `bool`
 
@@ -123,8 +123,8 @@ Obtains multiple cache items by their unique keys.
 
 #### Parameters
 
-* iterable `$keys`
-* mixed `$default = null`
+* `iterable` `$keys`
+* `mixed` `$default = null`
 
 #### Return type : `iterable`
 
@@ -135,8 +135,8 @@ Persists a set of key => value pairs in the cache, with an optional TTL.
 
 #### Parameters
 
-* iterable `$values`
-* DateInterval|int|null `$ttl = null`
+* `iterable` `$values`
+* `DateInterval|int|null` `$ttl = null`
 
 #### Return type : `bool`
 
@@ -147,7 +147,7 @@ Deletes multiple cache items in a single operation.
 
 #### Parameters
 
-* iterable `$keys`
+* `iterable` `$keys`
 
 #### Return type : `bool`
 

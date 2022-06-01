@@ -44,7 +44,7 @@ Sets the static logger level.
 #### Parameters
 
 * [LogLevel](Thor_Debug_LogLevel) `$logLevel`
-* string `$logPath`
+* `string` `$logPath`
 
 <hr>
 
@@ -53,9 +53,9 @@ Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
 
-* ?string `$thor_kernel = null`
+* `?string` `$thor_kernel = null`
 
-#### Return type : [KernelInterface](?Thor_KernelInterface)
+#### Return type : [KernelInterface](Thor_KernelInterface)
 
 <hr>
 
@@ -65,7 +65,7 @@ Gets the kernel corresponding the $thor_kernel string.
 ### `__construct()`
 #### Parameters
 
-* [KernelInterface](?Thor_KernelInterface) `$kernel = null`
+* [KernelInterface](Thor_KernelInterface) `$kernel = null`
 
 <hr>
 

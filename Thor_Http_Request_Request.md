@@ -32,8 +32,8 @@ Creates a new Request with some parameters as optionals.
 
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * [UriInterface](thor_Http_UriInterface) `$target`
-* string `$data = ""`
-* array `$headers = []`
+* `string` `$data = ""`
+* `array` `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `self`
@@ -47,7 +47,7 @@ Creates a new Request with some parameters as optionals.
 #### Parameters
 
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
-* array `$headers`
+* `array` `$headers`
 * [StreamInterface](Thor_Stream_StreamInterface) `$body`
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * [UriInterface](thor_Http_UriInterface) `$target`
@@ -96,7 +96,7 @@ changed request target.
 
 #### Parameters
 
-* string `$requestTarget`
+* `string` `$requestTarget`
 
 #### Return type : `static`
 
@@ -165,7 +165,7 @@ new UriInterface instance.
 #### Parameters
 
 * [UriInterface](thor_Http_UriInterface) `$uri`
-* bool `$preserveHost = false`
+* `bool` `$preserveHost = false`
 
 #### Return type : `static`
 

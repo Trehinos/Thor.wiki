@@ -24,9 +24,9 @@
 ### `getConfigurationOf()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
-#### Return type : [Configuration](?Thor_Configuration_Configuration)
+#### Return type : [Configuration](Thor_Configuration_Configuration)
 
 <hr>
 

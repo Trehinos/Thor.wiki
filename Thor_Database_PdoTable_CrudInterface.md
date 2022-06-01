@@ -31,7 +31,7 @@ Create one row in DB.
 
 #### Parameters
 
-* object `$row`
+* `object` `$row`
 
 #### Return type : `string`
 
@@ -42,7 +42,7 @@ Creates multiple rows in DB.
 
 #### Parameters
 
-* array `$rows`
+* `array` `$rows`
 
 #### Return type : `bool`
 
@@ -63,7 +63,7 @@ Returns `null` if the row has not been found.
 #### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
-* array|string|null `$columns = null`
+* `array|string|null` `$columns = null`
 
 #### Return type : `?array`
 
@@ -76,7 +76,7 @@ Returns `null` if the row has not been found.
 
 #### Parameters
 
-* array `$primaries`
+* `array` `$primaries`
 
 #### Return type : `?object`
 
@@ -113,7 +113,7 @@ Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object `$row`
+* `object` `$row`
 
 #### Return type : `bool`
 
@@ -126,7 +126,7 @@ Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* object `$row`
+* `object` `$row`
 
 #### Return type : `bool`
 

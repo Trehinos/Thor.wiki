@@ -16,12 +16,12 @@
 ### `__construct()`
 #### Parameters
 
-* string `$type`
-* string `$name`
-* ?string `$value = null`
-* bool `$readOnly = false`
-* bool `$required = false`
-* ?string `$htmlClass = null`
+* `string` `$type`
+* `string` `$name`
+* `?string` `$value = null`
+* `bool` `$readOnly = false`
+* `bool` `$required = false`
+* `?string` `$htmlClass = null`
 
 <hr>
 
@@ -38,7 +38,7 @@
 ### `setValue()`
 #### Parameters
 
-* mixed `$value`
+* `mixed` `$value`
 
 <hr>
 

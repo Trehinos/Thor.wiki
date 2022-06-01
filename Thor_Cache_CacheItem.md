@@ -20,9 +20,9 @@ Constructs a new CacheItem.
 
 #### Parameters
 
-* string `$key`
-* mixed `$value`
-* DateInterval|int|null `$ttl = null`
+* `string` `$key`
+* `mixed` `$value`
+* `DateInterval|int|null` `$ttl = null`
 
 <hr>
 

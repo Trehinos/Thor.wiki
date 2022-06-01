@@ -19,15 +19,15 @@
 ## Public methods
 
 ### `getParent()`
-#### Return type : [Node](?Thor_Web_Node)
+#### Return type : [Node](Thor_Web_Node)
 
 <hr>
 
 ### `setAttribute()`
 #### Parameters
 
-* string `$name`
-* string|bool|null `$value`
+* `string` `$name`
+* `string|bool|null` `$value`
 
 <hr>
 
@@ -39,7 +39,7 @@
 ### `getAttribute()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Return type : `?string`
 
@@ -60,7 +60,7 @@
 ### `setName()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 <hr>
 
@@ -82,7 +82,7 @@
 ### `setData()`
 #### Parameters
 
-* mixed `$data`
+* `mixed` `$data`
 
 <hr>
 

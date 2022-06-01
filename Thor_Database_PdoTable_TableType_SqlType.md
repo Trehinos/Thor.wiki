@@ -15,14 +15,14 @@
 ### `__construct()`
 #### Parameters
 
-* string `$sqlType = "VARCHAR"`
+* `string` `$sqlType = "VARCHAR"`
 
 <hr>
 
 ### `toPhpValue()`
 #### Parameters
 
-* mixed `$sqlValue`
+* `mixed` `$sqlValue`
 
 #### Return type : `string`
 
@@ -31,7 +31,7 @@
 ### `toSqlValue()`
 #### Parameters
 
-* mixed `$phpValue`
+* `mixed` `$phpValue`
 
 #### Return type : `string`
 

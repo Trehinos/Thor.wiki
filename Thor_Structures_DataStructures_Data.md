@@ -44,8 +44,8 @@
 ### `queue()`
 #### Parameters
 
-* mixed `$value`
-* string|int|null `$key = null`
+* `mixed` `$value`
+* `string|int|null` `$key = null`
 
 <hr>
 

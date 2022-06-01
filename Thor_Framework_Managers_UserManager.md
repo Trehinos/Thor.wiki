@@ -30,7 +30,7 @@ Generates a random password.
 
 #### Parameters
 
-* int `$size = 16`
+* `int` `$size = 16`
 
 #### Return type : `string`
 
@@ -66,9 +66,9 @@ Creates a user with specified username and password and returns public ID.
 
 #### Parameters
 
-* string `$username`
-* string `$clearPassword`
-* array `$permissions = []`
+* `string` `$username`
+* `string` `$clearPassword`
+* `array` `$permissions = []`
 
 #### Return type : `string`
 
@@ -81,9 +81,9 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
 
-* string `$public_id`
-* ?string `$username = null`
-* ?array `$permissions = null`
+* `string` `$public_id`
+* `?string` `$username = null`
+* `?array` `$permissions = null`
 
 #### Return type : `bool`
 
@@ -96,8 +96,8 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
 
-* string `$public_id`
-* string `$password`
+* `string` `$public_id`
+* `string` `$password`
 
 #### Return type : `bool`
 
@@ -110,7 +110,7 @@ Returns `false` if the query fail or the user has not been persisted yet.
 
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Return type : `bool`
 
@@ -123,9 +123,9 @@ Returns `null` if the user is not found.
 
 #### Parameters
 
-* string `$username`
+* `string` `$username`
 
-#### Return type : [DbUser](?Thor_Framework_Security_DbUser)
+#### Return type : [DbUser](Thor_Framework_Security_DbUser)
 
 <hr>
 
@@ -136,8 +136,8 @@ Returns true if it corresponds, false if not and null if the user is not found.
 
 #### Parameters
 
-* string `$public_id`
-* string `$clearPassword`
+* `string` `$public_id`
+* `string` `$clearPassword`
 
 #### Return type : `?bool`
 
@@ -150,9 +150,9 @@ Returns `null` if the user is not found.
 
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
-#### Return type : [DbUser](?Thor_Framework_Security_DbUser)
+#### Return type : [DbUser](Thor_Framework_Security_DbUser)
 
 <hr>
 

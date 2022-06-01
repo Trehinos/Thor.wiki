@@ -24,10 +24,10 @@ to specify a column from which read and which to write data in the database.
 ### `__construct()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 * [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface) `$type`
-* bool `$nullable = true`
-* mixed `$defaultValue = null`
+* `bool` `$nullable = true`
+* `mixed` `$defaultValue = null`
 
 <hr>
 
@@ -36,7 +36,7 @@ Transforms the $sqlValue to a PHP value with this object callable.
 
 #### Parameters
 
-* mixed `$sqlValue`
+* `mixed` `$sqlValue`
 
 #### Return type : `mixed`
 
@@ -47,7 +47,7 @@ Transforms the $phpValue to an SQL value with this object callable.
 
 #### Parameters
 
-* mixed `$phpValue`
+* `mixed` `$phpValue`
 
 #### Return type : `mixed`
 

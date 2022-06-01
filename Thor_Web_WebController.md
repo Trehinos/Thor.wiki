@@ -37,8 +37,8 @@ Base controller for web context.
 ### `error()`
 #### Parameters
 
-* string `$languageKey`
-* string `$hint = ""`
+* `string` `$languageKey`
+* `string` `$hint = ""`
 
 <hr>
 
@@ -52,10 +52,10 @@ Gets the server which has executed this Controller.
 ### `addMessage()`
 #### Parameters
 
-* string `$message`
-* string `$title = ""`
-* string `$type = "info"`
-* string `$muted = ""`
+* `string` `$message`
+* `string` `$title = ""`
+* `string` `$type = "info"`
+* `string` `$muted = ""`
 
 <hr>
 
@@ -69,11 +69,11 @@ Returns a Response with twig rendering.
 
 #### Parameters
 
-* string `$fileName`
-* array `$params = []`
+* `string` `$fileName`
+* `array` `$params = []`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
-* array `$headers = []`
-* bool `$retrieveMessages = false`
+* `array` `$headers = []`
+* `bool` `$retrieveMessages = false`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 

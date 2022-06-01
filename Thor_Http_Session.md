@@ -33,7 +33,7 @@ Starts a session if not started. If $regenerateId is true, it creates a new sess
 
 #### Parameters
 
-* bool `$regenerateId = false`
+* `bool` `$regenerateId = false`
 
 <hr>
 
@@ -59,7 +59,7 @@ Removes and unsets one element in session.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 <hr>
 
@@ -68,8 +68,8 @@ Sets an element in session
 
 #### Parameters
 
-* string `$name`
-* mixed `$value`
+* `string` `$name`
+* `mixed` `$value`
 
 <hr>
 
@@ -80,8 +80,8 @@ Returns $default if the element is not found.
 
 #### Parameters
 
-* string `$name`
-* mixed `$default = null`
+* `string` `$name`
+* `mixed` `$default = null`
 
 #### Return type : `mixed`
 

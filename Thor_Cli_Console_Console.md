@@ -54,7 +54,7 @@ Change Foreground color.
 #### Parameters
 
 * [Color](Thor_Cli_Console_Color) `$color = (...)`
-* [Mode](?Thor_Cli_Console_Mode) `$mode = null`
+* [Mode](Thor_Cli_Console_Mode) `$mode = null`
 
 #### Return type : `self`
 
@@ -66,7 +66,7 @@ Change Foreground color.
 #### Parameters
 
 * [Color](Thor_Cli_Console_Color) `$fc = (...)`
-* [Mode](?Thor_Cli_Console_Mode) `$mode = null`
+* [Mode](Thor_Cli_Console_Mode) `$mode = null`
 
 #### Return type : `self`
 
@@ -78,7 +78,7 @@ Change Background color.
 #### Parameters
 
 * [Color](Thor_Cli_Console_Color) `$bc = (...)`
-* [Mode](?Thor_Cli_Console_Mode) `$mode = null`
+* [Mode](Thor_Cli_Console_Mode) `$mode = null`
 
 #### Return type : `self`
 
@@ -96,7 +96,7 @@ Print a text on the screen.
 
 #### Parameters
 
-* string `$text`
+* `string` `$text`
 
 #### Return type : `self`
 
@@ -107,9 +107,9 @@ Print a text on the screen.
 
 #### Parameters
 
-* string `$text`
-* int `$minSize`
-* int `$direction = 1`
+* `string` `$text`
+* `int` `$minSize`
+* `int` `$direction = 1`
 
 #### Return type : `self`
 
@@ -120,7 +120,7 @@ Print a text on the screen. And locate the cursor at the beginning of the same l
 
 #### Parameters
 
-* string `$text`
+* `string` `$text`
 
 #### Return type : `self`
 
@@ -131,7 +131,7 @@ Print a text on the screen. Then, print a new line.
 
 #### Parameters
 
-* string `$text = ""`
+* `string` `$text = ""`
 
 #### Return type : `self`
 
@@ -142,7 +142,7 @@ Write all the texts with specified modes/colors.
 
 #### Parameters
 
-* [CursorControl|Stringable|string](Thor_Cli_Console_Color|Thor_Cli_Console_Mode|Thor_Cli_Console_CursorControl|Stringable|string) `$elements = ""`
+* `Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string` `$elements = ""`
 
 #### Return type : `self`
 

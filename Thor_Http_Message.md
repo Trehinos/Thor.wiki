@@ -26,7 +26,7 @@ Default base implementation of MessageInterface.
 #### Parameters
 
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
-* array `$headers`
+* `array` `$headers`
 * [StreamInterface](Thor_Stream_StreamInterface) `$body`
 
 <hr>
@@ -102,7 +102,7 @@ an empty string.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Attributes
 
@@ -122,7 +122,7 @@ empty array.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Attributes
 
@@ -136,7 +136,7 @@ Checks if a header exists by the given case-insensitive name.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Return type : `bool`
 
@@ -154,8 +154,8 @@ new and/or updated header and value.
 
 #### Parameters
 
-* string `$name`
-* array|string `$value`
+* `string` `$name`
+* `array|string` `$value`
 
 #### Attributes
 
@@ -177,8 +177,8 @@ new header and/or value.
 
 #### Parameters
 
-* string `$name`
-* array|string `$value`
+* `string` `$name`
+* `array|string` `$value`
 
 #### Attributes
 
@@ -198,7 +198,7 @@ the named header.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Return type : `static`
 

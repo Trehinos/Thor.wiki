@@ -15,7 +15,7 @@
 ### `__construct()`
 #### Parameters
 
-* string `$permissions = ""`
+* `string` `$permissions = ""`
 
 <hr>
 

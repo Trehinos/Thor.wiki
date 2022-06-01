@@ -14,8 +14,8 @@
 ### `icon()`
 #### Parameters
 
-* string `$iconName`
-* string `$iconCollection = "fas"`
+* `string` `$iconName`
+* `string` `$iconCollection = "fas"`
 
 #### Return type : [Node](Thor_Web_Node)
 
@@ -24,9 +24,9 @@
 ### `node()`
 #### Parameters
 
-* string `$tag`
-* array `$attrs = []`
-* array `$content = []`
+* `string` `$tag`
+* `array` `$attrs = []`
+* `array` `$content = []`
 
 #### Return type : [Node](Thor_Web_Node)
 
@@ -35,9 +35,9 @@
 ### `button()`
 #### Parameters
 
-* [Node](?Thor_Web_Node) `$icon`
-* string `$label`
-* array `$attrs = []`
+* [Node](Thor_Web_Node) `$icon`
+* `string` `$label`
+* `array` `$attrs = []`
 
 #### Return type : [Node](Thor_Web_Node)
 
@@ -46,8 +46,8 @@
 ### `div()`
 #### Parameters
 
-* array `$attrs = []`
-* array `$content = [...]`
+* `array` `$attrs = []`
+* `array` `$content = [...]`
 
 #### Return type : [Node](Thor_Web_Node)
 

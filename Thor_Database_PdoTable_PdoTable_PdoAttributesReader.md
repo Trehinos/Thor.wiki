@@ -20,7 +20,7 @@ Returns attributes of the specified class.
 
 #### Parameters
 
-* string `$className`
+* `string` `$className`
 
 #### Attributes
 
@@ -35,7 +35,7 @@ Returns attributes of the specified class.
 ### `__construct()`
 #### Parameters
 
-* string `$classname`
+* `string` `$classname`
 
 <hr>
 

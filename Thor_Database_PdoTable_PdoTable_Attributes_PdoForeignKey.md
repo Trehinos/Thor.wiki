@@ -20,10 +20,10 @@ Represents a foreign key between two classes describing SQL tables.
 ### `__construct()`
 #### Parameters
 
-* string `$className`
-* array `$targetColumns`
-* array `$localColumns`
-* ?string `$name = null`
+* `string` `$className`
+* `array` `$targetColumns`
+* `array` `$localColumns`
+* `?string` `$name = null`
 
 <hr>
 

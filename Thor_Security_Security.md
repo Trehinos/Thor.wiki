@@ -23,7 +23,7 @@ Security constructor.
 
 * [ProviderInterface](Thor_Security_Identity_ProviderInterface) `$provider`
 * [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface) `$authenticator`
-* array `$firewalls = []`
+* `array` `$firewalls = []`
 
 <hr>
 
@@ -58,7 +58,7 @@ Gets the provider of this context.
 ### `getCurrentIdentity()`
 Gets the current authenticated identity.
 
-#### Return type : [IdentityInterface](?Thor_Security_Identity_IdentityInterface)
+#### Return type : [IdentityInterface](Thor_Security_Identity_IdentityInterface)
 
 <hr>
 

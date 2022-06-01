@@ -24,7 +24,7 @@ The DBMS MUST be compatible with transactions.
 #### Parameters
 
 * [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
-* bool `$autoTransaction = true`
+* `bool` `$autoTransaction = true`
 
 <hr>
 

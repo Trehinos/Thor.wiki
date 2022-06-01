@@ -97,7 +97,7 @@ Every valid HTTP status code defined by the IANA is declared in this enumeration
 ### `from()`
 #### Parameters
 
-* string|int `$value`
+* `string|int` `$value`
 
 #### Return type : `static`
 
@@ -106,7 +106,7 @@ Every valid HTTP status code defined by the IANA is declared in this enumeration
 ### `tryFrom()`
 #### Parameters
 
-* string|int `$value`
+* `string|int` `$value`
 
 #### Return type : `?static`
 

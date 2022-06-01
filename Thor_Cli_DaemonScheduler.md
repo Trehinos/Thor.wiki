@@ -46,7 +46,7 @@ Creates the DaemonScheduler with the specified configuration.
 ### `__construct()`
 #### Parameters
 
-* array `$daemons`
+* `array` `$daemons`
 
 <hr>
 
@@ -62,8 +62,8 @@ Executes the specified daemon.
 
 #### Parameters
 
-* [Daemon](?Thor_Cli_Daemon) `$daemon`
-* bool `$force = false`
+* [Daemon](Thor_Cli_Daemon) `$daemon`
+* `bool` `$force = false`
 
 #### Return type : `bool`
 
@@ -79,9 +79,9 @@ Gets daemons of this DaemonScheduler.
 ### `getDaemon()`
 #### Parameters
 
-* string `$daemonName`
+* `string` `$daemonName`
 
-#### Return type : [Daemon](?Thor_Cli_Daemon)
+#### Return type : [Daemon](Thor_Cli_Daemon)
 
 <hr>
 

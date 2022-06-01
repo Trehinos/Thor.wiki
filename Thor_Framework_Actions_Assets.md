@@ -25,7 +25,7 @@
 ### `asset()`
 #### Parameters
 
-* string `$identifier`
+* `string` `$identifier`
 
 #### Attributes
 

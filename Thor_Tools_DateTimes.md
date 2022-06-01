@@ -15,9 +15,9 @@ Provides some Date and Time utilities.
 ### `format()`
 #### Parameters
 
-* string `$date`
-* string `$from = "Y-m-d"`
-* string `$to = "d/m/Y"`
+* `string` `$date`
+* `string` `$from = "Y-m-d"`
+* `string` `$to = "d/m/Y"`
 
 #### Return type : `string`
 
@@ -32,10 +32,10 @@ between $relativeTo (default is now) and $date :
 
 #### Parameters
 
-* DateTimeInterface `$date`
-* string `$dateFormat = "Y-m-d"`
-* string `$yesterday = "Yesterday"`
-* DateTimeInterface `$relativeTo = (...)`
+* `DateTimeInterface` `$date`
+* `string` `$dateFormat = "Y-m-d"`
+* `string` `$yesterday = "Yesterday"`
+* `DateTimeInterface` `$relativeTo = (...)`
 
 #### Return type : `string`
 
@@ -48,9 +48,9 @@ Il $end is not specified, it will be the last day of $start's month.
 
 #### Parameters
 
-* DateTimeInterface `$start`
-* ?DateTimeInterface `$end = null`
-* string `$interval = "P1D"`
+* `DateTimeInterface` `$start`
+* `?DateTimeInterface` `$end = null`
+* `string` `$interval = "P1D"`
 
 #### Return type : `DatePeriod`
 

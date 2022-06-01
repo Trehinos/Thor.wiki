@@ -26,8 +26,8 @@ Get arguments of this command with values from the command line.
 
 #### Parameters
 
-* array `$argumentsFromCommandLine`
-* array `$argsSpec`
+* `array` `$argumentsFromCommandLine`
+* `array` `$argsSpec`
 
 #### Return type : `array`
 
@@ -41,8 +41,8 @@ Construct a new Command in a CliKernel.
 
 #### Parameters
 
-* string `$name`
-* array `$args`
+* `string` `$name`
+* `array` `$args`
 * [CliKernel](Thor_Cli_CliKernel) `$cli`
 
 <hr>
@@ -52,8 +52,8 @@ Set an argument of this command.
 
 #### Parameters
 
-* string `$arg`
-* string|bool `$value = true`
+* `string` `$arg`
+* `string|bool` `$value = true`
 
 <hr>
 
@@ -62,7 +62,7 @@ Get an argument of this command.
 
 #### Parameters
 
-* string `$arg`
+* `string` `$arg`
 
 #### Return type : `string|bool|null`
 
@@ -73,10 +73,10 @@ Displays an error and stops the execution of the program.
 
 #### Parameters
 
-* string `$title`
-* string `$message`
-* bool `$displayUsage = false`
-* bool `$displayHelp = false`
+* `string` `$title`
+* `string` `$message`
+* `bool` `$displayUsage = false`
+* `bool` `$displayHelp = false`
 
 #### Return type : `never`
 
@@ -89,7 +89,7 @@ Uses CliKernel->displayCommandUsage().
 
 #### Parameters
 
-* ?string `$name = null`
+* `?string` `$name = null`
 
 <hr>
 
@@ -100,7 +100,7 @@ Uses CliKernel->displayCommandDescription().
 
 #### Parameters
 
-* ?string `$name = null`
+* `?string` `$name = null`
 
 <hr>
 

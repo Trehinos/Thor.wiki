@@ -31,8 +31,8 @@ The migration files are loaded from `thor/res/static/{update.migration-folder}/m
 #### Parameters
 
 * [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
-* array `$sqlMigrations`
-* int `$migrationIndex`
+* `array` `$sqlMigrations`
+* `int` `$migrationIndex`
 
 <hr>
 
@@ -43,7 +43,7 @@ If $nextIndex is explicitly null, it will migrate to the last index.
 
 #### Parameters
 
-* ?int `$nextIndex`
+* `?int` `$nextIndex`
 
 #### Return type : `int`
 

@@ -25,8 +25,8 @@ This Command contains all daemons related Thor-Api commands :
 ### `__construct()`
 #### Parameters
 
-* string `$command`
-* array `$args`
+* `string` `$command`
+* `array` `$args`
 * [CliKernel](Thor_Cli_CliKernel) `$kernel`
 
 <hr>

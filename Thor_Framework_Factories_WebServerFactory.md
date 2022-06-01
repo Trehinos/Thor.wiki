@@ -24,10 +24,10 @@ A factory to create the WebServer.
 #### Parameters
 
 * [Router](Thor_Http_Routing_Router) `$router`
-* [SecurityInterface](?Thor_Security_SecurityInterface) `$security`
+* [SecurityInterface](Thor_Security_SecurityInterface) `$security`
 * [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
 * [Configuration](Thor_Configuration_Configuration) `$language`
-* [Configuration](?Thor_Configuration_Configuration) `$twig_config = null`
+* [Configuration](Thor_Configuration_Configuration) `$twig_config = null`
 
 #### Return type : [WebServer](Thor_Web_WebServer)
 

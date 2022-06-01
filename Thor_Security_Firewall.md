@@ -31,13 +31,13 @@ Thor firewall.
 
 * [SecurityInterface](Thor_Security_SecurityInterface) `$security`
 * [Router](Thor_Http_Routing_Router) `$router`
-* string `$pattern = "/"`
-* ?string `$redirect = null`
-* ?string `$loginRoute = null`
-* ?string `$logoutRoute = null`
-* ?string `$checkRoute = null`
-* array `$excludedRoutes = []`
-* array `$excludedPaths = []`
+* `string` `$pattern = "/"`
+* `?string` `$redirect = null`
+* `?string` `$loginRoute = null`
+* `?string` `$logoutRoute = null`
+* `?string` `$checkRoute = null`
+* `array` `$excludedRoutes = []`
+* `array` `$excludedPaths = []`
 
 <hr>
 

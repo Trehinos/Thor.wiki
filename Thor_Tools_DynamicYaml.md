@@ -12,9 +12,9 @@
 ### `withAutoContext()`
 #### Parameters
 
-* string `$filename`
-* ?string `$key = null`
-* ?callable `$selector = null`
+* `string` `$filename`
+* `?string` `$key = null`
+* `?callable` `$selector = null`
 * [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$format = (...)`
 
 #### Return type : `array`
@@ -24,8 +24,8 @@
 ### `fromFile()`
 #### Parameters
 
-* string `$filename`
-* callable|array `$context = []`
+* `string` `$filename`
+* `callable|array` `$context = []`
 * [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$format = (...)`
 
 #### Return type : `array`

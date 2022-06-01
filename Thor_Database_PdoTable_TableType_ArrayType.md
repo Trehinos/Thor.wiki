@@ -15,15 +15,15 @@
 ### `__construct()`
 #### Parameters
 
-* int `$sqlStringSize = 4096`
-* string `$sqlStringType = "VARCHAR"`
+* `int` `$sqlStringSize = 4096`
+* `string` `$sqlStringType = "VARCHAR"`
 
 <hr>
 
 ### `toPhpValue()`
 #### Parameters
 
-* mixed `$sqlValue`
+* `mixed` `$sqlValue`
 
 #### Return type : `array`
 
@@ -32,7 +32,7 @@
 ### `toSqlValue()`
 #### Parameters
 
-* mixed `$phpValue`
+* `mixed` `$phpValue`
 
 #### Return type : `string`
 

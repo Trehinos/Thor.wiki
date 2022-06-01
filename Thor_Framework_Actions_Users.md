@@ -83,7 +83,7 @@ User forms view and action and list WebController.
 ### `editForm()`
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Attributes
 
@@ -96,7 +96,7 @@ User forms view and action and list WebController.
 ### `editAction()`
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Attributes
 
@@ -109,7 +109,7 @@ User forms view and action and list WebController.
 ### `passwordForm()`
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Attributes
 
@@ -121,7 +121,7 @@ User forms view and action and list WebController.
 ### `passwordAction()`
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Attributes
 
@@ -133,7 +133,7 @@ User forms view and action and list WebController.
 ### `deleteAction()`
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Attributes
 
@@ -146,7 +146,7 @@ User forms view and action and list WebController.
 ### `userParametersFrom()`
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Attributes
 
@@ -158,7 +158,7 @@ User forms view and action and list WebController.
 ### `userParametersAction()`
 #### Parameters
 
-* string `$public_id`
+* `string` `$public_id`
 
 #### Attributes
 

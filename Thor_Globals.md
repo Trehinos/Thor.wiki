@@ -32,7 +32,7 @@ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/ex
 
 #### Parameters
 
-* string `$pathString`
+* `string` `$pathString`
 
 #### Return type : `string`
 

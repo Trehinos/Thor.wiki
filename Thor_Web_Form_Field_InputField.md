@@ -13,12 +13,12 @@
 ### `__construct()`
 #### Parameters
 
-* string `$name`
-* string `$inputType`
-* bool `$read_only = false`
-* bool `$required = false`
-* ?string `$htmlClass = null`
-* ?string `$value = null`
+* `string` `$name`
+* `string` `$inputType`
+* `bool` `$read_only = false`
+* `bool` `$required = false`
+* `?string` `$htmlClass = null`
+* `?string` `$value = null`
 
 <hr>
 

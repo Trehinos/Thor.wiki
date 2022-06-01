@@ -29,7 +29,7 @@
 ### `depthArray()`
 #### Parameters
 
-* [BinaryNode](?Thor_Structures_BinaryNode) `$tree`
+* [BinaryNode](Thor_Structures_BinaryNode) `$tree`
 * [BinaryOrder](Thor_Structures_BinaryOrder) `$order = (...)`
 
 #### Return type : `array`
@@ -39,7 +39,7 @@
 ### `breadthArray()`
 #### Parameters
 
-* [BinaryNode](?Thor_Structures_BinaryNode) `$tree`
+* [BinaryNode](Thor_Structures_BinaryNode) `$tree`
 
 #### Return type : `array`
 
@@ -51,14 +51,14 @@
 ### `__construct()`
 #### Parameters
 
-* mixed `$value`
+* `mixed` `$value`
 
 <hr>
 
 ### `left()`
 #### Parameters
 
-* mixed `$left = null`
+* `mixed` `$left = null`
 
 #### Return type : `static`
 
@@ -67,7 +67,7 @@
 ### `right()`
 #### Parameters
 
-* mixed `$right = null`
+* `mixed` `$right = null`
 
 #### Return type : `static`
 
@@ -101,7 +101,7 @@
 ### `has()`
 #### Parameters
 
-* mixed `$value`
+* `mixed` `$value`
 
 #### Return type : `bool`
 
@@ -110,7 +110,7 @@
 ### `each()`
 #### Parameters
 
-* callable `$callback`
+* `callable` `$callback`
 * [BinaryOrder](Thor_Structures_BinaryOrder) `$order = (...)`
 
 #### Return type : `mixed`

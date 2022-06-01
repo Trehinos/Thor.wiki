@@ -21,7 +21,7 @@
 ### `__construct()`
 #### Parameters
 
-* string `$action`
+* `string` `$action`
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method = (...)`
 
 <hr>
@@ -44,7 +44,7 @@
 ### `getFieldValue()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Return type : `mixed`
 
@@ -53,23 +53,23 @@
 ### `setFieldsData()`
 #### Parameters
 
-* array `$data`
+* `array` `$data`
 
 <hr>
 
 ### `setFields()`
 #### Parameters
 
-* array `$data`
+* `array` `$data`
 
 <hr>
 
 ### `getField()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
-#### Return type : [FieldInterface](?Thor_Web_Form_Field_FieldInterface)
+#### Return type : [FieldInterface](Thor_Web_Form_Field_FieldInterface)
 
 <hr>
 

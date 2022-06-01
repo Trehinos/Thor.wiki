@@ -23,7 +23,7 @@
 ### `read()`
 #### Parameters
 
-* string `$filename`
+* `string` `$filename`
 * [FileType](Thor_Tools_Spreadsheet_FileType) `$type`
 
 #### Return type : `self`
@@ -36,7 +36,7 @@
 ### `__construct()`
 #### Parameters
 
-* [Spreadsheet](?PhpOffice_PhpSpreadsheet_Spreadsheet) `$spreadsheet = null`
+* [Spreadsheet](PhpOffice_PhpSpreadsheet_Spreadsheet) `$spreadsheet = null`
 * [FileType](Thor_Tools_Spreadsheet_FileType) `$type = (...)`
 * [StyleCollection](Thor_Tools_Spreadsheet_StyleCollection) `$styles = (...)`
 
@@ -50,10 +50,10 @@
 ### `cell()`
 #### Parameters
 
-* mixed `$value`
-* string `$coordinates`
-* ?int `$sheetIndex = null`
-* ?string `$style = null`
+* `mixed` `$value`
+* `string` `$coordinates`
+* `?int` `$sheetIndex = null`
+* `?string` `$style = null`
 
 #### Return type : `self`
 
@@ -62,7 +62,7 @@
 ### `write()`
 #### Parameters
 
-* string `$filename`
+* `string` `$filename`
 
 <hr>
 

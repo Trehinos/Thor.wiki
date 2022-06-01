@@ -42,7 +42,7 @@ Copy the content of the Stream into the returned string.
 #### Parameters
 
 * [StreamInterface](Thor_Stream_StreamInterface) `$stream`
-* int `$maxLen = -1`
+* `int` `$maxLen = -1`
 
 #### Return type : `string`
 
@@ -55,8 +55,8 @@ Copy a Stream into another Stream.
 
 * [StreamInterface](Thor_Stream_StreamInterface) `$source`
 * [StreamInterface](Thor_Stream_StreamInterface) `$dest`
-* int `$maxLen = -1`
-* int `$bufferSize = 8192`
+* `int` `$maxLen = -1`
+* `int` `$bufferSize = 8192`
 
 <hr>
 
@@ -65,7 +65,7 @@ Creates a new Stream object from resource.
 
 #### Parameters
 
-*  `$resource`
+* mixed `$resource`
 
 #### Return type : `self`
 
@@ -76,7 +76,7 @@ Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
-* string `$data`
+* `string` `$data`
 
 #### Return type : `self`
 
@@ -87,8 +87,8 @@ Opens a file and returns the corresponding Stream.
 
 #### Parameters
 
-* string `$filename`
-* string `$mode`
+* `string` `$filename`
+* `string` `$mode`
 
 #### Return type : `self`
 
@@ -101,8 +101,8 @@ This is a utility function.
 
 #### Parameters
 
-* string `$filename`
-* string `$mode`
+* `string` `$filename`
+* `string` `$mode`
 
 <hr>
 
@@ -112,8 +112,8 @@ This is a utility function.
 ### `__construct()`
 #### Parameters
 
-*  `$stream`
-* array `$options = []`
+* mixed `$stream`
+* `array` `$options = []`
 
 <hr>
 
@@ -129,7 +129,7 @@ Read data from the stream.
 
 #### Parameters
 
-* int `$length`
+* `int` `$length`
 
 #### Return type : `string`
 
@@ -150,7 +150,7 @@ stream_get_meta_data() function.
 
 #### Parameters
 
-* ?string `$key = null`
+* `?string` `$key = null`
 
 #### Return type : `mixed`
 
@@ -161,7 +161,7 @@ Write data to the stream.
 
 #### Parameters
 
-* string `$string`
+* `string` `$string`
 
 #### Return type : `int`
 
@@ -187,8 +187,8 @@ Seek to a position in the stream.
 
 #### Parameters
 
-* int `$offset`
-* int `$whence = 0`
+* `int` `$offset`
+* `int` `$whence = 0`
 
 <hr>
 

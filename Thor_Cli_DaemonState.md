@@ -59,7 +59,7 @@ this method is used to update the daemon state.
 
 #### Parameters
 
-* ?string `$pid`
+* `?string` `$pid`
 
 <hr>
 
@@ -78,7 +78,7 @@ Sets the error field. Set to null to disable error.
 
 #### Parameters
 
-* ?string `$errorMessage`
+* `?string` `$errorMessage`
 
 <hr>
 
@@ -96,7 +96,7 @@ If set to true, the lastRun field will also be set.
 
 #### Parameters
 
-* bool `$running`
+* `bool` `$running`
 
 <hr>
 
@@ -122,7 +122,7 @@ Sets the lastRun field.
 
 #### Parameters
 
-* ?DateTime `$lastRun`
+* `?DateTime` `$lastRun`
 
 <hr>
 
@@ -131,7 +131,7 @@ Sets the lastRun field.
 
 #### Parameters
 
-* ?DateTime `$nextRun`
+* `?DateTime` `$nextRun`
 
 <hr>
 

@@ -30,7 +30,7 @@
 ### `create()`
 #### Parameters
 
-* array `$headers = []`
+* `array` `$headers = []`
 
 #### Return type : `self`
 
@@ -55,7 +55,7 @@
 ### `host()`
 #### Parameters
 
-* string `$host`
+* `string` `$host`
 
 #### Return type : `self`
 
@@ -64,7 +64,7 @@
 ### `merge()`
 #### Parameters
 
-* array `$headersToAdd`
+* `array` `$headersToAdd`
 
 #### Return type : `self`
 
@@ -73,7 +73,7 @@
 ### `date()`
 #### Parameters
 
-* DateTimeInterface `$dateTime = (...)`
+* `DateTimeInterface` `$dateTime = (...)`
 
 #### Return type : `self`
 
@@ -82,7 +82,7 @@
 ### `userAgent()`
 #### Parameters
 
-* string `$userAgent`
+* `string` `$userAgent`
 
 #### Return type : `self`
 
@@ -91,7 +91,7 @@
 ### `contentType()`
 #### Parameters
 
-* string `$mimeType`
+* `string` `$mimeType`
 
 #### Return type : `self`
 
@@ -100,7 +100,7 @@
 ### `contentLength()`
 #### Parameters
 
-* int `$length`
+* `int` `$length`
 
 #### Return type : `self`
 
@@ -109,8 +109,8 @@
 ### `authorization()`
 #### Parameters
 
-* string `$type`
-* array `$data`
+* `string` `$type`
+* `array` `$data`
 
 #### Return type : `self`
 

@@ -13,13 +13,13 @@
 ### `__construct()`
 #### Parameters
 
-* string `$name`
-* bool `$multiple`
-* array `$options = []`
-* bool `$readOnly = false`
-* bool `$required = false`
-* ?string `$htmlClass = null`
-* ?string `$value = null`
+* `string` `$name`
+* `bool` `$multiple`
+* `array` `$options = []`
+* `bool` `$readOnly = false`
+* `bool` `$required = false`
+* `?string` `$htmlClass = null`
+* `?string` `$value = null`
 
 <hr>
 

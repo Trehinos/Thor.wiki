@@ -17,7 +17,7 @@ A factory to create the security context and firewalls from configuration.
 * [HttpServer](Thor_Http_Server_HttpServer) `$server`
 * [SecurityConfiguration](Thor_Framework_Configurations_SecurityConfiguration) `$config`
 
-#### Return type : [SecurityInterface](?Thor_Security_SecurityInterface)
+#### Return type : [SecurityInterface](Thor_Security_SecurityInterface)
 
 <hr>
 

@@ -15,16 +15,16 @@
 ### `__construct()`
 #### Parameters
 
-* string `$sqlType = "INTEGER(1)"`
-* string `$sqlTrue = "1"`
-* string `$sqlFalse = "0"`
+* `string` `$sqlType = "INTEGER(1)"`
+* `string` `$sqlTrue = "1"`
+* `string` `$sqlFalse = "0"`
 
 <hr>
 
 ### `toPhpValue()`
 #### Parameters
 
-* mixed `$sqlValue`
+* `mixed` `$sqlValue`
 
 #### Return type : `bool`
 
@@ -33,7 +33,7 @@
 ### `toSqlValue()`
 #### Parameters
 
-* mixed `$phpValue`
+* `mixed` `$phpValue`
 
 #### Return type : `string`
 

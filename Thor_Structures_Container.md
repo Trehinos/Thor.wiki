@@ -26,7 +26,7 @@ A composite can contains Items and other composites (as a composite IS an item).
 ### `__construct()`
 #### Parameters
 
-* string `$key`
+* `string` `$key`
 * [Collection](Thor_Structures_Collection_Collection) `$data = (...)`
 
 <hr>
@@ -58,9 +58,9 @@ If no item matches the specified key, this method returns null.
 
 #### Parameters
 
-* string `$key`
+* `string` `$key`
 
-#### Return type : [ItemInterface](?Thor_Structures_ItemInterface)
+#### Return type : [ItemInterface](Thor_Structures_ItemInterface)
 
 <hr>
 
@@ -69,7 +69,7 @@ Returns true if an item matches the specified key.
 
 #### Parameters
 
-* string `$key`
+* `string` `$key`
 
 #### Return type : `bool`
 
@@ -86,8 +86,8 @@ This function returns the list of $operation results.
 
 #### Parameters
 
-* callable `$operation`
-* ?array `$keys = null`
+* `callable` `$operation`
+* `?array` `$keys = null`
 
 #### Return type : `array`
 
@@ -99,7 +99,7 @@ Copy the content of this Container into the specified Container.
 #### Parameters
 
 * [ContainerInterface](Thor_Structures_ContainerInterface) `$container`
-* ?array `$keys = null`
+* `?array` `$keys = null`
 
 #### Return type : `static`
 
@@ -112,7 +112,7 @@ Returns true if the item was successfully removed, or false otherwise.
 
 #### Parameters
 
-* string `$key`
+* `string` `$key`
 
 #### Return type : `bool`
 

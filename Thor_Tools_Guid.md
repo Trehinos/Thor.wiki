@@ -20,7 +20,7 @@
 ### `hex()`
 #### Parameters
 
-* int `$size = 16`
+* `int` `$size = 16`
 
 #### Return type : `string`
 
@@ -29,7 +29,7 @@
 ### `base64()`
 #### Parameters
 
-* int `$size = 16`
+* `int` `$size = 16`
 
 #### Return type : `string`
 
@@ -41,7 +41,7 @@
 ### `__construct()`
 #### Parameters
 
-* int `$size = 16`
+* `int` `$size = 16`
 
 <hr>
 

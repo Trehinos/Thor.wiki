@@ -57,9 +57,9 @@ Generates a custom JSON Response from specified data.
 
 #### Parameters
 
-* mixed `$data`
+* `mixed` `$data`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
-* array `$headers = []`
+* `array` `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : [Response](Thor_Http_Response_Response)
@@ -71,9 +71,9 @@ Generates a custom plain text response.
 
 #### Parameters
 
-* string `$body`
+* `string` `$body`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
-* array `$headers = []`
+* `array` `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : [Response](Thor_Http_Response_Response)
@@ -85,9 +85,9 @@ Generates a custom HTML response.
 
 #### Parameters
 
-* string `$body`
+* `string` `$body`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
-* array `$headers = []`
+* `array` `$headers = []`
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : [Response](Thor_Http_Response_Response)
@@ -101,8 +101,8 @@ OK response but respond with no content.
 
 #### Parameters
 
-* string `$body = ""`
-* array `$headers = []`
+* `string` `$body = ""`
+* `array` `$headers = []`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -115,9 +115,9 @@ OK response, a resource has been created and the response will point it.
 
 #### Parameters
 
-* string `$location`
-* string `$etag = ""`
-* ?DateTimeInterface `$lastModified = (...)`
+* `string` `$location`
+* `string` `$etag = ""`
+* `?DateTimeInterface` `$lastModified = (...)`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -132,7 +132,7 @@ The payload MAY describe the request's status and point a status monitor.
 
 #### Parameters
 
-* string `$payload = ""`
+* `string` `$payload = ""`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -206,12 +206,12 @@ Always redirect to a GET request.
 
 #### Parameters
 
-* [UriInterface](?Thor_Http_UriInterface) `$contentLocation = null`
-* string `$eTag = ""`
-* DateTimeInterface `$date = (...)`
-* string `$cacheControl = "no-cache"`
-* ?DateInterval `$expires = null`
-* array|string `$vary = "*"`
+* [UriInterface](Thor_Http_UriInterface) `$contentLocation = null`
+* `string` `$eTag = ""`
+* `DateTimeInterface` `$date = (...)`
+* `string` `$cacheControl = "no-cache"`
+* `?DateInterval` `$expires = null`
+* `array|string` `$vary = "*"`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -250,7 +250,7 @@ Signal to the client that the request contains some client's errors (syntax, mes
 
 #### Parameters
 
-* string `$message = ""`
+* `string` `$message = ""`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -263,9 +263,9 @@ Signal to the client that the request contains some client's errors (syntax, mes
 
 #### Parameters
 
-* string `$type`
-* ?string `$realm = null`
-* bool `$utf8 = true`
+* `string` `$type`
+* `?string` `$realm = null`
+* `bool` `$utf8 = true`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -287,7 +287,7 @@ Signal to the client that the resource is not found at this Uri.
 
 #### Parameters
 
-* string `$message = ""`
+* `string` `$message = ""`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -300,7 +300,7 @@ Used to signal to a client that the request method is not valid for this resourc
 
 #### Parameters
 
-* array|string `$allow`
+* `array|string` `$allow`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -313,7 +313,7 @@ Used to signal to a client that the request generate conflict with the current s
 
 #### Parameters
 
-* string `$payload`
+* `string` `$payload`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -326,7 +326,7 @@ Indicates that the server encountered an unexpected condition.
 
 #### Parameters
 
-* string `$payload = ""`
+* `string` `$payload = ""`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -348,7 +348,7 @@ Indicates that the server is not ready to respond. The response MUST contain a R
 
 #### Parameters
 
-* DateTimeInterface|int `$retryAfter`
+* `DateTimeInterface|int` `$retryAfter`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 

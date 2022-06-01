@@ -21,16 +21,16 @@ This class hold an array of routes which can match a Request.
 ### `__construct()`
 #### Parameters
 
-* array `$routes`
+* `array` `$routes`
 
 <hr>
 
 ### `getUrl()`
 #### Parameters
 
-* string `$routeName`
-* array `$params = []`
-* array `$queryArguments = []`
+* `string` `$routeName`
+* `array` `$params = []`
+* `array` `$queryArguments = []`
 
 #### Return type : [UriInterface](Thor_Http_UriInterface)
 
@@ -41,9 +41,9 @@ Gets a route from its name.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
-#### Return type : [Route](?Thor_Http_Routing_Route)
+#### Return type : [Route](Thor_Http_Routing_Route)
 
 <hr>
 
@@ -59,9 +59,9 @@ In this case, `$router->errorRoute` stays null.
 #### Parameters
 
 * [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
-* string `$prefix = ""`
+* `string` `$prefix = ""`
 
-#### Return type : [Route|false|null](Thor_Http_Routing_Route|false|null)
+#### Return type : `Thor\Http\Routing\Route|false|null`
 
 <hr>
 
@@ -77,7 +77,7 @@ Returns the matched route name or null if none matched.
 ### `getErrorRoute()`
 Returns the route which matches the request if the HttpMethod is invalid. Null otherwise.
 
-#### Return type : [Route](?Thor_Http_Routing_Route)
+#### Return type : [Route](Thor_Http_Routing_Route)
 
 <hr>
 

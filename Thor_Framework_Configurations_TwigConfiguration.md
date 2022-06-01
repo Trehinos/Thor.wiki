@@ -18,7 +18,7 @@
 ### `getStaticPath()`
 #### Parameters
 
-* string `$filename`
+* `string` `$filename`
 
 #### Return type : `string`
 
@@ -27,7 +27,7 @@
 ### `getWebCachePath()`
 #### Parameters
 
-* string `$filename`
+* `string` `$filename`
 
 #### Return type : `string`
 

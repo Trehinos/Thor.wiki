@@ -24,7 +24,7 @@
 ### `setValue()`
 #### Parameters
 
-* mixed `$value`
+* `mixed` `$value`
 
 <hr>
 

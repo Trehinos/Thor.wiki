@@ -24,7 +24,7 @@
 ### `color()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Return type : [Color](PhpOffice_PhpSpreadsheet_Style_Color)
 
@@ -33,7 +33,7 @@
 ### `setColor()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 * [Color](PhpOffice_PhpSpreadsheet_Style_Color) `$color`
 
 <hr>
@@ -41,16 +41,16 @@
 ### `createStyle()`
 #### Parameters
 
-* string `$fontName = "Calibri"`
-* int `$size = 10`
-* [Color](?PhpOffice_PhpSpreadsheet_Style_Color) `$fontColor = null`
-* string `$fillType = "solid"`
-* [Color](?PhpOffice_PhpSpreadsheet_Style_Color) `$fillStartColor = null`
-* [Color](?PhpOffice_PhpSpreadsheet_Style_Color) `$fillEndColor = null`
-* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderTop = null`
-* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderRight = null`
-* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderBottom = null`
-* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderLeft = null`
+* `string` `$fontName = "Calibri"`
+* `int` `$size = 10`
+* [Color](PhpOffice_PhpSpreadsheet_Style_Color) `$fontColor = null`
+* `string` `$fillType = "solid"`
+* [Color](PhpOffice_PhpSpreadsheet_Style_Color) `$fillStartColor = null`
+* [Color](PhpOffice_PhpSpreadsheet_Style_Color) `$fillEndColor = null`
+* [Border](PhpOffice_PhpSpreadsheet_Style_Border) `$borderTop = null`
+* [Border](PhpOffice_PhpSpreadsheet_Style_Border) `$borderRight = null`
+* [Border](PhpOffice_PhpSpreadsheet_Style_Border) `$borderBottom = null`
+* [Border](PhpOffice_PhpSpreadsheet_Style_Border) `$borderLeft = null`
 
 #### Return type : `self`
 
@@ -62,9 +62,9 @@
 ### `__construct()`
 #### Parameters
 
-* [Font](?PhpOffice_PhpSpreadsheet_Style_Font) `$font = null`
-* [Fill](?PhpOffice_PhpSpreadsheet_Style_Fill) `$fill = null`
-* [Borders](?PhpOffice_PhpSpreadsheet_Style_Borders) `$borders = null`
+* [Font](PhpOffice_PhpSpreadsheet_Style_Font) `$font = null`
+* [Fill](PhpOffice_PhpSpreadsheet_Style_Fill) `$fill = null`
+* [Borders](PhpOffice_PhpSpreadsheet_Style_Borders) `$borders = null`
 
 <hr>
 

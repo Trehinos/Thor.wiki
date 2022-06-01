@@ -18,7 +18,7 @@ Authenticator interface of Thor security contexts.
 ### `__construct()`
 #### Parameters
 
-* string `$key = "identity"`
+* `string` `$key = "identity"`
 
 <hr>
 

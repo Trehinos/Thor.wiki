@@ -37,8 +37,8 @@ Sets the static Logger.
 #### Parameters
 
 * [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
-* string `$basePath = "/home/seb/thor2/thor/Debug/../"`
-* string `$dateFormat = "Y-m-d H:i:s.v"`
+* `string` `$basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string` `$dateFormat = "Y-m-d H:i:s.v"`
 
 #### Return type : `self`
 
@@ -55,7 +55,7 @@ The details are written with the LogLevel::DEBUG level.
 
 #### Parameters
 
-* Throwable `$e`
+* `Throwable` `$e`
 
 #### Return type : `string`
 
@@ -66,10 +66,10 @@ Writes a message with the static Logger.
 
 #### Parameters
 
-* Stringable|string `$message`
+* `Stringable|string` `$message`
 * [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
-* array `$context = []`
-* bool `$print = false`
+* `array` `$context = []`
+* `bool` `$print = false`
 
 <hr>
 
@@ -79,8 +79,8 @@ Gets the current static Logger.
 #### Parameters
 
 * [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
-* string `$basePath = "/home/seb/thor2/thor/Debug/../"`
-* string `$dateFormat = "Y-m-d H:i:s.v"`
+* `string` `$basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string` `$dateFormat = "Y-m-d H:i:s.v"`
 
 #### Return type : `self`
 
@@ -91,8 +91,8 @@ Writes data encoded into JSON with the static Logger.
 
 #### Parameters
 
-* string `$label`
-* mixed `$data`
+* `string` `$label`
+* `mixed` `$data`
 * [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
 
 <hr>
@@ -104,9 +104,9 @@ Writes data encoded into JSON with the static Logger.
 #### Parameters
 
 * [LogLevel](Thor_Debug_LogLevel) `$logLevel = (...)`
-* string `$basePath = "/home/seb/thor2/thor/Debug/../"`
-* string `$dateFormat = ""`
-* ?string `$filename = null`
+* `string` `$basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string` `$dateFormat = ""`
+* `?string` `$filename = null`
 
 <hr>
 
@@ -116,8 +116,8 @@ Logs with an arbitrary level.
 #### Parameters
 
 * [LogLevel](Thor_Debug_LogLevel) `$level`
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -126,8 +126,8 @@ System is unusable.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -139,8 +139,8 @@ trigger the SMS alerts and wake you up.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -151,8 +151,8 @@ Example: Application component unavailable, unexpected exception.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -162,8 +162,8 @@ be logged and monitored.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -175,8 +175,8 @@ that are not necessarily wrong.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -185,8 +185,8 @@ Normal but significant events.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -197,8 +197,8 @@ Example: User logs in, SQL logs.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 
@@ -207,8 +207,8 @@ Detailed debug information.
 
 #### Parameters
 
-* Stringable|string `$message`
-* array `$context = []`
+* `Stringable|string` `$message`
+* `array` `$context = []`
 
 <hr>
 

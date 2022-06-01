@@ -21,9 +21,9 @@ Hash a password and returns the hash.
 
 #### Parameters
 
-* string `$password`
-* string `$algo = "argon2id"`
-* array `$options = []`
+* `string` `$password`
+* `string` `$algo = "argon2id"`
+* `array` `$options = []`
 
 #### Return type : `string`
 
@@ -34,8 +34,8 @@ Verify if a password correspond a hash.
 
 #### Parameters
 
-* string `$password`
-* string `$hash`
+* `string` `$password`
+* `string` `$hash`
 
 #### Return type : `bool`
 
@@ -47,8 +47,8 @@ Verify if a password correspond a hash.
 ### `__construct()`
 #### Parameters
 
-* string `$algo = "argon2id"`
-* array `$options = []`
+* `string` `$algo = "argon2id"`
+* `array` `$options = []`
 
 <hr>
 
@@ -57,7 +57,7 @@ Hash a password and returns it.
 
 #### Parameters
 
-* string `$password`
+* `string` `$password`
 
 #### Return type : `string`
 

@@ -19,14 +19,14 @@
 ### `__construct()`
 #### Parameters
 
-* int `$size = 10`
+* `int` `$size = 10`
 
 <hr>
 
 ### `toPhpValue()`
 #### Parameters
 
-* mixed `$sqlValue`
+* `mixed` `$sqlValue`
 
 #### Return type : `int`
 
@@ -35,7 +35,7 @@
 ### `toSqlValue()`
 #### Parameters
 
-* mixed `$phpValue`
+* `mixed` `$phpValue`
 
 #### Return type : `int`
 

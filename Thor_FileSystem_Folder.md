@@ -20,11 +20,11 @@ Removes all elements in the corresponding $path and returns an array of all file
 
 #### Parameters
 
-* string `$path`
-* string|false `$mask = false`
-* bool `$removeDirs = true`
-* bool `$removeFirst = true`
-* ?callable `$removeCondition = null`
+* `string` `$path`
+* `string|false` `$mask = false`
+* `bool` `$removeDirs = true`
+* `bool` `$removeFirst = true`
+* `?callable` `$removeCondition = null`
 
 #### Return type : `array`
 
@@ -35,8 +35,8 @@ Copies the specified path to $dest.
 
 #### Parameters
 
-* string `$path`
-* string `$dest`
+* `string` `$path`
+* `string` `$dest`
 
 <hr>
 
@@ -45,9 +45,9 @@ Performs an operation on each file in the $path folder. Recursively.
 
 #### Parameters
 
-* string `$path`
-* callable `$mappedFunction`
-* mixed `$functionArguments = ""`
+* `string` `$path`
+* `callable` `$mappedFunction`
+* `mixed` `$functionArguments = ""`
 
 <hr>
 
@@ -56,16 +56,16 @@ Creates (a) folder(s) recursively if the path does not exist.
 
 #### Parameters
 
-* string `$name`
-* int `$permissions = 511`
-* ?string `$user = null`
+* `string` `$name`
+* `int` `$permissions = 511`
+* `?string` `$user = null`
 
 <hr>
 
 ### `fileList()`
 #### Parameters
 
-* string `$path`
+* `string` `$path`
 
 #### Return type : `array`
 
@@ -78,7 +78,7 @@ Returns true if the folder is effectively deleted.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
 #### Return type : `bool`
 

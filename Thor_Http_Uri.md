@@ -50,7 +50,7 @@ Creates an URI from the specified string.
 
 #### Parameters
 
-* string `$url`
+* `string` `$url`
 
 #### Return type : `self|false`
 
@@ -72,7 +72,7 @@ An empty scheme is equivalent to removing the scheme.
 
 #### Parameters
 
-* string `$scheme`
+* `string` `$scheme`
 
 #### Attributes
 
@@ -91,7 +91,7 @@ An empty host value is equivalent to removing the host.
 
 #### Parameters
 
-* string `$host`
+* `string` `$host`
 
 #### Attributes
 
@@ -114,7 +114,7 @@ information.
 
 #### Parameters
 
-* ?int `$port = null`
+* `?int` `$port = null`
 
 #### Attributes
 
@@ -143,7 +143,7 @@ Implementations ensure the correct encoding as outlined in getPath().
 
 #### Parameters
 
-* string `$path`
+* `string` `$path`
 
 #### Attributes
 
@@ -160,7 +160,7 @@ an instance that contains the specified query string.
 
 #### Parameters
 
-* array `$queryArguments`
+* `array` `$queryArguments`
 
 #### Attributes
 
@@ -181,8 +181,8 @@ information.
 
 #### Parameters
 
-* string `$user`
-* ?string `$password = null`
+* `string` `$user`
+* `?string` `$password = null`
 
 #### Attributes
 
@@ -204,7 +204,7 @@ An empty fragment value is equivalent to removing the fragment.
 
 #### Parameters
 
-* string `$fragment`
+* `string` `$fragment`
 
 #### Attributes
 

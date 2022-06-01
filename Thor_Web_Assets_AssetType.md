@@ -31,7 +31,7 @@
 ### `fromExtension()`
 #### Parameters
 
-* string `$type`
+* `string` `$type`
 
 #### Return type : `self`
 

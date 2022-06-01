@@ -17,7 +17,7 @@ Default HTTP security context.
 #### Parameters
 
 * [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
-* array `$firewalls = []`
+* `array` `$firewalls = []`
 
 <hr>
 
@@ -26,7 +26,7 @@ Default HTTP security context.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : [ResponseInterface](?Thor_Http_Response_ResponseInterface)
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

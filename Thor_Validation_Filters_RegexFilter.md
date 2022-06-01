@@ -15,7 +15,7 @@ Filters strings corresponding a regular expression.
 ### `__construct()`
 #### Parameters
 
-* string `$regExp = ".*"`
+* `string` `$regExp = ".*"`
 
 <hr>
 
@@ -24,7 +24,7 @@ Returns the value if the data passes the filter or `false` if the filter fails.
 
 #### Parameters
 
-* mixed `$value`
+* `mixed` `$value`
 
 #### Return type : `array|string|null`
 

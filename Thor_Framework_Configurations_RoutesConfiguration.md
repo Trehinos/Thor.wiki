@@ -17,7 +17,7 @@
 ### `get()`
 #### Parameters
 
-* mixed `$args = ""`
+* `mixed` `$args = ""`
 
 #### Return type : `static`
 
@@ -29,7 +29,7 @@
 ### `__construct()`
 #### Parameters
 
-* string `$type`
+* `string` `$type`
 
 <hr>
 

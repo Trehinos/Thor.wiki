@@ -15,14 +15,14 @@
 ### `__construct()`
 #### Parameters
 
-* array `$styles = []`
+* `array` `$styles = []`
 
 <hr>
 
 ### `addStyle()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 * [StyleApplier](Thor_Tools_Spreadsheet_StyleApplier) `$style`
 
 #### Return type : `static`
@@ -32,9 +32,9 @@
 ### `getStyle()`
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
-#### Return type : [Style](?Thor_Tools_Spreadsheet_Style)
+#### Return type : [Style](Thor_Tools_Spreadsheet_Style)
 
 <hr>
 

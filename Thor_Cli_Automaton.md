@@ -35,7 +35,7 @@
 ### `one()`
 #### Parameters
 
-* mixed `$item`
+* `mixed` `$item`
 
 #### Return type : `bool`
 

@@ -15,7 +15,7 @@ Default implementation of SecurityInterface::protect().
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : [ResponseInterface](?Thor_Http_Response_ResponseInterface)
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

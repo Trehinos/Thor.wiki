@@ -49,8 +49,8 @@ Gets an attribute from the request.
 
 #### Parameters
 
-* string `$name`
-* mixed `$default = null`
+* `string` `$name`
+* `mixed` `$default = null`
 
 #### Return type : `mixed`
 
@@ -61,8 +61,8 @@ Gets a query parameter from the request.
 
 #### Parameters
 
-* string `$name`
-* array|string|null `$default = null`
+* `string` `$name`
+* `array|string|null` `$default = null`
 
 #### Return type : `array|string|null`
 
@@ -73,8 +73,8 @@ Gets a POST parameter from the request.
 
 #### Parameters
 
-* string `$name`
-* array|string|null `$default = null`
+* `string` `$name`
+* `array|string|null` `$default = null`
 
 #### Return type : `array|string|null`
 
@@ -85,8 +85,8 @@ Gets a SERVER attribute from the request.
 
 #### Parameters
 
-* string `$name`
-* array|string|null `$default = null`
+* `string` `$name`
+* `array|string|null` `$default = null`
 
 #### Return type : `array|string|null`
 
@@ -97,8 +97,8 @@ Gets a cookie value.
 
 #### Parameters
 
-* string `$name`
-* array|string|null `$default = null`
+* `string` `$name`
+* `array|string|null` `$default = null`
 
 #### Return type : `array|string|null`
 
@@ -109,8 +109,8 @@ Gets a header from the request.
 
 #### Parameters
 
-* string `$name`
-* array|string|null `$default = null`
+* `string` `$name`
+* `array|string|null` `$default = null`
 
 #### Return type : `array|string|null`
 
@@ -121,9 +121,9 @@ Gets an uploaded file from the request.
 
 #### Parameters
 
-* string `$name`
+* `string` `$name`
 
-#### Return type : [UploadedFileInterface](?Thor_Http_Request_UploadedFileInterface)
+#### Return type : [UploadedFileInterface](Thor_Http_Request_UploadedFileInterface)
 
 <hr>
 
@@ -132,9 +132,9 @@ Sends a redirect response with an Uri corresponding the route name.
 
 #### Parameters
 
-* string `$routeName`
-* array `$params = []`
-* array `$query = []`
+* `string` `$routeName`
+* `array` `$params = []`
+* `array` `$query = []`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
 #### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)

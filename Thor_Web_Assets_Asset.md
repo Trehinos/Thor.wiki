@@ -25,10 +25,10 @@
 #### Parameters
 
 * [AssetType](Thor_Web_Assets_AssetType) `$type`
-* string `$name`
-* string `$filename`
+* `string` `$name`
+* `string` `$filename`
 * [UriInterface](Thor_Http_UriInterface) `$uri`
-* [StreamInterface](?Thor_Stream_StreamInterface) `$file = null`
+* [StreamInterface](Thor_Stream_StreamInterface) `$file = null`
 
 <hr>
 

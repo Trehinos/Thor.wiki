@@ -16,8 +16,8 @@ Container's item default implementation.
 ### `__construct()`
 #### Parameters
 
-* string `$key`
-* mixed `$value`
+* `string` `$key`
+* `mixed` `$value`
 
 <hr>
 

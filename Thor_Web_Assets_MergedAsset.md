@@ -21,9 +21,9 @@
 #### Parameters
 
 * [AssetType](Thor_Web_Assets_AssetType) `$type`
-* string `$filename`
+* `string` `$filename`
 * [Uri](Thor_Http_Uri) `$uri`
-* array `$fileList = []`
+* `array` `$fileList = []`
 
 <hr>
 

@@ -44,14 +44,14 @@ Returns null or a redirect response.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : [ResponseInterface](?Thor_Http_Response_ResponseInterface)
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
 ### `getCurrentIdentity()`
 Gets the current authenticated identity.
 
-#### Return type : [IdentityInterface](?Thor_Security_Identity_IdentityInterface)
+#### Return type : [IdentityInterface](Thor_Security_Identity_IdentityInterface)
 
 <hr>
 

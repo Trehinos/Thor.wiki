@@ -63,8 +63,8 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 
 #### Parameters
 
-* array `$pdoArray`
-* bool `$fromDb = false`
+* `array` `$pdoArray`
+* `bool` `$fromDb = false`
 
 <hr>
 

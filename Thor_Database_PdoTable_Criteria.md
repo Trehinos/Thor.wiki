@@ -42,8 +42,8 @@ Static method to generate SQL without a Criteria instantiation.
 
 #### Parameters
 
-* array `$criteria`
-* string `$glue = "AND"`
+* `array` `$criteria`
+* `string` `$glue = "AND"`
 
 #### Attributes
 
@@ -62,8 +62,8 @@ Static method to generate SQL without a Criteria instantiation.
 
 #### Parameters
 
-* array `$criteria = []`
-* string `$glue = "AND"`
+* `array` `$criteria = []`
+* `string` `$glue = "AND"`
 
 <hr>
 

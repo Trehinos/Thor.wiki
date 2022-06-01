@@ -11,7 +11,7 @@
 ### `hasPermission()`
 #### Parameters
 
-* string `$permission`
+* `string` `$permission`
 
 #### Return type : `bool`
 

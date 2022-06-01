@@ -78,26 +78,26 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 ### `__construct()`
 #### Parameters
 
-* ?int `$id = null`
-* string `$username = ""`
-* string `$clearPassword = ""`
-* array `$permissions = []`
-* array `$parameters = []`
-* ?string `$public_id = null`
+* `?int` `$id = null`
+* `string` `$username = ""`
+* `string` `$clearPassword = ""`
+* `array` `$permissions = []`
+* `array` `$parameters = []`
+* `?string` `$public_id = null`
 
 <hr>
 
 ### `setUsername()`
 #### Parameters
 
-* string `$username`
+* `string` `$username`
 
 <hr>
 
 ### `setPwdHashFrom()`
 #### Parameters
 
-* string `$clearPassword`
+* `string` `$clearPassword`
 
 <hr>
 
@@ -113,8 +113,8 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 
 #### Parameters
 
-* array `$pdoArray`
-* bool `$fromDb = false`
+* `array` `$pdoArray`
+* `bool` `$fromDb = false`
 
 <hr>
 
@@ -146,7 +146,7 @@ Sets primary key(s).
 
 #### Parameters
 
-* array `$primary`
+* `array` `$primary`
 
 <hr>
 

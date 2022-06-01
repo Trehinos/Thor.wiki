@@ -43,7 +43,7 @@ Fluent method.
 
 #### Parameters
 
-* string `$connectionName`
+* `string` `$connectionName`
 * [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
 
 #### Return type : `self`
@@ -57,9 +57,9 @@ If the PdoHandler is not found in the collection, this method returns null.
 
 #### Parameters
 
-* string `$connectionName = "default"`
+* `string` `$connectionName = "default"`
 
-#### Return type : [PdoHandler](?Thor_Database_PdoExtension_PdoHandler)
+#### Return type : [PdoHandler](Thor_Database_PdoExtension_PdoHandler)
 
 <hr>
 

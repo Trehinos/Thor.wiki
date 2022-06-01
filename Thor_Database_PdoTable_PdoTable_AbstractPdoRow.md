@@ -17,8 +17,8 @@ Merges BasePdoRow and HasPublicId.
 ### `__construct()`
 #### Parameters
 
-* ?string `$public_id = null`
-* array `$primaries = []`
+* `?string` `$public_id = null`
+* `array` `$primaries = []`
 
 <hr>
 

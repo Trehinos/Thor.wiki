@@ -22,7 +22,7 @@
 ### `__construct()`
 #### Parameters
 
-* ?string `$thorKernel = null`
+* `?string` `$thorKernel = null`
 
 <hr>
 
@@ -52,7 +52,7 @@
 <hr>
 
 ### `env()`
-#### Return type : [Env](?Thor_Env)
+#### Return type : [Env](Thor_Env)
 
 <hr>
 
