@@ -2,7 +2,7 @@
 
 Structure
   * [Entry points, Kernel and application](entry-points-&-Kernels)
-    * [ⓘ How to : create a custom kernel](entry-points#custom-kernels)
+    * [ⓘ How to : create a custom kernel](entry-points-&-Kernels#custom-kernels)
   * [Resources](resources) : configuration, static data and views.
     * [ⓘ How to : read a configuration/resource file](resources#how-to-read-a-yaml-resource-file-)
 
