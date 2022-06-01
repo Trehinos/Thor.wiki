@@ -34,7 +34,7 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 * array `$info`
 
-#### Return type : `Thor\Cli\Daemon`
+#### Return type : `[Daemon](Thor_Cli_Daemon)`
 
 <hr>
 

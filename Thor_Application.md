@@ -55,7 +55,7 @@ Gets the kernel corresponding the $thor_kernel string.
 
 * ?string `$thor_kernel = null`
 
-#### Return type : `?Thor\KernelInterface`
+#### Return type : `[KernelInterface](?Thor_KernelInterface)`
 
 <hr>
 

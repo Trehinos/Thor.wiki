@@ -29,7 +29,7 @@
 <hr>
 
 ### `getParent()`
-#### Return type : `?Thor\Web\Node`
+#### Return type : `[Node](?Thor_Web_Node)`
 
 <hr>
 

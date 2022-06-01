@@ -25,7 +25,7 @@ This class provides a way to retrieve a DbUser from DB.
 
 * string `$identifier`
 
-#### Return type : `?Thor\Framework\Security\DbUser`
+#### Return type : `[DbUser](?Thor_Framework_Security_DbUser)`
 
 <hr>
 

@@ -40,7 +40,7 @@ Gets the request send by the client.
 #### Attributes
 
 * `#[Pure()]`
-#### Return type : `Thor\Http\Request\ServerRequestInterface`
+#### Return type : `[ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)`
 
 <hr>
 
@@ -123,7 +123,7 @@ Gets an uploaded file from the request.
 
 * string `$name`
 
-#### Return type : `?Thor\Http\Request\UploadedFileInterface`
+#### Return type : `[UploadedFileInterface](?Thor_Http_Request_UploadedFileInterface)`
 
 <hr>
 
@@ -137,14 +137,14 @@ Sends a redirect response with an Uri corresponding the route name.
 * array `$query = []`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
 ### `getServer()`
 Gets the server which has executed this Controller.
 
-#### Return type : `Thor\Http\Server\HttpServer`
+#### Return type : `[HttpServer](Thor_Http_Server_HttpServer)`
 
 <hr>
 

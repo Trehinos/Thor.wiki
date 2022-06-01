@@ -34,7 +34,7 @@ Bridge for DataTables and PdoTable.
 <hr>
 
 ### `getDatabase()`
-#### Return type : `DataTables\Database`
+#### Return type : `[Database](DataTables_Database)`
 
 <hr>
 

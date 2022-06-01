@@ -31,7 +31,7 @@
 * bool `$isJson = true`
 * bool `$isAuthenticated = false`
 
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -45,7 +45,7 @@
 
 * [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 

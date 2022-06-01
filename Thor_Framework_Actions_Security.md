@@ -22,7 +22,7 @@ WebController of security routes (login, check and logout).
 #### Attributes
 
 * `#[Route('login', '/login', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -30,7 +30,7 @@ WebController of security routes (login, check and logout).
 #### Attributes
 
 * `#[Route('check', '/check', HttpMethod "POST")]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -38,7 +38,7 @@ WebController of security routes (login, check and logout).
 #### Attributes
 
 * `#[Route('logout', '/logout', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 

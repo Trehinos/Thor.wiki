@@ -41,7 +41,7 @@ Holds and manages an URI.
 ### `fromGlobals()`
 Creates and returns an URI from $_SERVER globals.
 
-#### Return type : `Thor\Http\UriInterface`
+#### Return type : `[UriInterface](Thor_Http_UriInterface)`
 
 <hr>
 

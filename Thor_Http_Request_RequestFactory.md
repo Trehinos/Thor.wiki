@@ -26,7 +26,7 @@
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * array `$headers = []`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 
@@ -41,7 +41,7 @@ Performs a Request::create() with some default headers
 * array `$headers = []`
 * string `$contentType = "text/plain"`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 
@@ -51,7 +51,7 @@ Performs a Request::create() with some default headers
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * array `$headers = []`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 
@@ -62,7 +62,7 @@ Performs a Request::create() with some default headers
 * array `$data`
 * array `$headers = []`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 
@@ -74,7 +74,7 @@ Performs a Request::create() with some default headers
 * array `$headers = []`
 * ?string `$boundary = null`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 
@@ -96,7 +96,7 @@ Performs a Request::create() with some default headers
 * array `$data`
 * array `$headers = []`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 
@@ -107,7 +107,7 @@ Performs a Request::create() with some default headers
 * array `$data`
 * array `$headers = []`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 
@@ -118,7 +118,7 @@ Performs a Request::create() with some default headers
 * array `$data`
 * array `$headers = []`
 
-#### Return type : `Thor\Http\Request\Request`
+#### Return type : `[Request](Thor_Http_Request_Request)`
 
 <hr>
 

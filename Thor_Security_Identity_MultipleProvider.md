@@ -28,7 +28,7 @@ If no identity is found from the specified identifier, this method MUST return n
 
 * string `$identifier`
 
-#### Return type : `?Thor\Security\Identity\IdentityInterface`
+#### Return type : `[IdentityInterface](?Thor_Security_Identity_IdentityInterface)`
 
 <hr>
 

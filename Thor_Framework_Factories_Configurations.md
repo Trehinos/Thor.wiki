@@ -24,33 +24,33 @@ If no filename is given, loads all daemons configurations.
 
 * ?string `$fileName = null`
 
-#### Return type : `Thor\Configuration\Configuration`
+#### Return type : `[Configuration](Thor_Configuration_Configuration)`
 
 <hr>
 
 ### `getWebConfiguration()`
 Loads the configuration for Web context (index.php entry point).
 
-#### Return type : `Thor\Configuration\Configuration`
+#### Return type : `[Configuration](Thor_Configuration_Configuration)`
 
 <hr>
 
 ### `getHttpConfiguration()`
 Loads the configuration for Http context (api.php entry point).
 
-#### Return type : `Thor\Configuration\Configuration`
+#### Return type : `[Configuration](Thor_Configuration_Configuration)`
 
 <hr>
 
 ### `getBaseConfiguration()`
-#### Return type : `Thor\Configuration\Configuration`
+#### Return type : `[Configuration](Thor_Configuration_Configuration)`
 
 <hr>
 
 ### `getConsoleConfiguration()`
 Loads the configuration for Console context (thor.php entry point).
 
-#### Return type : `Thor\Configuration\Configuration`
+#### Return type : `[Configuration](Thor_Configuration_Configuration)`
 
 <hr>
 

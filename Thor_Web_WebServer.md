@@ -40,7 +40,7 @@ In comparison with an HttpServer, this server handles a Twig Environment.
 ### `getTwig()`
 Gets the Twig Environment of the server.
 
-#### Return type : `Twig\Environment`
+#### Return type : `[Environment](Twig_Environment)`
 
 <hr>
 
@@ -60,7 +60,7 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `Thor\Http\Routing\Route|false|null`
+#### Return type : `[Route|false|null](Thor_Http_Routing_Route|false|null)`
 
 <hr>
 

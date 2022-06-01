@@ -27,7 +27,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('index', '/', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -35,7 +35,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('index-page', '/index', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -43,7 +43,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('help', '/help', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -51,7 +51,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('documentation', '/documentation', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -59,7 +59,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('menu')]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -67,7 +67,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('changelog', '/changelog', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -75,7 +75,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('about', '/about', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -83,7 +83,7 @@ WebController, this is the main controller to serve Responses for the main route
 #### Attributes
 
 * `#[Route('legal', '/legal', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 

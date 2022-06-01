@@ -57,7 +57,7 @@ Converts :
 ### `get()`
 Gets the instantiated PdoRow.
 
-#### Return type : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
+#### Return type : `[PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface)`
 
 <hr>
 

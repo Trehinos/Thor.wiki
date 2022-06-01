@@ -119,7 +119,7 @@ status code.
 ### `getStatus()`
 Gets the response status.
 
-#### Return type : `Thor\Http\Response\HttpStatus`
+#### Return type : `[HttpStatus](Thor_Http_Response_HttpStatus)`
 
 <hr>
 

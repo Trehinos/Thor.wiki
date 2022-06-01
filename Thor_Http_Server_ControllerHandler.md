@@ -27,7 +27,7 @@ Instantiate the controller class from the Route given in the constructor and ret
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 

@@ -45,7 +45,7 @@ Base controller for web context.
 ### `getServer()`
 Gets the server which has executed this Controller.
 
-#### Return type : `Thor\Web\WebServer`
+#### Return type : `[WebServer](Thor_Web_WebServer)`
 
 <hr>
 
@@ -75,7 +75,7 @@ Returns a Response with twig rendering.
 * array `$headers = []`
 * bool `$retrieveMessages = false`
 
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 

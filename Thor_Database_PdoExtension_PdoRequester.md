@@ -61,7 +61,7 @@ Executes a parameterized SQL-query with the PdoHandler and returns the result as
 ### `getPdoHandler()`
 Gets the PdoHandler of this requester.
 
-#### Return type : `Thor\Database\PdoExtension\PdoHandler`
+#### Return type : `[PdoHandler](Thor_Database_PdoExtension_PdoHandler)`
 
 <hr>
 

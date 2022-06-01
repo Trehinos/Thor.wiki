@@ -11,7 +11,7 @@ A factory to create a ServerRequest from globals.
 ## Static methods
 
 ### `createFromGlobals()`
-#### Return type : `Thor\Http\Request\ServerRequestInterface`
+#### Return type : `[ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)`
 
 <hr>
 

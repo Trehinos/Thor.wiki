@@ -125,7 +125,7 @@ Returns `null` if the user is not found.
 
 * string `$username`
 
-#### Return type : `?Thor\Framework\Security\DbUser`
+#### Return type : `[DbUser](?Thor_Framework_Security_DbUser)`
 
 <hr>
 
@@ -152,14 +152,14 @@ Returns `null` if the user is not found.
 
 * string `$public_id`
 
-#### Return type : `?Thor\Framework\Security\DbUser`
+#### Return type : `[DbUser](?Thor_Framework_Security_DbUser)`
 
 <hr>
 
 ### `getUserCrud()`
 Gets the CrudHelper of this manager.
 
-#### Return type : `Thor\Database\PdoTable\CrudHelper`
+#### Return type : `[CrudHelper](Thor_Database_PdoTable_CrudHelper)`
 
 <hr>
 

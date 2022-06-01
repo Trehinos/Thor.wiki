@@ -81,7 +81,7 @@ Gets daemons of this DaemonScheduler.
 
 * string `$daemonName`
 
-#### Return type : `?Thor\Cli\Daemon`
+#### Return type : `[Daemon](?Thor_Cli_Daemon)`
 
 <hr>
 

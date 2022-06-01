@@ -25,7 +25,7 @@ Gets the file name
 <hr>
 
 ### `getType()`
-#### Return type : `Thor\Web\Assets\AssetType`
+#### Return type : `[AssetType](Thor_Web_Assets_AssetType)`
 
 <hr>
 

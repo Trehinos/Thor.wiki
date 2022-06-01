@@ -17,7 +17,7 @@
 * string `$iconName`
 * string `$iconCollection = "fas"`
 
-#### Return type : `Thor\Web\Node`
+#### Return type : `[Node](Thor_Web_Node)`
 
 <hr>
 
@@ -28,7 +28,7 @@
 * array `$attrs = []`
 * array `$content = []`
 
-#### Return type : `Thor\Web\Node`
+#### Return type : `[Node](Thor_Web_Node)`
 
 <hr>
 
@@ -39,7 +39,7 @@
 * string `$label`
 * array `$attrs = []`
 
-#### Return type : `Thor\Web\Node`
+#### Return type : `[Node](Thor_Web_Node)`
 
 <hr>
 
@@ -49,7 +49,7 @@
 * array `$attrs = []`
 * array `$content = [...]`
 
-#### Return type : `Thor\Web\Node`
+#### Return type : `[Node](Thor_Web_Node)`
 
 <hr>
 

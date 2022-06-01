@@ -32,7 +32,7 @@
 <hr>
 
 ### `getMethod()`
-#### Return type : `Thor\Http\Request\HttpMethod`
+#### Return type : `[HttpMethod](Thor_Http_Request_HttpMethod)`
 
 <hr>
 
@@ -60,7 +60,7 @@
 
 * string `$name`
 
-#### Return type : `?Thor\Web\Form\Field\FieldInterface`
+#### Return type : `[FieldInterface](?Thor_Web_Form_Field_FieldInterface)`
 
 <hr>
 

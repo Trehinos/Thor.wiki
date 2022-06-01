@@ -34,7 +34,7 @@ A composite can contains Items and other composites (as a composite IS an item).
 ### `getValue()`
 Gets the container items.
 
-#### Return type : `Thor\Structures\Collection\Collection`
+#### Return type : `[Collection](Thor_Structures_Collection_Collection)`
 
 <hr>
 
@@ -60,7 +60,7 @@ If no item matches the specified key, this method returns null.
 
 * string `$key`
 
-#### Return type : `?Thor\Structures\ItemInterface`
+#### Return type : `[ItemInterface](?Thor_Structures_ItemInterface)`
 
 <hr>
 

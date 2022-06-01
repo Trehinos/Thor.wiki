@@ -22,7 +22,7 @@ May call other collaborating code to generate the response.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 

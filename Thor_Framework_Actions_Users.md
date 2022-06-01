@@ -40,7 +40,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user')]`
 * `#[Route('users', '/users', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -49,7 +49,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user')]`
 * `#[Route('users-table', '/users/table', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -58,7 +58,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user')]`
 * `#[Route('users-table-actions', '/users/table/actions', HttpMethod "POST")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -67,7 +67,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user', 'create-user')]`
 * `#[Route('users-create-form', '/users/create/form', HttpMethod "GET")]`
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
@@ -76,7 +76,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user', 'create-user')]`
 * `#[Route('users-create-action', '/users/create/action', HttpMethod "POST")]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -89,7 +89,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user', 'edit-user')]`
 * `#[Route('users-edit-form', '/users/$public_id/edit/form', HttpMethod "GET", {"public_id":"[A-Za-z0-9-]+"})]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -102,7 +102,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user', 'edit-user')]`
 * `#[Route('users-edit-action', '/users/$public_id/edit/action', HttpMethod "POST", {"public_id":"[A-Za-z0-9-]+"})]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -114,7 +114,7 @@ User forms view and action and list WebController.
 #### Attributes
 
 * `#[Route('users-change-password-form', '/users/$public_id/change-password/form', HttpMethod "GET", {"public_id":"[A-Za-z0-9-]+"})]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -126,7 +126,7 @@ User forms view and action and list WebController.
 #### Attributes
 
 * `#[Route('users-change-password-action', '/users/$public_id/change-password/action', HttpMethod "POST", {"public_id":"[A-Za-z0-9-]+"})]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -139,7 +139,7 @@ User forms view and action and list WebController.
 
 * `#[Authorization('manage-user', 'remove-user')]`
 * `#[Route('users-delete-action', '/users/$public_id/delete/action', HttpMethod "POST", {"public_id":"[A-Za-z0-9-]+"})]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -151,7 +151,7 @@ User forms view and action and list WebController.
 #### Attributes
 
 * `#[Route('user-parameters-form', '/users/$public_id/parameters/form', HttpMethod "GET", {"public_id":"[A-Za-z0-9-]+"})]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 
@@ -163,7 +163,7 @@ User forms view and action and list WebController.
 #### Attributes
 
 * `#[Route('user-parameters-action', '/users/$public_id/parameters/action', HttpMethod "POST", {"public_id":"[A-Za-z0-9-]+"})]`
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 

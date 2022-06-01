@@ -42,7 +42,7 @@ If no item matches the specified key, this method returns null.
 
 * string `$key`
 
-#### Return type : `?Thor\Structures\ItemInterface`
+#### Return type : `[ItemInterface](?Thor_Structures_ItemInterface)`
 
 <hr>
 

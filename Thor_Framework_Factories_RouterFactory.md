@@ -18,7 +18,7 @@ The router from configuration.
 
 * [RoutesConfiguration](Thor_Framework_Configurations_RoutesConfiguration) `$routes`
 
-#### Return type : `Thor\Http\Routing\Router`
+#### Return type : `[Router](Thor_Http_Routing_Router)`
 
 <hr>
 
@@ -27,7 +27,7 @@ The router from configuration.
 
 * array `$routes`
 
-#### Return type : `Thor\Http\Routing\Router`
+#### Return type : `[Router](Thor_Http_Routing_Router)`
 
 <hr>
 

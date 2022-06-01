@@ -44,21 +44,21 @@ Gets the firewalls of the security context.
 ### `getAuthenticator()`
 Gets the authenticator of this context.
 
-#### Return type : `Thor\Security\Authentication\AuthenticatorInterface`
+#### Return type : `[AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)`
 
 <hr>
 
 ### `getProvider()`
 Gets the provider of this context.
 
-#### Return type : `Thor\Security\Identity\ProviderInterface`
+#### Return type : `[ProviderInterface](Thor_Security_Identity_ProviderInterface)`
 
 <hr>
 
 ### `getCurrentIdentity()`
 Gets the current authenticated identity.
 
-#### Return type : `?Thor\Security\Identity\IdentityInterface`
+#### Return type : `[IdentityInterface](?Thor_Security_Identity_IdentityInterface)`
 
 <hr>
 

@@ -17,7 +17,7 @@
 <hr>
 
 ### `getDefault()`
-#### Return type : `Thor\Configuration\Configuration`
+#### Return type : `[Configuration](Thor_Configuration_Configuration)`
 
 <hr>
 
@@ -26,14 +26,14 @@
 
 * string `$name`
 
-#### Return type : `?Thor\Configuration\Configuration`
+#### Return type : `[Configuration](?Thor_Configuration_Configuration)`
 
 <hr>
 
 ### `createPdoCollection()`
 Creates the PdoCollection from a configuration array.
 
-#### Return type : `Thor\Database\PdoExtension\PdoCollection`
+#### Return type : `[PdoCollection](Thor_Database_PdoExtension_PdoCollection)`
 
 <hr>
 

@@ -19,7 +19,7 @@
 <hr>
 
 ### `toXlsx()`
-#### Return type : `PhpOffice\PhpSpreadsheet\Spreadsheet`
+#### Return type : `[Spreadsheet](PhpOffice_PhpSpreadsheet_Spreadsheet)`
 
 <hr>
 

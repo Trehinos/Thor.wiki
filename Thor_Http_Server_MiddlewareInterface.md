@@ -26,7 +26,7 @@ request handler to do so.
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 * [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface) `$handler`
 
-#### Return type : `Thor\Http\Response\ResponseInterface`
+#### Return type : `[ResponseInterface](Thor_Http_Response_ResponseInterface)`
 
 <hr>
 

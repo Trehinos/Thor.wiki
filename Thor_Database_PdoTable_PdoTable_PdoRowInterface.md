@@ -29,7 +29,7 @@ Use PdoRowTrait, AbstractPdoRow or BasePdoRow to implement easily all methods an
 ### `getPdoTable()`
 Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
+#### Return type : `[PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable)`
 
 <hr>
 

@@ -26,7 +26,7 @@
 
 * string `$name`
 
-#### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
+#### Return type : `[Color](PhpOffice_PhpSpreadsheet_Style_Color)`
 
 <hr>
 

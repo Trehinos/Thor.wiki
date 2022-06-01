@@ -34,7 +34,7 @@
 * array `$data = []`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
-#### Return type : `Thor\Http\Response\Response`
+#### Return type : `[Response](Thor_Http_Response_Response)`
 
 <hr>
 
