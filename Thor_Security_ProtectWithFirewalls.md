@@ -13,7 +13,7 @@ Default implementation of SecurityInterface::protect().
 ### `protect()`
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
 

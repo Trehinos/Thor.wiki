@@ -6,8 +6,8 @@ Describes a where SQL statement.
 
 ## Class constants
 
-* `GLUE_AND` = AND
-* `GLUE_OR` = OR
+* `GLUE_AND` = 'AND'
+* `GLUE_OR` = 'OR'
 
 ## Public properties
 
@@ -31,7 +31,7 @@ Returns a WHERE statement for the specified Criteria.
 
 #### Parameters
 
-* `Thor\Database\PdoTable\Criteria $criteria`
+* Thor\Database\PdoTable\Criteria `$criteria`
 
 #### Return type : `string`
 
@@ -42,8 +42,8 @@ Static method to generate SQL without a Criteria instantiation.
 
 #### Parameters
 
-* `array $criteria`
-* `string $glue = "AND"`
+* array `$criteria`
+* string `$glue = "AND"`
 
 #### Attributes
 
@@ -62,8 +62,8 @@ Static method to generate SQL without a Criteria instantiation.
 
 #### Parameters
 
-* `array $criteria = []`
-* `string $glue = "AND"`
+* array `$criteria = []`
+* string `$glue = "AND"`
 
 <hr>
 

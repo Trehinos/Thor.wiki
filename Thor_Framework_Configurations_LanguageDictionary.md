@@ -1,6 +1,6 @@
 # LanguageDictionary `final class`
 
-> **Extends** : [ConfigurationFromFile](Thor\Configuration\ConfigurationFromFile)  
+> **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : [Countable](Countable), [Serializable](Serializable), [ArrayAccess](ArrayAccess), [Traversable](Traversable), [IteratorAggregate](IteratorAggregate)  
 > **Namespace** : `Thor\Framework\Configurations\LanguageDictionary`
 
@@ -17,7 +17,7 @@
 ### `get()`
 #### Parameters
 
-* `mixed $args = ""`
+* mixed `$args = ""`
 
 #### Return type : `static`
 
@@ -29,7 +29,7 @@
 ### `__construct()`
 #### Parameters
 
-* `string $lang`
+* string `$lang`
 
 <hr>
 

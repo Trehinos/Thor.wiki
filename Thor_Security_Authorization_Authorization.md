@@ -15,14 +15,14 @@
 ### `__construct()`
 #### Parameters
 
-* `string $permissions = ""`
+* string `$permissions = ""`
 
 <hr>
 
 ### `isAuthorized()`
 #### Parameters
 
-* `Thor\Security\Authorization\HasPermissions $hasPermissions`
+* Thor\Security\Authorization\HasPermissions `$hasPermissions`
 
 #### Return type : `bool`
 

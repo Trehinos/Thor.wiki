@@ -26,7 +26,7 @@ Static utilities to control filesystem.
 ### `isDir()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `bool`
 
@@ -37,7 +37,7 @@ Deletes a file if it exists. Do nothing otherwise.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `bool`
 
@@ -46,7 +46,7 @@ Deletes a file if it exists. Do nothing otherwise.
 ### `readable()`
 #### Parameters
 
-* `string $filename`
+* string `$filename`
 
 #### Return type : `bool`
 
@@ -55,7 +55,7 @@ Deletes a file if it exists. Do nothing otherwise.
 ### `writable()`
 #### Parameters
 
-* `string $filename`
+* string `$filename`
 
 #### Return type : `bool`
 
@@ -66,7 +66,7 @@ Returns if a file exists.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `bool`
 
@@ -77,8 +77,8 @@ Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
 #### Parameters
 
-* `string $name`
-* `string $data`
+* string `$name`
+* string `$data`
 
 <hr>
 
@@ -87,9 +87,9 @@ Writes in a file.
 
 #### Parameters
 
-* `string $name`
-* `string $data`
-* `bool $append = false`
+* string `$name`
+* string `$data`
+* bool `$append = false`
 
 <hr>
 
@@ -98,9 +98,9 @@ Sets owner (and group) of a file.
 
 #### Parameters
 
-* `string $name`
-* `string $user`
-* `?string $group = null`
+* string `$name`
+* string `$user`
+* ?string `$group = null`
 
 #### Return type : `bool`
 
@@ -111,8 +111,8 @@ Sets a file's permissions.
 
 #### Parameters
 
-* `string $name`
-* `int $permissions`
+* string `$name`
+* int `$permissions`
 
 #### Return type : `bool`
 
@@ -124,7 +124,7 @@ Returns null if the file doesn't exist.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `?string`
 
@@ -135,8 +135,8 @@ Returns true if the file as the exact specified permissions.
 
 #### Parameters
 
-* `string $name`
-* `int $permission`
+* string `$name`
+* int `$permission`
 
 #### Attributes
 
@@ -151,7 +151,7 @@ Returns null if no '.' is found.
 
 #### Parameters
 
-* `string $filename`
+* string `$filename`
 
 #### Return type : `?string`
 
@@ -162,7 +162,7 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `int|false|null`
 
@@ -173,7 +173,7 @@ Returns a permissions string like in a `ls -la` command.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `?string`
 

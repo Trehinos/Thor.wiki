@@ -1,6 +1,6 @@
 # Assets `final class`
 
-> **Extends** : [WebController](Thor\Web\WebController)  
+> **Extends** : [WebController](Thor_Web_WebController)  
 > **Namespace** : `Thor\Framework\Actions\Assets`
 
 ## Public properties
@@ -18,14 +18,14 @@
 ### `__construct()`
 #### Parameters
 
-* `Thor\Web\WebServer $webServer`
+* Thor\Web\WebServer `$webServer`
 
 <hr>
 
 ### `asset()`
 #### Parameters
 
-* `string $identifier`
+* string `$identifier`
 
 #### Attributes
 

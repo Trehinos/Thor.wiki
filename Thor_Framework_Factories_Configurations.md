@@ -22,7 +22,7 @@ If no filename is given, loads all daemons configurations.
 
 #### Parameters
 
-* `?string $fileName = null`
+* ?string `$fileName = null`
 
 #### Return type : `Thor\Configuration\Configuration`
 

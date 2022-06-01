@@ -8,21 +8,25 @@ Gives a way to look for an Identity in multiple Providers.
 ## Public methods
 
 * [__construct](#__construct)()
-* [getIdentity](#getIdentity)()
+* [getIdentity](#getIdentity)() : Gets an Identity...
 
 ## Public methods
 
 ### `__construct()`
 #### Parameters
 
-* `array $providers`
+* array `$providers`
 
 <hr>
 
 ### `getIdentity()`
+Gets an Identity.
+
+If no identity is found from the specified identifier, this method MUST return null.
+
 #### Parameters
 
-* `string $identifier`
+* string `$identifier`
 
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
 

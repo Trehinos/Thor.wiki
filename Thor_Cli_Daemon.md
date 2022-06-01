@@ -32,7 +32,7 @@ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
 #### Parameters
 
-* `array $info`
+* array `$info`
 
 #### Return type : `Thor\Cli\Daemon`
 
@@ -46,11 +46,11 @@ Construct a new Daemon.
 
 #### Parameters
 
-* `string $name`
-* `int $periodicityInMinutes`
-* `string $startHi = "000000"`
-* `string $endHi = "235959"`
-* `bool $enabled = false`
+* string `$name`
+* int `$periodicityInMinutes`
+* string `$startHi = "000000"`
+* string `$endHi = "235959"`
+* bool `$enabled = false`
 
 <hr>
 
@@ -82,7 +82,7 @@ Returns true if it is active and lastTime + periodicity > now.
 
 #### Parameters
 
-* `?DateTime $nextTime = null`
+* ?DateTime `$nextTime = null`
 
 #### Return type : `bool`
 
@@ -117,8 +117,8 @@ and throws it again.
 
 #### Parameters
 
-* `Thor\Cli\DaemonState $state`
-* `bool $force = false`
+* Thor\Cli\DaemonState `$state`
+* bool `$force = false`
 
 <hr>
 

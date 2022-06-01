@@ -1,6 +1,6 @@
 # Repl `final class`
 
-> **Extends** : [Command](Thor\Cli\Command)  
+> **Extends** : [Command](Thor_Cli_Command)  
 > **Namespace** : `Thor\Cli\Repl`
 
 ## Public properties
@@ -18,9 +18,9 @@
 ### `__construct()`
 #### Parameters
 
-* `string $command`
-* `array $args`
-* `Thor\Cli\CliKernel $kernel`
+* string `$command`
+* array `$args`
+* Thor\Cli\CliKernel `$kernel`
 
 <hr>
 

@@ -17,17 +17,17 @@ Bridge for DataTables and PdoTable.
 ### `__construct()`
 #### Parameters
 
-* `string $className`
-* `Thor\Database\PdoExtension\PdoHandler $handler`
-* `array $columns = []`
-* `array $formatters = []`
+* string `$className`
+* Thor\Database\PdoExtension\PdoHandler `$handler`
+* array `$columns = []`
+* array `$formatters = []`
 
 <hr>
 
 ### `process()`
 #### Parameters
 
-* `array $toProcess`
+* array `$toProcess`
 
 #### Return type : `string`
 
@@ -46,7 +46,7 @@ Bridge for DataTables and PdoTable.
 ### `getDataTable()`
 #### Parameters
 
-* `array $labels = []`
+* array `$labels = []`
 
 #### Attributes
 

@@ -13,7 +13,7 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 * [__construct](#__construct)() : CrudHelper constructor...
 * [listAll](#listAll)() : List all rows of the entity managed by this Crud...
-* [table](#table)()
+* [table](#table)() : Gets the table name...
 * [createOne](#createOne)() : Create one row in DB...
 * [createMultiple](#createMultiple)() : Creates multiple rows in DB...
 * [readOne](#readOne)() : Gets one row from its primary keys...
@@ -28,10 +28,10 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows.
 ### `instantiateFromRow()`
 #### Parameters
 
-* `string $className`
-* `array $row`
-* `bool $fromDb = false`
-* `mixed $constructorArguments = ""`
+* string `$className`
+* array `$row`
+* bool `$fromDb = false`
+* mixed `$constructorArguments = ""`
 
 #### Return type : `object`
 
@@ -46,8 +46,8 @@ Creates a new CRUD requester to manage PdoRows
 
 #### Parameters
 
-* `string $className`
-* `Thor\Database\PdoExtension\PdoRequester $requester`
+* string `$className`
+* Thor\Database\PdoExtension\PdoRequester `$requester`
 
 <hr>
 
@@ -59,6 +59,8 @@ List all rows of the entity managed by this Crud.
 <hr>
 
 ### `table()`
+Gets the table name.
+
 #### Attributes
 
 * `#[Pure()]`
@@ -71,7 +73,7 @@ Create one row in DB.
 
 #### Parameters
 
-* `object $row`
+* object `$row`
 
 #### Return type : `string`
 
@@ -82,7 +84,7 @@ Creates multiple rows in DB.
 
 #### Parameters
 
-* `array $rows`
+* array `$rows`
 
 #### Return type : `bool`
 
@@ -95,7 +97,7 @@ Returns `null` if the row has not been found.
 
 #### Parameters
 
-* `array $primaries`
+* array `$primaries`
 
 #### Return type : `?object`
 
@@ -108,8 +110,8 @@ Returns `null` if the row has not been found.
 
 #### Parameters
 
-* `Thor\Database\PdoTable\Criteria $criteria`
-* `array|string|null $columns = null`
+* Thor\Database\PdoTable\Criteria `$criteria`
+* array|string|null `$columns = null`
 
 #### Return type : `?array`
 
@@ -122,7 +124,7 @@ Returns `null` if the row has not been found.
 
 #### Parameters
 
-* `Thor\Database\PdoTable\Criteria $criteria`
+* Thor\Database\PdoTable\Criteria `$criteria`
 
 #### Return type : `?object`
 
@@ -133,7 +135,7 @@ Gets multiple rows from the specified criteria.
 
 #### Parameters
 
-* `Thor\Database\PdoTable\Criteria $criteria`
+* Thor\Database\PdoTable\Criteria `$criteria`
 
 #### Return type : `array`
 
@@ -146,7 +148,7 @@ Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* `object $row`
+* object `$row`
 
 #### Return type : `bool`
 
@@ -159,7 +161,7 @@ Returns true if the statement has correctly been executed.
 
 #### Parameters
 
-* `object $row`
+* object `$row`
 
 #### Return type : `bool`
 

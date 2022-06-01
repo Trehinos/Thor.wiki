@@ -1,6 +1,6 @@
 # CacheItem `class`
 
-> **Extends** : [Item](Thor\Structures\Item)  
+> **Extends** : [Item](Thor_Structures_Item)  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
 > **Namespace** : `Thor\Cache\CacheItem`
 
@@ -20,9 +20,9 @@ Constructs a new CacheItem.
 
 #### Parameters
 
-* `string $key`
-* `mixed $value`
-* `DateInterval|int|null $ttl = null`
+* string `$key`
+* mixed `$value`
+* DateInterval|int|null `$ttl = null`
 
 <hr>
 

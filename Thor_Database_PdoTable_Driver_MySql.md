@@ -16,7 +16,7 @@
 ### `createTable()`
 #### Parameters
 
-* `string $className`
+* string `$className`
 
 #### Return type : `string`
 
@@ -25,8 +25,8 @@
 ### `addColumn()`
 #### Parameters
 
-* `Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn $column`
-* `?string $autoKey = null`
+* Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn `$column`
+* ?string `$autoKey = null`
 
 #### Return type : `string`
 
@@ -35,7 +35,7 @@
 ### `addIndex()`
 #### Parameters
 
-* `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex $index`
+* Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex `$index`
 
 #### Return type : `string`
 
@@ -44,8 +44,8 @@
 ### `primaryKeys()`
 #### Parameters
 
-* `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable $table`
-* `?string $autoKey = null`
+* Thor\Database\PdoTable\PdoTable\Attributes\PdoTable `$table`
+* ?string `$autoKey = null`
 
 #### Return type : `string`
 
@@ -54,7 +54,7 @@
 ### `createIndexes()`
 #### Parameters
 
-* `string $className`
+* string `$className`
 
 #### Return type : `array`
 

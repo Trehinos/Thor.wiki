@@ -26,7 +26,7 @@ A factory to create twig Functions.
 ### `asset()`
 #### Parameters
 
-* `array $assetsList`
+* array `$assetsList`
 
 #### Return type : `Twig\TwigFunction`
 
@@ -40,7 +40,7 @@ A factory to create twig Functions.
 ### `authorized()`
 #### Parameters
 
-* `?Thor\Security\SecurityInterface $security = null`
+* ?Thor\Security\SecurityInterface `$security = null`
 
 #### Return type : `Twig\TwigFunction`
 
@@ -49,7 +49,7 @@ A factory to create twig Functions.
 ### `url()`
 #### Parameters
 
-* `Thor\Http\Routing\Router $router`
+* Thor\Http\Routing\Router `$router`
 
 #### Return type : `Twig\TwigFunction`
 
@@ -63,7 +63,7 @@ A factory to create twig Functions.
 ### `render()`
 #### Parameters
 
-* `Thor\Web\WebServer $server`
+* Thor\Web\WebServer `$server`
 
 #### Return type : `Twig\TwigFunction`
 
@@ -77,7 +77,7 @@ A factory to create twig Functions.
 ### `uuid()`
 #### Parameters
 
-* `int $defaultSize = 8`
+* int `$defaultSize = 8`
 
 #### Return type : `Twig\TwigFunction`
 

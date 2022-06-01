@@ -6,15 +6,15 @@ Defines some of Thor's common paths.
 
 ## Class constants
 
-* `CODE_DIR` = /home/seb/thor/thor/../
-* `BIN_DIR` = /home/seb/thor/thor/../bin/
-* `RESOURCES_DIR` = /home/seb/thor/thor/../app/res/
-* `CONFIG_DIR` = /home/seb/thor/thor/../app/res/config/
-* `STATIC_DIR` = /home/seb/thor/thor/../app/res/static/
-* `THOR_DIR` = /home/seb/thor/thor/../thor/
-* `WEB_DIR` = /home/seb/thor/thor/../web/
-* `VENDORS_DIR` = /home/seb/thor/thor/../vendors/
-* `VAR_DIR` = /home/seb/thor/thor/../var/
+* `CODE_DIR` = '/home/seb/thor2/thor/../'
+* `BIN_DIR` = '/home/seb/thor2/thor/../bin/'
+* `RESOURCES_DIR` = '/home/seb/thor2/thor/../app/res/'
+* `CONFIG_DIR` = '/home/seb/thor2/thor/../app/res/config/'
+* `STATIC_DIR` = '/home/seb/thor2/thor/../app/res/static/'
+* `THOR_DIR` = '/home/seb/thor2/thor/../thor/'
+* `WEB_DIR` = '/home/seb/thor2/thor/../web/'
+* `VENDORS_DIR` = '/home/seb/thor2/thor/../vendors/'
+* `VAR_DIR` = '/home/seb/thor2/thor/../var/'
 
 ## Static methods
 
@@ -32,7 +32,7 @@ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/ex
 
 #### Parameters
 
-* `string $pathString`
+* string `$pathString`
 
 #### Return type : `string`
 

@@ -1,6 +1,6 @@
 # WebKernel `class`
 
-> **Extends** : [HttpKernel](Thor\Http\HttpKernel)  
+> **Extends** : [HttpKernel](Thor_Http_HttpKernel)  
 > **Implements** : [Executable](Thor_Executable), [KernelInterface](Thor_KernelInterface)  
 > **Namespace** : `Thor\Web\WebKernel`
 
@@ -34,7 +34,7 @@ This static function returns a new WebKernel with specified configuration.
 
 #### Parameters
 
-* `Thor\Configuration\Configuration $config`
+* Thor\Configuration\Configuration `$config`
 
 #### Return type : `static`
 
@@ -46,7 +46,7 @@ This static function returns a new WebKernel with specified configuration.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Web\WebServer $webServer`
+* Thor\Web\WebServer `$webServer`
 
 <hr>
 
@@ -55,7 +55,7 @@ Makes the WebServer handle the ServerRequestInterface and returns its ResponseIn
 
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $serverRequest`
+* Thor\Http\Request\ServerRequestInterface `$serverRequest`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 

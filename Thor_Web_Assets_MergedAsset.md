@@ -1,6 +1,6 @@
 # MergedAsset `class`
 
-> **Extends** : [Asset](Thor\Web\Assets\Asset)  
+> **Extends** : [Asset](Thor_Web_Assets_Asset)  
 > **Implements** : [AssetInterface](Thor_Web_Assets_AssetInterface), [NodeInterface](Thor_Web_NodeInterface)  
 > **Namespace** : `Thor\Web\Assets\MergedAsset`
 
@@ -20,10 +20,10 @@
 ### `__construct()`
 #### Parameters
 
-* `Thor\Web\Assets\AssetType $type`
-* `string $filename`
-* `Thor\Http\Uri $uri`
-* `array $fileList = []`
+* Thor\Web\Assets\AssetType `$type`
+* string `$filename`
+* Thor\Http\Uri `$uri`
+* array `$fileList = []`
 
 <hr>
 

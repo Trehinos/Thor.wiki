@@ -28,11 +28,11 @@ Constructs a new PdoHandler.
 
 #### Parameters
 
-* `string $dsn`
-* `?string $user = null`
-* `?string $password = null`
-* `int $defaultCase = 0`
-* `array $customOptions = []`
+* string `$dsn`
+* ?string `$user = null`
+* ?string `$password = null`
+* int `$defaultCase = 0`
+* array `$customOptions = []`
 
 <hr>
 

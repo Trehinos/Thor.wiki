@@ -36,8 +36,8 @@ System is unusable.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -49,8 +49,8 @@ trigger the SMS alerts and wake you up.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -61,8 +61,8 @@ Example: Application component unavailable, unexpected exception.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -72,8 +72,8 @@ be logged and monitored.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -85,8 +85,8 @@ that are not necessarily wrong.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -95,8 +95,8 @@ Normal but significant events.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -107,8 +107,8 @@ Example: User logs in, SQL logs.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -117,8 +117,8 @@ Detailed debug information.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
@@ -127,9 +127,9 @@ Logs with an arbitrary level.
 
 #### Parameters
 
-* `Thor\Debug\LogLevel $level`
-* `Stringable|string $message`
-* `array $context = []`
+* Thor\Debug\LogLevel `$level`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 

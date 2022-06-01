@@ -42,7 +42,7 @@ Returns null or a redirect response.
 
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
 

@@ -18,15 +18,16 @@ Provides a static context to have a unique global Logger object.
 ## Public methods
 
 * [__construct](#__construct)()
-* [log](#log)()
-* [emergency](#emergency)()
-* [alert](#alert)()
-* [critical](#critical)()
-* [error](#error)()
-* [warning](#warning)()
-* [notice](#notice)()
-* [info](#info)()
-* [debug](#debug)()
+* [log](#log)() : Logs with an arbitrary level...
+* [emergency](#emergency)() : System is unusable...
+* [alert](#alert)() : Action must be taken immediately...
+* [critical](#critical)() : Critical conditions...
+* [error](#error)() : Runtime errors that do not require immediate action but should typically
+be...
+* [warning](#warning)() : Exceptional occurrences that are not errors...
+* [notice](#notice)() : Normal but significant events...
+* [info](#info)() : Interesting events...
+* [debug](#debug)() : Detailed debug information...
 
 ## Static methods
 
@@ -35,9 +36,9 @@ Sets the static Logger.
 
 #### Parameters
 
-* `Thor\Debug\LogLevel $level = (...)`
-* `string $basePath = "/home/seb/thor/thor/Debug/../"`
-* `string $dateFormat = "Y-m-d H:i:s.v"`
+* Thor\Debug\LogLevel `$level = (...)`
+* string `$basePath = "/home/seb/thor2/thor/Debug/../"`
+* string `$dateFormat = "Y-m-d H:i:s.v"`
 
 #### Return type : `self`
 
@@ -54,7 +55,7 @@ The details are written with the LogLevel::DEBUG level.
 
 #### Parameters
 
-* `Throwable $e`
+* Throwable `$e`
 
 #### Return type : `string`
 
@@ -65,10 +66,10 @@ Writes a message with the static Logger.
 
 #### Parameters
 
-* `Stringable|string $message`
-* `Thor\Debug\LogLevel $level = (...)`
-* `array $context = []`
-* `bool $print = false`
+* Stringable|string `$message`
+* Thor\Debug\LogLevel `$level = (...)`
+* array `$context = []`
+* bool `$print = false`
 
 <hr>
 
@@ -77,9 +78,9 @@ Gets the current static Logger.
 
 #### Parameters
 
-* `Thor\Debug\LogLevel $level = (...)`
-* `string $basePath = "/home/seb/thor/thor/Debug/../"`
-* `string $dateFormat = "Y-m-d H:i:s.v"`
+* Thor\Debug\LogLevel `$level = (...)`
+* string `$basePath = "/home/seb/thor2/thor/Debug/../"`
+* string `$dateFormat = "Y-m-d H:i:s.v"`
 
 #### Return type : `self`
 
@@ -90,9 +91,9 @@ Writes data encoded into JSON with the static Logger.
 
 #### Parameters
 
-* `string $label`
-* `mixed $data`
-* `Thor\Debug\LogLevel $level = (...)`
+* string `$label`
+* mixed `$data`
+* Thor\Debug\LogLevel `$level = (...)`
 
 <hr>
 
@@ -102,83 +103,112 @@ Writes data encoded into JSON with the static Logger.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Debug\LogLevel $logLevel = (...)`
-* `string $basePath = "/home/seb/thor/thor/Debug/../"`
-* `string $dateFormat = ""`
-* `?string $filename = null`
+* Thor\Debug\LogLevel `$logLevel = (...)`
+* string `$basePath = "/home/seb/thor2/thor/Debug/../"`
+* string `$dateFormat = ""`
+* ?string `$filename = null`
 
 <hr>
 
 ### `log()`
+Logs with an arbitrary level.
+
 #### Parameters
 
-* `Thor\Debug\LogLevel $level`
-* `Stringable|string $message`
-* `array $context = []`
+* Thor\Debug\LogLevel `$level`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `emergency()`
+System is unusable.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `alert()`
+Action must be taken immediately.
+
+Example: Entire website down, database unavailable, etc. This should
+trigger the SMS alerts and wake you up.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `critical()`
+Critical conditions.
+
+Example: Application component unavailable, unexpected exception.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `error()`
+Runtime errors that do not require immediate action but should typically
+be logged and monitored.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `warning()`
+Exceptional occurrences that are not errors.
+
+Example: Use of deprecated APIs, poor use of an API, undesirable things
+that are not necessarily wrong.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `notice()`
+Normal but significant events.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `info()`
+Interesting events.
+
+Example: User logs in, SQL logs.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 
 ### `debug()`
+Detailed debug information.
+
 #### Parameters
 
-* `Stringable|string $message`
-* `array $context = []`
+* Stringable|string `$message`
+* array `$context = []`
 
 <hr>
 

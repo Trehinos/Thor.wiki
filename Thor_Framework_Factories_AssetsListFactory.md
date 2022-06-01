@@ -12,7 +12,7 @@
 ### `produce()`
 #### Parameters
 
-* `Thor\Configuration\Configuration $assetsDataList`
+* Thor\Configuration\Configuration `$assetsDataList`
 
 #### Return type : `array`
 

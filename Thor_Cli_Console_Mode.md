@@ -33,7 +33,7 @@
 ### `from()`
 #### Parameters
 
-* `string|int $value`
+* string|int `$value`
 
 #### Return type : `static`
 
@@ -42,7 +42,7 @@
 ### `tryFrom()`
 #### Parameters
 
-* `string|int $value`
+* string|int `$value`
 
 #### Return type : `?static`
 

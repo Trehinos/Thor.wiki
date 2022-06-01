@@ -1,6 +1,6 @@
 # JsonRequest `class`
 
-> **Extends** : [Request](Thor\Http\Request\Request)  
+> **Extends** : [Request](Thor_Http_Request_Request)  
 > **Implements** : [RequestInterface](Thor_Http_Request_RequestInterface), [MessageInterface](Thor_Http_MessageInterface)  
 > **Namespace** : `Thor\Http\Request\JsonRequest`
 
@@ -23,7 +23,7 @@ Encodes specified data to JSON.
 
 #### Parameters
 
-* `mixed $data`
+* mixed `$data`
 
 #### Return type : `string`
 
@@ -34,7 +34,7 @@ Decodes the specified JSON string to a scalar or an array.
 
 #### Parameters
 
-* `string $json`
+* string `$json`
 
 #### Return type : `array|string|int|float|bool|null`
 
@@ -46,11 +46,11 @@ Decodes the specified JSON string to a scalar or an array.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Http\Request\HttpMethod $method`
-* `string $target`
-* `mixed $data = null`
-* `array $headers = []`
-* `Thor\Http\ProtocolVersion $version = (...)`
+* Thor\Http\Request\HttpMethod `$method`
+* string `$target`
+* mixed `$data = null`
+* array `$headers = []`
+* Thor\Http\ProtocolVersion `$version = (...)`
 
 <hr>
 

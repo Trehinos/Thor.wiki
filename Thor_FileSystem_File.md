@@ -21,7 +21,7 @@
 ### `readFromDisk()`
 #### Parameters
 
-* `string $path`
+* string `$path`
 
 #### Return type : `static`
 
@@ -33,8 +33,8 @@
 ### `__construct()`
 #### Parameters
 
-* `string $filename`
-* `Thor\Stream\Stream|string|null $content = null`
+* string `$filename`
+* Thor\Stream\Stream|string|null `$content = null`
 
 <hr>
 
@@ -54,14 +54,14 @@
 ### `append()`
 #### Parameters
 
-* `string $data`
+* string `$data`
 
 <hr>
 
 ### `read()`
 #### Parameters
 
-* `int $length = 1`
+* int `$length = 1`
 
 #### Return type : `string`
 

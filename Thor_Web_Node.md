@@ -23,8 +23,8 @@
 ### `__construct()`
 #### Parameters
 
-* `string $name`
-* `?Thor\Web\Node $parent = null`
+* string `$name`
+* ?Thor\Web\Node `$parent = null`
 
 <hr>
 
@@ -36,8 +36,8 @@
 ### `setAttribute()`
 #### Parameters
 
-* `string $name`
-* `string|bool|null $value`
+* string `$name`
+* string|bool|null `$value`
 
 <hr>
 
@@ -49,7 +49,7 @@
 ### `getAttribute()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `?string`
 
@@ -58,7 +58,7 @@
 ### `addChild()`
 #### Parameters
 
-* `Thor\Web\Node $node`
+* Thor\Web\Node `$node`
 
 <hr>
 
@@ -70,7 +70,7 @@
 ### `setName()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 <hr>
 
@@ -92,7 +92,7 @@
 ### `setData()`
 #### Parameters
 
-* `mixed $data`
+* mixed `$data`
 
 <hr>
 

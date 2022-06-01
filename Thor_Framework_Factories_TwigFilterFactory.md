@@ -19,7 +19,7 @@ A factory to create twig Filters.
 ### `_()`
 #### Parameters
 
-* `Thor\Web\WebServer $server`
+* Thor\Web\WebServer `$server`
 
 #### Return type : `Twig\TwigFilter`
 

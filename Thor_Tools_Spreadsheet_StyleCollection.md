@@ -1,6 +1,6 @@
 # StyleCollection `class`
 
-> **Extends** : [Collection](Thor\Structures\Collection\Collection)  
+> **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : [Traversable](Traversable), [Countable](Countable), [Iterator](Iterator), [ArrayAccess](ArrayAccess)  
 > **Namespace** : `Thor\Tools\Spreadsheet\StyleCollection`
 
@@ -15,15 +15,15 @@
 ### `__construct()`
 #### Parameters
 
-* `array $styles = []`
+* array `$styles = []`
 
 <hr>
 
 ### `addStyle()`
 #### Parameters
 
-* `string $name`
-* `Thor\Tools\Spreadsheet\StyleApplier $style`
+* string `$name`
+* Thor\Tools\Spreadsheet\StyleApplier `$style`
 
 #### Return type : `static`
 
@@ -32,7 +32,7 @@
 ### `getStyle()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `?Thor\Tools\Spreadsheet\Style`
 

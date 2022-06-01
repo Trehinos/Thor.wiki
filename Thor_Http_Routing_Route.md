@@ -34,13 +34,13 @@ This class is intended to recognize a request target and let the RequestHandler 
 ### `__construct()`
 #### Parameters
 
-* `?string $routeName = null`
-* `?string $path = null`
-* `Thor\Http\Request\HttpMethod|array $method = (...)`
-* `array $parameters = []`
-* `?string $controllerClass = null`
-* `?string $controllerMethod = null`
-* `?Thor\Security\Authorization\Authorization $authorization = null`
+* ?string `$routeName = null`
+* ?string `$path = null`
+* Thor\Http\Request\HttpMethod|array `$method = (...)`
+* array `$parameters = []`
+* ?string `$controllerClass = null`
+* ?string `$controllerMethod = null`
+* ?Thor\Security\Authorization\Authorization `$authorization = null`
 
 <hr>
 
@@ -56,7 +56,7 @@ Sets the class to instantiate when this route matches the request.
 
 #### Parameters
 
-* `?string $controllerClass`
+* ?string `$controllerClass`
 
 <hr>
 
@@ -65,7 +65,7 @@ Sets the method to execute when this route matches the request.
 
 #### Parameters
 
-* `?string $controllerMethod`
+* ?string `$controllerMethod`
 
 <hr>
 
@@ -74,7 +74,7 @@ Returns true if this route matches the specified path.
 
 #### Parameters
 
-* `string $pathInfo`
+* string `$pathInfo`
 
 #### Return type : `bool`
 
@@ -85,7 +85,7 @@ Gets a URL corresponding this route with provided parameters.
 
 #### Parameters
 
-* `array $parameters`
+* array `$parameters`
 
 #### Return type : `string`
 

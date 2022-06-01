@@ -15,10 +15,10 @@ This class provides methods to execute DQL statements from a PdoAttributesReader
 ### `__construct()`
 #### Parameters
 
-* `Thor\Database\PdoExtension\PdoRequester $requester`
-* `Thor\Database\PdoTable\Driver\DriverInterface $driver`
-* `string $className`
-* `bool $isDebug = false`
+* Thor\Database\PdoExtension\PdoRequester `$requester`
+* Thor\Database\PdoTable\Driver\DriverInterface `$driver`
+* string `$className`
+* bool `$isDebug = false`
 
 <hr>
 

@@ -18,7 +18,7 @@
 ### `get()`
 #### Parameters
 
-* `mixed $args = ""`
+* mixed `$args = ""`
 
 #### Return type : `static`
 
@@ -30,14 +30,14 @@
 ### `__construct()`
 #### Parameters
 
-* `array $configArray = []`
+* array `$configArray = []`
 
 <hr>
 
 ### `merge()`
 #### Parameters
 
-* `Thor\Configuration\Configuration $configuration`
+* Thor\Configuration\Configuration `$configuration`
 
 #### Return type : `static`
 

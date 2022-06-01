@@ -47,7 +47,7 @@ new protocol version.
 
 #### Parameters
 
-* `Thor\Http\ProtocolVersion $version`
+* Thor\Http\ProtocolVersion `$version`
 
 #### Return type : `static`
 
@@ -83,7 +83,7 @@ Checks if a header exists by the given case-insensitive name.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `bool`
 
@@ -100,7 +100,7 @@ empty array.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `array`
 
@@ -122,7 +122,7 @@ an empty string.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `string`
 
@@ -140,8 +140,8 @@ new and/or updated header and value.
 
 #### Parameters
 
-* `string $name`
-* `array|string $value`
+* string `$name`
+* array|string `$value`
 
 #### Return type : `static`
 
@@ -160,8 +160,8 @@ new header and/or value.
 
 #### Parameters
 
-* `string $name`
-* `array|string $value`
+* string `$name`
+* array|string `$value`
 
 #### Return type : `static`
 
@@ -178,7 +178,7 @@ the named header.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `static`
 
@@ -202,7 +202,7 @@ new body stream.
 
 #### Parameters
 
-* `Thor\Stream\StreamInterface $body`
+* Thor\Stream\StreamInterface `$body`
 
 #### Return type : `static`
 

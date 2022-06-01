@@ -1,6 +1,6 @@
 # PdoCollection `final class`
 
-> **Extends** : [Collection](Thor\Structures\Collection\Collection)  
+> **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : [Traversable](Traversable), [Countable](Countable), [Iterator](Iterator), [ArrayAccess](ArrayAccess)  
 > **Namespace** : `Thor\Database\PdoExtension\PdoCollection`
 
@@ -24,7 +24,7 @@ Creates the PdoCollection from a configuration array.
 
 #### Parameters
 
-* `Thor\Framework\Configurations\DatabasesConfiguration $db_config`
+* Thor\Framework\Configurations\DatabasesConfiguration `$db_config`
 
 #### Return type : `self`
 
@@ -43,8 +43,8 @@ Fluent method.
 
 #### Parameters
 
-* `string $connectionName`
-* `Thor\Database\PdoExtension\PdoHandler $handler`
+* string `$connectionName`
+* Thor\Database\PdoExtension\PdoHandler `$handler`
 
 #### Return type : `self`
 
@@ -57,7 +57,7 @@ If the PdoHandler is not found in the collection, this method returns null.
 
 #### Parameters
 
-* `string $connectionName = "default"`
+* string `$connectionName = "default"`
 
 #### Return type : `?Thor\Database\PdoExtension\PdoHandler`
 

@@ -21,7 +21,7 @@ and `$this->isAuthenticated()` MUST return true.
 
 #### Parameters
 
-* `Thor\Security\Identity\IdentityInterface $identity`
+* Thor\Security\Identity\IdentityInterface `$identity`
 
 <hr>
 

@@ -4,10 +4,10 @@
 
 ## Class constants
 
-* `UNIX_EOL` = 
-
-* `MAIL_EOL` = 
-
+* `UNIX_EOL` = '
+'
+* `MAIL_EOL` = '
+'
 
 ## Static methods
 
@@ -32,7 +32,7 @@
 ### `normalize()`
 #### Parameters
 
-* `string $message`
+* string `$message`
 
 #### Return type : `string`
 
@@ -44,20 +44,20 @@
 ### `__construct()`
 #### Parameters
 
-* `string $from`
-* `string $subject`
-* `string $rawMessage`
-* `array $context = []`
-* `array $headers = []`
-* `int $type = 1`
+* string `$from`
+* string `$subject`
+* string `$rawMessage`
+* array `$context = []`
+* array `$headers = []`
+* int `$type = 1`
 
 <hr>
 
 ### `file()`
 #### Parameters
 
-* `string $filepath`
-* `?string $filename = null`
+* string `$filepath`
+* ?string `$filename = null`
 
 #### Return type : `array`
 
@@ -66,7 +66,7 @@
 ### `from()`
 #### Parameters
 
-* `?string $from = null`
+* ?string `$from = null`
 
 #### Return type : `string`
 
@@ -75,7 +75,7 @@
 ### `subject()`
 #### Parameters
 
-* `?string $subject = null`
+* ?string `$subject = null`
 
 #### Return type : `string`
 
@@ -84,7 +84,7 @@
 ### `rawMessage()`
 #### Parameters
 
-* `?string $rawMessage = null`
+* ?string `$rawMessage = null`
 
 #### Return type : `string`
 
@@ -93,8 +93,8 @@
 ### `set()`
 #### Parameters
 
-* `string $varName`
-* `mixed $value = true`
+* string `$varName`
+* mixed `$value = true`
 
 #### Return type : `static`
 
@@ -103,8 +103,8 @@
 ### `header()`
 #### Parameters
 
-* `?string $header = null`
-* `?string $value = null`
+* ?string `$header = null`
+* ?string `$value = null`
 
 #### Return type : `array`
 
@@ -113,7 +113,7 @@
 ### `to()`
 #### Parameters
 
-* `?string $email`
+* ?string `$email`
 
 #### Return type : `array`
 
@@ -132,8 +132,8 @@
 ### `addPart()`
 #### Parameters
 
-* `array $headers`
-* `string $body`
+* array `$headers`
+* string `$body`
 
 #### Return type : `string`
 

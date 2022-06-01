@@ -21,9 +21,9 @@
 ### `guard()`
 #### Parameters
 
-* `int|float $value`
-* `int|float $min`
-* `int|float $max`
+* int|float `$value`
+* int|float `$min`
+* int|float `$max`
 
 #### Return type : `int|float`
 
@@ -35,15 +35,15 @@
 ### `__construct()`
 #### Parameters
 
-* `int|float $min`
-* `int|float $max`
+* int|float `$min`
+* int|float `$max`
 
 <hr>
 
 ### `__invoke()`
 #### Parameters
 
-* `int|float $value`
+* int|float `$value`
 
 #### Return type : `int|float`
 

@@ -1,6 +1,6 @@
 # Response `class`
 
-> **Extends** : [Message](Thor\Http\Message)  
+> **Extends** : [Message](Thor_Http_Message)  
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface), [ResponseInterface](Thor_Http_Response_ResponseInterface)  
 > **Namespace** : `Thor\Http\Response\Response`
 
@@ -15,10 +15,10 @@ Describes a Response of an HTTP Request.
 
 * [__construct](#__construct)()
 * [getRaw](#getRaw)() : Gets the string corresponding the current request...
-* [getStatusCode](#getStatusCode)()
-* [withStatus](#withStatus)()
-* [getReasonPhrase](#getReasonPhrase)()
-* [getStatus](#getStatus)()
+* [getStatusCode](#getStatusCode)() : Gets the response status code...
+* [withStatus](#withStatus)() : Return an instance with the specified status code and, optionally, reason p...
+* [getReasonPhrase](#getReasonPhrase)() : Gets the response reason phrase associated with the status code...
+* [getStatus](#getStatus)() : Gets the response status...
 
 ## Static methods
 
@@ -27,10 +27,10 @@ Creates a new Response with default parameters.
 
 #### Parameters
 
-* `string $body`
-* `Thor\Http\Response\HttpStatus $status = (...)`
-* `array $headers = []`
-* `Thor\Http\ProtocolVersion $version = (...)`
+* string `$body`
+* Thor\Http\Response\HttpStatus `$status = (...)`
+* array `$headers = []`
+* Thor\Http\ProtocolVersion `$version = (...)`
 
 #### Return type : `self`
 
@@ -43,9 +43,9 @@ The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 
-* `Thor\Http\Response\HttpStatus $status`
-* `array $headers = []`
-* `Thor\Http\ProtocolVersion $version = (...)`
+* Thor\Http\Response\HttpStatus `$status`
+* array `$headers = []`
+* Thor\Http\ProtocolVersion `$version = (...)`
 
 #### Return type : `self`
 
@@ -57,10 +57,10 @@ The body will be filled with the reason phrase corresponding the status.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Http\ProtocolVersion $version`
-* `array $headers`
-* `Thor\Stream\StreamInterface $body`
-* `Thor\Http\Response\HttpStatus $status`
+* Thor\Http\ProtocolVersion `$version`
+* array `$headers`
+* Thor\Stream\StreamInterface `$body`
+* Thor\Http\Response\HttpStatus `$status`
 
 #### Attributes
 
@@ -75,25 +75,50 @@ Gets the string corresponding the current request.
 <hr>
 
 ### `getStatusCode()`
+Gets the response status code.
+
+The status code is a 3-digit integer result code of the server's attempt
+to understand and satisfy the request.
+
 #### Return type : `int`
 
 <hr>
 
 ### `withStatus()`
+Return an instance with the specified status code and, optionally, reason phrase.
+
+If no reason phrase is specified, implementations MAY choose to default
+to the RFC 7231 or IANA recommended reason phrase for the response's
+status code.
+
+This method MUST be implemented in such a way as to retain the
+immutability of the message, and MUST return an instance that has the
+updated status and reason phrase.
+
 #### Parameters
 
-* `Thor\Http\Response\HttpStatus $status`
+* Thor\Http\Response\HttpStatus `$status`
 
 #### Return type : `static`
 
 <hr>
 
 ### `getReasonPhrase()`
+Gets the response reason phrase associated with the status code.
+
+Because a reason phrase is not a required element in a response
+status line, the reason phrase value MAY be null. Implementations MAY
+choose to return the default RFC 7231 recommended reason phrase (or those
+listed in the IANA HTTP Status Code Registry) for the response's
+status code.
+
 #### Return type : `string`
 
 <hr>
 
 ### `getStatus()`
+Gets the response status.
+
 #### Return type : `Thor\Http\Response\HttpStatus`
 
 <hr>

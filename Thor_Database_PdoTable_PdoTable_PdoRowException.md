@@ -15,9 +15,9 @@ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 ### `__construct()`
 #### Parameters
 
-* ` $message = ""`
-* ` $code = 0`
-* `?Throwable $previous = null`
+*  `$message = ""`
+*  `$code = 0`
+* ?Throwable `$previous = null`
 
 #### Attributes
 

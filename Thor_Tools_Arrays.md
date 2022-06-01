@@ -28,7 +28,7 @@ into an array
 
 #### Parameters
 
-* `array $input`
+* array `$input`
 
 #### Return type : `array`
 

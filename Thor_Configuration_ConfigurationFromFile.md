@@ -1,6 +1,6 @@
 # ConfigurationFromFile `class`
 
-> **Extends** : [Configuration](Thor\Configuration\Configuration)  
+> **Extends** : [Configuration](Thor_Configuration_Configuration)  
 > **Implements** : [IteratorAggregate](IteratorAggregate), [Traversable](Traversable), [ArrayAccess](ArrayAccess), [Serializable](Serializable), [Countable](Countable)  
 > **Namespace** : `Thor\Configuration\ConfigurationFromFile`
 
@@ -20,7 +20,7 @@
 ### `get()`
 #### Parameters
 
-* `mixed $args = ""`
+* mixed `$args = ""`
 
 #### Return type : `static`
 
@@ -31,8 +31,8 @@ Gets the configuration from a file in the resources' folder.
 
 #### Parameters
 
-* `string $name`
-* `bool $staticResource = false`
+* string `$name`
+* bool `$staticResource = false`
 
 #### Return type : `static`
 
@@ -41,8 +41,8 @@ Gets the configuration from a file in the resources' folder.
 ### `loadYml()`
 #### Parameters
 
-* `string $name`
-* `bool $staticResource = false`
+* string `$name`
+* bool `$staticResource = false`
 
 #### Return type : `array`
 
@@ -51,9 +51,9 @@ Gets the configuration from a file in the resources' folder.
 ### `writeTo()`
 #### Parameters
 
-* `Thor\Configuration\Configuration $configuration`
-* `string $name`
-* `bool $staticResource = false`
+* Thor\Configuration\Configuration `$configuration`
+* string `$name`
+* bool `$staticResource = false`
 
 #### Return type : `bool`
 
@@ -65,8 +65,8 @@ Gets the configuration from a file in the resources' folder.
 ### `__construct()`
 #### Parameters
 
-* `string $filename`
-* `bool $isStatic = false`
+* string `$filename`
+* bool `$isStatic = false`
 
 <hr>
 

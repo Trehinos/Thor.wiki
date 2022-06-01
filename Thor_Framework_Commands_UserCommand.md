@@ -1,6 +1,6 @@
 # UserCommand `final class`
 
-> **Extends** : [Command](Thor\Cli\Command)  
+> **Extends** : [Command](Thor_Cli_Command)  
 > **Namespace** : `Thor\Framework\Commands\UserCommand`
 
 This Command contains user management Thor-Api commands :
@@ -23,9 +23,9 @@ This Command contains user management Thor-Api commands :
 ### `__construct()`
 #### Parameters
 
-* `string $command`
-* `array $args`
-* `Thor\Cli\CliKernel $kernel`
+* string `$command`
+* array `$args`
+* Thor\Cli\CliKernel `$kernel`
 
 <hr>
 
@@ -42,7 +42,7 @@ Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEA
 ### `guardPid()`
 #### Parameters
 
-* `?string $pid`
+* ?string `$pid`
 
 <hr>
 

@@ -47,7 +47,7 @@
 ### `format()`
 #### Parameters
 
-* `string $key`
+* string `$key`
 
 #### Return type : `string`
 
@@ -56,17 +56,17 @@
 ### `setReplace()`
 #### Parameters
 
-* `array $replaces`
-* `string $key`
-* `mixed $value`
+* array `$replaces`
+* string `$key`
+* mixed `$value`
 
 <hr>
 
 ### `matches()`
 #### Parameters
 
-* `string $key`
-* `string $str`
+* string `$key`
+* string `$str`
 
 #### Return type : `bool`
 

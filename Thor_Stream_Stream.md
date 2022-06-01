@@ -17,22 +17,22 @@ Provides an object-oriented style for stream operations.
 ## Public methods
 
 * [__construct](#__construct)()
-* [eof](#eof)()
-* [read](#read)()
-* [isReadable](#isReadable)()
-* [getMetadata](#getMetadata)()
-* [write](#write)()
-* [isWritable](#isWritable)()
-* [rewind](#rewind)()
-* [seek](#seek)()
-* [isSeekable](#isSeekable)()
+* [eof](#eof)() : Returns true if the stream is at the end of the stream...
+* [read](#read)() : Read data from the stream...
+* [isReadable](#isReadable)() : Returns whether or not the stream is readable...
+* [getMetadata](#getMetadata)() : Get stream metadata as an associative array or retrieve a specific key...
+* [write](#write)() : Write data to the stream...
+* [isWritable](#isWritable)() : Returns whether or not the stream is writable...
+* [rewind](#rewind)() : Seek to the beginning of the stream...
+* [seek](#seek)() : Seek to a position in the stream...
+* [isSeekable](#isSeekable)() : Returns whether or not the stream is seekable...
 * [__destruct](#__destruct)()
-* [close](#close)()
-* [detach](#detach)()
-* [__toString](#__toString)()
-* [getContents](#getContents)()
-* [getSize](#getSize)()
-* [tell](#tell)()
+* [close](#close)() : Closes the stream and any underlying resources...
+* [detach](#detach)() : Separates any underlying resources from the stream...
+* [__toString](#__toString)() : Reads all data from the stream into a string, from the beginning to end...
+* [getContents](#getContents)() : ...
+* [getSize](#getSize)() : Get the size of the stream if known...
+* [tell](#tell)() : ...
 
 ## Static methods
 
@@ -41,8 +41,8 @@ Copy the content of the Stream into the returned string.
 
 #### Parameters
 
-* `Thor\Stream\StreamInterface $stream`
-* `int $maxLen = -1`
+* Thor\Stream\StreamInterface `$stream`
+* int `$maxLen = -1`
 
 #### Return type : `string`
 
@@ -53,10 +53,10 @@ Copy a Stream into another Stream.
 
 #### Parameters
 
-* `Thor\Stream\StreamInterface $source`
-* `Thor\Stream\StreamInterface $dest`
-* `int $maxLen = -1`
-* `int $bufferSize = 8192`
+* Thor\Stream\StreamInterface `$source`
+* Thor\Stream\StreamInterface `$dest`
+* int `$maxLen = -1`
+* int `$bufferSize = 8192`
 
 <hr>
 
@@ -65,7 +65,7 @@ Creates a new Stream object from resource.
 
 #### Parameters
 
-* ` $resource`
+*  `$resource`
 
 #### Return type : `self`
 
@@ -76,7 +76,7 @@ Creates a new readable Stream on `php://temp` with specified data.
 
 #### Parameters
 
-* `string $data`
+* string `$data`
 
 #### Return type : `self`
 
@@ -87,8 +87,8 @@ Opens a file and returns the corresponding Stream.
 
 #### Parameters
 
-* `string $filename`
-* `string $mode`
+* string `$filename`
+* string `$mode`
 
 #### Return type : `self`
 
@@ -101,8 +101,8 @@ This is a utility function.
 
 #### Parameters
 
-* `string $filename`
-* `string $mode`
+* string `$filename`
+* string `$mode`
 
 <hr>
 
@@ -112,65 +112,89 @@ This is a utility function.
 ### `__construct()`
 #### Parameters
 
-* ` $stream`
-* `array $options = []`
+*  `$stream`
+* array `$options = []`
 
 <hr>
 
 ### `eof()`
+Returns true if the stream is at the end of the stream.
+
 #### Return type : `bool`
 
 <hr>
 
 ### `read()`
+Read data from the stream.
+
 #### Parameters
 
-* `int $length`
+* int `$length`
 
 #### Return type : `string`
 
 <hr>
 
 ### `isReadable()`
+Returns whether or not the stream is readable.
+
 #### Return type : `bool`
 
 <hr>
 
 ### `getMetadata()`
+Get stream metadata as an associative array or retrieve a specific key.
+
+The keys returned are identical to the keys returned from PHP's
+stream_get_meta_data() function.
+
 #### Parameters
 
-* `?string $key = null`
+* ?string `$key = null`
 
 #### Return type : `mixed`
 
 <hr>
 
 ### `write()`
+Write data to the stream.
+
 #### Parameters
 
-* `string $string`
+* string `$string`
 
 #### Return type : `int`
 
 <hr>
 
 ### `isWritable()`
+Returns whether or not the stream is writable.
+
 #### Return type : `bool`
 
 <hr>
 
 ### `rewind()`
+Seek to the beginning of the stream.
+
+If the stream is not seekable, this method will raise an exception;
+otherwise, it will perform a seek(0).
+
 <hr>
 
 ### `seek()`
+Seek to a position in the stream.
+
 #### Parameters
 
-* `int $offset`
-* `int $whence = 0`
+* int `$offset`
+* int `$whence = 0`
 
 <hr>
 
 ### `isSeekable()`
+Returns whether or not the stream is seekable.
+
 #### Return type : `bool`
 
 <hr>
@@ -179,27 +203,49 @@ This is a utility function.
 <hr>
 
 ### `close()`
+Closes the stream and any underlying resources.
+
 <hr>
 
 ### `detach()`
+Separates any underlying resources from the stream.
+
+After the stream has been detached, the stream is in an unusable state.
+
 <hr>
 
 ### `__toString()`
+Reads all data from the stream into a string, from the beginning to end.
+
+This method MUST attempt to seek to the beginning of the stream before
+reading data and read the stream until the end is reached.
+
+Warning: This could attempt to load a large amount of data into memory.
+
+This method MUST NOT raise an exception in order to conform with PHP's
+string casting operations.
+
 #### Return type : `string`
 
 <hr>
 
 ### `getContents()`
+Returns the remaining contents in a string
+
 #### Return type : `string`
 
 <hr>
 
 ### `getSize()`
+Get the size of the stream if known.
+
 #### Return type : `?int`
 
 <hr>
 
 ### `tell()`
+Returns the current position of the file read/write pointer
+
 #### Return type : `int`
 
 <hr>

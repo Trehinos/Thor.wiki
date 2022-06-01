@@ -1,6 +1,6 @@
 # AbstractField `abstract class`
 
-> **Extends** : [Node](Thor\Web\Node)  
+> **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FieldInterface](Thor_Web_Form_Field_FieldInterface)  
 > **Namespace** : `Thor\Web\Form\Field\AbstractField`
 
@@ -16,12 +16,12 @@
 ### `__construct()`
 #### Parameters
 
-* `string $type`
-* `string $name`
-* `?string $value = null`
-* `bool $readOnly = false`
-* `bool $required = false`
-* `?string $htmlClass = null`
+* string `$type`
+* string `$name`
+* ?string `$value = null`
+* bool `$readOnly = false`
+* bool `$required = false`
+* ?string `$htmlClass = null`
 
 <hr>
 
@@ -38,7 +38,7 @@
 ### `setValue()`
 #### Parameters
 
-* `mixed $value`
+* mixed `$value`
 
 <hr>
 

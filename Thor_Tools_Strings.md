@@ -20,9 +20,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Parameters
 
-* `string $stringToSplit`
-* `string $delimiter`
-* `string $head`
+* string `$stringToSplit`
+* string `$delimiter`
+* string `$head`
 
 #### Return type : `string`
 
@@ -31,9 +31,9 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 ### `interpolate()`
 #### Parameters
 
-* `string $string`
-* `array $context = []`
-* `Thor\Tools\PlaceholderFormat $placeholder = (...)`
+* string `$string`
+* array `$context = []`
+* Thor\Tools\PlaceholderFormat `$placeholder = (...)`
 
 #### Return type : `string`
 
@@ -45,8 +45,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Parameters
 
-* `string $prefix`
-* `?string $str`
+* string `$prefix`
+* ?string `$str`
 
 #### Return type : `string`
 
@@ -58,8 +58,8 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 #### Parameters
 
-* `?string $str`
-* `string $suffix`
+* ?string `$str`
+* string `$suffix`
 
 #### Return type : `string`
 

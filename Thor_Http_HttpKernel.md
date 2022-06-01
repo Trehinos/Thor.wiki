@@ -44,7 +44,7 @@ This static function returns a new HttpKernel with specified configuration.
 
 #### Parameters
 
-* `Thor\Configuration\Configuration $config`
+* Thor\Configuration\Configuration `$config`
 
 #### Return type : `static`
 
@@ -56,7 +56,7 @@ This static function returns a new HttpKernel with specified configuration.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Http\Server\HttpServer $server`
+* Thor\Http\Server\HttpServer `$server`
 
 <hr>
 
@@ -73,7 +73,7 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $serverRequest`
+* Thor\Http\Request\ServerRequestInterface `$serverRequest`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -85,7 +85,7 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 ### `alterResponse()`
 #### Parameters
 
-* `Thor\Http\Response\ResponseInterface $response`
+* Thor\Http\Response\ResponseInterface `$response`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -94,7 +94,7 @@ Makes the HttpServer handle the ServerRequestInterface and returns its ResponseI
 ### `alterRequest()`
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `Thor\Http\Request\ServerRequestInterface`
 

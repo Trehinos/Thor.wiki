@@ -13,8 +13,8 @@
 ### `__construct()`
 #### Parameters
 
-* `Thor\Structures\Collection\Collection $pdoArray`
-* `?Thor\Tools\Spreadsheet\Builder $builder = null`
+* Thor\Structures\Collection\Collection `$pdoArray`
+* ?Thor\Tools\Spreadsheet\Builder `$builder = null`
 
 <hr>
 
@@ -26,7 +26,7 @@
 ### `build()`
 #### Parameters
 
-* `int $options = 0`
+* int `$options = 0`
 
 <hr>
 

@@ -64,7 +64,7 @@ changed request target.
 
 #### Parameters
 
-* `string $requestTarget`
+* string `$requestTarget`
 
 #### Return type : `static`
 
@@ -90,7 +90,7 @@ changed request method.
 
 #### Parameters
 
-* `Thor\Http\Request\HttpMethod $method`
+* Thor\Http\Request\HttpMethod `$method`
 
 #### Return type : `static`
 
@@ -132,8 +132,8 @@ new UriInterface instance.
 
 #### Parameters
 
-* `thor\Http\UriInterface $uri`
-* `bool $preserveHost = false`
+* thor\Http\UriInterface `$uri`
+* bool `$preserveHost = false`
 
 #### Return type : `static`
 

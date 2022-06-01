@@ -17,7 +17,7 @@
 ### `push()`
 #### Parameters
 
-* `mixed $value = ""`
+* mixed `$value = ""`
 
 #### Return type : `int`
 

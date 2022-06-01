@@ -1,6 +1,6 @@
 # MultiAjax `class`
 
-> **Extends** : [WebController](Thor\Web\WebController)  
+> **Extends** : [WebController](Thor_Web_WebController)  
 > **Namespace** : `Thor\Web\MultiAjax`
 
 ## Public properties
@@ -21,7 +21,7 @@
 ### `__construct()`
 #### Parameters
 
-* `Thor\Web\WebServer $webServer`
+* Thor\Web\WebServer `$webServer`
 
 <hr>
 
@@ -31,8 +31,8 @@
 ### `ajaxResponse()`
 #### Parameters
 
-* `array $data = []`
-* `Thor\Http\Response\HttpStatus $status = (...)`
+* array `$data = []`
+* Thor\Http\Response\HttpStatus `$status = (...)`
 
 #### Return type : `Thor\Http\Response\Response`
 

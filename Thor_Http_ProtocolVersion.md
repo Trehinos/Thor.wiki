@@ -33,7 +33,7 @@ This enumeration contains different valid versions of the HTTP protocol.
 ### `from()`
 #### Parameters
 
-* `string|int $value`
+* string|int `$value`
 
 #### Return type : `static`
 
@@ -42,7 +42,7 @@ This enumeration contains different valid versions of the HTTP protocol.
 ### `tryFrom()`
 #### Parameters
 
-* `string|int $value`
+* string|int `$value`
 
 #### Return type : `?static`
 

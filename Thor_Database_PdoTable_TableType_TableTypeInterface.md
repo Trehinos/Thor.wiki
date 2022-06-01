@@ -24,7 +24,7 @@
 ### `toPhpValue()`
 #### Parameters
 
-* `mixed $sqlValue`
+* mixed `$sqlValue`
 
 #### Return type : `mixed`
 
@@ -33,7 +33,7 @@
 ### `toSqlValue()`
 #### Parameters
 
-* `mixed $phpValue`
+* mixed `$phpValue`
 
 #### Return type : `mixed`
 

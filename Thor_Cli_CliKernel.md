@@ -17,7 +17,7 @@ It is made to run the command defined in `thor/res/static/commands.yml` and spec
 
 * [executeBackgroundProgram](#executeBackgroundProgram)() : Run the terminal command specified in the background...
 * [isWindows](#isWindows)() : Returns true if PHP is run by q Windows system, false otherwise...
-* [create](#create)()
+* [create](#create)() : This function return a new KernelInterface with default configuration...
 * [guardCli](#guardCli)() : This function exit the program if PHP is not run from Cli context...
 * [createFromConfiguration](#createFromConfiguration)() : Construct a CliKernel with database and commands configuration...
 * [executeCommand](#executeCommand)() : Run the Thor command specified in a terminal with its specified arguments v...
@@ -40,8 +40,8 @@ An output file can be specified to catch echoes.
 
 #### Parameters
 
-* `string $cmd`
-* `?string $outputFile = null`
+* string `$cmd`
+* ?string `$outputFile = null`
 
 <hr>
 
@@ -53,6 +53,9 @@ Returns true if PHP is run by q Windows system, false otherwise.
 <hr>
 
 ### `create()`
+This function return a new KernelInterface with default configuration.
+It SHOULD load a configuration file and use it to instantiate the Kernel.
+
 #### Return type : `static`
 
 <hr>
@@ -67,7 +70,7 @@ Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
-* `Thor\Configuration\Configuration $config`
+* Thor\Configuration\Configuration `$config`
 
 #### Return type : `static`
 
@@ -78,8 +81,8 @@ Run the Thor command specified in a terminal with its specified arguments values
 
 #### Parameters
 
-* `string $commandName`
-* `array $args = []`
+* string `$commandName`
+* array `$args = []`
 
 <hr>
 
@@ -88,7 +91,7 @@ Run the terminal command specified in a terminal.
 
 #### Parameters
 
-* `string $cmd`
+* string `$cmd`
 
 <hr>
 
@@ -105,7 +108,7 @@ Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
-* `Thor\Configuration\Configuration $configuration`
+* Thor\Configuration\Configuration `$configuration`
 
 <hr>
 
@@ -119,9 +122,9 @@ This method prints a command description in a terminal.
 
 #### Parameters
 
-* `string $command`
-* `string $description`
-* `array $args = []`
+* string `$command`
+* string `$description`
+* array `$args = []`
 
 #### Return type : `self`
 
@@ -132,8 +135,8 @@ This method prints a command usage in a terminal.
 
 #### Parameters
 
-* `string $command`
-* `array $args = []`
+* string `$command`
+* array `$args = []`
 
 #### Return type : `self`
 

@@ -89,8 +89,8 @@ Seek to a position in the stream.
 
 #### Parameters
 
-* `int $offset`
-* `int $whence = 0`
+* int `$offset`
+* int `$whence = 0`
 
 <hr>
 
@@ -114,7 +114,7 @@ Write data to the stream.
 
 #### Parameters
 
-* `string $string`
+* string `$string`
 
 #### Return type : `int`
 
@@ -132,7 +132,7 @@ Read data from the stream.
 
 #### Parameters
 
-* `int $length`
+* int `$length`
 
 #### Return type : `string`
 
@@ -153,7 +153,7 @@ stream_get_meta_data() function.
 
 #### Parameters
 
-* `?string $key = null`
+* ?string `$key = null`
 
 #### Return type : `mixed`
 

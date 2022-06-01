@@ -1,6 +1,6 @@
 # StringType `class`
 
-> **Extends** : [BaseType](Thor\Database\PdoTable\TableType\BaseType)  
+> **Extends** : [BaseType](Thor_Database_PdoTable_TableType_BaseType)  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
 > **Namespace** : `Thor\Database\PdoTable\TableType\StringType`
 
@@ -19,15 +19,15 @@
 ### `__construct()`
 #### Parameters
 
-* `int $size = 255`
-* `string $sqlType = "VARCHAR"`
+* int `$size = 255`
+* string `$sqlType = "VARCHAR"`
 
 <hr>
 
 ### `toPhpValue()`
 #### Parameters
 
-* `mixed $sqlValue`
+* mixed `$sqlValue`
 
 #### Return type : `string`
 
@@ -36,7 +36,7 @@
 ### `toSqlValue()`
 #### Parameters
 
-* `mixed $phpValue`
+* mixed `$phpValue`
 
 #### Return type : `string`
 

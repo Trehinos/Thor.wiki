@@ -14,7 +14,7 @@
 ### `__construct()`
 #### Parameters
 
-* `mixed $value = null`
+* mixed `$value = null`
 
 <hr>
 
@@ -26,8 +26,8 @@
 ### `then()`
 #### Parameters
 
-* `?callable $onFulfillment = null`
-* `?callable $onRejection = null`
+* ?callable `$onFulfillment = null`
+* ?callable `$onRejection = null`
 
 #### Return type : `static`
 
@@ -36,7 +36,7 @@
 ### `wait()`
 #### Parameters
 
-* `bool $unwrap = true`
+* bool `$unwrap = true`
 
 <hr>
 

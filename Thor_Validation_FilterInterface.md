@@ -15,7 +15,7 @@ Returns the value if the data passes the filter or `false` if the filter fails.
 
 #### Parameters
 
-* `mixed $value`
+* mixed `$value`
 
 #### Return type : `mixed`
 

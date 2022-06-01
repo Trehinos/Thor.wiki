@@ -1,6 +1,6 @@
 # CommandsConfiguration `final class`
 
-> **Extends** : [ConfigurationFromFile](Thor\Configuration\ConfigurationFromFile)  
+> **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : [Countable](Countable), [Serializable](Serializable), [ArrayAccess](ArrayAccess), [Traversable](Traversable), [IteratorAggregate](IteratorAggregate)  
 > **Namespace** : `Thor\Framework\Configurations\CommandsConfiguration`
 

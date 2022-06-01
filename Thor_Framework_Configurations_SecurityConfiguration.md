@@ -1,6 +1,6 @@
 # SecurityConfiguration `final class`
 
-> **Extends** : [ConfigurationFromFile](Thor\Configuration\ConfigurationFromFile)  
+> **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : [Countable](Countable), [Serializable](Serializable), [ArrayAccess](ArrayAccess), [Traversable](Traversable), [IteratorAggregate](IteratorAggregate)  
 > **Namespace** : `Thor\Framework\Configurations\SecurityConfiguration`
 
@@ -35,7 +35,7 @@
 ### `getSecurityFromFactory()`
 #### Parameters
 
-* `Thor\Http\Server\HttpServer $server`
+* Thor\Http\Server\HttpServer `$server`
 
 #### Return type : `?Thor\Security\SecurityInterface`
 

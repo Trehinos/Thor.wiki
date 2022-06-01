@@ -195,7 +195,7 @@ An empty scheme is equivalent to removing the scheme.
 
 #### Parameters
 
-* `string $scheme`
+* string `$scheme`
 
 #### Return type : `static`
 
@@ -213,8 +213,8 @@ information.
 
 #### Parameters
 
-* `string $user`
-* `?string $password = null`
+* string `$user`
+* ?string `$password = null`
 
 #### Return type : `static`
 
@@ -230,7 +230,7 @@ An empty host value is equivalent to removing the host.
 
 #### Parameters
 
-* `string $host`
+* string `$host`
 
 #### Return type : `static`
 
@@ -250,7 +250,7 @@ information.
 
 #### Parameters
 
-* `?int $port`
+* ?int `$port`
 
 #### Return type : `static`
 
@@ -276,7 +276,7 @@ Implementations ensure the correct encoding as outlined in getPath().
 
 #### Parameters
 
-* `string $path`
+* string `$path`
 
 #### Return type : `static`
 
@@ -290,7 +290,7 @@ an instance that contains the specified query string.
 
 #### Parameters
 
-* `array $queryArguments`
+* array `$queryArguments`
 
 #### Return type : `static`
 
@@ -309,7 +309,7 @@ An empty fragment value is equivalent to removing the fragment.
 
 #### Parameters
 
-* `string $fragment`
+* string `$fragment`
 
 #### Return type : `static`
 

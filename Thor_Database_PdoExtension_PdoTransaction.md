@@ -1,6 +1,6 @@
 # PdoTransaction `final class`
 
-> **Extends** : [PdoRequester](Thor\Database\PdoExtension\PdoRequester)  
+> **Extends** : [PdoRequester](Thor_Database_PdoExtension_PdoRequester)  
 > **Namespace** : `Thor\Database\PdoExtension\PdoTransaction`
 
 A PdoRequester with transactions. The queries are only executed at this object destruction or when
@@ -23,8 +23,8 @@ The DBMS MUST be compatible with transactions.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Database\PdoExtension\PdoHandler $handler`
-* `bool $autoTransaction = true`
+* Thor\Database\PdoExtension\PdoHandler `$handler`
+* bool `$autoTransaction = true`
 
 <hr>
 

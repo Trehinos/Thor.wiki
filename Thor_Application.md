@@ -32,7 +32,7 @@ Creates the application with given configuration.
 
 #### Parameters
 
-* `Thor\Configuration\Configuration $config`
+* Thor\Configuration\Configuration `$config`
 
 #### Return type : `static`
 
@@ -43,8 +43,8 @@ Sets the static logger level.
 
 #### Parameters
 
-* `Thor\Debug\LogLevel $logLevel`
-* `string $logPath`
+* Thor\Debug\LogLevel `$logLevel`
+* string `$logPath`
 
 <hr>
 
@@ -53,7 +53,7 @@ Gets the kernel corresponding the $thor_kernel string.
 
 #### Parameters
 
-* `?string $thor_kernel = null`
+* ?string `$thor_kernel = null`
 
 #### Return type : `?Thor\KernelInterface`
 
@@ -65,7 +65,7 @@ Gets the kernel corresponding the $thor_kernel string.
 ### `__construct()`
 #### Parameters
 
-* `?Thor\KernelInterface $kernel = null`
+* ?Thor\KernelInterface `$kernel = null`
 
 <hr>
 

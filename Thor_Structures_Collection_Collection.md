@@ -87,8 +87,8 @@
 ### `combine()`
 #### Parameters
 
-* `self $keys`
-* `self $values`
+* self `$keys`
+* self `$values`
 
 #### Return type : `static`
 
@@ -97,8 +97,8 @@
 ### `fillKeys()`
 #### Parameters
 
-* `self $keys`
-* `mixed $value`
+* self `$keys`
+* mixed `$value`
 
 #### Return type : `static`
 
@@ -107,9 +107,9 @@
 ### `fill()`
 #### Parameters
 
-* `int $start = 0`
-* `int $count = 1`
-* `mixed $value = ""`
+* int `$start = 0`
+* int `$count = 1`
+* mixed `$value = ""`
 
 #### Return type : `static`
 
@@ -118,9 +118,9 @@
 ### `range()`
 #### Parameters
 
-* `string|int|float $start`
-* `string|int|float $end`
-* `int|float $step = 1`
+* string|int|float `$start`
+* string|int|float `$end`
+* int|float `$step = 1`
 
 #### Return type : `static`
 
@@ -132,7 +132,7 @@
 ### `__construct()`
 #### Parameters
 
-* `array $data = []`
+* array `$data = []`
 
 <hr>
 
@@ -147,7 +147,7 @@
 ### `__unserialize()`
 #### Parameters
 
-* `array $data`
+* array `$data`
 
 <hr>
 
@@ -159,7 +159,7 @@
 ### `offsetExists()`
 #### Parameters
 
-* `mixed $offset`
+* mixed `$offset`
 
 #### Return type : `bool`
 
@@ -168,7 +168,7 @@
 ### `offsetGet()`
 #### Parameters
 
-* `mixed $offset`
+* mixed `$offset`
 
 #### Return type : `mixed`
 
@@ -177,22 +177,22 @@
 ### `offsetSet()`
 #### Parameters
 
-* `mixed $offset`
-* `mixed $value`
+* mixed `$offset`
+* mixed `$value`
 
 <hr>
 
 ### `offsetUnset()`
 #### Parameters
 
-* `mixed $offset`
+* mixed `$offset`
 
 <hr>
 
 ### `count()`
 #### Parameters
 
-* `bool $recursive = false`
+* bool `$recursive = false`
 
 #### Return type : `int`
 
@@ -222,7 +222,7 @@
 ### `changeKeyCase()`
 #### Parameters
 
-* `Thor\Structures\Collection\KeyCase $case`
+* Thor\Structures\Collection\KeyCase `$case`
 
 #### Return type : `static`
 
@@ -231,8 +231,8 @@
 ### `chunk()`
 #### Parameters
 
-* `int $length`
-* `bool $preserveKeys = false`
+* int `$length`
+* bool `$preserveKeys = false`
 
 #### Return type : `static`
 
@@ -241,8 +241,8 @@
 ### `column()`
 #### Parameters
 
-* `string|int|null $columnKey`
-* `string|int|null $indexKey = null`
+* string|int|null `$columnKey`
+* string|int|null `$indexKey = null`
 
 #### Return type : `static`
 
@@ -256,8 +256,8 @@
 ### `filter()`
 #### Parameters
 
-* `?callable $filterFunction = null`
-* `Thor\Structures\Collection\FilterMode $mode = (...)`
+* ?callable `$filterFunction = null`
+* Thor\Structures\Collection\FilterMode `$mode = (...)`
 
 #### Return type : `static`
 
@@ -271,8 +271,8 @@
 ### `keys()`
 #### Parameters
 
-* `mixed $searchValue = null`
-* `bool $strict = false`
+* mixed `$searchValue = null`
+* bool `$strict = false`
 
 #### Return type : `static`
 
@@ -281,8 +281,8 @@
 ### `map()`
 #### Parameters
 
-* `?callable $function`
-* `self $arrays = ""`
+* ?callable `$function`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -291,7 +291,7 @@
 ### `merge()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -300,7 +300,7 @@
 ### `mergeRecursive()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -309,8 +309,8 @@
 ### `pad()`
 #### Parameters
 
-* `int $length`
-* `mixed $value`
+* int `$length`
+* mixed `$value`
 
 #### Return type : `static`
 
@@ -319,7 +319,7 @@
 ### `replace()`
 #### Parameters
 
-* `self $replacements = ""`
+* self `$replacements = ""`
 
 #### Return type : `static`
 
@@ -328,7 +328,7 @@
 ### `replaceRecursive()`
 #### Parameters
 
-* `self $replacements = ""`
+* self `$replacements = ""`
 
 #### Return type : `static`
 
@@ -337,7 +337,7 @@
 ### `reverse()`
 #### Parameters
 
-* `bool $preserveKeys = false`
+* bool `$preserveKeys = false`
 
 #### Return type : `static`
 
@@ -346,9 +346,9 @@
 ### `slice()`
 #### Parameters
 
-* `int $offset`
-* `?int $length = null`
-* `bool $preserveKeys = false`
+* int `$offset`
+* ?int `$length = null`
+* bool `$preserveKeys = false`
 
 #### Return type : `static`
 
@@ -357,9 +357,9 @@
 ### `splice()`
 #### Parameters
 
-* `int $offset`
-* `?int $length = null`
-* `self $replacement = (...)`
+* int `$offset`
+* ?int `$length = null`
+* self `$replacement = (...)`
 
 #### Return type : `static`
 
@@ -368,7 +368,7 @@
 ### `unique()`
 #### Parameters
 
-* `Thor\Structures\Collection\UniqueSortFlag $sortFlag = (...)`
+* Thor\Structures\Collection\UniqueSortFlag `$sortFlag = (...)`
 
 #### Return type : `static`
 
@@ -382,7 +382,7 @@
 ### `diff()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -391,8 +391,8 @@
 ### `uDiff()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -401,7 +401,7 @@
 ### `diffAssoc()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -410,8 +410,8 @@
 ### `diffUAssoc()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -420,8 +420,8 @@
 ### `uDiffAssoc()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -430,9 +430,9 @@
 ### `uDiffUAssoc()`
 #### Parameters
 
-* `callable $compareKey`
-* `callable $compareValue`
-* `self $arrays = ""`
+* callable `$compareKey`
+* callable `$compareValue`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -441,7 +441,7 @@
 ### `diffKey()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -450,8 +450,8 @@
 ### `diffUKey()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -460,7 +460,7 @@
 ### `intersect()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -469,8 +469,8 @@
 ### `uIntersect()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -479,7 +479,7 @@
 ### `intersectAssoc()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -488,8 +488,8 @@
 ### `uIntersectAssoc()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -498,7 +498,7 @@
 ### `intersectKey()`
 #### Parameters
 
-* `self $arrays = ""`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -507,8 +507,8 @@
 ### `intersectUAssoc()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -517,9 +517,9 @@
 ### `uIntersectUAssoc()`
 #### Parameters
 
-* `callable $compareKey`
-* `callable $compareValue`
-* `self $arrays = ""`
+* callable `$compareKey`
+* callable `$compareValue`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -528,8 +528,8 @@
 ### `intersectUKey()`
 #### Parameters
 
-* `callable $compare`
-* `self $arrays = ""`
+* callable `$compare`
+* self `$arrays = ""`
 
 #### Return type : `static`
 
@@ -538,7 +538,7 @@
 ### `rand()`
 #### Parameters
 
-* `int $num = 1`
+* int `$num = 1`
 
 #### Return type : `static|string|int`
 
@@ -547,8 +547,8 @@
 ### `search()`
 #### Parameters
 
-* `mixed $needle`
-* `bool $strict = false`
+* mixed `$needle`
+* bool `$strict = false`
 
 #### Return type : `string|int|false`
 
@@ -562,7 +562,7 @@
 ### `keyExists()`
 #### Parameters
 
-* `string|int $key`
+* string|int `$key`
 
 #### Return type : `bool`
 
@@ -591,8 +591,8 @@
 ### `reduce()`
 #### Parameters
 
-* `callable $callback`
-* `mixed $initial = null`
+* callable `$callback`
+* mixed `$initial = null`
 
 #### Return type : `mixed`
 
@@ -601,8 +601,8 @@
 ### `in()`
 #### Parameters
 
-* `mixed $needle`
-* `bool $strict = false`
+* mixed `$needle`
+* bool `$strict = false`
 
 #### Return type : `bool`
 
@@ -611,8 +611,8 @@
 ### `multiSort()`
 #### Parameters
 
-* `Thor\Structures\Collection\SortOrder $sortOrder = (...)`
-* `Thor\Structures\Collection\SortFlag $sortFlag = (...)`
+* Thor\Structures\Collection\SortOrder `$sortOrder = (...)`
+* Thor\Structures\Collection\SortFlag `$sortFlag = (...)`
 
 <hr>
 
@@ -624,7 +624,7 @@
 ### `push()`
 #### Parameters
 
-* `mixed $values = ""`
+* mixed `$values = ""`
 
 #### Return type : `int`
 
@@ -638,7 +638,7 @@
 ### `unshift()`
 #### Parameters
 
-* `mixed $values = ""`
+* mixed `$values = ""`
 
 #### Return type : `int`
 
@@ -647,8 +647,8 @@
 ### `walk()`
 #### Parameters
 
-* `callable $callback`
-* `mixed $arg = null`
+* callable `$callback`
+* mixed `$arg = null`
 
 #### Return type : `bool`
 
@@ -662,9 +662,9 @@
 ### `sort()`
 #### Parameters
 
-* `Thor\Structures\Collection\SortOrder $order = (...)`
-* `Thor\Structures\Collection\SortFlag $flag = (...)`
-* `bool $preserveKeys = false`
+* Thor\Structures\Collection\SortOrder `$order = (...)`
+* Thor\Structures\Collection\SortFlag `$flag = (...)`
+* bool `$preserveKeys = false`
 
 #### Return type : `bool`
 
@@ -673,8 +673,8 @@
 ### `kSort()`
 #### Parameters
 
-* `Thor\Structures\Collection\SortOrder $order = (...)`
-* `Thor\Structures\Collection\SortFlag $flag = (...)`
+* Thor\Structures\Collection\SortOrder `$order = (...)`
+* Thor\Structures\Collection\SortFlag `$flag = (...)`
 
 #### Return type : `bool`
 
@@ -683,7 +683,7 @@
 ### `natSort()`
 #### Parameters
 
-* `bool $caseInsensitive = false`
+* bool `$caseInsensitive = false`
 
 #### Return type : `bool`
 
@@ -692,9 +692,9 @@
 ### `uSort()`
 #### Parameters
 
-* `callable $compare`
-* `bool $sortKeys = false`
-* `bool $preserveKeys = false`
+* callable `$compare`
+* bool `$sortKeys = false`
+* bool `$preserveKeys = false`
 
 #### Return type : `bool`
 

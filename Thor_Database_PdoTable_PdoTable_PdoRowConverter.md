@@ -25,9 +25,9 @@ Converts :
 ### `fromJson()`
 #### Parameters
 
-* `string $className`
-* `string $json`
-* `mixed $constructorArguments = ""`
+* string `$className`
+* string `$json`
+* mixed `$constructorArguments = ""`
 
 #### Return type : `self`
 
@@ -36,9 +36,9 @@ Converts :
 ### `fromArray()`
 #### Parameters
 
-* `string $className`
-* `array $data`
-* `mixed $constructorArguments = ""`
+* string `$className`
+* array `$data`
+* mixed `$constructorArguments = ""`
 
 #### Return type : `self`
 
@@ -50,7 +50,7 @@ Converts :
 ### `__construct()`
 #### Parameters
 
-* `Thor\Database\PdoTable\PdoTable\PdoRowInterface $pdoRow`
+* Thor\Database\PdoTable\PdoTable\PdoRowInterface `$pdoRow`
 
 <hr>
 

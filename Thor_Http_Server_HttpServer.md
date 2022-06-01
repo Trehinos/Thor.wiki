@@ -9,7 +9,7 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 
 * [__construct](#__construct)()
 * [getRequest](#getRequest)() : Gets the served request...
-* [handle](#handle)()
+* [handle](#handle)() : Handles a request and produces a response...
 * [getRouter](#getRouter)() : Gets the router of this server...
 * [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's Pd...
 * [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection...
@@ -30,10 +30,10 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Http\Routing\Router $router`
-* `?Thor\Security\SecurityInterface $security`
-* `Thor\Database\PdoExtension\PdoCollection $pdoCollection`
-* `Thor\Configuration\Configuration $language`
+* Thor\Http\Routing\Router `$router`
+* ?Thor\Security\SecurityInterface `$security`
+* Thor\Database\PdoExtension\PdoCollection `$pdoCollection`
+* Thor\Configuration\Configuration `$language`
 
 <hr>
 
@@ -45,9 +45,13 @@ Gets the served request.
 <hr>
 
 ### `handle()`
+Handles a request and produces a response.
+
+May call other collaborating code to generate the response.
+
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -67,7 +71,7 @@ If no PdoHandler is found, returns `null`.
 
 #### Parameters
 
-* `string $name = "default"`
+* string `$name = "default"`
 
 #### Return type : `?Thor\Database\PdoExtension\PdoRequester`
 
@@ -80,7 +84,7 @@ If no PdoHandler is found, returns `null`.
 
 #### Parameters
 
-* `string $name = "default"`
+* string `$name = "default"`
 
 #### Return type : `?Thor\Database\PdoExtension\PdoHandler`
 
@@ -98,7 +102,7 @@ Sets the security context of the server.
 
 #### Parameters
 
-* `?Thor\Security\SecurityInterface $security`
+* ?Thor\Security\SecurityInterface `$security`
 
 <hr>
 
@@ -121,10 +125,10 @@ Returns a redirect Response depending on the routeName.
 
 #### Parameters
 
-* `string $routeName`
-* `array $params = []`
-* `array $query = []`
-* `Thor\Http\Response\HttpStatus $status = (...)`
+* string `$routeName`
+* array `$params = []`
+* array `$query = []`
+* Thor\Http\Response\HttpStatus `$status = (...)`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -135,8 +139,8 @@ Returns a redirect Response to the specified Uri.
 
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `Thor\Http\Response\HttpStatus $status = (...)`
+* Thor\Http\UriInterface `$uri`
+* Thor\Http\Response\HttpStatus `$status = (...)`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -147,9 +151,9 @@ Generates an Uri from the routeName.
 
 #### Parameters
 
-* `string $routeName`
-* `array $params = []`
-* `array $query = []`
+* string `$routeName`
+* array `$params = []`
+* array `$query = []`
 
 #### Return type : `Thor\Http\UriInterface`
 
@@ -169,7 +173,7 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `Thor\Http\Routing\Route|false|null`
 

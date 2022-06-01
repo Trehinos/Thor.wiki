@@ -21,16 +21,16 @@ This class hold an array of routes which can match a Request.
 ### `__construct()`
 #### Parameters
 
-* `array $routes`
+* array `$routes`
 
 <hr>
 
 ### `getUrl()`
 #### Parameters
 
-* `string $routeName`
-* `array $params = []`
-* `array $queryArguments = []`
+* string `$routeName`
+* array `$params = []`
+* array `$queryArguments = []`
 
 #### Return type : `Thor\Http\UriInterface`
 
@@ -41,7 +41,7 @@ Gets a route from its name.
 
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `?Thor\Http\Routing\Route`
 
@@ -58,8 +58,8 @@ In this case, `$router->errorRoute` stays null.
 
 #### Parameters
 
-* `Thor\Http\Request\RequestInterface $request`
-* `string $prefix = ""`
+* Thor\Http\Request\RequestInterface `$request`
+* string `$prefix = ""`
 
 #### Return type : `Thor\Http\Routing\Route|false|null`
 

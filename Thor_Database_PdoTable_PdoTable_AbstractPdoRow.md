@@ -1,6 +1,6 @@
 # AbstractPdoRow `abstract class`
 
-> **Extends** : [BasePdoRow](Thor\Database\PdoTable\PdoTable\BasePdoRow)  
+> **Extends** : [BasePdoRow](Thor_Database_PdoTable_PdoTable_BasePdoRow)  
 > **Implements** : [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface), [HasPublicId](Thor_Database_PdoTable_HasPublicId)  
 > **Namespace** : `Thor\Database\PdoTable\PdoTable\AbstractPdoRow`
 
@@ -17,8 +17,8 @@ Merges BasePdoRow and HasPublicId.
 ### `__construct()`
 #### Parameters
 
-* `?string $public_id = null`
-* `array $primaries = []`
+* ?string `$public_id = null`
+* array `$primaries = []`
 
 <hr>
 

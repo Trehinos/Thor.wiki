@@ -1,6 +1,6 @@
 # TextNode `final class`
 
-> **Extends** : [Node](Thor\Web\Node)  
+> **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 > **Namespace** : `Thor\Web\TextNode`
 
@@ -20,8 +20,8 @@
 ### `__construct()`
 #### Parameters
 
-* `string $data`
-* `?Thor\Web\Node $parent = null`
+* string `$data`
+* ?Thor\Web\Node `$parent = null`
 
 <hr>
 
@@ -38,29 +38,29 @@
 ### `addChild()`
 #### Parameters
 
-* `Thor\Web\Node $node`
+* Thor\Web\Node `$node`
 
 <hr>
 
 ### `setAttribute()`
 #### Parameters
 
-* `string $name`
-* `string|bool|null $value`
+* string `$name`
+* string|bool|null `$value`
 
 <hr>
 
 ### `setName()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 <hr>
 
 ### `setData()`
 #### Parameters
 
-* `mixed $data`
+* mixed `$data`
 
 <hr>
 

@@ -22,22 +22,22 @@ Thor firewall.
 * [redirect](#redirect)() : True if the Request will cause a redirection...
 * [pathIsExcluded](#pathIsExcluded)() : True if the Request is excluded with its path...
 * [routeIsExcluded](#routeIsExcluded)() : True if the matched route of the router is in this firewall's excluded rout...
-* [handle](#handle)()
+* [handle](#handle)() : Handles a request and produces a response...
 
 ## Public methods
 
 ### `__construct()`
 #### Parameters
 
-* `Thor\Security\SecurityInterface $security`
-* `Thor\Http\Routing\Router $router`
-* `string $pattern = "/"`
-* `?string $redirect = null`
-* `?string $loginRoute = null`
-* `?string $logoutRoute = null`
-* `?string $checkRoute = null`
-* `array $excludedRoutes = []`
-* `array $excludedPaths = []`
+* Thor\Security\SecurityInterface `$security`
+* Thor\Http\Routing\Router `$router`
+* string `$pattern = "/"`
+* ?string `$redirect = null`
+* ?string `$loginRoute = null`
+* ?string `$logoutRoute = null`
+* ?string `$checkRoute = null`
+* array `$excludedRoutes = []`
+* array `$excludedPaths = []`
 
 <hr>
 
@@ -46,7 +46,7 @@ True if the Request will cause a redirection.
 
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `bool`
 
@@ -57,7 +57,7 @@ True if the Request is excluded with its path.
 
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `bool`
 
@@ -71,9 +71,13 @@ True if the matched route of the router is in this firewall's excluded routes.
 <hr>
 
 ### `handle()`
+Handles a request and produces a response.
+
+May call other collaborating code to generate the response.
+
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 

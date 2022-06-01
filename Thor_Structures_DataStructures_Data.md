@@ -1,6 +1,6 @@
 # Data `class`
 
-> **Extends** : [Collection](Thor\Structures\Collection\Collection)  
+> **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : [ArrayAccess](ArrayAccess), [Iterator](Iterator), [Countable](Countable), [Traversable](Traversable), [ListInterface](Thor_Structures_DataStructures_ListInterface), [Stack](Thor_Structures_DataStructures_Stack), [Iterator](Thor_Structures_DataStructures_Iterator), [Queue](Thor_Structures_DataStructures_Queue)  
 > **Namespace** : `Thor\Structures\DataStructures\Data`
 
@@ -44,8 +44,8 @@
 ### `queue()`
 #### Parameters
 
-* `mixed $value`
-* `string|int|null $key = null`
+* mixed `$value`
+* string|int|null `$key = null`
 
 <hr>
 

@@ -15,7 +15,7 @@ Returns true if the value is valid for this Validator.
 
 #### Parameters
 
-* `mixed $value`
+* mixed `$value`
 
 #### Return type : `bool`
 

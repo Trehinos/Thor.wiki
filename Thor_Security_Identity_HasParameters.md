@@ -13,15 +13,15 @@
 ### `setParameter()`
 #### Parameters
 
-* `string $key`
-* `mixed $value`
+* string `$key`
+* mixed `$value`
 
 <hr>
 
 ### `getParameter()`
 #### Parameters
 
-* `string $key`
+* string `$key`
 
 #### Return type : `mixed`
 

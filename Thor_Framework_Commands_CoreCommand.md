@@ -1,6 +1,6 @@
 # CoreCommand `final class`
 
-> **Extends** : [Command](Thor\Cli\Command)  
+> **Extends** : [Command](Thor_Cli_Command)  
 > **Namespace** : `Thor\Framework\Commands\CoreCommand`
 
 This Command class Contains main commands of Thor-Api commands :
@@ -27,9 +27,9 @@ This Command class Contains main commands of Thor-Api commands :
 ### `__construct()`
 #### Parameters
 
-* `string $command`
-* `array $args`
-* `Thor\Cli\CliKernel $kernel`
+* string `$command`
+* array `$args`
+* Thor\Cli\CliKernel `$kernel`
 
 <hr>
 

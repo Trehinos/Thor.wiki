@@ -19,7 +19,7 @@ The implementation is responsible on how the $config array is used.
 
 #### Parameters
 
-* `Thor\Configuration\Configuration $config`
+* Thor\Configuration\Configuration `$config`
 
 #### Return type : `static`
 

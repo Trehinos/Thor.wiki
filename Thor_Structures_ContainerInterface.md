@@ -27,7 +27,7 @@ If another item with the same name is already in the container, it is replaced b
 
 #### Parameters
 
-* `Thor\Structures\ItemInterface $child`
+* Thor\Structures\ItemInterface `$child`
 
 #### Return type : `static`
 
@@ -40,7 +40,7 @@ If no item matches the specified key, this method returns null.
 
 #### Parameters
 
-* `string $key`
+* string `$key`
 
 #### Return type : `?Thor\Structures\ItemInterface`
 
@@ -53,7 +53,7 @@ Returns true if the item was successfully removed, or false otherwise.
 
 #### Parameters
 
-* `string $key`
+* string `$key`
 
 #### Return type : `bool`
 
@@ -64,7 +64,7 @@ Returns true if an item matches the specified key.
 
 #### Parameters
 
-* `string $key`
+* string `$key`
 
 #### Return type : `bool`
 
@@ -81,8 +81,8 @@ This function returns the list of $operation results.
 
 #### Parameters
 
-* `callable $operation`
-* `?array $keys = null`
+* callable `$operation`
+* ?array `$keys = null`
 
 #### Return type : `array`
 
@@ -93,8 +93,8 @@ Copy the content of this Container into the specified Container.
 
 #### Parameters
 
-* `Thor\Structures\ContainerInterface $container`
-* `?array $keys = null`
+* Thor\Structures\ContainerInterface `$container`
+* ?array `$keys = null`
 
 #### Return type : `static`
 

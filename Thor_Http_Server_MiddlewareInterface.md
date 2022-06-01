@@ -23,8 +23,8 @@ request handler to do so.
 
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
-* `Thor\Http\Server\RequestHandlerInterface $handler`
+* Thor\Http\Request\ServerRequestInterface `$request`
+* Thor\Http\Server\RequestHandlerInterface `$handler`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 

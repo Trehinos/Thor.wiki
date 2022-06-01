@@ -39,14 +39,14 @@
 ### `setFields()`
 #### Parameters
 
-* `array $data`
+* array `$data`
 
 <hr>
 
 ### `setData()`
 #### Parameters
 
-* `mixed $data`
+* mixed `$data`
 
 <hr>
 
@@ -58,7 +58,7 @@
 ### `getField()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `?Thor\Web\Form\Field\FieldInterface`
 

@@ -20,9 +20,9 @@ to specify the corresponding table name, primary keys and auto-increment.
 ### `__construct()`
 #### Parameters
 
-* `?string $tableName = null`
-* `array $primary = []`
-* `?string $auto = null`
+* ?string `$tableName = null`
+* array `$primary = []`
+* ?string `$auto = null`
 
 <hr>
 

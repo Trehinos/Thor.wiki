@@ -1,6 +1,6 @@
 # CachedAsset `class`
 
-> **Extends** : [MergedAsset](Thor\Web\Assets\MergedAsset)  
+> **Extends** : [MergedAsset](Thor_Web_Assets_MergedAsset)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [AssetInterface](Thor_Web_Assets_AssetInterface)  
 > **Namespace** : `Thor\Web\Assets\CachedAsset`
 
@@ -24,13 +24,13 @@
 ### `__construct()`
 #### Parameters
 
-* `Thor\Web\Assets\AssetType $type`
-* `string $filename`
-* `Thor\Http\Uri $uri`
-* `array $fileList = []`
-* `DateInterval|int|null $ttl = null`
-* `string $cacheHostPath = ""`
-* `string $cacheFilePath = ""`
+* Thor\Web\Assets\AssetType `$type`
+* string `$filename`
+* Thor\Http\Uri `$uri`
+* array `$fileList = []`
+* DateInterval|int|null `$ttl = null`
+* string `$cacheHostPath = ""`
+* string `$cacheFilePath = ""`
 
 <hr>
 

@@ -1,6 +1,6 @@
 # WebController `abstract class`
 
-> **Extends** : [HttpController](Thor\Http\HttpController)  
+> **Extends** : [HttpController](Thor_Http_HttpController)  
 > **Namespace** : `Thor\Web\WebController`
 
 Base controller for web context.
@@ -15,7 +15,7 @@ Base controller for web context.
 * [__construct](#__construct)()
 * [hasMessages](#hasMessages)()
 * [error](#error)()
-* [getServer](#getServer)()
+* [getServer](#getServer)() : Gets the server which has executed this Controller...
 * [addMessage](#addMessage)()
 * [getMessages](#getMessages)()
 * [twigResponse](#twigResponse)() : Returns a Response with twig rendering...
@@ -25,7 +25,7 @@ Base controller for web context.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Web\WebServer $webServer`
+* Thor\Web\WebServer `$webServer`
 
 <hr>
 
@@ -37,12 +37,14 @@ Base controller for web context.
 ### `error()`
 #### Parameters
 
-* `string $languageKey`
-* `string $hint = ""`
+* string `$languageKey`
+* string `$hint = ""`
 
 <hr>
 
 ### `getServer()`
+Gets the server which has executed this Controller.
+
 #### Return type : `Thor\Web\WebServer`
 
 <hr>
@@ -50,10 +52,10 @@ Base controller for web context.
 ### `addMessage()`
 #### Parameters
 
-* `string $message`
-* `string $title = ""`
-* `string $type = "info"`
-* `string $muted = ""`
+* string `$message`
+* string `$title = ""`
+* string `$type = "info"`
+* string `$muted = ""`
 
 <hr>
 
@@ -67,11 +69,11 @@ Returns a Response with twig rendering.
 
 #### Parameters
 
-* `string $fileName`
-* `array $params = []`
-* `Thor\Http\Response\HttpStatus $status = (...)`
-* `array $headers = []`
-* `bool $retrieveMessages = false`
+* string `$fileName`
+* array `$params = []`
+* Thor\Http\Response\HttpStatus `$status = (...)`
+* array `$headers = []`
+* bool `$retrieveMessages = false`
 
 #### Return type : `Thor\Http\Response\Response`
 

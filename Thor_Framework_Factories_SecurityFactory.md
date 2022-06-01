@@ -14,8 +14,8 @@ A factory to create the security context and firewalls from configuration.
 ### `produceSecurity()`
 #### Parameters
 
-* `Thor\Http\Server\HttpServer $server`
-* `Thor\Framework\Configurations\SecurityConfiguration $config`
+* Thor\Http\Server\HttpServer `$server`
+* Thor\Framework\Configurations\SecurityConfiguration `$config`
 
 #### Return type : `?Thor\Security\SecurityInterface`
 
@@ -24,9 +24,9 @@ A factory to create the security context and firewalls from configuration.
 ### `produceFirewall()`
 #### Parameters
 
-* `Thor\Security\SecurityInterface $security`
-* `Thor\Http\Routing\Router $router`
-* `Thor\Configuration\Configuration $firewallConfig`
+* Thor\Security\SecurityInterface `$security`
+* Thor\Http\Routing\Router `$router`
+* Thor\Configuration\Configuration `$firewallConfig`
 
 #### Return type : `Thor\Security\Firewall`
 

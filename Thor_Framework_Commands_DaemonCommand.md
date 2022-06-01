@@ -1,6 +1,6 @@
 # DaemonCommand `final class`
 
-> **Extends** : [Command](Thor\Cli\Command)  
+> **Extends** : [Command](Thor_Cli_Command)  
 > **Namespace** : `Thor\Framework\Commands\DaemonCommand`
 
 This Command contains all daemons related Thor-Api commands :
@@ -25,9 +25,9 @@ This Command contains all daemons related Thor-Api commands :
 ### `__construct()`
 #### Parameters
 
-* `string $command`
-* `array $args`
-* `Thor\Cli\CliKernel $kernel`
+* string `$command`
+* array `$args`
+* Thor\Cli\CliKernel `$kernel`
 
 <hr>
 

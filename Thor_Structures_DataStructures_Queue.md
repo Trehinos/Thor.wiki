@@ -17,7 +17,7 @@
 ### `queue()`
 #### Parameters
 
-* `mixed $value`
+* mixed `$value`
 
 <hr>
 

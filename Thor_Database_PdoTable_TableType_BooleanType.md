@@ -1,6 +1,6 @@
 # BooleanType `class`
 
-> **Extends** : [BaseType](Thor\Database\PdoTable\TableType\BaseType)  
+> **Extends** : [BaseType](Thor_Database_PdoTable_TableType_BaseType)  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
 > **Namespace** : `Thor\Database\PdoTable\TableType\BooleanType`
 
@@ -15,16 +15,16 @@
 ### `__construct()`
 #### Parameters
 
-* `string $sqlType = "INTEGER(1)"`
-* `string $sqlTrue = "1"`
-* `string $sqlFalse = "0"`
+* string `$sqlType = "INTEGER(1)"`
+* string `$sqlTrue = "1"`
+* string `$sqlFalse = "0"`
 
 <hr>
 
 ### `toPhpValue()`
 #### Parameters
 
-* `mixed $sqlValue`
+* mixed `$sqlValue`
 
 #### Return type : `bool`
 
@@ -33,7 +33,7 @@
 ### `toSqlValue()`
 #### Parameters
 
-* `mixed $phpValue`
+* mixed `$phpValue`
 
 #### Return type : `string`
 

@@ -1,6 +1,6 @@
 # Form `abstract class`
 
-> **Extends** : [Node](Thor\Web\Node)  
+> **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FormInterface](Thor_Web_Form_FormInterface)  
 > **Namespace** : `Thor\Web\Form\Form`
 
@@ -21,8 +21,8 @@
 ### `__construct()`
 #### Parameters
 
-* `string $action`
-* `Thor\Http\Request\HttpMethod $method = (...)`
+* string `$action`
+* Thor\Http\Request\HttpMethod `$method = (...)`
 
 <hr>
 
@@ -44,7 +44,7 @@
 ### `getFieldValue()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `mixed`
 
@@ -53,21 +53,21 @@
 ### `setFieldsData()`
 #### Parameters
 
-* `array $data`
+* array `$data`
 
 <hr>
 
 ### `setFields()`
 #### Parameters
 
-* `array $data`
+* array `$data`
 
 <hr>
 
 ### `getField()`
 #### Parameters
 
-* `string $name`
+* string `$name`
 
 #### Return type : `?Thor\Web\Form\Field\FieldInterface`
 

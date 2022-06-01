@@ -1,6 +1,6 @@
 # HttpSecurity `class`
 
-> **Extends** : [Security](Thor\Security\Security)  
+> **Extends** : [Security](Thor_Security_Security)  
 > **Implements** : [SecurityInterface](Thor_Security_SecurityInterface)  
 > **Namespace** : `Thor\Framework\Security\HttpSecurity`
 
@@ -16,15 +16,15 @@ Default HTTP security context.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Database\PdoExtension\PdoRequester $requester`
-* `array $firewalls = []`
+* Thor\Database\PdoExtension\PdoRequester `$requester`
+* array `$firewalls = []`
 
 <hr>
 
 ### `protect()`
 #### Parameters
 
-* `Thor\Http\Request\ServerRequestInterface $request`
+* Thor\Http\Request\ServerRequestInterface `$request`
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
 

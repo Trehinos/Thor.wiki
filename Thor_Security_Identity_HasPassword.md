@@ -23,7 +23,7 @@ If hasPassword() === false, this method MUST return true.
 
 #### Parameters
 
-* `string $clearPassword`
+* string `$clearPassword`
 
 #### Return type : `bool`
 

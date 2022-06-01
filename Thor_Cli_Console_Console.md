@@ -6,9 +6,9 @@ A class to control Cli output.
 
 ## Class constants
 
-* `COLOR_START` = [
-* `COLOR_END` = m
-* `CLEAR` = [H[J
+* `COLOR_START` = '['
+* `COLOR_END` = 'm'
+* `CLEAR` = '[H[J'
 
 ## Public methods
 
@@ -37,7 +37,7 @@ Changes Foreground and Background colors.
 
 #### Parameters
 
-* `Thor\Cli\Console\Mode $mode = (...)`
+* Thor\Cli\Console\Mode `$mode = (...)`
 
 #### Return type : `self`
 
@@ -53,8 +53,8 @@ Change Foreground color.
 
 #### Parameters
 
-* `Thor\Cli\Console\Color $color = (...)`
-* `?Thor\Cli\Console\Mode $mode = null`
+* Thor\Cli\Console\Color `$color = (...)`
+* ?Thor\Cli\Console\Mode `$mode = null`
 
 #### Return type : `self`
 
@@ -65,8 +65,8 @@ Change Foreground color.
 
 #### Parameters
 
-* `Thor\Cli\Console\Color $fc = (...)`
-* `?Thor\Cli\Console\Mode $mode = null`
+* Thor\Cli\Console\Color `$fc = (...)`
+* ?Thor\Cli\Console\Mode `$mode = null`
 
 #### Return type : `self`
 
@@ -77,8 +77,8 @@ Change Background color.
 
 #### Parameters
 
-* `Thor\Cli\Console\Color $bc = (...)`
-* `?Thor\Cli\Console\Mode $mode = null`
+* Thor\Cli\Console\Color `$bc = (...)`
+* ?Thor\Cli\Console\Mode `$mode = null`
 
 #### Return type : `self`
 
@@ -96,7 +96,7 @@ Print a text on the screen.
 
 #### Parameters
 
-* `string $text`
+* string `$text`
 
 #### Return type : `self`
 
@@ -107,9 +107,9 @@ Print a text on the screen.
 
 #### Parameters
 
-* `string $text`
-* `int $minSize`
-* `int $direction = 1`
+* string `$text`
+* int `$minSize`
+* int `$direction = 1`
 
 #### Return type : `self`
 
@@ -120,7 +120,7 @@ Print a text on the screen. And locate the cursor at the beginning of the same l
 
 #### Parameters
 
-* `string $text`
+* string `$text`
 
 #### Return type : `self`
 
@@ -131,7 +131,7 @@ Print a text on the screen. Then, print a new line.
 
 #### Parameters
 
-* `string $text = ""`
+* string `$text = ""`
 
 #### Return type : `self`
 
@@ -142,7 +142,7 @@ Write all the texts with specified modes/colors.
 
 #### Parameters
 
-* `Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string $elements = ""`
+* Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string `$elements = ""`
 
 #### Return type : `self`
 

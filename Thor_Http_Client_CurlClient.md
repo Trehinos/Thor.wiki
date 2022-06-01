@@ -28,7 +28,7 @@ Transforms a ['Header' => value] array to an array :
 
 #### Parameters
 
-* `array $headers`
+* array `$headers`
 
 #### Return type : `array`
 
@@ -45,7 +45,7 @@ Sends the specified request and returns the server's response.
 
 #### Parameters
 
-* `Thor\Http\Request\RequestInterface $request`
+* Thor\Http\Request\RequestInterface `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -63,7 +63,7 @@ Prepares a request to be sent with `execute()`.
 
 #### Parameters
 
-* `Thor\Http\Request\RequestInterface $request`
+* Thor\Http\Request\RequestInterface `$request`
 
 #### Return type : `self`
 

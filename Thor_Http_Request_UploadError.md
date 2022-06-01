@@ -40,7 +40,7 @@ This enumeration lists all possible file upload errors.
 ### `from()`
 #### Parameters
 
-* `string|int $value`
+* string|int `$value`
 
 #### Return type : `static`
 
@@ -49,7 +49,7 @@ This enumeration lists all possible file upload errors.
 ### `tryFrom()`
 #### Parameters
 
-* `string|int $value`
+* string|int `$value`
 
 #### Return type : `?static`
 

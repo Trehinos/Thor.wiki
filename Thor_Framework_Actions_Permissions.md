@@ -1,6 +1,6 @@
 # Permissions `final class`
 
-> **Extends** : [WebController](Thor\Web\WebController)  
+> **Extends** : [WebController](Thor_Web_WebController)  
 > **Namespace** : `Thor\Framework\Actions\Permissions`
 
 User permissions view and action and list WebController.
@@ -22,7 +22,7 @@ User permissions view and action and list WebController.
 ### `__construct()`
 #### Parameters
 
-* `Thor\Web\WebServer $webServer`
+* Thor\Web\WebServer `$webServer`
 
 <hr>
 

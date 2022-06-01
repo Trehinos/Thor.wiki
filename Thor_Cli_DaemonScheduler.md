@@ -34,7 +34,7 @@ Creates the DaemonScheduler with the specified configuration.
 
 #### Parameters
 
-* `Thor\Configuration\Configuration $config`
+* Thor\Configuration\Configuration `$config`
 
 #### Return type : `static`
 
@@ -46,7 +46,7 @@ Creates the DaemonScheduler with the specified configuration.
 ### `__construct()`
 #### Parameters
 
-* `array $daemons`
+* array `$daemons`
 
 <hr>
 
@@ -62,8 +62,8 @@ Executes the specified daemon.
 
 #### Parameters
 
-* `?Thor\Cli\Daemon $daemon`
-* `bool $force = false`
+* ?Thor\Cli\Daemon `$daemon`
+* bool `$force = false`
 
 #### Return type : `bool`
 
@@ -79,7 +79,7 @@ Gets daemons of this DaemonScheduler.
 ### `getDaemon()`
 #### Parameters
 
-* `string $daemonName`
+* string `$daemonName`
 
 #### Return type : `?Thor\Cli\Daemon`
 

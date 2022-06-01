@@ -17,7 +17,7 @@ If no identity is found from the specified identifier, this method MUST return n
 
 #### Parameters
 
-* `string $identifier`
+* string `$identifier`
 
 #### Return type : `?Thor\Security\Identity\IdentityInterface`
 

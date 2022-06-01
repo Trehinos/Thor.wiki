@@ -23,8 +23,8 @@
 ### `get()`
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `array $headers = []`
+* Thor\Http\UriInterface `$uri`
+* array `$headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
 
@@ -35,11 +35,11 @@ Performs a Request::create() with some default headers
 
 #### Parameters
 
-* `Thor\Http\Request\HttpMethod $method`
-* `Thor\Http\UriInterface $uri`
-* `string $data = ""`
-* `array $headers = []`
-* `string $contentType = "text/plain"`
+* Thor\Http\Request\HttpMethod `$method`
+* Thor\Http\UriInterface `$uri`
+* string `$data = ""`
+* array `$headers = []`
+* string `$contentType = "text/plain"`
 
 #### Return type : `Thor\Http\Request\Request`
 
@@ -48,8 +48,8 @@ Performs a Request::create() with some default headers
 ### `head()`
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `array $headers = []`
+* Thor\Http\UriInterface `$uri`
+* array `$headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
 
@@ -58,9 +58,9 @@ Performs a Request::create() with some default headers
 ### `post()`
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `array $data`
-* `array $headers = []`
+* Thor\Http\UriInterface `$uri`
+* array `$data`
+* array `$headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
 
@@ -69,10 +69,10 @@ Performs a Request::create() with some default headers
 ### `formPost()`
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `array $data`
-* `array $headers = []`
-* `?string $boundary = null`
+* Thor\Http\UriInterface `$uri`
+* array `$data`
+* array `$headers = []`
+* ?string `$boundary = null`
 
 #### Return type : `Thor\Http\Request\Request`
 
@@ -81,9 +81,9 @@ Performs a Request::create() with some default headers
 ### `multipart()`
 #### Parameters
 
-* `array $data`
-* `string $boundary`
-* `string $contentDisposition = "form-data"`
+* array `$data`
+* string `$boundary`
+* string `$contentDisposition = "form-data"`
 
 #### Return type : `string`
 
@@ -92,9 +92,9 @@ Performs a Request::create() with some default headers
 ### `jsonPost()`
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `array $data`
-* `array $headers = []`
+* Thor\Http\UriInterface `$uri`
+* array `$data`
+* array `$headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
 
@@ -103,9 +103,9 @@ Performs a Request::create() with some default headers
 ### `put()`
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `array $data`
-* `array $headers = []`
+* Thor\Http\UriInterface `$uri`
+* array `$data`
+* array `$headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
 
@@ -114,9 +114,9 @@ Performs a Request::create() with some default headers
 ### `jsonPut()`
 #### Parameters
 
-* `Thor\Http\UriInterface $uri`
-* `array $data`
-* `array $headers = []`
+* Thor\Http\UriInterface `$uri`
+* array `$data`
+* array `$headers = []`
 
 #### Return type : `Thor\Http\Request\Request`
 

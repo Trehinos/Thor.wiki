@@ -65,7 +65,7 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 ### `__construct()`
 #### Parameters
 
-* `?int $id = null`
+* ?int `$id = null`
 
 <hr>
 
@@ -81,8 +81,8 @@ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrim
 
 #### Parameters
 
-* `array $pdoArray`
-* `bool $fromDb = false`
+* array `$pdoArray`
+* bool `$fromDb = false`
 
 <hr>
 
@@ -114,7 +114,7 @@ Sets primary key(s).
 
 #### Parameters
 
-* `array $primary`
+* array `$primary`
 
 <hr>
 
