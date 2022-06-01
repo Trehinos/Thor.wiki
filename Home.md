@@ -14,7 +14,7 @@
   
 ## Thor libraries
 
-[Classes documentation](documentation)
+- [Classes documentation](documentation)
 
 - [Database](Database)
   - [Database configuration](Database#database-configuration)
