@@ -1,8 +1,8 @@
 # PdoRowException `class`
 
 > **FQN** : `Thor\Database\PdoTable\PdoTable\PdoRowException`  
-> **Extends** : [RuntimeException](RuntimeException)  
-> **Implements** : [Stringable](Stringable), [Throwable](Throwable)  
+> **Extends** : `RuntimeException`  
+> **Implements** : `Stringable`, `Throwable`  
 
 This class describes a RuntimeException thrown by the Thor's PdoTable module.
 

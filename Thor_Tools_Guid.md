@@ -1,7 +1,7 @@
 # Guid `final class`
 
 > **FQN** : `Thor\Tools\Guid`  
-> **Implements** : [Stringable](Stringable)  
+> **Implements** : `Stringable`  
 
 ## Static methods
 

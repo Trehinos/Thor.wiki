@@ -1,7 +1,7 @@
 # AssetType `enum`
 
 > **FQN** : `Thor\Web\Assets\AssetType`  
-> **Implements** : [UnitEnum](UnitEnum)  
+> **Implements** : `UnitEnum`  
 
 ## Cases
 

@@ -1,7 +1,7 @@
 # KeyCase `enum`
 
 > **FQN** : `Thor\Structures\Collection\KeyCase`  
-> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Implements** : `UnitEnum`, `BackedEnum`  
 
 ## Cases
 

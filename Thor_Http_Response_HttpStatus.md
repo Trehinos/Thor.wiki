@@ -1,7 +1,7 @@
 # HttpStatus `enum`
 
 > **FQN** : `Thor\Http\Response\HttpStatus`  
-> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Implements** : `UnitEnum`, `BackedEnum`  
 
 Defines an HTTP status code.
 

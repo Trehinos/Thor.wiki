@@ -1,7 +1,7 @@
 # NetworkExceptionInterface `interface`
 
 > **FQN** : `Thor\Http\Client\NetworkExceptionInterface`  
-> **Implements** : [ClientExceptionInterface](Thor_Http_Client_ClientExceptionInterface), [Stringable](Stringable), [Throwable](Throwable)  
+> **Implements** : [ClientExceptionInterface](Thor_Http_Client_ClientExceptionInterface), `Stringable`, `Throwable`  
 
 Thrown when the request cannot be completed because of network issues.
 

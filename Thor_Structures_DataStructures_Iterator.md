@@ -1,7 +1,7 @@
 # Iterator `interface`
 
 > **FQN** : `Thor\Structures\DataStructures\Iterator`  
-> **Implements** : [Iterator](Iterator), [Traversable](Traversable)  
+> **Implements** : `Iterator`, `Traversable`  
 
 ## Public methods
 

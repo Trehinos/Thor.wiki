@@ -1,7 +1,7 @@
 # UploadError `enum`
 
 > **FQN** : `Thor\Http\Request\UploadError`  
-> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Implements** : `UnitEnum`, `BackedEnum`  
 
 This enumeration lists all possible file upload errors.
 

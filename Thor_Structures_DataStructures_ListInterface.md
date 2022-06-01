@@ -1,7 +1,7 @@
 # ListInterface `interface`
 
 > **FQN** : `Thor\Structures\DataStructures\ListInterface`  
-> **Implements** : [Queue](Thor_Structures_DataStructures_Queue), [Iterator](Thor_Structures_DataStructures_Iterator), [Stack](Thor_Structures_DataStructures_Stack), [Traversable](Traversable), [Iterator](Iterator)  
+> **Implements** : [Queue](Thor_Structures_DataStructures_Queue), [Iterator](Thor_Structures_DataStructures_Iterator), [Stack](Thor_Structures_DataStructures_Stack), `Traversable`, `Iterator`  
 
 ## Public methods
 

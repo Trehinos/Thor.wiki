@@ -1,7 +1,7 @@
 # PlaceholderFormat `enum`
 
 > **FQN** : `Thor\Tools\PlaceholderFormat`  
-> **Implements** : [UnitEnum](UnitEnum)  
+> **Implements** : `UnitEnum`  
 
 * `SIGIL` : "Your name is $name."
 

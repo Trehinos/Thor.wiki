@@ -1,7 +1,7 @@
 # Env `enum`
 
 > **FQN** : `Thor\Env`  
-> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Implements** : `UnitEnum`, `BackedEnum`  
 
 Defines all valid Thor environments.
 
