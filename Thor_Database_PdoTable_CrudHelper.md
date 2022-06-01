@@ -111,7 +111,7 @@ Returns `null` if the row has not been found.
 #### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
-* `array|string|null` `$columns = null`
+* `array`|`string`|`null` `$columns = null`
 
 #### Return type : `?array`
 

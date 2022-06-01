@@ -36,7 +36,7 @@ Decodes the specified JSON string to a scalar or an array.
 
 * `string` `$json`
 
-#### Return type : `array|string|int|float|bool|null`
+#### Return type : `array`|`string`|`int`|`float`|`bool`|`null`
 
 <hr>
 
@@ -57,7 +57,7 @@ Decodes the specified JSON string to a scalar or an array.
 ### `getData()`
 Get data as a decoded JSON (it can be any scalar or array).
 
-#### Return type : `array|string|int|float|bool|null`
+#### Return type : `array`|`string`|`int`|`float`|`bool`|`null`
 
 <hr>
 

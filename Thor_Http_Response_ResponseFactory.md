@@ -211,7 +211,7 @@ Always redirect to a GET request.
 * `DateTimeInterface` `$date = (...)`
 * `string` `$cacheControl = "no-cache"`
 * `?DateInterval` `$expires = null`
-* `array|string` `$vary = "*"`
+* `array`|`string` `$vary = "*"`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -300,7 +300,7 @@ Used to signal to a client that the request method is not valid for this resourc
 
 #### Parameters
 
-* `array|string` `$allow`
+* `array`|`string` `$allow`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 
@@ -348,7 +348,7 @@ Indicates that the server is not ready to respond. The response MUST contain a R
 
 #### Parameters
 
-* `DateTimeInterface|int` `$retryAfter`
+* `DateTimeInterface`|`int` `$retryAfter`
 
 #### Return type : [Response](Thor_Http_Response_Response)
 

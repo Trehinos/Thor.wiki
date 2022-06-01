@@ -25,14 +25,14 @@ This class provides methods to execute DQL statements from a PdoAttributesReader
 ### `createTable()`
 Create the table in the database.
 
-#### Return type : `string|bool`
+#### Return type : `string`|`bool`
 
 <hr>
 
 ### `dropTable()`
 Drop the table in the database.
 
-#### Return type : `string|bool`
+#### Return type : `string`|`bool`
 
 <hr>
 

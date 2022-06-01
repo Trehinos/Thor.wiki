@@ -61,7 +61,7 @@ Returns **minimum** LogLevel according to Env :
 ### `from()`
 #### Parameters
 
-* `string|int` `$value`
+* `string`|`int` `$value`
 
 #### Return type : `static`
 
@@ -70,7 +70,7 @@ Returns **minimum** LogLevel according to Env :
 ### `tryFrom()`
 #### Parameters
 
-* `string|int` `$value`
+* `string`|`int` `$value`
 
 #### Return type : `?static`
 

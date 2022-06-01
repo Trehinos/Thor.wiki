@@ -26,7 +26,7 @@
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * `string` `$operation`
 * `array` `$queryParameters = []`
-* `array|string|null` `$data = null`
+* `array`|`string`|`null` `$data = null`
 * [Headers](Thor_Web_Headers) `$headers = (...)`
 * `bool` `$isJson = true`
 * `bool` `$isAuthenticated = false`

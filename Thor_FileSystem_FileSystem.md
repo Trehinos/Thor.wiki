@@ -164,7 +164,7 @@ Gets the file's permissions. If the file is not found, returns null. Returns fal
 
 * `string` `$name`
 
-#### Return type : `int|false|null`
+#### Return type : `int`|`false`|`null`
 
 <hr>
 

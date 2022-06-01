@@ -26,7 +26,7 @@ Returns the value if the data passes the filter or `false` if the filter fails.
 
 * `mixed` `$value`
 
-#### Return type : `array|string|null`
+#### Return type : `array`|`string`|`null`
 
 <hr>
 

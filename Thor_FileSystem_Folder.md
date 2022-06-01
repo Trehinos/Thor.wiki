@@ -21,7 +21,7 @@ Removes all elements in the corresponding $path and returns an array of all file
 #### Parameters
 
 * `string` `$path`
-* `string|false` `$mask = false`
+* `string`|`false` `$mask = false`
 * `bool` `$removeDirs = true`
 * `bool` `$removeFirst = true`
 * `?callable` `$removeCondition = null`

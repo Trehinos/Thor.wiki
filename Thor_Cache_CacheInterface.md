@@ -36,7 +36,7 @@ Persists data in the cache, uniquely referenced by a key with an optional expira
 
 * `string` `$key`
 * `mixed` `$value`
-* `DateInterval|int|null` `$ttl = null`
+* `DateInterval`|`int`|`null` `$ttl = null`
 
 #### Return type : `bool`
 
@@ -78,7 +78,7 @@ Persists a set of key => value pairs in the cache, with an optional TTL.
 #### Parameters
 
 * `iterable` `$values`
-* `DateInterval|int|null` `$ttl = null`
+* `DateInterval`|`int`|`null` `$ttl = null`
 
 #### Return type : `bool`
 

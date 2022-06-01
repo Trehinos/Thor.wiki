@@ -27,7 +27,7 @@
 #### Parameters
 
 * `string` `$name`
-* `string|bool|null` `$value`
+* `string`|`bool`|`null` `$value`
 
 <hr>
 

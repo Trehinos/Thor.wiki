@@ -25,7 +25,7 @@
 #### Parameters
 
 * `string` `$filename`
-* `callable|array` `$context = []`
+* `callable`|`array` `$context = []`
 * [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$format = (...)`
 
 #### Return type : `array`

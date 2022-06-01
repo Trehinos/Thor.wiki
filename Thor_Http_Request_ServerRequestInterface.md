@@ -183,7 +183,7 @@ the request body content; as parsing returns structured content, the
 potential types MUST be arrays or objects only. A null value indicates
 the absence of body content.
 
-#### Return type : `object|array|null`
+#### Return type : `object`|`array`|`null`
 
 <hr>
 
@@ -211,7 +211,7 @@ updated body parameters.
 
 #### Parameters
 
-* `object|array|null` `$data`
+* `object`|`array`|`null` `$data`
 
 #### Return type : `static`
 

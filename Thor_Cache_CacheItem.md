@@ -22,14 +22,14 @@ Constructs a new CacheItem.
 
 * `string` `$key`
 * `mixed` `$value`
-* `DateInterval|int|null` `$ttl = null`
+* `DateInterval`|`int`|`null` `$ttl = null`
 
 <hr>
 
 ### `expires()`
 Returns false if this item can't expire.
 
-#### Return type : `DateTimeImmutable|false`
+#### Return type : `DateTimeImmutable`|`false`
 
 <hr>
 

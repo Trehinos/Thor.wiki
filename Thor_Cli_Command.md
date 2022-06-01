@@ -53,7 +53,7 @@ Set an argument of this command.
 #### Parameters
 
 * `string` `$arg`
-* `string|bool` `$value = true`
+* `string`|`bool` `$value = true`
 
 <hr>
 
@@ -64,7 +64,7 @@ Get an argument of this command.
 
 * `string` `$arg`
 
-#### Return type : `string|bool|null`
+#### Return type : `string`|`bool`|`null`
 
 <hr>
 

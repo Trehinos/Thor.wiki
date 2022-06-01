@@ -62,9 +62,9 @@ Gets a query parameter from the request.
 #### Parameters
 
 * `string` `$name`
-* `array|string|null` `$default = null`
+* `array`|`string`|`null` `$default = null`
 
-#### Return type : `array|string|null`
+#### Return type : `array`|`string`|`null`
 
 <hr>
 
@@ -74,9 +74,9 @@ Gets a POST parameter from the request.
 #### Parameters
 
 * `string` `$name`
-* `array|string|null` `$default = null`
+* `array`|`string`|`null` `$default = null`
 
-#### Return type : `array|string|null`
+#### Return type : `array`|`string`|`null`
 
 <hr>
 
@@ -86,9 +86,9 @@ Gets a SERVER attribute from the request.
 #### Parameters
 
 * `string` `$name`
-* `array|string|null` `$default = null`
+* `array`|`string`|`null` `$default = null`
 
-#### Return type : `array|string|null`
+#### Return type : `array`|`string`|`null`
 
 <hr>
 
@@ -98,9 +98,9 @@ Gets a cookie value.
 #### Parameters
 
 * `string` `$name`
-* `array|string|null` `$default = null`
+* `array`|`string`|`null` `$default = null`
 
-#### Return type : `array|string|null`
+#### Return type : `array`|`string`|`null`
 
 <hr>
 
@@ -110,9 +110,9 @@ Gets a header from the request.
 #### Parameters
 
 * `string` `$name`
-* `array|string|null` `$default = null`
+* `array`|`string`|`null` `$default = null`
 
-#### Return type : `array|string|null`
+#### Return type : `array`|`string`|`null`
 
 <hr>
 

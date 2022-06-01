@@ -52,7 +52,7 @@ Creates an URI from the specified string.
 
 * `string` `$url`
 
-#### Return type : `self|false`
+#### Return type : `self`|`false`
 
 <hr>
 

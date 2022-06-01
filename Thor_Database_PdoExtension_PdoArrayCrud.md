@@ -74,7 +74,7 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 #### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
-* `array|string|null` `$columns = null`
+* `array`|`string`|`null` `$columns = null`
 
 #### Return type : `?array`
 

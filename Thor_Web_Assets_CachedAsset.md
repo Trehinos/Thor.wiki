@@ -28,7 +28,7 @@
 * `string` `$filename`
 * [Uri](Thor_Http_Uri) `$uri`
 * `array` `$fileList = []`
-* `DateInterval|int|null` `$ttl = null`
+* `DateInterval`|`int`|`null` `$ttl = null`
 * `string` `$cacheHostPath = ""`
 * `string` `$cacheFilePath = ""`
 

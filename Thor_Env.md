@@ -34,7 +34,7 @@ Production env...
 ### `from()`
 #### Parameters
 
-* `string|int` `$value`
+* `string`|`int` `$value`
 
 #### Return type : `static`
 
@@ -43,7 +43,7 @@ Production env...
 ### `tryFrom()`
 #### Parameters
 
-* `string|int` `$value`
+* `string`|`int` `$value`
 
 #### Return type : `?static`
 

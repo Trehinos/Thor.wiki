@@ -45,7 +45,7 @@ This enumeration lists all valid HTTP Methods as defined by RFC-7231.
 ### `from()`
 #### Parameters
 
-* `string|int` `$value`
+* `string`|`int` `$value`
 
 #### Return type : `static`
 
@@ -54,7 +54,7 @@ This enumeration lists all valid HTTP Methods as defined by RFC-7231.
 ### `tryFrom()`
 #### Parameters
 
-* `string|int` `$value`
+* `string`|`int` `$value`
 
 #### Return type : `?static`
 

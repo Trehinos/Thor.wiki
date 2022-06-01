@@ -141,7 +141,7 @@ new and/or updated header and value.
 #### Parameters
 
 * `string` `$name`
-* `array|string` `$value`
+* `array`|`string` `$value`
 
 #### Return type : `static`
 
@@ -161,7 +161,7 @@ new header and/or value.
 #### Parameters
 
 * `string` `$name`
-* `array|string` `$value`
+* `array`|`string` `$value`
 
 #### Return type : `static`
 

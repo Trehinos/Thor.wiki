@@ -118,9 +118,9 @@
 ### `range()`
 #### Parameters
 
-* `string|int|float` `$start`
-* `string|int|float` `$end`
-* `int|float` `$step = 1`
+* `string`|`int`|`float` `$start`
+* `string`|`int`|`float` `$end`
+* `int`|`float` `$step = 1`
 
 #### Return type : `static`
 
@@ -207,7 +207,7 @@
 <hr>
 
 ### `key()`
-#### Return type : `string|int`
+#### Return type : `string`|`int`
 
 <hr>
 
@@ -241,8 +241,8 @@
 ### `column()`
 #### Parameters
 
-* `string|int|null` `$columnKey`
-* `string|int|null` `$indexKey = null`
+* `string`|`int`|`null` `$columnKey`
+* `string`|`int`|`null` `$indexKey = null`
 
 #### Return type : `static`
 
@@ -540,7 +540,7 @@
 
 * `int` `$num = 1`
 
-#### Return type : `static|string|int`
+#### Return type : `static`|`string`|`int`
 
 <hr>
 
@@ -550,7 +550,7 @@
 * `mixed` `$needle`
 * `bool` `$strict = false`
 
-#### Return type : `string|int|false`
+#### Return type : `string`|`int`|`false`
 
 <hr>
 
@@ -562,29 +562,29 @@
 ### `keyExists()`
 #### Parameters
 
-* `string|int` `$key`
+* `string`|`int` `$key`
 
 #### Return type : `bool`
 
 <hr>
 
 ### `keyFirst()`
-#### Return type : `string|int|null`
+#### Return type : `string`|`int`|`null`
 
 <hr>
 
 ### `keyLast()`
-#### Return type : `string|int|null`
+#### Return type : `string`|`int`|`null`
 
 <hr>
 
 ### `product()`
-#### Return type : `int|float`
+#### Return type : `int`|`float`
 
 <hr>
 
 ### `sum()`
-#### Return type : `int|float`
+#### Return type : `int`|`float`
 
 <hr>
 

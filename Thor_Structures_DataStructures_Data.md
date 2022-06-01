@@ -45,7 +45,7 @@
 #### Parameters
 
 * `mixed` `$value`
-* `string|int|null` `$key = null`
+* `string`|`int`|`null` `$key = null`
 
 <hr>
 
