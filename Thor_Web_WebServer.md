@@ -60,7 +60,7 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : `Thor\Http\Routing\Route|false|null`
+#### Return type : [Route](Thor_Http_Routing_Route)|`false`|`null`
 
 <hr>
 

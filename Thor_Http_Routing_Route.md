@@ -36,7 +36,7 @@ This class is intended to recognize a request target and let the RequestHandler 
 
 * `?string` `$routeName = null`
 * `?string` `$path = null`
-* `Thor\Http\Request\HttpMethod|array` `$method = (...)`
+* [HttpMethod](Thor_Http_Request_HttpMethod)|`array` `$method = (...)`
 * `array` `$parameters = []`
 * `?string` `$controllerClass = null`
 * `?string` `$controllerMethod = null`
@@ -101,7 +101,7 @@ Gets this route's path.
 ### `getMethod()`
 Gets the HttpMethod(s) which matches this route.
 
-#### Return type : `Thor\Http\Request\HttpMethod|array`
+#### Return type : [HttpMethod](Thor_Http_Request_HttpMethod)|`array`
 
 <hr>
 

@@ -142,7 +142,7 @@ Write all the texts with specified modes/colors.
 
 #### Parameters
 
-* `Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string` `$elements = ""`
+* [Color](Thor_Cli_Console_Color)|[Mode](Thor_Cli_Console_Mode)|[CursorControl](Thor_Cli_Console_CursorControl)|`Stringable`|`string` `$elements = ""`
 
 #### Return type : `self`
 

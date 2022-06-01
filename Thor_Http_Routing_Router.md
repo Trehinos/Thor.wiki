@@ -61,7 +61,7 @@ In this case, `$router->errorRoute` stays null.
 * [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 * `string` `$prefix = ""`
 
-#### Return type : `Thor\Http\Routing\Route|false|null`
+#### Return type : [Route](Thor_Http_Routing_Route)|`false`|`null`
 
 <hr>
 
