@@ -1,8 +1,10 @@
 # SessionAuthenticator `class`
 
-**Namespace** : `Thor\Security\Authentication\SessionAuthenticator`
+> **Implements** : [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)  
+> **Namespace** : `Thor\Security\Authentication\SessionAuthenticator`
 
-Authenticator interface of Thor security contexts...
+Authenticator interface of Thor security contexts.
+
 ## Public methods
 
 * [__construct](#__construct)()

@@ -1,8 +1,9 @@
 # PdoIndex `class`
 
-**Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`
+> **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`
 
-Represents an table index...
+Represents an table index.
+
 ## Public methods
 
 * [__construct](#__construct)()

@@ -1,8 +1,9 @@
 # CacheInterface `interface`
 
-**Namespace** : `Thor\Cache\CacheInterface`
+> **Namespace** : `Thor\Cache\CacheInterface`
 
-...
+PSR-16 : SimpleCache interface
+
 ## Public methods
 
 * [get](#get)() : Fetches a value from the cache...

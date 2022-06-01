@@ -1,6 +1,7 @@
 # PromiseState `enum`
 
-**Namespace** : `Thor\Structures\Promise\PromiseState`
+> **Implements** : [UnitEnum](UnitEnum)  
+> **Namespace** : `Thor\Structures\Promise\PromiseState`
 
 ## Cases
 

@@ -1,8 +1,10 @@
 # HttpServer `class`
 
-**Namespace** : `Thor\Http\Server\HttpServer`
+> **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
+> **Namespace** : `Thor\Http\Server\HttpServer`
 
-Handles a ServerRequestInterface and send a ResponseInterface...
+Handles a ServerRequestInterface and send a ResponseInterface.
+
 ## Public methods
 
 * [__construct](#__construct)()

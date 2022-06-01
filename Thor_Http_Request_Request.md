@@ -1,8 +1,13 @@
 # Request `class`
 
-**Namespace** : `Thor\Http\Request\Request`
+> **Extends** : [Message](Thor\Http\Message)  
+> **Implements** : [MessageInterface](Thor_Http_MessageInterface), [RequestInterface](Thor_Http_Request_RequestInterface)  
+> **Namespace** : `Thor\Http\Request\Request`
 
-Describes a base HTTP Request...
+Describes a base HTTP Request.
+
+This class is not attended to be instantiated directly in any project.
+
 ## Static methods
 
 * [create](#create)() : Creates a new Request with some parameters as optionals...
@@ -10,7 +15,6 @@ Describes a base HTTP Request...
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)() : Creates a new Request with some parameters as optionals...
 * [getRaw](#getRaw)() : Gets the string corresponding the current request...
 * [getRequestTarget](#getRequestTarget)()
 * [withRequestTarget](#withRequestTarget)()
@@ -18,17 +22,6 @@ Describes a base HTTP Request...
 * [withMethod](#withMethod)()
 * [getUri](#getUri)()
 * [withUri](#withUri)()
-* [getProtocolVersion](#getProtocolVersion)()
-* [withProtocolVersion](#withProtocolVersion)()
-* [getHeaders](#getHeaders)()
-* [getHeaderLine](#getHeaderLine)()
-* [getHeader](#getHeader)()
-* [hasHeader](#hasHeader)()
-* [withHeader](#withHeader)()
-* [withAddedHeader](#withAddedHeader)()
-* [withoutHeader](#withoutHeader)()
-* [getBody](#getBody)()
-* [withBody](#withBody)()
 
 ## Static methods
 
@@ -58,21 +51,6 @@ Creates a new Request with some parameters as optionals.
 * `Thor\Stream\StreamInterface $body`
 * `Thor\Http\Request\HttpMethod $method`
 * `thor\Http\UriInterface $target`
-
-<hr>
-
-### `create()`
-Creates a new Request with some parameters as optionals.
-
-#### Parameters
-
-* `Thor\Http\Request\HttpMethod $method`
-* `thor\Http\UriInterface $target`
-* `string $data = ""`
-* `array $headers = []`
-* `Thor\Http\ProtocolVersion $version = (...)`
-
-#### Return type : `self`
 
 <hr>
 
@@ -121,95 +99,6 @@ Gets the string corresponding the current request.
 
 * `thor\Http\UriInterface $uri`
 * `bool $preserveHost = false`
-
-#### Return type : `static`
-
-<hr>
-
-### `getProtocolVersion()`
-#### Return type : `Thor\Http\ProtocolVersion`
-
-<hr>
-
-### `withProtocolVersion()`
-#### Parameters
-
-* `Thor\Http\ProtocolVersion $version`
-
-#### Return type : `static`
-
-<hr>
-
-### `getHeaders()`
-#### Return type : `array`
-
-<hr>
-
-### `getHeaderLine()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `string`
-
-<hr>
-
-### `getHeader()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `array`
-
-<hr>
-
-### `hasHeader()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `bool`
-
-<hr>
-
-### `withHeader()`
-#### Parameters
-
-* `string $name`
-* `array|string $value`
-
-#### Return type : `static`
-
-<hr>
-
-### `withAddedHeader()`
-#### Parameters
-
-* `string $name`
-* `array|string $value`
-
-#### Return type : `static`
-
-<hr>
-
-### `withoutHeader()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `static`
-
-<hr>
-
-### `getBody()`
-#### Return type : `Thor\Stream\StreamInterface`
-
-<hr>
-
-### `withBody()`
-#### Parameters
-
-* `Thor\Stream\StreamInterface $body`
 
 #### Return type : `static`
 

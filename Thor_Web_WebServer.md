@@ -1,24 +1,17 @@
 # WebServer `class`
 
-**Namespace** : `Thor\Web\WebServer`
+> **Extends** : [HttpServer](Thor\Http\Server\HttpServer)  
+> **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
+> **Namespace** : `Thor\Web\WebServer`
 
-Handles a ServerRequestInterface and send a ResponseInterface...
+Handles a ServerRequestInterface and send a ResponseInterface.
+
+In comparison with an HttpServer, this server handles a Twig Environment.
+
 ## Public methods
 
 * [__construct](#__construct)()
 * [getTwig](#getTwig)() : Gets the Twig Environment of the server...
-* [getRequest](#getRequest)() : Gets the served request...
-* [handle](#handle)()
-* [getRouter](#getRouter)() : Gets the router of this server...
-* [getRequester](#getRequester)() : Gets a new PdoRequester corresponding the handler $name in this server's Pd...
-* [getHandler](#getHandler)() : Gets the handler from $name in this server's PdoCollection...
-* [getPdos](#getPdos)() : Gets the PdoCollection...
-* [setSecurity](#setSecurity)() : Sets the security context of the server...
-* [getSecurity](#getSecurity)() : Returns the security context of the server...
-* [getLanguage](#getLanguage)() : Gets the dictionary of the server...
-* [redirect](#redirect)() : Returns a redirect Response depending on the routeName...
-* [redirectTo](#redirectTo)() : Returns a redirect Response to the specified Uri...
-* [generateUrl](#generateUrl)() : Generates an Uri from the routeName...
 
 ## Protected methods
 
@@ -41,124 +34,6 @@ Handles a ServerRequestInterface and send a ResponseInterface...
 Gets the Twig Environment of the server.
 
 #### Return type : `Twig\Environment`
-
-<hr>
-
-### `getRequest()`
-Gets the served request.
-
-#### Return type : `?Thor\Http\Request\ServerRequestInterface`
-
-<hr>
-
-### `handle()`
-#### Parameters
-
-* `Thor\Http\Request\ServerRequestInterface $request`
-
-#### Return type : `Thor\Http\Response\ResponseInterface`
-
-<hr>
-
-### `getRouter()`
-Gets the router of this server.
-
-#### Return type : `Thor\Http\Routing\Router`
-
-<hr>
-
-### `getRequester()`
-Gets a new PdoRequester corresponding the handler $name in this server's PdoCollection.
-
-If no PdoHandler is found, returns `null`.
-
-#### Parameters
-
-* `string $name = "default"`
-
-#### Return type : `?Thor\Database\PdoExtension\PdoRequester`
-
-<hr>
-
-### `getHandler()`
-Gets the handler from $name in this server's PdoCollection.
-
-If no PdoHandler is found, returns `null`.
-
-#### Parameters
-
-* `string $name = "default"`
-
-#### Return type : `?Thor\Database\PdoExtension\PdoHandler`
-
-<hr>
-
-### `getPdos()`
-Gets the PdoCollection.
-
-#### Return type : `Thor\Database\PdoExtension\PdoCollection`
-
-<hr>
-
-### `setSecurity()`
-Sets the security context of the server.
-
-#### Parameters
-
-* `?Thor\Security\SecurityInterface $security`
-
-<hr>
-
-### `getSecurity()`
-Returns the security context of the server.
-
-#### Return type : `?Thor\Security\SecurityInterface`
-
-<hr>
-
-### `getLanguage()`
-Gets the dictionary of the server.
-
-#### Return type : `array`
-
-<hr>
-
-### `redirect()`
-Returns a redirect Response depending on the routeName.
-
-#### Parameters
-
-* `string $routeName`
-* `array $params = []`
-* `array $query = []`
-* `Thor\Http\Response\HttpStatus $status = (...)`
-
-#### Return type : `Thor\Http\Response\ResponseInterface`
-
-<hr>
-
-### `redirectTo()`
-Returns a redirect Response to the specified Uri.
-
-#### Parameters
-
-* `Thor\Http\UriInterface $uri`
-* `Thor\Http\Response\HttpStatus $status = (...)`
-
-#### Return type : `Thor\Http\Response\ResponseInterface`
-
-<hr>
-
-### `generateUrl()`
-Generates an Uri from the routeName.
-
-#### Parameters
-
-* `string $routeName`
-* `array $params = []`
-* `array $query = []`
-
-#### Return type : `Thor\Http\UriInterface`
 
 <hr>
 

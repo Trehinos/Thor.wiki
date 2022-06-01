@@ -1,8 +1,10 @@
 # ProtocolVersion `enum`
 
-**Namespace** : `Thor\Http\ProtocolVersion`
+> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Namespace** : `Thor\Http\ProtocolVersion`
 
-This enumeration contains different valid versions of the HTTP protocol...
+This enumeration contains different valid versions of the HTTP protocol.
+
 ## Cases
 
 ### HTTP09

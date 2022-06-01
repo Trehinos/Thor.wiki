@@ -103,6 +103,7 @@
 * [Thor\Framework\Actions\Users](Thor_Framework_Actions_Users) `final class`
 * [Thor\Framework\Commands\CoreCommand](Thor_Framework_Commands_CoreCommand) `final class`
 * [Thor\Framework\Commands\DaemonCommand](Thor_Framework_Commands_DaemonCommand) `final class`
+* [Thor\Framework\Commands\Project](Thor_Framework_Commands_Project) `final class`
 * [Thor\Framework\Commands\UserCommand](Thor_Framework_Commands_UserCommand) `final class`
 * [Thor\Framework\Configurations\CommandsConfiguration](Thor_Framework_Configurations_CommandsConfiguration) `final class`
 * [Thor\Framework\Configurations\DatabasesConfiguration](Thor_Framework_Configurations_DatabasesConfiguration) `final class`

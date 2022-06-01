@@ -1,8 +1,10 @@
 # CurlClient `final class`
 
-**Namespace** : `Thor\Http\Client\CurlClient`
+> **Implements** : [ClientInterface](Thor_Http_Client_ClientInterface)  
+> **Namespace** : `Thor\Http\Client\CurlClient`
 
-Provides an implementation of ClientInterface to send requests with Curl...
+Provides an implementation of ClientInterface to send requests with Curl.
+
 ## Static methods
 
 * [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
@@ -14,8 +16,6 @@ Provides an implementation of ClientInterface to send requests with Curl...
 * [sendRequest](#sendRequest)() : Sends the specified request and returns the server's response...
 * [execute](#execute)() : Sends the request to the server...
 * [prepare](#prepare)() : Prepares a request to be sent with `execute()`...
-* [toHeadersLines](#toHeadersLines)() : Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if...
 * [getCurlHandle](#getCurlHandle)() : Returns the CurlHandle of this client...
 * [__destruct](#__destruct)()
 
@@ -66,19 +66,6 @@ Prepares a request to be sent with `execute()`.
 * `Thor\Http\Request\RequestInterface $request`
 
 #### Return type : `self`
-
-<hr>
-
-### `toHeadersLines()`
-Transforms a ['Header' => value] array to an array :
-* ['Header: value'] if value is a string,
-* ['Header: value1, value2...'] if value is an array.
-
-#### Parameters
-
-* `array $headers`
-
-#### Return type : `array`
 
 <hr>
 

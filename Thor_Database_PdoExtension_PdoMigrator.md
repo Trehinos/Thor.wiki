@@ -1,8 +1,9 @@
 # PdoMigrator `final class`
 
-**Namespace** : `Thor\Database\PdoExtension\PdoMigrator`
+> **Namespace** : `Thor\Database\PdoExtension\PdoMigrator`
 
-Defines a class which updates current schema with a set of DQL queries...
+Defines a class which updates current schema with a set of DQL queries.
+
 ## Static methods
 
 * [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update...
@@ -11,7 +12,6 @@ Defines a class which updates current schema with a set of DQL queries...
 
 * [__construct](#__construct)()
 * [migrate](#migrate)() : Migrates all databases to the specified migrationIndex...
-* [createFromConfiguration](#createFromConfiguration)() : Create a PdoMigrator from `thor/res/config/update...
 
 ## Static methods
 
@@ -46,15 +46,6 @@ If $nextIndex is explicitly null, it will migrate to the last index.
 * `?int $nextIndex`
 
 #### Return type : `int`
-
-<hr>
-
-### `createFromConfiguration()`
-Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
-
-The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
-
-#### Return type : `self`
 
 <hr>
 

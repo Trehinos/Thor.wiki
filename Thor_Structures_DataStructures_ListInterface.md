@@ -1,6 +1,7 @@
 # ListInterface `interface`
 
-**Namespace** : `Thor\Structures\DataStructures\ListInterface`
+> **Implements** : [Queue](Thor_Structures_DataStructures_Queue), [Iterator](Thor_Structures_DataStructures_Iterator), [Stack](Thor_Structures_DataStructures_Stack), [Traversable](Traversable), [Iterator](Iterator)  
+> **Namespace** : `Thor\Structures\DataStructures\ListInterface`
 
 ## Public methods
 
@@ -8,16 +9,6 @@
 * [second](#second)()
 * [first](#first)()
 * [last](#last)()
-* [dequeue](#dequeue)()
-* [queue](#queue)()
-* [previous](#previous)()
-* [current](#current)()
-* [next](#next)()
-* [key](#key)()
-* [valid](#valid)()
-* [rewind](#rewind)()
-* [pop](#pop)()
-* [push](#push)()
 
 ## Public methods
 
@@ -38,52 +29,6 @@
 
 ### `last()`
 #### Return type : `mixed`
-
-<hr>
-
-### `dequeue()`
-#### Return type : `mixed`
-
-<hr>
-
-### `queue()`
-#### Parameters
-
-* `mixed $value`
-
-<hr>
-
-### `previous()`
-#### Return type : `mixed`
-
-<hr>
-
-### `current()`
-<hr>
-
-### `next()`
-<hr>
-
-### `key()`
-<hr>
-
-### `valid()`
-<hr>
-
-### `rewind()`
-<hr>
-
-### `pop()`
-#### Return type : `mixed`
-
-<hr>
-
-### `push()`
-#### Parameters
-
-* `mixed $value = ""`
-
-#### Return type : `int`
 
 <hr>
 

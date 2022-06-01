@@ -1,8 +1,10 @@
 # RegexFilter `class`
 
-**Namespace** : `Thor\Validation\Filters\RegexFilter`
+> **Implements** : [FilterInterface](Thor_Validation_FilterInterface)  
+> **Namespace** : `Thor\Validation\Filters\RegexFilter`
 
-Filters strings corresponding a regular expression...
+Filters strings corresponding a regular expression.
+
 ## Public methods
 
 * [__construct](#__construct)()

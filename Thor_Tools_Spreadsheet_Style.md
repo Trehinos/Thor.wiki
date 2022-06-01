@@ -1,6 +1,6 @@
 # Style `final class`
 
-**Namespace** : `Thor\Tools\Spreadsheet\Style`
+> **Namespace** : `Thor\Tools\Spreadsheet\Style`
 
 ## Static methods
 
@@ -11,10 +11,7 @@
 ## Public methods
 
 * [__construct](#__construct)()
-* [color](#color)()
-* [setColor](#setColor)()
 * [apply](#apply)()
-* [createStyle](#createStyle)()
 
 ## Static methods
 
@@ -65,45 +62,10 @@
 
 <hr>
 
-### `color()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `PhpOffice\PhpSpreadsheet\Style\Color`
-
-<hr>
-
-### `setColor()`
-#### Parameters
-
-* `string $name`
-* `PhpOffice\PhpSpreadsheet\Style\Color $color`
-
-<hr>
-
 ### `apply()`
 #### Parameters
 
 * `PhpOffice\PhpSpreadsheet\Cell\Cell $cell`
-
-<hr>
-
-### `createStyle()`
-#### Parameters
-
-* `string $fontName = "Calibri"`
-* `int $size = 10`
-* `?PhpOffice\PhpSpreadsheet\Style\Color $fontColor = null`
-* `string $fillType = "solid"`
-* `?PhpOffice\PhpSpreadsheet\Style\Color $fillStartColor = null`
-* `?PhpOffice\PhpSpreadsheet\Style\Color $fillEndColor = null`
-* `?PhpOffice\PhpSpreadsheet\Style\Border $borderTop = null`
-* `?PhpOffice\PhpSpreadsheet\Style\Border $borderRight = null`
-* `?PhpOffice\PhpSpreadsheet\Style\Border $borderBottom = null`
-* `?PhpOffice\PhpSpreadsheet\Style\Border $borderLeft = null`
-
-#### Return type : `self`
 
 <hr>
 

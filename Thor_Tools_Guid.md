@@ -1,6 +1,7 @@
 # Guid `final class`
 
-**Namespace** : `Thor\Tools\Guid`
+> **Implements** : [Stringable](Stringable)  
+> **Namespace** : `Thor\Tools\Guid`
 
 ## Static methods
 
@@ -13,8 +14,6 @@
 * [get](#get)()
 * [__toString](#__toString)()
 * [getBase64](#getBase64)()
-* [hex](#hex)()
-* [base64](#base64)()
 
 ## Static methods
 
@@ -57,24 +56,6 @@
 <hr>
 
 ### `getBase64()`
-#### Return type : `string`
-
-<hr>
-
-### `hex()`
-#### Parameters
-
-* `int $size = 16`
-
-#### Return type : `string`
-
-<hr>
-
-### `base64()`
-#### Parameters
-
-* `int $size = 16`
-
 #### Return type : `string`
 
 <hr>

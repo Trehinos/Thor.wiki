@@ -1,18 +1,17 @@
 # Uri `class`
 
-**Namespace** : `Thor\Http\Uri`
+> **Implements** : [UriInterface](Thor_Http_UriInterface), [Stringable](Stringable)  
+> **Namespace** : `Thor\Http\Uri`
 
-Holds and manages an URI...
+Holds and manages an URI.
+
 ## Static methods
 
 * [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals...
-* [extractHostAndPortFromAuthority](#extractHostAndPortFromAuthority)()
 * [create](#create)() : Creates an URI from the specified string...
 
 ## Public methods
 
-* [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals...
-* [create](#create)() : Creates an URI from the specified string...
 * [withScheme](#withScheme)()
 * [withHost](#withHost)()
 * [withPort](#withPort)()
@@ -39,15 +38,6 @@ Creates and returns an URI from $_SERVER globals.
 
 <hr>
 
-### `extractHostAndPortFromAuthority()`
-#### Parameters
-
-* `string $authority`
-
-#### Return type : `array`
-
-<hr>
-
 ### `create()`
 Creates an URI from the specified string.
 
@@ -61,24 +51,6 @@ Creates an URI from the specified string.
 
 
 ## Public methods
-
-### `fromGlobals()`
-Creates and returns an URI from $_SERVER globals.
-
-#### Return type : `Thor\Http\UriInterface`
-
-<hr>
-
-### `create()`
-Creates an URI from the specified string.
-
-#### Parameters
-
-* `string $url`
-
-#### Return type : `self|false`
-
-<hr>
 
 ### `withScheme()`
 #### Parameters

@@ -1,8 +1,10 @@
 # Item `class`
 
-**Namespace** : `Thor\Structures\Item`
+> **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
+> **Namespace** : `Thor\Structures\Item`
 
-Container's item default implementation...
+Container's item default implementation.
+
 ## Public methods
 
 * [__construct](#__construct)()

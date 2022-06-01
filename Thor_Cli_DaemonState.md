@@ -1,8 +1,9 @@
 # DaemonState `final class`
 
-**Namespace** : `Thor\Cli\DaemonState`
+> **Namespace** : `Thor\Cli\DaemonState`
 
-Represents the current state of a Thor daemon...
+Represents the current state of a Thor daemon.
+
 ## Public methods
 
 * [__construct](#__construct)()

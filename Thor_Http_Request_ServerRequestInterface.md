@@ -1,8 +1,45 @@
 # ServerRequestInterface `interface`
 
-**Namespace** : `Thor\Http\Request\ServerRequestInterface`
+> **Implements** : [RequestInterface](Thor_Http_Request_RequestInterface), [MessageInterface](Thor_Http_MessageInterface)  
+> **Namespace** : `Thor\Http\Request\ServerRequestInterface`
 
-Representation of an incoming, server-side HTTP request...
+Representation of an incoming, server-side HTTP request.
+
+Per the HTTP specification, this interface includes properties for
+each of the following:
+
+- Protocol version
+- HTTP method
+- URI
+- Headers
+- Message body
+
+Additionally, it encapsulates all data as it has arrived to the
+application from the CGI and/or PHP environment, including:
+
+- The values represented in $_SERVER.
+- Any cookies provided (generally via $_COOKIE)
+- Query string arguments (generally via $_GET, or as parsed via parse_str())
+- Upload files, if any (as represented by $_FILES)
+- Deserialized body parameters (generally from $_POST)
+
+$_SERVER values MUST be treated as immutable, as they represent application
+state at the time of request; as such, no methods are provided to allow
+modification of those values. The other values provide such methods, as they
+can be restored from $_SERVER or the request body, and may need treatment
+during the application (e.g., body parameters may be deserialized based on
+content type).
+
+Additionally, this interface recognizes the utility of introspecting a
+request to derive and match additional parameters (e.g., via URI path
+matching, decrypting cookie values, deserializing non-form-encoded body
+content, matching authorization headers to users, etc). These parameters
+are stored in an "attributes" property.
+
+Requests are considered immutable; all methods that might change state MUST
+be implemented such that they retain the internal state of the current
+message and return an instance that contains the changed state.
+
 ## Public methods
 
 * [getServerParams](#getServerParams)() : Retrieve server parameters...
@@ -18,23 +55,6 @@ Representation of an incoming, server-side HTTP request...
 * [getAttribute](#getAttribute)() : Retrieve a single derived request attribute...
 * [withAttribute](#withAttribute)() : Return an instance with the specified derived request attribute...
 * [withoutAttribute](#withoutAttribute)() : Return an instance that removes the specified derived request attribute...
-* [getRequestTarget](#getRequestTarget)() : Retrieves the message's request target...
-* [withRequestTarget](#withRequestTarget)() : Return an instance with the specific request-target...
-* [getMethod](#getMethod)() : Retrieves the HTTP method of the request...
-* [withMethod](#withMethod)() : Return an instance with the provided HTTP method...
-* [getUri](#getUri)() : Retrieves the URI instance...
-* [withUri](#withUri)() : Returns an instance with the provided URI...
-* [getProtocolVersion](#getProtocolVersion)() : Retrieves the HTTP protocol version as a string...
-* [withProtocolVersion](#withProtocolVersion)() : Return an instance with the specified HTTP protocol version...
-* [getHeaders](#getHeaders)() : Retrieves all message header values...
-* [hasHeader](#hasHeader)() : Checks if a header exists by the given case-insensitive name...
-* [getHeader](#getHeader)() : Retrieves a message header value by the given case-insensitive name...
-* [getHeaderLine](#getHeaderLine)() : Retrieves a comma-separated string of the values for a single header...
-* [withHeader](#withHeader)() : Return an instance with the provided value replacing the specified header...
-* [withAddedHeader](#withAddedHeader)() : Return an instance with the specified header appended with the given value...
-* [withoutHeader](#withoutHeader)() : Return an instance without the specified header...
-* [getBody](#getBody)() : Gets the body of the message...
-* [withBody](#withBody)() : Return an instance with the specified message body...
 
 ## Public methods
 
@@ -261,295 +281,6 @@ the attribute.
 #### Parameters
 
 * `string $name`
-
-#### Return type : `static`
-
-<hr>
-
-### `getRequestTarget()`
-Retrieves the message's request target.
-
-Retrieves the message's request-target either as it will appear (for
-clients), as it appeared at request (for servers), or as it was
-specified for the instance (see withRequestTarget()).
-
-In most cases, this will be the origin-form of the composed URI,
-unless a value was provided to the concrete implementation (see
-withRequestTarget() below).
-
-If no URI is available, and no request-target has been specifically
-provided, this method MUST return the string "/".
-
-#### Return type : `string`
-
-<hr>
-
-### `withRequestTarget()`
-Return an instance with the specific request-target.
-
-If the request needs a non-origin-form request-target — e.g., for
-specifying an absolute-form, authority-form, or asterisk-form —
-this method may be used to create an instance with the specified
-request-target, verbatim.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-changed request target.
-
-#### Parameters
-
-* `string $requestTarget`
-
-#### Return type : `static`
-
-<hr>
-
-### `getMethod()`
-Retrieves the HTTP method of the request.
-
-#### Return type : `Thor\Http\Request\HttpMethod`
-
-<hr>
-
-### `withMethod()`
-Return an instance with the provided HTTP method.
-
-While HTTP method names are typically all uppercase characters, HTTP
-method names are case-sensitive and thus implementations SHOULD NOT
-modify the given string.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-changed request method.
-
-#### Parameters
-
-* `Thor\Http\Request\HttpMethod $method`
-
-#### Return type : `static`
-
-<hr>
-
-### `getUri()`
-Retrieves the URI instance.
-
-This method MUST return a UriInterface instance.
-
-#### Return type : `thor\Http\UriInterface`
-
-<hr>
-
-### `withUri()`
-Returns an instance with the provided URI.
-
-This method MUST update the Host header of the returned request by
-default if the URI contains a host component. If the URI does not
-contain a host component, any pre-existing Host header MUST be carried
-over to the returned request.
-
-You can opt-in to preserving the original state of the Host header by
-setting `$preserveHost` to `true`. When `$preserveHost` is set to
-`true`, this method interacts with the Host header in the following ways:
-
-- If the Host header is missing or empty, and the new URI contains
-a host component, this method MUST update the Host header in the returned
-request.
-- If the Host header is missing or empty, and the new URI does not contain a
-host component, this method MUST NOT update the Host header in the returned
-request.
-- If a Host header is present and non-empty, this method MUST NOT update
-the Host header in the returned request.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-new UriInterface instance.
-
-#### Parameters
-
-* `thor\Http\UriInterface $uri`
-* `bool $preserveHost = false`
-
-#### Return type : `static`
-
-<hr>
-
-### `getProtocolVersion()`
-Retrieves the HTTP protocol version as a string.
-
-The string MUST contain only the HTTP version number (e.g., "1.1", "1.0").
-
-#### Return type : `Thor\Http\ProtocolVersion`
-
-<hr>
-
-### `withProtocolVersion()`
-Return an instance with the specified HTTP protocol version.
-
-The version string MUST contain only the HTTP version number (e.g.,
-"1.1", "1.0").
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-new protocol version.
-
-#### Parameters
-
-* `Thor\Http\ProtocolVersion $version`
-
-#### Return type : `static`
-
-<hr>
-
-### `getHeaders()`
-Retrieves all message header values.
-
-The keys represent the header name as it will be sent over the wire, and
-each value is an array of strings associated with the header.
-
-// Represent the headers as a string
-foreach ($message->getHeaders() as $name => $values) {
-echo $name . ": " . implode(", ", $values);
-}
-
-// Emit headers iteratively:
-foreach ($message->getHeaders() as $name => $values) {
-foreach ($values as $value) {
-header(sprintf('%s: %s', $name, $value), false);
-}
-}
-
-While header names are not case-sensitive, getHeaders() will preserve the
-exact case in which headers were originally specified.
-
-#### Return type : `array`
-
-<hr>
-
-### `hasHeader()`
-Checks if a header exists by the given case-insensitive name.
-
-#### Parameters
-
-* `string $name`
-
-#### Return type : `bool`
-
-<hr>
-
-### `getHeader()`
-Retrieves a message header value by the given case-insensitive name.
-
-This method returns an array of all the header values of the given
-case-insensitive header name.
-
-If the header does not appear in the message, this method MUST return an
-empty array.
-
-#### Parameters
-
-* `string $name`
-
-#### Return type : `array`
-
-<hr>
-
-### `getHeaderLine()`
-Retrieves a comma-separated string of the values for a single header.
-
-This method returns all of the header values of the given
-case-insensitive header name as a string concatenated together using
-a comma.
-
-NOTE: Not all header values may be appropriately represented using
-comma concatenation. For such headers, use getHeader() instead
-and supply your own delimiter when concatenating.
-
-If the header does not appear in the message, this method MUST return
-an empty string.
-
-#### Parameters
-
-* `string $name`
-
-#### Return type : `string`
-
-<hr>
-
-### `withHeader()`
-Return an instance with the provided value replacing the specified header.
-
-While header names are case-insensitive, the casing of the header will
-be preserved by this function, and returned from getHeaders().
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-new and/or updated header and value.
-
-#### Parameters
-
-* `string $name`
-* `array|string $value`
-
-#### Return type : `static`
-
-<hr>
-
-### `withAddedHeader()`
-Return an instance with the specified header appended with the given value.
-
-Existing values for the specified header will be maintained. The new
-value(s) will be appended to the existing list. If the header did not
-exist previously, it will be added.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-new header and/or value.
-
-#### Parameters
-
-* `string $name`
-* `array|string $value`
-
-#### Return type : `static`
-
-<hr>
-
-### `withoutHeader()`
-Return an instance without the specified header.
-
-Header resolution MUST be done without case-sensitivity.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that removes
-the named header.
-
-#### Parameters
-
-* `string $name`
-
-#### Return type : `static`
-
-<hr>
-
-### `getBody()`
-Gets the body of the message.
-
-#### Return type : `Thor\Stream\StreamInterface`
-
-<hr>
-
-### `withBody()`
-Return an instance with the specified message body.
-
-The body MUST be a StreamInterface object.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return a new instance that has the
-new body stream.
-
-#### Parameters
-
-* `Thor\Stream\StreamInterface $body`
 
 #### Return type : `static`
 

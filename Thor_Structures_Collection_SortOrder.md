@@ -1,6 +1,7 @@
 # SortOrder `enum`
 
-**Namespace** : `Thor\Structures\Collection\SortOrder`
+> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Namespace** : `Thor\Structures\Collection\SortOrder`
 
 ## Cases
 

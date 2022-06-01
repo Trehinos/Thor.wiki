@@ -1,8 +1,9 @@
 # PdoRowTrait `trait`
 
-**Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowTrait`
+> **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowTrait`
 
-Trait PdoRowTrait: implements PdoRowInterface with Pdo Attributes...
+Trait PdoRowTrait: implements PdoRowInterface with Pdo Attributes.
+
 ## Static methods
 
 * [getIndexes](#getIndexes)()
@@ -14,12 +15,7 @@ Trait PdoRowTrait: implements PdoRowInterface with Pdo Attributes...
 ## Public methods
 
 * [__construct](#__construct)()
-* [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
 * [toPdoArray](#toPdoArray)()
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
-* [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array...
 * [getPrimary](#getPrimary)()
 * [getFormerPrimary](#getFormerPrimary)()
@@ -68,37 +64,8 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 
 <hr>
 
-### `getIndexes()`
-#### Return type : `array`
-
-<hr>
-
-### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
-
-#### Return type : `array`
-
-<hr>
-
 ### `toPdoArray()`
 #### Return type : `array`
-
-<hr>
-
-### `getPdoColumnsDefinitions()`
-#### Return type : `array`
-
-<hr>
-
-### `getPrimaryKeys()`
-#### Return type : `array`
-
-<hr>
-
-### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.
-
-#### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
 
 <hr>
 

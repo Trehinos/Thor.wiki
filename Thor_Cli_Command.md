@@ -1,8 +1,11 @@
 # Command `abstract class`
 
-**Namespace** : `Thor\Cli\Command`
+> **Namespace** : `Thor\Cli\Command`
 
-Base class for any Thor command...
+Base class for any Thor command.
+
+The command MUST extends this class and be defined in ``thor/res/static/commands.yml`.
+
 ## Static methods
 
 * [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
@@ -10,7 +13,6 @@ Base class for any Thor command...
 ## Public methods
 
 * [__construct](#__construct)() : Construct a new Command in a CliKernel...
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
 * [set](#set)() : Set an argument of this command...
 * [get](#get)() : Get an argument of this command...
 * [error](#error)() : Displays an error and stops the execution of the program...
@@ -42,18 +44,6 @@ Construct a new Command in a CliKernel.
 * `string $name`
 * `array $args`
 * `Thor\Cli\CliKernel $cli`
-
-<hr>
-
-### `getArgs()`
-Get arguments of this command with values from the command line.
-
-#### Parameters
-
-* `array $argumentsFromCommandLine`
-* `array $argsSpec`
-
-#### Return type : `array`
 
 <hr>
 

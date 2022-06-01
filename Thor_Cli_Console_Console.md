@@ -1,8 +1,9 @@
 # Console `class`
 
-**Namespace** : `Thor\Cli\Console\Console`
+> **Namespace** : `Thor\Cli\Console\Console`
 
-A class to control Cli output...
+A class to control Cli output.
+
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new Console with default mode...

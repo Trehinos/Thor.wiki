@@ -1,18 +1,17 @@
 # UploadedFile `class`
 
-**Namespace** : `Thor\Http\Request\UploadedFile`
+> **Implements** : [UploadedFileInterface](Thor_Http_Request_UploadedFileInterface)  
+> **Namespace** : `Thor\Http\Request\UploadedFile`
 
-This class can be used to manage files uploaded by an HTML form...
+This class can be used to manage files uploaded by an HTML form.
+
 ## Static methods
 
 * [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...
-* [createUploadedFileFromSpec](#createUploadedFileFromSpec)()
-* [normalizeNestedFileSpec](#normalizeNestedFileSpec)()
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [normalizeFiles](#normalizeFiles)() : Translate the original $_FILES[field][name] = [...
 * [getStream](#getStream)()
 * [moveTo](#moveTo)()
 * [getSize](#getSize)()
@@ -34,24 +33,6 @@ to an $array[name] = UploadedFile(...).
 
 <hr>
 
-### `createUploadedFileFromSpec()`
-#### Parameters
-
-* `array $value`
-
-#### Return type : `Thor\Http\Request\UploadedFile|array`
-
-<hr>
-
-### `normalizeNestedFileSpec()`
-#### Parameters
-
-* `array $files = []`
-
-#### Return type : `array`
-
-<hr>
-
 
 ## Public methods
 
@@ -63,18 +44,6 @@ to an $array[name] = UploadedFile(...).
 * `Thor\Http\Request\UploadError $errorStatus`
 * `?string $clientFilename = null`
 * `?string $clientMediaType = null`
-
-<hr>
-
-### `normalizeFiles()`
-Translate the original $_FILES[field][name] = [...]
-to an $array[name] = UploadedFile(...).
-
-#### Parameters
-
-* `array $files`
-
-#### Return type : `array`
 
 <hr>
 

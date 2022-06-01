@@ -1,6 +1,6 @@
 # Gap `class`
 
-**Namespace** : `Thor\Validation\Gap`
+> **Namespace** : `Thor\Validation\Gap`
 
 ## Static methods
 
@@ -10,7 +10,6 @@
 
 * [__construct](#__construct)()
 * [__invoke](#__invoke)()
-* [guard](#guard)()
 
 ## Static methods
 
@@ -40,17 +39,6 @@
 #### Parameters
 
 * `int|float $value`
-
-#### Return type : `int|float`
-
-<hr>
-
-### `guard()`
-#### Parameters
-
-* `int|float $value`
-* `int|float $min`
-* `int|float $max`
 
 #### Return type : `int|float`
 

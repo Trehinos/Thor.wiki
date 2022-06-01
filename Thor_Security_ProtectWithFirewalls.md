@@ -1,8 +1,9 @@
 # ProtectWithFirewalls `trait`
 
-**Namespace** : `Thor\Security\ProtectWithFirewalls`
+> **Namespace** : `Thor\Security\ProtectWithFirewalls`
 
-Default implementation of SecurityInterface::protect()...
+Default implementation of SecurityInterface::protect().
+
 ## Public methods
 
 * [protect](#protect)()

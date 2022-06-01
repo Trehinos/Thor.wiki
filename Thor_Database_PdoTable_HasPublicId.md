@@ -1,8 +1,9 @@
 # HasPublicId `interface`
 
-**Namespace** : `Thor\Database\PdoTable\HasPublicId`
+> **Namespace** : `Thor\Database\PdoTable\HasPublicId`
 
-Adds a "public_id" column to a PdoRowInterface...
+Adds a "public_id" column to a PdoRowInterface.
+
 ## Public methods
 
 * [getPublicId](#getPublicId)()

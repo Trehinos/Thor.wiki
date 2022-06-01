@@ -1,8 +1,13 @@
 # PdoRowInterface `interface`
 
-**Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
+> **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
-Represents a class describing an SQL table...
+Represents a class describing an SQL table.
+
+The class implementing this interface can then be used with CrudHelper or SchemaHelper.
+
+Use PdoRowTrait, AbstractPdoRow or BasePdoRow to implement easily all methods and use with PdoTable\Attributes.
+
 ## Static methods
 
 * [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
@@ -12,10 +17,6 @@ Represents a class describing an SQL table...
 
 ## Public methods
 
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
-* [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
-* [getPrimaryKeys](#getPrimaryKeys)()
-* [getIndexes](#getIndexes)()
 * [toPdoArray](#toPdoArray)()
 * [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array...
 * [reset](#reset)() : ...
@@ -49,28 +50,6 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 
 
 ## Public methods
-
-### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.
-
-#### Return type : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
-
-<hr>
-
-### `getPdoColumnsDefinitions()`
-#### Return type : `array`
-
-<hr>
-
-### `getPrimaryKeys()`
-#### Return type : `array`
-
-<hr>
-
-### `getIndexes()`
-#### Return type : `array`
-
-<hr>
 
 ### `toPdoArray()`
 #### Return type : `array`

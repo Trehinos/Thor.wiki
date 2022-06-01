@@ -1,6 +1,7 @@
 # AssetType `enum`
 
-**Namespace** : `Thor\Web\Assets\AssetType`
+> **Implements** : [UnitEnum](UnitEnum)  
+> **Namespace** : `Thor\Web\Assets\AssetType`
 
 ## Cases
 

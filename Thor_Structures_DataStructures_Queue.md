@@ -1,6 +1,6 @@
 # Queue `interface`
 
-**Namespace** : `Thor\Structures\DataStructures\Queue`
+> **Namespace** : `Thor\Structures\DataStructures\Queue`
 
 ## Public methods
 

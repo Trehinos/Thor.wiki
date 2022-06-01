@@ -1,6 +1,6 @@
 # NodeInterface `interface`
 
-**Namespace** : `Thor\Web\NodeInterface`
+> **Namespace** : `Thor\Web\NodeInterface`
 
 ## Public methods
 

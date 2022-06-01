@@ -1,8 +1,11 @@
 # Router `final class`
 
-**Namespace** : `Thor\Http\Routing\Router`
+> **Namespace** : `Thor\Http\Routing\Router`
 
-Describes a router...
+Describes a router.
+
+This class hold an array of routes which can match a Request.
+
 ## Public methods
 
 * [__construct](#__construct)()

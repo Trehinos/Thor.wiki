@@ -1,8 +1,9 @@
 # AuthenticatorInterface `interface`
 
-**Namespace** : `Thor\Security\Authentication\AuthenticatorInterface`
+> **Namespace** : `Thor\Security\Authentication\AuthenticatorInterface`
 
-Authenticator interface of Thor security contexts...
+Authenticator interface of Thor security contexts.
+
 ## Public methods
 
 * [authenticate](#authenticate)() : Authenticate an identity...

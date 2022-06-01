@@ -1,6 +1,6 @@
 # HasPassword `interface`
 
-**Namespace** : `Thor\Security\Identity\HasPassword`
+> **Namespace** : `Thor\Security\Identity\HasPassword`
 
 ## Public methods
 

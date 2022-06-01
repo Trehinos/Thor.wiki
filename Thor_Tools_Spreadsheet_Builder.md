@@ -1,6 +1,6 @@
 # Builder `final class`
 
-**Namespace** : `Thor\Tools\Spreadsheet\Builder`
+> **Namespace** : `Thor\Tools\Spreadsheet\Builder`
 
 ## Static methods
 
@@ -12,7 +12,6 @@
 * [spreadsheet](#spreadsheet)()
 * [cell](#cell)()
 * [write](#write)()
-* [read](#read)()
 
 ## Static methods
 
@@ -59,16 +58,6 @@
 #### Parameters
 
 * `string $filename`
-
-<hr>
-
-### `read()`
-#### Parameters
-
-* `string $filename`
-* `Thor\Tools\Spreadsheet\FileType $type`
-
-#### Return type : `self`
 
 <hr>
 

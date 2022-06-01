@@ -1,8 +1,10 @@
 # Firewall `class`
 
-**Namespace** : `Thor\Security\Firewall`
+> **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
+> **Namespace** : `Thor\Security\Firewall`
 
-Thor firewall...
+Thor firewall.
+
 ## Public methods
 
 * [__construct](#__construct)()

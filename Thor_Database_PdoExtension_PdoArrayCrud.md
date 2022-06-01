@@ -1,11 +1,8 @@
 # PdoArrayCrud `final class`
 
-**Namespace** : `Thor\Database\PdoExtension\PdoArrayCrud`
+> **Namespace** : `Thor\Database\PdoExtension\PdoArrayCrud`
 
-For class CrudHelper : SQL CRUD operation requester for PdoRows...
-## Static methods
-
-* [compileRowValues](#compileRowValues)()
+For class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 ## Public methods
 
@@ -21,18 +18,6 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows...
 * [readMultipleBy](#readMultipleBy)()
 * [updateOne](#updateOne)()
 * [deleteOne](#deleteOne)()
-
-## Static methods
-
-### `compileRowValues()`
-#### Parameters
-
-* `array $row`
-
-#### Return type : `array`
-
-<hr>
-
 
 ## Public methods
 

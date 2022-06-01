@@ -1,6 +1,6 @@
 # Html `final class`
 
-**Namespace** : `Thor\Web\Html`
+> **Namespace** : `Thor\Web\Html`
 
 ## Static methods
 
@@ -9,59 +9,7 @@
 * [button](#button)()
 * [div](#div)()
 
-## Public methods
-
-* [icon](#icon)()
-* [node](#node)()
-* [button](#button)()
-* [div](#div)()
-
 ## Static methods
-
-### `icon()`
-#### Parameters
-
-* `string $iconName`
-* `string $iconCollection = "fas"`
-
-#### Return type : `Thor\Web\Node`
-
-<hr>
-
-### `node()`
-#### Parameters
-
-* `string $tag`
-* `array $attrs = []`
-* `array $content = []`
-
-#### Return type : `Thor\Web\Node`
-
-<hr>
-
-### `button()`
-#### Parameters
-
-* `?Thor\Web\Node $icon`
-* `string $label`
-* `array $attrs = []`
-
-#### Return type : `Thor\Web\Node`
-
-<hr>
-
-### `div()`
-#### Parameters
-
-* `array $attrs = []`
-* `array $content = [...]`
-
-#### Return type : `Thor\Web\Node`
-
-<hr>
-
-
-## Public methods
 
 ### `icon()`
 #### Parameters

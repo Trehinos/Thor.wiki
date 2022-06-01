@@ -1,23 +1,12 @@
 # TextField `class`
 
-**Namespace** : `Thor\Web\Form\Field\TextField`
+> **Extends** : [InputField](Thor\Web\Form\Field\InputField)  
+> **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FieldInterface](Thor_Web_Form_Field_FieldInterface)  
+> **Namespace** : `Thor\Web\Form\Field\TextField`
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [getName](#getName)()
-* [getValue](#getValue)()
-* [setValue](#setValue)()
-* [getParent](#getParent)()
-* [setAttribute](#setAttribute)()
-* [getAttributes](#getAttributes)()
-* [getAttribute](#getAttribute)()
-* [addChild](#addChild)()
-* [setName](#setName)()
-* [getData](#getData)()
-* [getChildren](#getChildren)()
-* [getHtml](#getHtml)()
-* [setData](#setData)()
 
 ## Public methods
 
@@ -29,86 +18,6 @@
 * `bool $read_only = false`
 * `bool $required = false`
 * `?string $htmlClass = null`
-
-<hr>
-
-### `getName()`
-#### Return type : `string`
-
-<hr>
-
-### `getValue()`
-#### Return type : `?string`
-
-<hr>
-
-### `setValue()`
-#### Parameters
-
-* `mixed $value`
-
-<hr>
-
-### `getParent()`
-#### Return type : `?Thor\Web\Node`
-
-<hr>
-
-### `setAttribute()`
-#### Parameters
-
-* `string $name`
-* `string|bool|null $value`
-
-<hr>
-
-### `getAttributes()`
-#### Return type : `array`
-
-<hr>
-
-### `getAttribute()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `?string`
-
-<hr>
-
-### `addChild()`
-#### Parameters
-
-* `Thor\Web\Node $node`
-
-<hr>
-
-### `setName()`
-#### Parameters
-
-* `string $name`
-
-<hr>
-
-### `getData()`
-#### Return type : `string`
-
-<hr>
-
-### `getChildren()`
-#### Return type : `array`
-
-<hr>
-
-### `getHtml()`
-#### Return type : `string`
-
-<hr>
-
-### `setData()`
-#### Parameters
-
-* `mixed $data`
 
 <hr>
 

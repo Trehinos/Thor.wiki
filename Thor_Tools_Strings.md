@@ -1,8 +1,9 @@
 # Strings `final class`
 
-**Namespace** : `Thor\Tools\Strings`
+> **Namespace** : `Thor\Tools\Strings`
 
-Provides static methods to operate on strings...
+Provides static methods to operate on strings.
+
 ## Static methods
 
 * [split](#split)() : Split a first element (head) and the rest of the string (tail) against a sp...
@@ -12,69 +13,7 @@ Provides static methods to operate on strings...
 * [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
 - otherwise...
 
-## Public methods
-
-* [split](#split)() : Split a first element (head) and the rest of the string (tail) against a sp...
-* [interpolate](#interpolate)()
-* [prefix](#prefix)() : - If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
-- otherwise...
-* [suffix](#suffix)() : - If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
-- otherwise...
-
 ## Static methods
-
-### `split()`
-Split a first element (head) and the rest of the string (tail) against a specified delimiter.
-
-#### Parameters
-
-* `string $stringToSplit`
-* `string $delimiter`
-* `string $head`
-
-#### Return type : `string`
-
-<hr>
-
-### `interpolate()`
-#### Parameters
-
-* `string $string`
-* `array $context = []`
-* `Thor\Tools\PlaceholderFormat $placeholder = (...)`
-
-#### Return type : `string`
-
-<hr>
-
-### `prefix()`
-- If `$str !== '' && $str !== null` :  returns `"$prefix$str"`,
-- otherwise : returns `''`.
-
-#### Parameters
-
-* `string $prefix`
-* `?string $str`
-
-#### Return type : `string`
-
-<hr>
-
-### `suffix()`
-- If `$str !== '' && $str !== null` :  returns `"$str$suffix"`,
-- otherwise : returns `''`.
-
-#### Parameters
-
-* `?string $str`
-* `string $suffix`
-
-#### Return type : `string`
-
-<hr>
-
-
-## Public methods
 
 ### `split()`
 Split a first element (head) and the rest of the string (tail) against a specified delimiter.

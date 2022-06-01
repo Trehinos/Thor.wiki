@@ -1,8 +1,10 @@
 # MultipleProvider `class`
 
-**Namespace** : `Thor\Security\Identity\MultipleProvider`
+> **Implements** : [ProviderInterface](Thor_Security_Identity_ProviderInterface)  
+> **Namespace** : `Thor\Security\Identity\MultipleProvider`
 
-Gives a way to look for an Identity in multiple Providers...
+Gives a way to look for an Identity in multiple Providers.
+
 ## Public methods
 
 * [__construct](#__construct)()

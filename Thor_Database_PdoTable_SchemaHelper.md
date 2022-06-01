@@ -1,8 +1,9 @@
 # SchemaHelper `final class`
 
-**Namespace** : `Thor\Database\PdoTable\SchemaHelper`
+> **Namespace** : `Thor\Database\PdoTable\SchemaHelper`
 
-This class provides methods to execute DQL statements from a PdoAttributesR...
+This class provides methods to execute DQL statements from a PdoAttributesReader.
+
 ## Public methods
 
 * [__construct](#__construct)()

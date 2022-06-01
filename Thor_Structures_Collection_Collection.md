@@ -1,6 +1,7 @@
 # Collection `class`
 
-**Namespace** : `Thor\Structures\Collection\Collection`
+> **Implements** : [ArrayAccess](ArrayAccess), [Iterator](Iterator), [Countable](Countable), [Traversable](Traversable)  
+> **Namespace** : `Thor\Structures\Collection\Collection`
 
 ## Static methods
 
@@ -12,10 +13,6 @@
 ## Public methods
 
 * [__construct](#__construct)()
-* [combine](#combine)()
-* [fillKeys](#fillKeys)()
-* [fill](#fill)()
-* [range](#range)()
 * [__serialize](#__serialize)()
 * [__unserialize](#__unserialize)()
 * [toArray](#toArray)()
@@ -136,48 +133,6 @@
 #### Parameters
 
 * `array $data = []`
-
-<hr>
-
-### `combine()`
-#### Parameters
-
-* `self $keys`
-* `self $values`
-
-#### Return type : `static`
-
-<hr>
-
-### `fillKeys()`
-#### Parameters
-
-* `self $keys`
-* `mixed $value`
-
-#### Return type : `static`
-
-<hr>
-
-### `fill()`
-#### Parameters
-
-* `int $start = 0`
-* `int $count = 1`
-* `mixed $value = ""`
-
-#### Return type : `static`
-
-<hr>
-
-### `range()`
-#### Parameters
-
-* `string|int|float $start`
-* `string|int|float $end`
-* `int|float $step = 1`
-
-#### Return type : `static`
 
 <hr>
 

@@ -1,6 +1,6 @@
 # Stack `interface`
 
-**Namespace** : `Thor\Structures\DataStructures\Stack`
+> **Namespace** : `Thor\Structures\DataStructures\Stack`
 
 ## Public methods
 

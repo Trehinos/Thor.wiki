@@ -1,6 +1,8 @@
 # Asset `class`
 
-**Namespace** : `Thor\Web\Assets\Asset`
+> **Extends** : [Node](Thor\Web\Node)  
+> **Implements** : [NodeInterface](Thor_Web_NodeInterface), [AssetInterface](Thor_Web_Assets_AssetInterface)  
+> **Namespace** : `Thor\Web\Assets\Asset`
 
 ## Public methods
 
@@ -9,17 +11,6 @@
 * [getContent](#getContent)()
 * [getFilename](#getFilename)()
 * [getType](#getType)()
-* [getParent](#getParent)()
-* [setAttribute](#setAttribute)()
-* [getAttributes](#getAttributes)()
-* [getAttribute](#getAttribute)()
-* [addChild](#addChild)()
-* [getName](#getName)()
-* [setName](#setName)()
-* [getData](#getData)()
-* [getChildren](#getChildren)()
-* [getHtml](#getHtml)()
-* [setData](#setData)()
 
 ## Public methods
 
@@ -49,74 +40,6 @@
 
 ### `getType()`
 #### Return type : `Thor\Web\Assets\AssetType`
-
-<hr>
-
-### `getParent()`
-#### Return type : `?Thor\Web\Node`
-
-<hr>
-
-### `setAttribute()`
-#### Parameters
-
-* `string $name`
-* `string|bool|null $value`
-
-<hr>
-
-### `getAttributes()`
-#### Return type : `array`
-
-<hr>
-
-### `getAttribute()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `?string`
-
-<hr>
-
-### `addChild()`
-#### Parameters
-
-* `Thor\Web\Node $node`
-
-<hr>
-
-### `getName()`
-#### Return type : `string`
-
-<hr>
-
-### `setName()`
-#### Parameters
-
-* `string $name`
-
-<hr>
-
-### `getData()`
-#### Return type : `string`
-
-<hr>
-
-### `getChildren()`
-#### Return type : `array`
-
-<hr>
-
-### `getHtml()`
-#### Return type : `string`
-
-<hr>
-
-### `setData()`
-#### Parameters
-
-* `mixed $data`
 
 <hr>
 

@@ -1,6 +1,8 @@
 # TextNode `final class`
 
-**Namespace** : `Thor\Web\TextNode`
+> **Extends** : [Node](Thor\Web\Node)  
+> **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
+> **Namespace** : `Thor\Web\TextNode`
 
 ## Public methods
 
@@ -12,10 +14,6 @@
 * [setName](#setName)()
 * [setData](#setData)()
 * [getData](#getData)()
-* [getParent](#getParent)()
-* [getAttributes](#getAttributes)()
-* [getAttribute](#getAttribute)()
-* [getName](#getName)()
 
 ## Public methods
 
@@ -67,30 +65,6 @@
 <hr>
 
 ### `getData()`
-#### Return type : `string`
-
-<hr>
-
-### `getParent()`
-#### Return type : `?Thor\Web\Node`
-
-<hr>
-
-### `getAttributes()`
-#### Return type : `array`
-
-<hr>
-
-### `getAttribute()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `?string`
-
-<hr>
-
-### `getName()`
 #### Return type : `string`
 
 <hr>

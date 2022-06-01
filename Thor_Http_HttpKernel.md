@@ -1,8 +1,10 @@
 # HttpKernel `class`
 
-**Namespace** : `Thor\Http\HttpKernel`
+> **Implements** : [KernelInterface](Thor_KernelInterface), [Executable](Thor_Executable)  
+> **Namespace** : `Thor\Http\HttpKernel`
 
-HttpKernel of Thor...
+HttpKernel of Thor. It is by default instantiated with the `api.php` entry point.
+
 ## Static methods
 
 * [create](#create)() : This function return a new kernel...
@@ -12,9 +14,6 @@ HttpKernel of Thor...
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)() : This function return a new kernel...
-* [guardHttp](#guardHttp)() : This function exit the program if PHP is run from Cli context...
-* [createFromConfiguration](#createFromConfiguration)() : This static function returns a new HttpKernel with specified configuration...
 * [execute](#execute)() : This method executes the HttpKernel :
 1...
 * [handle](#handle)() : Makes the HttpServer handle the ServerRequestInterface and returns its Resp...
@@ -58,31 +57,6 @@ This static function returns a new HttpKernel with specified configuration.
 #### Parameters
 
 * `Thor\Http\Server\HttpServer $server`
-
-<hr>
-
-### `create()`
-This function return a new kernel.
-
-It loads the configuration files and use it to instantiate the Kernel.
-
-#### Return type : `static`
-
-<hr>
-
-### `guardHttp()`
-This function exit the program if PHP is run from Cli context.
-
-<hr>
-
-### `createFromConfiguration()`
-This static function returns a new HttpKernel with specified configuration.
-
-#### Parameters
-
-* `Thor\Configuration\Configuration $config`
-
-#### Return type : `static`
 
 <hr>
 

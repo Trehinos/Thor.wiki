@@ -1,8 +1,11 @@
 # HttpController `abstract class`
 
-**Namespace** : `Thor\Http\HttpController`
+> **Namespace** : `Thor\Http\HttpController`
 
-This abstract class is a base class for every controller of an HttpServer...
+This abstract class is a base class for every controller of an HttpServer.
+
+It defines shortcuts to access Server and Request objects.
+
 ## Public methods
 
 * [__construct](#__construct)()

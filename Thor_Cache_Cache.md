@@ -1,8 +1,14 @@
 # Cache `class`
 
-**Namespace** : `Thor\Cache\Cache`
+> **Extends** : [Container](Thor\Structures\Container)  
+> **Implements** : [ItemInterface](Thor_Structures_ItemInterface), [ContainerInterface](Thor_Structures_ContainerInterface), [CacheInterface](Thor_Cache_CacheInterface)  
+> **Namespace** : `Thor\Cache\Cache`
 
-This class represents a memory cache and a container...
+This class represents a memory cache and a container.
+
+As this class never effectively persists data in persistent memory, it should not be used as is.
+It can be used as a temporary memory.
+
 ## Public methods
 
 * [__construct](#__construct)() : Construct a memory cache...
@@ -16,14 +22,6 @@ This class represents a memory cache and a container...
 * [getMultiple](#getMultiple)()
 * [setMultiple](#setMultiple)()
 * [deleteMultiple](#deleteMultiple)()
-* [getValue](#getValue)() : Gets the container items...
-* [setItem](#setItem)()
-* [getItem](#getItem)()
-* [hasItem](#hasItem)()
-* [eachItem](#eachItem)()
-* [copyInto](#copyInto)()
-* [removeItem](#removeItem)()
-* [getKey](#getKey)()
 
 ## Public methods
 
@@ -131,74 +129,6 @@ Executes the callable for each element in $items.
 * `iterable $keys`
 
 #### Return type : `bool`
-
-<hr>
-
-### `getValue()`
-Gets the container items.
-
-#### Return type : `Thor\Structures\Collection\Collection`
-
-<hr>
-
-### `setItem()`
-#### Parameters
-
-* `Thor\Structures\ItemInterface $child`
-
-#### Return type : `static`
-
-<hr>
-
-### `getItem()`
-#### Parameters
-
-* `string $key`
-
-#### Return type : `?Thor\Structures\ItemInterface`
-
-<hr>
-
-### `hasItem()`
-#### Parameters
-
-* `string $key`
-
-#### Return type : `bool`
-
-<hr>
-
-### `eachItem()`
-#### Parameters
-
-* `callable $operation`
-* `?array $keys = null`
-
-#### Return type : `array`
-
-<hr>
-
-### `copyInto()`
-#### Parameters
-
-* `Thor\Structures\ContainerInterface $container`
-* `?array $keys = null`
-
-#### Return type : `static`
-
-<hr>
-
-### `removeItem()`
-#### Parameters
-
-* `string $key`
-
-#### Return type : `bool`
-
-<hr>
-
-### `getKey()`
-#### Return type : `string`
 
 <hr>
 

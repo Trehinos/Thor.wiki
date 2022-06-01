@@ -1,8 +1,15 @@
 # Container `class`
 
-**Namespace** : `Thor\Structures\Container`
+> **Extends** : [Item](Thor\Structures\Item)  
+> **Implements** : [ItemInterface](Thor_Structures_ItemInterface), [ContainerInterface](Thor_Structures_ContainerInterface)  
+> **Namespace** : `Thor\Structures\Container`
 
-This is NOT the PSR's interface of Container...
+This is NOT the PSR's interface of Container.
+
+This file defines a container & composite implementation.
+
+A composite can contains Items and other composites (as a composite IS an item).
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -13,7 +20,6 @@ This is NOT the PSR's interface of Container...
 * [eachItem](#eachItem)()
 * [copyInto](#copyInto)()
 * [removeItem](#removeItem)()
-* [getKey](#getKey)()
 
 ## Public methods
 
@@ -85,11 +91,6 @@ Gets the container items.
 * `string $key`
 
 #### Return type : `bool`
-
-<hr>
-
-### `getKey()`
-#### Return type : `string`
 
 <hr>
 

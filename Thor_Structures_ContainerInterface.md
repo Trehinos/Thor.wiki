@@ -1,8 +1,14 @@
 # ContainerInterface `interface`
 
-**Namespace** : `Thor\Structures\ContainerInterface`
+> **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
+> **Namespace** : `Thor\Structures\ContainerInterface`
 
-This is NOT the PSR's interface of Container...
+This is NOT the PSR's interface of Container.
+
+This file defines a container & composite interface.
+
+A composite can contains Items and other composites (as a composite IS an item).
+
 ## Public methods
 
 * [setItem](#setItem)() : Sets one item in the container...
@@ -11,8 +17,6 @@ This is NOT the PSR's interface of Container...
 * [hasItem](#hasItem)() : Returns true if an item matches the specified key...
 * [eachItem](#eachItem)() : Performs an operation on each item in the container...
 * [copyInto](#copyInto)() : Copy the content of this Container into the specified Container...
-* [getKey](#getKey)() : Gets the key of the Item...
-* [getValue](#getValue)() : Gets the item's value...
 
 ## Public methods
 
@@ -93,20 +97,6 @@ Copy the content of this Container into the specified Container.
 * `?array $keys = null`
 
 #### Return type : `static`
-
-<hr>
-
-### `getKey()`
-Gets the key of the Item.
-
-#### Return type : `string`
-
-<hr>
-
-### `getValue()`
-Gets the item's value.
-
-#### Return type : `mixed`
 
 <hr>
 

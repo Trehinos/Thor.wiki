@@ -1,19 +1,17 @@
 # RequestExceptionInterface `interface`
 
-**Namespace** : `Thor\Http\Client\RequestExceptionInterface`
+> **Implements** : [ClientExceptionInterface](Thor_Http_Client_ClientExceptionInterface), [Stringable](Stringable), [Throwable](Throwable)  
+> **Namespace** : `Thor\Http\Client\RequestExceptionInterface`
 
-Exception for when a request failed...
+Exception for when a request failed.
+
+Examples:
+- Request is invalid (e.g. method is missing)
+- Runtime request errors (e.g. the body stream is not seekable)
+
 ## Public methods
 
 * [getRequest](#getRequest)() : Returns the request...
-* [getMessage](#getMessage)()
-* [getCode](#getCode)()
-* [getFile](#getFile)()
-* [getLine](#getLine)()
-* [getTrace](#getTrace)()
-* [getPrevious](#getPrevious)()
-* [getTraceAsString](#getTraceAsString)()
-* [__toString](#__toString)()
 
 ## Public methods
 
@@ -23,44 +21,6 @@ Returns the request.
 The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
 #### Return type : `Thor\Http\Request\RequestInterface`
-
-<hr>
-
-### `getMessage()`
-#### Return type : `string`
-
-<hr>
-
-### `getCode()`
-<hr>
-
-### `getFile()`
-#### Return type : `string`
-
-<hr>
-
-### `getLine()`
-#### Return type : `int`
-
-<hr>
-
-### `getTrace()`
-#### Return type : `array`
-
-<hr>
-
-### `getPrevious()`
-#### Return type : `?Throwable`
-
-<hr>
-
-### `getTraceAsString()`
-#### Return type : `string`
-
-<hr>
-
-### `__toString()`
-#### Return type : `string`
 
 <hr>
 

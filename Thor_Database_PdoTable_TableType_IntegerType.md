@@ -1,14 +1,14 @@
 # IntegerType `class`
 
-**Namespace** : `Thor\Database\PdoTable\TableType\IntegerType`
+> **Extends** : [BaseType](Thor\Database\PdoTable\TableType\BaseType)  
+> **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
+> **Namespace** : `Thor\Database\PdoTable\TableType\IntegerType`
 
 ## Public methods
 
 * [__construct](#__construct)()
 * [toPhpValue](#toPhpValue)()
 * [toSqlValue](#toSqlValue)()
-* [phpType](#phpType)()
-* [sqlType](#sqlType)()
 
 ## Public methods
 
@@ -34,16 +34,6 @@
 * `mixed $phpValue`
 
 #### Return type : `int`
-
-<hr>
-
-### `phpType()`
-#### Return type : `string`
-
-<hr>
-
-### `sqlType()`
-#### Return type : `string`
 
 <hr>
 

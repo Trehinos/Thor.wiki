@@ -1,8 +1,9 @@
 # PdoForeignKey `class`
 
-**Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoForeignKey`
+> **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoForeignKey`
 
-Represents a foreign key between two classes describing SQL tables...
+Represents a foreign key between two classes describing SQL tables.
+
 ## Public methods
 
 * [__construct](#__construct)()

@@ -1,6 +1,6 @@
 # Email `class`
 
-**Namespace** : `Thor\Tools\Email`
+> **Namespace** : `Thor\Tools\Email`
 
 ## Static methods
 
@@ -17,7 +17,6 @@
 * [header](#header)()
 * [to](#to)()
 * [getMessage](#getMessage)()
-* [normalize](#normalize)()
 * [send](#send)()
 * [addPart](#addPart)()
 
@@ -114,15 +113,6 @@
 <hr>
 
 ### `getMessage()`
-#### Return type : `string`
-
-<hr>
-
-### `normalize()`
-#### Parameters
-
-* `string $message`
-
 #### Return type : `string`
 
 <hr>

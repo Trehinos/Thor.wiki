@@ -1,6 +1,6 @@
 # HasParameters `interface`
 
-**Namespace** : `Thor\Security\Identity\HasParameters`
+> **Namespace** : `Thor\Security\Identity\HasParameters`
 
 ## Public methods
 

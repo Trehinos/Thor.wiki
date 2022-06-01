@@ -1,11 +1,13 @@
 # UserCommand `final class`
 
-**Namespace** : `Thor\Framework\Commands\UserCommand`
+> **Extends** : [Command](Thor\Cli\Command)  
+> **Namespace** : `Thor\Framework\Commands\UserCommand`
 
-...
-## Static methods
-
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
+This Command contains user management Thor-Api commands :
+- user/create
+- user/edit
+- user/delete
+- user/list
 
 ## Public methods
 
@@ -15,27 +17,6 @@
 * [guardPid](#guardPid)()
 * [deleteUser](#deleteUser)() : ...
 * [listUsers](#listUsers)() : ...
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
-* [set](#set)() : Set an argument of this command...
-* [get](#get)() : Get an argument of this command...
-* [error](#error)() : Displays an error and stops the execution of the program...
-* [usage](#usage)() : Display this command's usage...
-* [help](#help)() : Display this command's help...
-
-## Static methods
-
-### `getArgs()`
-Get arguments of this command with values from the command line.
-
-#### Parameters
-
-* `array $argumentsFromCommandLine`
-* `array $argsSpec`
-
-#### Return type : `array`
-
-<hr>
-
 
 ## Public methods
 
@@ -72,75 +53,6 @@ Thor\Framework user/delete -pid PID
 
 ### `listUsers()`
 Thor\Framework user/list [-search SEARCH_STRING]
-
-<hr>
-
-### `getArgs()`
-Get arguments of this command with values from the command line.
-
-#### Parameters
-
-* `array $argumentsFromCommandLine`
-* `array $argsSpec`
-
-#### Return type : `array`
-
-<hr>
-
-### `set()`
-Set an argument of this command.
-
-#### Parameters
-
-* `string $arg`
-* `string|bool $value = true`
-
-<hr>
-
-### `get()`
-Get an argument of this command.
-
-#### Parameters
-
-* `string $arg`
-
-#### Return type : `string|bool|null`
-
-<hr>
-
-### `error()`
-Displays an error and stops the execution of the program.
-
-#### Parameters
-
-* `string $title`
-* `string $message`
-* `bool $displayUsage = false`
-* `bool $displayHelp = false`
-
-#### Return type : `never`
-
-<hr>
-
-### `usage()`
-Display this command's usage.
-
-Uses CliKernel->displayCommandUsage().
-
-#### Parameters
-
-* `?string $name = null`
-
-<hr>
-
-### `help()`
-Display this command's help.
-
-Uses CliKernel->displayCommandDescription().
-
-#### Parameters
-
-* `?string $name = null`
 
 <hr>
 

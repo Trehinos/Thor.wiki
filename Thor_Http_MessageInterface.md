@@ -1,9 +1,15 @@
 # MessageInterface `interface`
 
-**Namespace** : `Thor\Http\MessageInterface`
+> **Namespace** : `Thor\Http\MessageInterface`
 
 HTTP messages consist of requests from a client to a server and responses
-f...
+from a server to a client. This interface defines the methods common to
+each.
+
+Messages are considered immutable; all methods that might change state MUST
+be implemented such that they retain the internal state of the current
+message and return an instance that contains the changed state.
+
 ## Public methods
 
 * [getProtocolVersion](#getProtocolVersion)() : Retrieves the HTTP protocol version as a string...

@@ -1,6 +1,7 @@
 # FixedOutput `class`
 
-**Namespace** : `Thor\Cli\Console\FixedOutput`
+> **Implements** : [Stringable](Stringable)  
+> **Namespace** : `Thor\Cli\Console\FixedOutput`
 
 ## Public methods
 

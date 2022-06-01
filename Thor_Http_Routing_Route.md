@@ -1,8 +1,11 @@
 # Route `final class`
 
-**Namespace** : `Thor\Http\Routing\Route`
+> **Namespace** : `Thor\Http\Routing\Route`
 
-Describes a route...
+Describes a route.
+
+This class is intended to recognize a request target and let the RequestHandler known it matches it.
+
 ## Public methods
 
 * [__construct](#__construct)()

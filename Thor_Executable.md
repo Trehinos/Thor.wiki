@@ -1,8 +1,9 @@
 # Executable `interface`
 
-**Namespace** : `Thor\Executable`
+> **Namespace** : `Thor\Executable`
 
-This interface describes a process that can be executed...
+This interface describes a process that can be executed.
+
 ## Public methods
 
 * [execute](#execute)() : Executes the process...

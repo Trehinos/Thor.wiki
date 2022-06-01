@@ -1,6 +1,6 @@
 # HasPermissions `interface`
 
-**Namespace** : `Thor\Security\Authorization\HasPermissions`
+> **Namespace** : `Thor\Security\Authorization\HasPermissions`
 
 ## Public methods
 

@@ -1,6 +1,7 @@
 # HttpClient `abstract class`
 
-**Namespace** : `Thor\Http\Client\HttpClient`
+> **Implements** : [ClientInterface](Thor_Http_Client_ClientInterface)  
+> **Namespace** : `Thor\Http\Client\HttpClient`
 
 ## Public methods
 

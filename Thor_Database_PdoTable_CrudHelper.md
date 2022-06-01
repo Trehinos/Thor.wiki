@@ -1,8 +1,10 @@
 # CrudHelper `final class`
 
-**Namespace** : `Thor\Database\PdoTable\CrudHelper`
+> **Implements** : [CrudInterface](Thor_Database_PdoTable_CrudInterface)  
+> **Namespace** : `Thor\Database\PdoTable\CrudHelper`
 
-Class CrudHelper : SQL CRUD operation requester for PdoRows...
+Class CrudHelper : SQL CRUD operation requester for PdoRows.
+
 ## Static methods
 
 * [instantiateFromRow](#instantiateFromRow)()
@@ -20,7 +22,6 @@ Class CrudHelper : SQL CRUD operation requester for PdoRows...
 * [readMultipleBy](#readMultipleBy)() : Gets multiple rows from the specified criteria...
 * [updateOne](#updateOne)() : Updates all column of the corresponding row in DB...
 * [deleteOne](#deleteOne)() : Delete the corresponding row in DB...
-* [instantiateFromRow](#instantiateFromRow)()
 
 ## Static methods
 
@@ -158,18 +159,6 @@ Returns true if the statement has correctly been executed.
 * `object $row`
 
 #### Return type : `bool`
-
-<hr>
-
-### `instantiateFromRow()`
-#### Parameters
-
-* `string $className`
-* `array $row`
-* `bool $fromDb = false`
-* `mixed $constructorArguments = ""`
-
-#### Return type : `object`
 
 <hr>
 

@@ -1,25 +1,12 @@
 # MergedAsset `class`
 
-**Namespace** : `Thor\Web\Assets\MergedAsset`
+> **Extends** : [Asset](Thor\Web\Assets\Asset)  
+> **Implements** : [AssetInterface](Thor_Web_Assets_AssetInterface), [NodeInterface](Thor_Web_NodeInterface)  
+> **Namespace** : `Thor\Web\Assets\MergedAsset`
 
 ## Public methods
 
 * [__construct](#__construct)()
-* [setNode](#setNode)()
-* [getContent](#getContent)()
-* [getFilename](#getFilename)()
-* [getType](#getType)()
-* [getParent](#getParent)()
-* [setAttribute](#setAttribute)()
-* [getAttributes](#getAttributes)()
-* [getAttribute](#getAttribute)()
-* [addChild](#addChild)()
-* [getName](#getName)()
-* [setName](#setName)()
-* [getData](#getData)()
-* [getChildren](#getChildren)()
-* [getHtml](#getHtml)()
-* [setData](#setData)()
 
 ## Public methods
 
@@ -30,92 +17,6 @@
 * `string $filename`
 * `Thor\Http\Uri $uri`
 * `array $fileList = []`
-
-<hr>
-
-### `setNode()`
-<hr>
-
-### `getContent()`
-#### Return type : `string`
-
-<hr>
-
-### `getFilename()`
-#### Return type : `string`
-
-<hr>
-
-### `getType()`
-#### Return type : `Thor\Web\Assets\AssetType`
-
-<hr>
-
-### `getParent()`
-#### Return type : `?Thor\Web\Node`
-
-<hr>
-
-### `setAttribute()`
-#### Parameters
-
-* `string $name`
-* `string|bool|null $value`
-
-<hr>
-
-### `getAttributes()`
-#### Return type : `array`
-
-<hr>
-
-### `getAttribute()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `?string`
-
-<hr>
-
-### `addChild()`
-#### Parameters
-
-* `Thor\Web\Node $node`
-
-<hr>
-
-### `getName()`
-#### Return type : `string`
-
-<hr>
-
-### `setName()`
-#### Parameters
-
-* `string $name`
-
-<hr>
-
-### `getData()`
-#### Return type : `string`
-
-<hr>
-
-### `getChildren()`
-#### Return type : `array`
-
-<hr>
-
-### `getHtml()`
-#### Return type : `string`
-
-<hr>
-
-### `setData()`
-#### Parameters
-
-* `mixed $data`
 
 <hr>
 

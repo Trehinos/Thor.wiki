@@ -1,8 +1,11 @@
 # Application `final class`
 
-**Namespace** : `Thor\Application`
+> **Implements** : [KernelInterface](Thor_KernelInterface), [Executable](Thor_Executable)  
+> **Namespace** : `Thor\Application`
 
-Main class of the framework...
+Main class of the framework. It loads the global configuration, sets the logger level
+and executes the kernel corresponding the calling entry point.
+
 ## Static methods
 
 * [create](#create)() : Creates the application with the configuration...
@@ -13,10 +16,6 @@ Main class of the framework...
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)() : Creates the application with the configuration...
-* [createFromConfiguration](#createFromConfiguration)() : Creates the application with given configuration...
-* [setLoggerLevel](#setLoggerLevel)() : Sets the static logger level...
-* [getKernel](#getKernel)() : Gets the kernel corresponding the $thor_kernel string...
 * [execute](#execute)() : Executes the kernel...
 
 ## Static methods
@@ -67,45 +66,6 @@ Gets the kernel corresponding the $thor_kernel string.
 #### Parameters
 
 * `?Thor\KernelInterface $kernel = null`
-
-<hr>
-
-### `create()`
-Creates the application with the configuration.
-
-#### Return type : `static`
-
-<hr>
-
-### `createFromConfiguration()`
-Creates the application with given configuration.
-
-#### Parameters
-
-* `Thor\Configuration\Configuration $config`
-
-#### Return type : `static`
-
-<hr>
-
-### `setLoggerLevel()`
-Sets the static logger level.
-
-#### Parameters
-
-* `Thor\Debug\LogLevel $logLevel`
-* `string $logPath`
-
-<hr>
-
-### `getKernel()`
-Gets the kernel corresponding the $thor_kernel string.
-
-#### Parameters
-
-* `?string $thor_kernel = null`
-
-#### Return type : `?Thor\KernelInterface`
 
 <hr>
 

@@ -1,8 +1,9 @@
 # PasswordHasher `final class`
 
-**Namespace** : `Thor\Security\PasswordHasher`
+> **Namespace** : `Thor\Security\PasswordHasher`
 
-A utility class to generate and test hashed passwords...
+A utility class to generate and test hashed passwords.
+
 ## Static methods
 
 * [hashPassword](#hashPassword)() : Hash a password and returns the hash...
@@ -11,8 +12,6 @@ A utility class to generate and test hashed passwords...
 ## Public methods
 
 * [__construct](#__construct)()
-* [hashPassword](#hashPassword)() : Hash a password and returns the hash...
-* [verify](#verify)() : Verify if a password correspond a hash...
 * [hash](#hash)() : Hash a password and returns it...
 
 ## Static methods
@@ -50,31 +49,6 @@ Verify if a password correspond a hash.
 
 * `string $algo = "argon2id"`
 * `array $options = []`
-
-<hr>
-
-### `hashPassword()`
-Hash a password and returns the hash.
-
-#### Parameters
-
-* `string $password`
-* `string $algo = "argon2id"`
-* `array $options = []`
-
-#### Return type : `string`
-
-<hr>
-
-### `verify()`
-Verify if a password correspond a hash.
-
-#### Parameters
-
-* `string $password`
-* `string $hash`
-
-#### Return type : `bool`
 
 <hr>
 

@@ -1,8 +1,10 @@
 # ControllerHandler `class`
 
-**Namespace** : `Thor\Http\Server\ControllerHandler`
+> **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
+> **Namespace** : `Thor\Http\Server\ControllerHandler`
 
-Handles a request by instantiating a controller and sending its response...
+Handles a request by instantiating a controller and sending its response.
+
 ## Public methods
 
 * [__construct](#__construct)()

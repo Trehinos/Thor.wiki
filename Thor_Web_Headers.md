@@ -1,6 +1,6 @@
 # Headers `final class`
 
-**Namespace** : `Thor\Web\Headers`
+> **Namespace** : `Thor\Web\Headers`
 
 ## Static methods
 
@@ -9,7 +9,6 @@
 ## Public methods
 
 * [__construct](#__construct)()
-* [create](#create)()
 * [clear](#clear)()
 * [get](#get)()
 * [host](#host)()
@@ -35,15 +34,6 @@
 ## Public methods
 
 ### `__construct()`
-<hr>
-
-### `create()`
-#### Parameters
-
-* `array $headers = []`
-
-#### Return type : `self`
-
 <hr>
 
 ### `clear()`

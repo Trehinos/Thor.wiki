@@ -1,8 +1,10 @@
 # DatabaseUserProvider `class`
 
-**Namespace** : `Thor\Framework\Security\DatabaseUserProvider`
+> **Implements** : [ProviderInterface](Thor_Security_Identity_ProviderInterface)  
+> **Namespace** : `Thor\Framework\Security\DatabaseUserProvider`
 
-This class provides a way to retrieve a DbUser from DB...
+This class provides a way to retrieve a DbUser from DB.
+
 ## Public methods
 
 * [__construct](#__construct)()

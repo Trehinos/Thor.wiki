@@ -1,6 +1,6 @@
 # AssetInterface `interface`
 
-**Namespace** : `Thor\Web\Assets\AssetInterface`
+> **Namespace** : `Thor\Web\Assets\AssetInterface`
 
 ## Public methods
 

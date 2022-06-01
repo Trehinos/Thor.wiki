@@ -1,6 +1,6 @@
 # Authorization `class`
 
-**Namespace** : `Thor\Security\Authorization\Authorization`
+> **Namespace** : `Thor\Security\Authorization\Authorization`
 
 ## Public methods
 

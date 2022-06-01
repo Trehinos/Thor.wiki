@@ -1,6 +1,6 @@
 # Promise `class`
 
-**Namespace** : `Thor\Structures\Promise\Promise`
+> **Namespace** : `Thor\Structures\Promise\Promise`
 
 ## Public methods
 

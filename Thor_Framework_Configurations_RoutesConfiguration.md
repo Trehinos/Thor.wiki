@@ -1,46 +1,16 @@
 # RoutesConfiguration `final class`
 
-**Namespace** : `Thor\Framework\Configurations\RoutesConfiguration`
+> **Extends** : [ConfigurationFromFile](Thor\Configuration\ConfigurationFromFile)  
+> **Implements** : [Countable](Countable), [Serializable](Serializable), [ArrayAccess](ArrayAccess), [Traversable](Traversable), [IteratorAggregate](IteratorAggregate)  
+> **Namespace** : `Thor\Framework\Configurations\RoutesConfiguration`
 
 ## Static methods
 
 * [get](#get)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder...
-* [loadYml](#loadYml)()
-* [writeTo](#writeTo)()
 
 ## Public methods
 
-* [get](#get)()
 * [__construct](#__construct)()
-* [fromFile](#fromFile)() : Gets the configuration from a file in the resources' folder...
-* [loadYml](#loadYml)()
-* [writeTo](#writeTo)()
-* [merge](#merge)()
-* [offsetExists](#offsetExists)()
-* [offsetGet](#offsetGet)()
-* [offsetSet](#offsetSet)()
-* [offsetUnset](#offsetUnset)()
-* [append](#append)()
-* [getArrayCopy](#getArrayCopy)()
-* [count](#count)()
-* [getFlags](#getFlags)()
-* [setFlags](#setFlags)()
-* [asort](#asort)()
-* [ksort](#ksort)()
-* [uasort](#uasort)()
-* [uksort](#uksort)()
-* [natsort](#natsort)()
-* [natcasesort](#natcasesort)()
-* [unserialize](#unserialize)()
-* [serialize](#serialize)()
-* [__serialize](#__serialize)()
-* [__unserialize](#__unserialize)()
-* [getIterator](#getIterator)()
-* [exchangeArray](#exchangeArray)()
-* [setIteratorClass](#setIteratorClass)()
-* [getIteratorClass](#getIteratorClass)()
-* [__debugInfo](#__debugInfo)()
 
 ## Static methods
 
@@ -53,227 +23,14 @@
 
 <hr>
 
-### `fromFile()`
-Gets the configuration from a file in the resources' folder.
-
-#### Parameters
-
-* `string $name`
-* `bool $staticResource = false`
-
-#### Return type : `static`
-
-<hr>
-
-### `loadYml()`
-#### Parameters
-
-* `string $name`
-* `bool $staticResource = false`
-
-#### Return type : `array`
-
-<hr>
-
-### `writeTo()`
-#### Parameters
-
-* `Thor\Configuration\Configuration $configuration`
-* `string $name`
-* `bool $staticResource = false`
-
-#### Return type : `bool`
-
-<hr>
-
 
 ## Public methods
-
-### `get()`
-#### Parameters
-
-* `mixed $args = ""`
-
-#### Return type : `static`
-
-<hr>
 
 ### `__construct()`
 #### Parameters
 
 * `string $type`
 
-<hr>
-
-### `fromFile()`
-Gets the configuration from a file in the resources' folder.
-
-#### Parameters
-
-* `string $name`
-* `bool $staticResource = false`
-
-#### Return type : `static`
-
-<hr>
-
-### `loadYml()`
-#### Parameters
-
-* `string $name`
-* `bool $staticResource = false`
-
-#### Return type : `array`
-
-<hr>
-
-### `writeTo()`
-#### Parameters
-
-* `Thor\Configuration\Configuration $configuration`
-* `string $name`
-* `bool $staticResource = false`
-
-#### Return type : `bool`
-
-<hr>
-
-### `merge()`
-#### Parameters
-
-* `Thor\Configuration\Configuration $configuration`
-
-#### Return type : `static`
-
-<hr>
-
-### `offsetExists()`
-#### Parameters
-
-* `mixed $key`
-
-<hr>
-
-### `offsetGet()`
-#### Parameters
-
-* `mixed $key`
-
-<hr>
-
-### `offsetSet()`
-#### Parameters
-
-* `mixed $key`
-* `mixed $value`
-
-<hr>
-
-### `offsetUnset()`
-#### Parameters
-
-* `mixed $key`
-
-<hr>
-
-### `append()`
-#### Parameters
-
-* `mixed $value`
-
-<hr>
-
-### `getArrayCopy()`
-<hr>
-
-### `count()`
-<hr>
-
-### `getFlags()`
-<hr>
-
-### `setFlags()`
-#### Parameters
-
-* `int $flags`
-
-<hr>
-
-### `asort()`
-#### Parameters
-
-* `int $flags = 0`
-
-<hr>
-
-### `ksort()`
-#### Parameters
-
-* `int $flags = 0`
-
-<hr>
-
-### `uasort()`
-#### Parameters
-
-* `callable $callback`
-
-<hr>
-
-### `uksort()`
-#### Parameters
-
-* `callable $callback`
-
-<hr>
-
-### `natsort()`
-<hr>
-
-### `natcasesort()`
-<hr>
-
-### `unserialize()`
-#### Parameters
-
-* `string $data`
-
-<hr>
-
-### `serialize()`
-<hr>
-
-### `__serialize()`
-<hr>
-
-### `__unserialize()`
-#### Parameters
-
-* `array $data`
-
-<hr>
-
-### `getIterator()`
-<hr>
-
-### `exchangeArray()`
-#### Parameters
-
-* `object|array $array`
-
-<hr>
-
-### `setIteratorClass()`
-#### Parameters
-
-* `string $iteratorClass`
-
-<hr>
-
-### `getIteratorClass()`
-<hr>
-
-### `__debugInfo()`
 <hr>
 
 

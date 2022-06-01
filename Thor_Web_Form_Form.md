@@ -1,10 +1,8 @@
 # Form `abstract class`
 
-**Namespace** : `Thor\Web\Form\Form`
-
-## Static methods
-
-* [formDefinition](#formDefinition)()
+> **Extends** : [Node](Thor\Web\Node)  
+> **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FormInterface](Thor_Web_Form_FormInterface)  
+> **Namespace** : `Thor\Web\Form\Form`
 
 ## Public methods
 
@@ -17,26 +15,6 @@
 * [setFields](#setFields)()
 * [getField](#getField)()
 * [getFields](#getFields)()
-* [getParent](#getParent)()
-* [setAttribute](#setAttribute)()
-* [getAttributes](#getAttributes)()
-* [getAttribute](#getAttribute)()
-* [addChild](#addChild)()
-* [getName](#getName)()
-* [setName](#setName)()
-* [getData](#getData)()
-* [getChildren](#getChildren)()
-* [getHtml](#getHtml)()
-* [setData](#setData)()
-* [formDefinition](#formDefinition)()
-
-## Static methods
-
-### `formDefinition()`
-#### Return type : `array`
-
-<hr>
-
 
 ## Public methods
 
@@ -96,79 +74,6 @@
 <hr>
 
 ### `getFields()`
-#### Return type : `array`
-
-<hr>
-
-### `getParent()`
-#### Return type : `?Thor\Web\Node`
-
-<hr>
-
-### `setAttribute()`
-#### Parameters
-
-* `string $name`
-* `string|bool|null $value`
-
-<hr>
-
-### `getAttributes()`
-#### Return type : `array`
-
-<hr>
-
-### `getAttribute()`
-#### Parameters
-
-* `string $name`
-
-#### Return type : `?string`
-
-<hr>
-
-### `addChild()`
-#### Parameters
-
-* `Thor\Web\Node $node`
-
-<hr>
-
-### `getName()`
-#### Return type : `string`
-
-<hr>
-
-### `setName()`
-#### Parameters
-
-* `string $name`
-
-<hr>
-
-### `getData()`
-#### Return type : `string`
-
-<hr>
-
-### `getChildren()`
-#### Return type : `array`
-
-<hr>
-
-### `getHtml()`
-#### Return type : `string`
-
-<hr>
-
-### `setData()`
-#### Parameters
-
-* `mixed $data`
-
-<hr>
-
-### `formDefinition()`
 #### Return type : `array`
 
 <hr>

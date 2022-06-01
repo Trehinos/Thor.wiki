@@ -1,8 +1,9 @@
 # UserManager `final class`
 
-**Namespace** : `Thor\Framework\Managers\UserManager`
+> **Namespace** : `Thor\Framework\Managers\UserManager`
 
-User manager class...
+User manager class.
+
 ## Static methods
 
 * [generatePassword](#generatePassword)() : Generates a random password...
@@ -13,10 +14,6 @@ User manager class...
 ## Public methods
 
 * [__construct](#__construct)()
-* [generatePassword](#generatePassword)() : Generates a random password...
-* [getPermissions](#getPermissions)()
-* [getPermissionLabelsFunction](#getPermissionLabelsFunction)()
-* [getLanguages](#getLanguages)()
 * [createUser](#createUser)() : Creates a user with specified username and password and returns public ID...
 * [updateUser](#updateUser)() : Updates a user in the database from its public ID...
 * [setPassword](#setPassword)() : Sets the password of an existing user identified by the specified public ID...
@@ -61,32 +58,6 @@ Generates a random password.
 #### Parameters
 
 * `Thor\Database\PdoTable\CrudHelper $userCrud`
-
-<hr>
-
-### `generatePassword()`
-Generates a random password.
-
-#### Parameters
-
-* `int $size = 16`
-
-#### Return type : `string`
-
-<hr>
-
-### `getPermissions()`
-#### Return type : `array`
-
-<hr>
-
-### `getPermissionLabelsFunction()`
-#### Return type : `callable`
-
-<hr>
-
-### `getLanguages()`
-#### Return type : `array`
 
 <hr>
 

@@ -1,6 +1,7 @@
 # Mode `enum`
 
-**Namespace** : `Thor\Cli\Console\Mode`
+> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Namespace** : `Thor\Cli\Console\Mode`
 
 ## Cases
 

@@ -1,8 +1,10 @@
 # WebController `abstract class`
 
-**Namespace** : `Thor\Web\WebController`
+> **Extends** : [HttpController](Thor\Http\HttpController)  
+> **Namespace** : `Thor\Web\WebController`
 
-Base controller for web context...
+Base controller for web context.
+
 ## Public methods
 
 * [__construct](#__construct)()
@@ -12,15 +14,6 @@ Base controller for web context...
 * [addMessage](#addMessage)()
 * [getMessages](#getMessages)()
 * [twigResponse](#twigResponse)() : Returns a Response with twig rendering...
-* [getRequest](#getRequest)() : Gets the request send by the client...
-* [attribute](#attribute)() : Gets an attribute from the request...
-* [get](#get)() : Gets a query parameter from the request...
-* [post](#post)() : Gets a POST parameter from the request...
-* [server](#server)() : Gets a SERVER attribute from the request...
-* [cookie](#cookie)() : Gets a cookie value...
-* [header](#header)() : Gets a header from the request...
-* [file](#file)() : Gets an uploaded file from the request...
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name...
 
 ## Public methods
 
@@ -76,110 +69,6 @@ Returns a Response with twig rendering.
 * `bool $retrieveMessages = false`
 
 #### Return type : `Thor\Http\Response\Response`
-
-<hr>
-
-### `getRequest()`
-Gets the request send by the client.
-
-#### Return type : `Thor\Http\Request\ServerRequestInterface`
-
-<hr>
-
-### `attribute()`
-Gets an attribute from the request.
-
-#### Parameters
-
-* `string $name`
-* `mixed $default = null`
-
-#### Return type : `mixed`
-
-<hr>
-
-### `get()`
-Gets a query parameter from the request.
-
-#### Parameters
-
-* `string $name`
-* `array|string|null $default = null`
-
-#### Return type : `array|string|null`
-
-<hr>
-
-### `post()`
-Gets a POST parameter from the request.
-
-#### Parameters
-
-* `string $name`
-* `array|string|null $default = null`
-
-#### Return type : `array|string|null`
-
-<hr>
-
-### `server()`
-Gets a SERVER attribute from the request.
-
-#### Parameters
-
-* `string $name`
-* `array|string|null $default = null`
-
-#### Return type : `array|string|null`
-
-<hr>
-
-### `cookie()`
-Gets a cookie value.
-
-#### Parameters
-
-* `string $name`
-* `array|string|null $default = null`
-
-#### Return type : `array|string|null`
-
-<hr>
-
-### `header()`
-Gets a header from the request.
-
-#### Parameters
-
-* `string $name`
-* `array|string|null $default = null`
-
-#### Return type : `array|string|null`
-
-<hr>
-
-### `file()`
-Gets an uploaded file from the request.
-
-#### Parameters
-
-* `string $name`
-
-#### Return type : `?Thor\Http\Request\UploadedFileInterface`
-
-<hr>
-
-### `redirect()`
-Sends a redirect response with an Uri corresponding the route name.
-
-#### Parameters
-
-* `string $routeName`
-* `array $params = []`
-* `array $query = []`
-* `Thor\Http\Response\HttpStatus $status = (...)`
-
-#### Return type : `Thor\Http\Response\ResponseInterface`
 
 <hr>
 

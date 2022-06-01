@@ -1,8 +1,14 @@
 # StreamInterface `interface`
 
-**Namespace** : `Thor\Stream\StreamInterface`
+> **Implements** : [Stringable](Stringable)  
+> **Namespace** : `Thor\Stream\StreamInterface`
 
-Describes a data stream...
+Describes a data stream.
+
+Typically, an instance will wrap a PHP stream; this interface provides
+a wrapper around the most common operations, including serialization of
+the entire stream to a string.
+
 ## Public methods
 
 * [__toString](#__toString)() : Reads all data from the stream into a string, from the beginning to end...

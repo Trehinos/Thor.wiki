@@ -1,8 +1,18 @@
 # PlaceholderFormat `enum`
 
-**Namespace** : `Thor\Tools\PlaceholderFormat`
+> **Implements** : [UnitEnum](UnitEnum)  
+> **Namespace** : `Thor\Tools\PlaceholderFormat`
 
-* `SIGIL` : "Your name is $name...
+* `SIGIL` : "Your name is $name."
+
+* `CURLY` : "Your name is {name}."
+
+* `SHELL` : "Your name is ${name}."
+
+* `BRACKETS` : "Your name is [=name]."
+
+* `ESCAPE` : "Your name is \\(name)."
+
 ## Cases
 
 ### SIGIL

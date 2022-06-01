@@ -1,6 +1,6 @@
 # BinaryNode `class`
 
-**Namespace** : `Thor\Structures\BinaryNode`
+> **Namespace** : `Thor\Structures\BinaryNode`
 
 ## Static methods
 
@@ -19,8 +19,6 @@
 * [isLeaf](#isLeaf)()
 * [has](#has)()
 * [each](#each)()
-* [depthArray](#depthArray)()
-* [breadthArray](#breadthArray)()
 
 ## Static methods
 
@@ -112,25 +110,6 @@
 * `Thor\Structures\BinaryOrder $order = (...)`
 
 #### Return type : `mixed`
-
-<hr>
-
-### `depthArray()`
-#### Parameters
-
-* `?Thor\Structures\BinaryNode $tree`
-* `Thor\Structures\BinaryOrder $order = (...)`
-
-#### Return type : `array`
-
-<hr>
-
-### `breadthArray()`
-#### Parameters
-
-* `?Thor\Structures\BinaryNode $tree`
-
-#### Return type : `array`
 
 <hr>
 

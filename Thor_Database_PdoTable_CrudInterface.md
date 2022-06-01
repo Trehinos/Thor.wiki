@@ -1,8 +1,9 @@
 # CrudInterface `interface`
 
-**Namespace** : `Thor\Database\PdoTable\CrudInterface`
+> **Namespace** : `Thor\Database\PdoTable\CrudInterface`
 
-Class CrudHelper : SQL CRUD operation requester for PdoRows...
+Class CrudHelper : SQL CRUD operation requester for PdoRows.
+
 ## Public methods
 
 * [listAll](#listAll)() : List all rows of the entity managed by this Crud...

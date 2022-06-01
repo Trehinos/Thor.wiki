@@ -1,12 +1,15 @@
 # CoreCommand `final class`
 
-**Namespace** : `Thor\Framework\Commands\CoreCommand`
+> **Extends** : [Command](Thor\Cli\Command)  
+> **Namespace** : `Thor\Framework\Commands\CoreCommand`
 
-...
-## Static methods
-
-* [loadDaemons](#loadDaemons)()
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
+This Command class Contains main commands of Thor-Api commands :
+- clear/cache
+- clear/logs
+- core/setup
+- core/update
+- route/set
+- route/list
 
 ## Public methods
 
@@ -18,32 +21,6 @@
 * [clearCache](#clearCache)()
 * [clearLogs](#clearLogs)()
 * [update](#update)()
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
-* [set](#set)() : Set an argument of this command...
-* [get](#get)() : Get an argument of this command...
-* [error](#error)() : Displays an error and stops the execution of the program...
-* [usage](#usage)() : Display this command's usage...
-* [help](#help)() : Display this command's help...
-
-## Static methods
-
-### `loadDaemons()`
-#### Return type : `array`
-
-<hr>
-
-### `getArgs()`
-Get arguments of this command with values from the command line.
-
-#### Parameters
-
-* `array $argumentsFromCommandLine`
-* `array $argsSpec`
-
-#### Return type : `array`
-
-<hr>
-
 
 ## Public methods
 
@@ -75,75 +52,6 @@ Get arguments of this command with values from the command line.
 <hr>
 
 ### `update()`
-<hr>
-
-### `getArgs()`
-Get arguments of this command with values from the command line.
-
-#### Parameters
-
-* `array $argumentsFromCommandLine`
-* `array $argsSpec`
-
-#### Return type : `array`
-
-<hr>
-
-### `set()`
-Set an argument of this command.
-
-#### Parameters
-
-* `string $arg`
-* `string|bool $value = true`
-
-<hr>
-
-### `get()`
-Get an argument of this command.
-
-#### Parameters
-
-* `string $arg`
-
-#### Return type : `string|bool|null`
-
-<hr>
-
-### `error()`
-Displays an error and stops the execution of the program.
-
-#### Parameters
-
-* `string $title`
-* `string $message`
-* `bool $displayUsage = false`
-* `bool $displayHelp = false`
-
-#### Return type : `never`
-
-<hr>
-
-### `usage()`
-Display this command's usage.
-
-Uses CliKernel->displayCommandUsage().
-
-#### Parameters
-
-* `?string $name = null`
-
-<hr>
-
-### `help()`
-Display this command's help.
-
-Uses CliKernel->displayCommandDescription().
-
-#### Parameters
-
-* `?string $name = null`
-
 <hr>
 
 

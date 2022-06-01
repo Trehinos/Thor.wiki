@@ -1,8 +1,9 @@
 # SecurityInterface `interface`
 
-**Namespace** : `Thor\Security\SecurityInterface`
+> **Namespace** : `Thor\Security\SecurityInterface`
 
-Interface of a Security context of Thor...
+Interface of a Security context of Thor.
+
 ## Public methods
 
 * [getFirewalls](#getFirewalls)() : Gets the firewalls of the security context...

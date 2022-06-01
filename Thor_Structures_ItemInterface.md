@@ -1,8 +1,9 @@
 # ItemInterface `interface`
 
-**Namespace** : `Thor\Structures\ItemInterface`
+> **Namespace** : `Thor\Structures\ItemInterface`
 
-Interface for a Container Item...
+Interface for a Container Item.
+
 ## Public methods
 
 * [getKey](#getKey)() : Gets the key of the Item...

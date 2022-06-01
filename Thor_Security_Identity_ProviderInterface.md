@@ -1,8 +1,9 @@
 # ProviderInterface `interface`
 
-**Namespace** : `Thor\Security\Identity\ProviderInterface`
+> **Namespace** : `Thor\Security\Identity\ProviderInterface`
 
-This interface provides a way to retrieve an Identity from its identifier...
+This interface provides a way to retrieve an Identity from its identifier.
+
 ## Public methods
 
 * [getIdentity](#getIdentity)() : Gets an Identity...

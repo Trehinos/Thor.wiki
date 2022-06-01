@@ -1,6 +1,6 @@
 # File `class`
 
-**Namespace** : `Thor\FileSystem\File`
+> **Namespace** : `Thor\FileSystem\File`
 
 ## Static methods
 
@@ -9,7 +9,6 @@
 ## Public methods
 
 * [__construct](#__construct)()
-* [readFromDisk](#readFromDisk)()
 * [isSynced](#isSynced)()
 * [writeToDisk](#writeToDisk)()
 * [size](#size)()
@@ -36,15 +35,6 @@
 
 * `string $filename`
 * `Thor\Stream\Stream|string|null $content = null`
-
-<hr>
-
-### `readFromDisk()`
-#### Parameters
-
-* `string $path`
-
-#### Return type : `static`
 
 <hr>
 

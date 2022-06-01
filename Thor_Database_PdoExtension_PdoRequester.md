@@ -1,8 +1,9 @@
 # PdoRequester `class`
 
-**Namespace** : `Thor\Database\PdoExtension\PdoRequester`
+> **Namespace** : `Thor\Database\PdoExtension\PdoRequester`
 
-Defines a class which performs SQL queries on a PDO connection wrapped in a...
+Defines a class which performs SQL queries on a PDO connection wrapped in a PdoHandler.
+
 ## Public methods
 
 * [__construct](#__construct)()

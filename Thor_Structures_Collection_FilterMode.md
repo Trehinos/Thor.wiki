@@ -1,6 +1,7 @@
 # FilterMode `enum`
 
-**Namespace** : `Thor\Structures\Collection\FilterMode`
+> **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
+> **Namespace** : `Thor\Structures\Collection\FilterMode`
 
 ## Cases
 

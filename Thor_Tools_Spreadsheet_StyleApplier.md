@@ -1,6 +1,6 @@
 # StyleApplier `interface`
 
-**Namespace** : `Thor\Tools\Spreadsheet\StyleApplier`
+> **Namespace** : `Thor\Tools\Spreadsheet\StyleApplier`
 
 ## Public methods
 

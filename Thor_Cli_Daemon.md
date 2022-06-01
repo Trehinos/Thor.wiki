@@ -1,8 +1,12 @@
 # Daemon `abstract class`
 
-**Namespace** : `Thor\Cli\Daemon`
+> **Implements** : [Executable](Thor_Executable)  
+> **Namespace** : `Thor\Cli\Daemon`
 
-Describes a Thor Daemon defined in `thor/res/static/daemons/*`...
+Describes a Thor Daemon defined in `thor/res/static/daemons/*`.
+
+The daemon $name MUST match the filename.
+
 ## Static methods
 
 * [instantiate](#instantiate)() : Instantiate a Daemon from an array...
@@ -10,7 +14,6 @@ Describes a Thor Daemon defined in `thor/res/static/daemons/*`...
 ## Public methods
 
 * [__construct](#__construct)() : Construct a new Daemon...
-* [instantiate](#instantiate)() : Instantiate a Daemon from an array...
 * [getName](#getName)() : ...
 * [getPeriodicity](#getPeriodicity)() : Get daemon periodicity...
 * [isActive](#isActive)() : Returns true if it is active...
@@ -19,7 +22,6 @@ Describes a Thor Daemon defined in `thor/res/static/daemons/*`...
 * [getStartToday](#getStartToday)() : Gets the start of the active period of the daemon today...
 * [getEndToday](#getEndToday)() : Gets the end of the active period of the daemon today...
 * [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable...
-* [execute](#execute)() : Executes the process...
 
 ## Static methods
 
@@ -49,19 +51,6 @@ Construct a new Daemon.
 * `string $startHi = "000000"`
 * `string $endHi = "235959"`
 * `bool $enabled = false`
-
-<hr>
-
-### `instantiate()`
-Instantiate a Daemon from an array.
-
-The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
-
-#### Parameters
-
-* `array $info`
-
-#### Return type : `Thor\Cli\Daemon`
 
 <hr>
 
@@ -130,11 +119,6 @@ and throws it again.
 
 * `Thor\Cli\DaemonState $state`
 * `bool $force = false`
-
-<hr>
-
-### `execute()`
-Executes the process.
 
 <hr>
 
