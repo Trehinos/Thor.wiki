@@ -1,6 +1,6 @@
 # ProviderInterface `interface`
 
-> **Namespace** : `Thor\Security\Identity\ProviderInterface`
+> **FQN** : `Thor\Security\Identity\ProviderInterface`
 
 This interface provides a way to retrieve an Identity from its identifier.
 

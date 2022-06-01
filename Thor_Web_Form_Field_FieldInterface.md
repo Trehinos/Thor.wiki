@@ -1,7 +1,7 @@
 # FieldInterface `interface`
 
+> **FQN** : `Thor\Web\Form\Field\FieldInterface`
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
-> **Namespace** : `Thor\Web\Form\Field\FieldInterface`
 
 ## Public methods
 

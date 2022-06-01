@@ -1,6 +1,6 @@
 # Executable `interface`
 
-> **Namespace** : `Thor\Executable`
+> **FQN** : `Thor\Executable`
 
 This interface describes a process that can be executed.
 

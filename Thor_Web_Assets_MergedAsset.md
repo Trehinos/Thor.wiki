@@ -1,8 +1,8 @@
 # MergedAsset `class`
 
+> **FQN** : `Thor\Web\Assets\MergedAsset`
 > **Extends** : [Asset](Thor_Web_Assets_Asset)  
 > **Implements** : [AssetInterface](Thor_Web_Assets_AssetInterface), [NodeInterface](Thor_Web_NodeInterface)  
-> **Namespace** : `Thor\Web\Assets\MergedAsset`
 
 ## Public properties
 

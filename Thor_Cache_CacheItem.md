@@ -1,8 +1,8 @@
 # CacheItem `class`
 
+> **FQN** : `Thor\Cache\CacheItem`
 > **Extends** : [Item](Thor_Structures_Item)  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
-> **Namespace** : `Thor\Cache\CacheItem`
 
 This class represent an element of a Thor\Cache\Cache object.
 

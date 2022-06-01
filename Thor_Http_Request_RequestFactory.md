@@ -1,6 +1,6 @@
 # RequestFactory `final class`
 
-> **Namespace** : `Thor\Http\Request\RequestFactory`
+> **FQN** : `Thor\Http\Request\RequestFactory`
 
 ## Public properties
 

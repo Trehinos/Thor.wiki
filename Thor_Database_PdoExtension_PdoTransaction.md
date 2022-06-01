@@ -1,7 +1,7 @@
 # PdoTransaction `final class`
 
+> **FQN** : `Thor\Database\PdoExtension\PdoTransaction`
 > **Extends** : [PdoRequester](Thor_Database_PdoExtension_PdoRequester)  
-> **Namespace** : `Thor\Database\PdoExtension\PdoTransaction`
 
 A PdoRequester with transactions. The queries are only executed at this object destruction or when
 commit() is explicitly called.

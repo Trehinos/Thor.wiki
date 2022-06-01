@@ -1,7 +1,7 @@
 # Env `enum`
 
+> **FQN** : `Thor\Env`
 > **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
-> **Namespace** : `Thor\Env`
 
 Defines all valid Thor environments.
 

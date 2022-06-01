@@ -1,7 +1,7 @@
 # WebController `abstract class`
 
+> **FQN** : `Thor\Web\WebController`
 > **Extends** : [HttpController](Thor_Http_HttpController)  
-> **Namespace** : `Thor\Web\WebController`
 
 Base controller for web context.
 

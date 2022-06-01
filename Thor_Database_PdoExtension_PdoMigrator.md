@@ -1,6 +1,6 @@
 # PdoMigrator `final class`
 
-> **Namespace** : `Thor\Database\PdoExtension\PdoMigrator`
+> **FQN** : `Thor\Database\PdoExtension\PdoMigrator`
 
 Defines a class which updates current schema with a set of DQL queries.
 

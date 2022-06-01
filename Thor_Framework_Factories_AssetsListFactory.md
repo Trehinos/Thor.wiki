@@ -1,6 +1,6 @@
 # AssetsListFactory `final class`
 
-> **Namespace** : `Thor\Framework\Factories\AssetsListFactory`
+> **FQN** : `Thor\Framework\Factories\AssetsListFactory`
 
 ## Static methods
 

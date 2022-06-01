@@ -1,7 +1,7 @@
 # Assets `final class`
 
+> **FQN** : `Thor\Framework\Actions\Assets`
 > **Extends** : [WebController](Thor_Web_WebController)  
-> **Namespace** : `Thor\Framework\Actions\Assets`
 
 ## Public properties
 

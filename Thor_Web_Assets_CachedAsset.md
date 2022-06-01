@@ -1,8 +1,8 @@
 # CachedAsset `class`
 
+> **FQN** : `Thor\Web\Assets\CachedAsset`
 > **Extends** : [MergedAsset](Thor_Web_Assets_MergedAsset)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [AssetInterface](Thor_Web_Assets_AssetInterface)  
-> **Namespace** : `Thor\Web\Assets\CachedAsset`
 
 ## Public properties
 

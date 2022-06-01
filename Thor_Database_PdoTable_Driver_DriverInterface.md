@@ -1,6 +1,6 @@
 # DriverInterface `interface`
 
-> **Namespace** : `Thor\Database\PdoTable\Driver\DriverInterface`
+> **FQN** : `Thor\Database\PdoTable\Driver\DriverInterface`
 
 ## Public methods
 

@@ -1,6 +1,6 @@
 # UserManager `final class`
 
-> **Namespace** : `Thor\Framework\Managers\UserManager`
+> **FQN** : `Thor\Framework\Managers\UserManager`
 
 User manager class.
 

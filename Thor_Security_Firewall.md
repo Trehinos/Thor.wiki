@@ -1,7 +1,7 @@
 # Firewall `class`
 
+> **FQN** : `Thor\Security\Firewall`
 > **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
-> **Namespace** : `Thor\Security\Firewall`
 
 Thor firewall.
 

@@ -1,6 +1,6 @@
 # MiddlewareInterface `interface`
 
-> **Namespace** : `Thor\Http\Server\MiddlewareInterface`
+> **FQN** : `Thor\Http\Server\MiddlewareInterface`
 
 Participant in processing a server request and response.
 

@@ -1,6 +1,6 @@
 # ClientInterface `interface`
 
-> **Namespace** : `Thor\Http\Client\ClientInterface`
+> **FQN** : `Thor\Http\Client\ClientInterface`
 
 ## Public methods
 

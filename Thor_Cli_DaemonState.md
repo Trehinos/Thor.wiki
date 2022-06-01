@@ -1,6 +1,6 @@
 # DaemonState `final class`
 
-> **Namespace** : `Thor\Cli\DaemonState`
+> **FQN** : `Thor\Cli\DaemonState`
 
 Represents the current state of a Thor daemon.
 

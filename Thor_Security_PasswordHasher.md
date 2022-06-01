@@ -1,6 +1,6 @@
 # PasswordHasher `final class`
 
-> **Namespace** : `Thor\Security\PasswordHasher`
+> **FQN** : `Thor\Security\PasswordHasher`
 
 A utility class to generate and test hashed passwords.
 

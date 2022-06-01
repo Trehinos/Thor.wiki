@@ -1,6 +1,6 @@
 # Html `final class`
 
-> **Namespace** : `Thor\Web\Html`
+> **FQN** : `Thor\Web\Html`
 
 ## Static methods
 

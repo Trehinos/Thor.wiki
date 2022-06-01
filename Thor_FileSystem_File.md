@@ -1,6 +1,6 @@
 # File `class`
 
-> **Namespace** : `Thor\FileSystem\File`
+> **FQN** : `Thor\FileSystem\File`
 
 ## Static methods
 

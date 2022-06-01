@@ -1,6 +1,6 @@
 # RequestHandlerInterface `interface`
 
-> **Namespace** : `Thor\Http\Server\RequestHandlerInterface`
+> **FQN** : `Thor\Http\Server\RequestHandlerInterface`
 
 Handles a server request and produces a response.
 

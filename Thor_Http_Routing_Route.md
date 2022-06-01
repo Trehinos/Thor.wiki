@@ -1,6 +1,6 @@
 # Route `final class`
 
-> **Namespace** : `Thor\Http\Routing\Route`
+> **FQN** : `Thor\Http\Routing\Route`
 
 Describes a route.
 

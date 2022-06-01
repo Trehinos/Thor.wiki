@@ -1,8 +1,8 @@
 # StyleCollection `class`
 
+> **FQN** : `Thor\Tools\Spreadsheet\StyleCollection`
 > **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : [Traversable](Traversable), [Countable](Countable), [Iterator](Iterator), [ArrayAccess](ArrayAccess)  
-> **Namespace** : `Thor\Tools\Spreadsheet\StyleCollection`
 
 ## Public methods
 

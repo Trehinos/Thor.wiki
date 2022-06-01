@@ -1,6 +1,6 @@
 # TableTypeInterface `interface`
 
-> **Namespace** : `Thor\Database\PdoTable\TableType\TableTypeInterface`
+> **FQN** : `Thor\Database\PdoTable\TableType\TableTypeInterface`
 
 ## Public methods
 

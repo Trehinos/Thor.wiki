@@ -1,6 +1,6 @@
 # Command `abstract class`
 
-> **Namespace** : `Thor\Cli\Command`
+> **FQN** : `Thor\Cli\Command`
 
 Base class for any Thor command.
 

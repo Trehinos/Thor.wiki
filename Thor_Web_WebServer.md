@@ -1,8 +1,8 @@
 # WebServer `class`
 
+> **FQN** : `Thor\Web\WebServer`
 > **Extends** : [HttpServer](Thor_Http_Server_HttpServer)  
 > **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
-> **Namespace** : `Thor\Web\WebServer`
 
 Handles a ServerRequestInterface and send a ResponseInterface.
 

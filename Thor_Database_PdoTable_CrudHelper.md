@@ -1,7 +1,7 @@
 # CrudHelper `final class`
 
+> **FQN** : `Thor\Database\PdoTable\CrudHelper`
 > **Implements** : [CrudInterface](Thor_Database_PdoTable_CrudInterface)  
-> **Namespace** : `Thor\Database\PdoTable\CrudHelper`
 
 Class CrudHelper : SQL CRUD operation requester for PdoRows.
 

@@ -1,6 +1,6 @@
 # LoggerInterface `interface`
 
-> **Namespace** : `Thor\Debug\LoggerInterface`
+> **FQN** : `Thor\Debug\LoggerInterface`
 
 Describes a logger instance.
 

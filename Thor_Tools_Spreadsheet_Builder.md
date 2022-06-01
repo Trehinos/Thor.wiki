@@ -1,6 +1,6 @@
 # Builder `final class`
 
-> **Namespace** : `Thor\Tools\Spreadsheet\Builder`
+> **FQN** : `Thor\Tools\Spreadsheet\Builder`
 
 ## Public properties
 

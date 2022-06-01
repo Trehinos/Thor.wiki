@@ -1,7 +1,7 @@
 # Permissions `final class`
 
+> **FQN** : `Thor\Framework\Actions\Permissions`
 > **Extends** : [WebController](Thor_Web_WebController)  
-> **Namespace** : `Thor\Framework\Actions\Permissions`
 
 User permissions view and action and list WebController.
 

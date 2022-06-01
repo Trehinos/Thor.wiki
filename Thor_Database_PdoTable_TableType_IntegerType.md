@@ -1,8 +1,8 @@
 # IntegerType `class`
 
+> **FQN** : `Thor\Database\PdoTable\TableType\IntegerType`
 > **Extends** : [BaseType](Thor_Database_PdoTable_TableType_BaseType)  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
-> **Namespace** : `Thor\Database\PdoTable\TableType\IntegerType`
 
 ## Public properties
 

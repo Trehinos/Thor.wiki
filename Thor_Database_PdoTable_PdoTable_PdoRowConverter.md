@@ -1,6 +1,6 @@
 # PdoRowConverter `final class`
 
-> **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\PdoRowConverter`
 
 This class is made to convert various forms of data around PdoRowInterface.
 

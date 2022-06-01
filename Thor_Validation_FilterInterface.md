@@ -1,6 +1,6 @@
 # FilterInterface `interface`
 
-> **Namespace** : `Thor\Validation\FilterInterface`
+> **FQN** : `Thor\Validation\FilterInterface`
 
 Defines a way to filter data.
 

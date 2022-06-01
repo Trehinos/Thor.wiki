@@ -1,8 +1,8 @@
 # SecurityConfiguration `final class`
 
+> **FQN** : `Thor\Framework\Configurations\SecurityConfiguration`
 > **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : [Countable](Countable), [Serializable](Serializable), [ArrayAccess](ArrayAccess), [Traversable](Traversable), [IteratorAggregate](IteratorAggregate)  
-> **Namespace** : `Thor\Framework\Configurations\SecurityConfiguration`
 
 ## Public methods
 

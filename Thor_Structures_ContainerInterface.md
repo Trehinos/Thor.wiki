@@ -1,7 +1,7 @@
 # ContainerInterface `interface`
 
+> **FQN** : `Thor\Structures\ContainerInterface`
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
-> **Namespace** : `Thor\Structures\ContainerInterface`
 
 This is NOT the PSR's interface of Container.
 

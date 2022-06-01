@@ -1,8 +1,8 @@
 # JsonRequest `class`
 
+> **FQN** : `Thor\Http\Request\JsonRequest`
 > **Extends** : [Request](Thor_Http_Request_Request)  
 > **Implements** : [RequestInterface](Thor_Http_Request_RequestInterface), [MessageInterface](Thor_Http_MessageInterface)  
-> **Namespace** : `Thor\Http\Request\JsonRequest`
 
 A class too create Json APIs.
 

@@ -1,7 +1,7 @@
 # FormInterface `interface`
 
+> **FQN** : `Thor\Web\Form\FormInterface`
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
-> **Namespace** : `Thor\Web\Form\FormInterface`
 
 ## Static methods
 

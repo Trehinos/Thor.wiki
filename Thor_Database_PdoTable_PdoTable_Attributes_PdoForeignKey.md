@@ -1,6 +1,6 @@
 # PdoForeignKey `class`
 
-> **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoForeignKey`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoForeignKey`
 
 Represents a foreign key between two classes describing SQL tables.
 

@@ -1,7 +1,7 @@
 # DaemonCommand `final class`
 
+> **FQN** : `Thor\Framework\Commands\DaemonCommand`
 > **Extends** : [Command](Thor_Cli_Command)  
-> **Namespace** : `Thor\Framework\Commands\DaemonCommand`
 
 This Command contains all daemons related Thor-Api commands :
 - daemon/start

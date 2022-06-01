@@ -1,7 +1,7 @@
 # BasePdoTable `abstract class`
 
+> **FQN** : `Thor\Database\PdoTable\PdoTable\BasePdoTable`
 > **Implements** : [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface), [HasId](Thor_Database_PdoTable_HasId)  
-> **Namespace** : `Thor\Database\PdoTable\PdoTable\BasePdoTable`
 
 Default implementor of PdoRowInterface.
 

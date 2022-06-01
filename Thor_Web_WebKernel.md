@@ -1,8 +1,8 @@
 # WebKernel `class`
 
+> **FQN** : `Thor\Web\WebKernel`
 > **Extends** : [HttpKernel](Thor_Http_HttpKernel)  
 > **Implements** : [Executable](Thor_Executable), [KernelInterface](Thor_KernelInterface)  
-> **Namespace** : `Thor\Web\WebKernel`
 
 WebKernel of Thor. It is by default instantiated with the `index.php` entry point.
 

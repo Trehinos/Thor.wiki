@@ -1,6 +1,6 @@
 # Email `class`
 
-> **Namespace** : `Thor\Tools\Email`
+> **FQN** : `Thor\Tools\Email`
 
 ## Class constants
 

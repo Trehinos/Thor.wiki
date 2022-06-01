@@ -1,6 +1,6 @@
 # MessageInterface `interface`
 
-> **Namespace** : `Thor\Http\MessageInterface`
+> **FQN** : `Thor\Http\MessageInterface`
 
 HTTP messages consist of requests from a client to a server and responses
 from a server to a client. This interface defines the methods common to

@@ -1,6 +1,6 @@
 # PdoIndex `class`
 
-> **Namespace** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`
 
 Represents an table index.
 

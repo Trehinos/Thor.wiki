@@ -1,6 +1,6 @@
 # Strings `final class`
 
-> **Namespace** : `Thor\Tools\Strings`
+> **FQN** : `Thor\Tools\Strings`
 
 Provides static methods to operate on strings.
 

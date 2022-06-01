@@ -1,6 +1,6 @@
 # DataTables `final class`
 
-> **Namespace** : `Thor\Tools\DataTables`
+> **FQN** : `Thor\Tools\DataTables`
 
 Bridge for DataTables and PdoTable.
 

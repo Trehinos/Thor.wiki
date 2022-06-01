@@ -1,7 +1,7 @@
 # RequestExceptionInterface `interface`
 
+> **FQN** : `Thor\Http\Client\RequestExceptionInterface`
 > **Implements** : [ClientExceptionInterface](Thor_Http_Client_ClientExceptionInterface), [Stringable](Stringable), [Throwable](Throwable)  
-> **Namespace** : `Thor\Http\Client\RequestExceptionInterface`
 
 Exception for when a request failed.
 

@@ -1,7 +1,7 @@
 # Project `final class`
 
+> **FQN** : `Thor\Framework\Commands\Project`
 > **Extends** : [Command](Thor_Cli_Command)  
-> **Namespace** : `Thor\Framework\Commands\Project`
 
 ## Public methods
 

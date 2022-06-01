@@ -1,7 +1,7 @@
 # Configuration `final class`
 
+> **FQN** : `Thor\Framework\Actions\Configuration`
 > **Extends** : [WebController](Thor_Web_WebController)  
-> **Namespace** : `Thor\Framework\Actions\Configuration`
 
 ## Public properties
 

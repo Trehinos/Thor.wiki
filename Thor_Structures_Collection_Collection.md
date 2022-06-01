@@ -1,7 +1,7 @@
 # Collection `class`
 
+> **FQN** : `Thor\Structures\Collection\Collection`
 > **Implements** : [ArrayAccess](ArrayAccess), [Iterator](Iterator), [Countable](Countable), [Traversable](Traversable)  
-> **Namespace** : `Thor\Structures\Collection\Collection`
 
 ## Static methods
 

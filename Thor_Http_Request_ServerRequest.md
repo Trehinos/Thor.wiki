@@ -1,8 +1,8 @@
 # ServerRequest `class`
 
+> **FQN** : `Thor\Http\Request\ServerRequest`
 > **Extends** : [Request](Thor_Http_Request_Request)  
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface), [RequestInterface](Thor_Http_Request_RequestInterface), [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)  
-> **Namespace** : `Thor\Http\Request\ServerRequest`
 
 Describes an HTTP Request send to a Server.
 

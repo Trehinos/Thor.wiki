@@ -1,7 +1,7 @@
 # Logger `final class`
 
+> **FQN** : `Thor\Debug\Logger`
 > **Implements** : [LoggerInterface](Thor_Debug_LoggerInterface)  
-> **Namespace** : `Thor\Debug\Logger`
 
 Logger class for Thor.
 Provides a static context to have a unique global Logger object.

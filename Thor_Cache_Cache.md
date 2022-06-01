@@ -1,8 +1,8 @@
 # Cache `class`
 
+> **FQN** : `Thor\Cache\Cache`
 > **Extends** : [Container](Thor_Structures_Container)  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface), [ContainerInterface](Thor_Structures_ContainerInterface), [CacheInterface](Thor_Cache_CacheInterface)  
-> **Namespace** : `Thor\Cache\Cache`
 
 This class represents a memory cache and a container.
 

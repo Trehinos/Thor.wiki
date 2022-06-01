@@ -1,6 +1,6 @@
 # DateTimes `final class`
 
-> **Namespace** : `Thor\Tools\DateTimes`
+> **FQN** : `Thor\Tools\DateTimes`
 
 Provides some Date and Time utilities.
 

@@ -1,7 +1,7 @@
 # KernelInterface `interface`
 
+> **FQN** : `Thor\KernelInterface`
 > **Implements** : [Executable](Thor_Executable)  
-> **Namespace** : `Thor\KernelInterface`
 
 Defines a Thor Kernel.
 

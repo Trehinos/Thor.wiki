@@ -1,7 +1,7 @@
 # CurlClient `final class`
 
+> **FQN** : `Thor\Http\Client\CurlClient`
 > **Implements** : [ClientInterface](Thor_Http_Client_ClientInterface)  
-> **Namespace** : `Thor\Http\Client\CurlClient`
 
 Provides an implementation of ClientInterface to send requests with Curl.
 

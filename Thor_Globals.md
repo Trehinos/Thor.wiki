@@ -1,6 +1,6 @@
 # Globals `final class`
 
-> **Namespace** : `Thor\Globals`
+> **FQN** : `Thor\Globals`
 
 Defines some of Thor's common paths.
 

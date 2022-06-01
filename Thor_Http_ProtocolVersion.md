@@ -1,7 +1,7 @@
 # ProtocolVersion `enum`
 
+> **FQN** : `Thor\Http\ProtocolVersion`
 > **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
-> **Namespace** : `Thor\Http\ProtocolVersion`
 
 This enumeration contains different valid versions of the HTTP protocol.
 

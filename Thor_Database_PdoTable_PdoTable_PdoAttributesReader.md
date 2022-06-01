@@ -1,6 +1,6 @@
 # PdoAttributesReader `final class`
 
-> **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoAttributesReader`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\PdoAttributesReader`
 
 Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 

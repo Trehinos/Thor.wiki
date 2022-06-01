@@ -1,8 +1,8 @@
 # StringType `class`
 
+> **FQN** : `Thor\Database\PdoTable\TableType\StringType`
 > **Extends** : [BaseType](Thor_Database_PdoTable_TableType_BaseType)  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
-> **Namespace** : `Thor\Database\PdoTable\TableType\StringType`
 
 ## Public properties
 

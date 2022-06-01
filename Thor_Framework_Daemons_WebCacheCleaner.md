@@ -1,8 +1,8 @@
 # WebCacheCleaner `final class`
 
+> **FQN** : `Thor\Framework\Daemons\WebCacheCleaner`
 > **Extends** : [Daemon](Thor_Cli_Daemon)  
 > **Implements** : [Executable](Thor_Executable)  
-> **Namespace** : `Thor\Framework\Daemons\WebCacheCleaner`
 
 ## Public methods
 

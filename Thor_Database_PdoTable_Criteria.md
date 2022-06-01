@@ -1,6 +1,6 @@
 # Criteria `final class`
 
-> **Namespace** : `Thor\Database\PdoTable\Criteria`
+> **FQN** : `Thor\Database\PdoTable\Criteria`
 
 Describes a where SQL statement.
 

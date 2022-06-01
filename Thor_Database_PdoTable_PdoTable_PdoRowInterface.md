@@ -1,6 +1,6 @@
 # PdoRowInterface `interface`
 
-> **Namespace** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\PdoRowInterface`
 
 Represents a class describing an SQL table.
 

@@ -1,8 +1,8 @@
 # PdoCollection `final class`
 
+> **FQN** : `Thor\Database\PdoExtension\PdoCollection`
 > **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : [Traversable](Traversable), [Countable](Countable), [Iterator](Iterator), [ArrayAccess](ArrayAccess)  
-> **Namespace** : `Thor\Database\PdoExtension\PdoCollection`
 
 Holds a collection of PdoHandlers.
 

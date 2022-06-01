@@ -1,7 +1,7 @@
 # Repl `final class`
 
+> **FQN** : `Thor\Cli\Repl`
 > **Extends** : [Command](Thor_Cli_Command)  
-> **Namespace** : `Thor\Cli\Repl`
 
 ## Public properties
 

@@ -1,7 +1,7 @@
 # MultiAjax `class`
 
+> **FQN** : `Thor\Web\MultiAjax`
 > **Extends** : [WebController](Thor_Web_WebController)  
-> **Namespace** : `Thor\Web\MultiAjax`
 
 ## Public properties
 

@@ -1,7 +1,7 @@
 # LogLevel `enum`
 
+> **FQN** : `Thor\Debug\LogLevel`
 > **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
-> **Namespace** : `Thor\Debug\LogLevel`
 
 * `INFO` (dev) : Interesting events.
 * `NOTICE` (dev) : Normal but significant events.

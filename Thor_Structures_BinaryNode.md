@@ -1,6 +1,6 @@
 # BinaryNode `class`
 
-> **Namespace** : `Thor\Structures\BinaryNode`
+> **FQN** : `Thor\Structures\BinaryNode`
 
 ## Public properties
 

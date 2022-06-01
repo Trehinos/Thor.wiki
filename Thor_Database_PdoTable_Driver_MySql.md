@@ -1,7 +1,7 @@
 # MySql `class`
 
+> **FQN** : `Thor\Database\PdoTable\Driver\MySql`
 > **Implements** : [DriverInterface](Thor_Database_PdoTable_Driver_DriverInterface)  
-> **Namespace** : `Thor\Database\PdoTable\Driver\MySql`
 
 ## Public methods
 

@@ -1,6 +1,6 @@
 # Configurations `final class`
 
-> **Namespace** : `Thor\Framework\Factories\Configurations`
+> **FQN** : `Thor\Framework\Factories\Configurations`
 
 This class loads configuration files from thor/res/{static/config}/*yml files
 and keep their in memory accessible statically.

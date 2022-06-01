@@ -1,6 +1,6 @@
 # TwigFilterFactory `final class`
 
-> **Namespace** : `Thor\Framework\Factories\TwigFilterFactory`
+> **FQN** : `Thor\Framework\Factories\TwigFilterFactory`
 
 A factory to create twig Filters.
 

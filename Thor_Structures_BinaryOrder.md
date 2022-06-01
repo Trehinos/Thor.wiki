@@ -1,7 +1,7 @@
 # BinaryOrder `enum`
 
+> **FQN** : `Thor\Structures\BinaryOrder`
 > **Implements** : [UnitEnum](UnitEnum)  
-> **Namespace** : `Thor\Structures\BinaryOrder`
 
 ## Cases
 

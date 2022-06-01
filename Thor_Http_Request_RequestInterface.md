@@ -1,7 +1,7 @@
 # RequestInterface `interface`
 
+> **FQN** : `Thor\Http\Request\RequestInterface`
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface)  
-> **Namespace** : `Thor\Http\Request\RequestInterface`
 
 Representation of an outgoing, client-side request.
 

@@ -1,6 +1,6 @@
 # WebServerFactory `final class`
 
-> **Namespace** : `Thor\Framework\Factories\WebServerFactory`
+> **FQN** : `Thor\Framework\Factories\WebServerFactory`
 
 A factory to create the WebServer.
 

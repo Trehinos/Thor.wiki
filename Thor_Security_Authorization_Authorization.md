@@ -1,6 +1,6 @@
 # Authorization `class`
 
-> **Namespace** : `Thor\Security\Authorization\Authorization`
+> **FQN** : `Thor\Security\Authorization\Authorization`
 
 ## Attributes
 

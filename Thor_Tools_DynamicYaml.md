@@ -1,6 +1,6 @@
 # DynamicYaml `final class`
 
-> **Namespace** : `Thor\Tools\DynamicYaml`
+> **FQN** : `Thor\Tools\DynamicYaml`
 
 ## Static methods
 
