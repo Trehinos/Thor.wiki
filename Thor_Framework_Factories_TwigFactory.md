@@ -19,8 +19,8 @@ A factory to create the Twig Environment from configuration.
 ### `createTwigFromConfiguration()`
 #### Parameters
 
-* Thor\Web\WebServer `$server`
-* Thor\Configuration\Configuration `$twig_config`
+* [WebServer](Thor_Web_WebServer) `$server`
+* [Configuration](Thor_Configuration_Configuration) `$twig_config`
 
 #### Return type : `Twig\Environment`
 
@@ -32,7 +32,7 @@ A factory to create the Twig Environment from configuration.
 ### `__construct()`
 #### Parameters
 
-* Thor\Configuration\Configuration `$twigConfig`
+* [Configuration](Thor_Configuration_Configuration) `$twigConfig`
 
 <hr>
 
@@ -44,8 +44,8 @@ A factory to create the Twig Environment from configuration.
 ### `addDefaults()`
 #### Parameters
 
-* Thor\Web\WebServer `$server`
-* Thor\Http\Routing\Router `$router`
+* [WebServer](Thor_Web_WebServer) `$server`
+* [Router](Thor_Http_Routing_Router) `$router`
 
 #### Return type : `self`
 

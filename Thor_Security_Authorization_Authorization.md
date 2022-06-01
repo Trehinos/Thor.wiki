@@ -22,7 +22,7 @@
 ### `isAuthorized()`
 #### Parameters
 
-* Thor\Security\Authorization\HasPermissions `$hasPermissions`
+* [HasPermissions](Thor_Security_Authorization_HasPermissions) `$hasPermissions`
 
 #### Return type : `bool`
 

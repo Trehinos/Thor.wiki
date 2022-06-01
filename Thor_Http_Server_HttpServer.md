@@ -30,10 +30,10 @@ Handles a ServerRequestInterface and send a ResponseInterface.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\Routing\Router `$router`
-* ?Thor\Security\SecurityInterface `$security`
-* Thor\Database\PdoExtension\PdoCollection `$pdoCollection`
-* Thor\Configuration\Configuration `$language`
+* [Router](Thor_Http_Routing_Router) `$router`
+* [SecurityInterface](?Thor_Security_SecurityInterface) `$security`
+* [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
+* [Configuration](Thor_Configuration_Configuration) `$language`
 
 <hr>
 
@@ -51,7 +51,7 @@ May call other collaborating code to generate the response.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -102,7 +102,7 @@ Sets the security context of the server.
 
 #### Parameters
 
-* ?Thor\Security\SecurityInterface `$security`
+* [SecurityInterface](?Thor_Security_SecurityInterface) `$security`
 
 <hr>
 
@@ -128,7 +128,7 @@ Returns a redirect Response depending on the routeName.
 * string `$routeName`
 * array `$params = []`
 * array `$query = []`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -139,8 +139,8 @@ Returns a redirect Response to the specified Uri.
 
 #### Parameters
 
-* Thor\Http\UriInterface `$uri`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [UriInterface](Thor_Http_UriInterface) `$uri`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -173,7 +173,7 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `Thor\Http\Routing\Route|false|null`
 

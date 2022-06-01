@@ -24,7 +24,7 @@ Creates the PdoCollection from a configuration array.
 
 #### Parameters
 
-* Thor\Framework\Configurations\DatabasesConfiguration `$db_config`
+* [DatabasesConfiguration](Thor_Framework_Configurations_DatabasesConfiguration) `$db_config`
 
 #### Return type : `self`
 
@@ -44,7 +44,7 @@ Fluent method.
 #### Parameters
 
 * string `$connectionName`
-* Thor\Database\PdoExtension\PdoHandler `$handler`
+* [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
 
 #### Return type : `self`
 

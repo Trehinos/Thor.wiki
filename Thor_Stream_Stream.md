@@ -41,7 +41,7 @@ Copy the content of the Stream into the returned string.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface `$stream`
+* [StreamInterface](Thor_Stream_StreamInterface) `$stream`
 * int `$maxLen = -1`
 
 #### Return type : `string`
@@ -53,8 +53,8 @@ Copy a Stream into another Stream.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface `$source`
-* Thor\Stream\StreamInterface `$dest`
+* [StreamInterface](Thor_Stream_StreamInterface) `$source`
+* [StreamInterface](Thor_Stream_StreamInterface) `$dest`
 * int `$maxLen = -1`
 * int `$bufferSize = 8192`
 

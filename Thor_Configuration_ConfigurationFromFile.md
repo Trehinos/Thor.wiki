@@ -51,7 +51,7 @@ Gets the configuration from a file in the resources' folder.
 ### `writeTo()`
 #### Parameters
 
-* Thor\Configuration\Configuration `$configuration`
+* [Configuration](Thor_Configuration_Configuration) `$configuration`
 * string `$name`
 * bool `$staticResource = false`
 

@@ -28,11 +28,11 @@ Describes an HTTP Request send to a Server.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\ProtocolVersion `$version`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
 * array `$headers`
-* Thor\Stream\StreamInterface `$body`
-* Thor\Http\Request\HttpMethod `$method`
-* thor\Http\UriInterface `$target`
+* [StreamInterface](Thor_Stream_StreamInterface) `$body`
+* [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
+* [UriInterface](thor_Http_UriInterface) `$target`
 * array `$attributes = []`
 * array `$cookies = []`
 * object|array|null `$parsedBody = null`

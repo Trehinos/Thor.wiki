@@ -47,7 +47,7 @@ Returns **minimum** LogLevel according to Env :
 
 #### Parameters
 
-* Thor\Env `$env`
+* [Env](Thor_Env) `$env`
 
 #### Return type : `self`
 

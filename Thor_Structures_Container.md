@@ -27,7 +27,7 @@ A composite can contains Items and other composites (as a composite IS an item).
 #### Parameters
 
 * string `$key`
-* Thor\Structures\Collection\Collection `$data = (...)`
+* [Collection](Thor_Structures_Collection_Collection) `$data = (...)`
 
 <hr>
 
@@ -45,7 +45,7 @@ If another item with the same name is already in the container, it is replaced b
 
 #### Parameters
 
-* Thor\Structures\ItemInterface `$child`
+* [ItemInterface](Thor_Structures_ItemInterface) `$child`
 
 #### Return type : `static`
 
@@ -98,7 +98,7 @@ Copy the content of this Container into the specified Container.
 
 #### Parameters
 
-* Thor\Structures\ContainerInterface `$container`
+* [ContainerInterface](Thor_Structures_ContainerInterface) `$container`
 * ?array `$keys = null`
 
 #### Return type : `static`

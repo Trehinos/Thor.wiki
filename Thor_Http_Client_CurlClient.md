@@ -45,7 +45,7 @@ Sends the specified request and returns the server's response.
 
 #### Parameters
 
-* Thor\Http\Request\RequestInterface `$request`
+* [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
@@ -63,7 +63,7 @@ Prepares a request to be sent with `execute()`.
 
 #### Parameters
 
-* Thor\Http\Request\RequestInterface `$request`
+* [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 
 #### Return type : `self`
 

@@ -43,7 +43,7 @@ Construct a new Command in a CliKernel.
 
 * string `$name`
 * array `$args`
-* Thor\Cli\CliKernel `$cli`
+* [CliKernel](Thor_Cli_CliKernel) `$cli`
 
 <hr>
 

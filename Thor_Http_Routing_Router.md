@@ -58,7 +58,7 @@ In this case, `$router->errorRoute` stays null.
 
 #### Parameters
 
-* Thor\Http\Request\RequestInterface `$request`
+* [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 * string `$prefix = ""`
 
 #### Return type : `Thor\Http\Routing\Route|false|null`

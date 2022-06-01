@@ -15,8 +15,8 @@ Handles a request by instantiating a controller and sending its response.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\Server\HttpServer `$server`
-* Thor\Http\Routing\Route `$route`
+* [HttpServer](Thor_Http_Server_HttpServer) `$server`
+* [Route](Thor_Http_Routing_Route) `$route`
 
 <hr>
 
@@ -25,7 +25,7 @@ Instantiate the controller class from the Route given in the constructor and ret
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 

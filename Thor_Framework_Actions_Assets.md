@@ -18,7 +18,7 @@
 ### `__construct()`
 #### Parameters
 
-* Thor\Web\WebServer `$webServer`
+* [WebServer](Thor_Web_WebServer) `$webServer`
 
 <hr>
 

@@ -15,7 +15,7 @@ A factory to create HttpServers.
 ### `createHttpServerFromConfiguration()`
 #### Parameters
 
-* Thor\Configuration\Configuration `$config`
+* [Configuration](Thor_Configuration_Configuration) `$config`
 
 #### Return type : `Thor\Http\Server\HttpServer`
 
@@ -24,8 +24,8 @@ A factory to create HttpServers.
 ### `produceSecurity()`
 #### Parameters
 
-* Thor\Http\Server\HttpServer `$server`
-* Thor\Framework\Configurations\SecurityConfiguration `$config`
+* [HttpServer](Thor_Http_Server_HttpServer) `$server`
+* [SecurityConfiguration](Thor_Framework_Configurations_SecurityConfiguration) `$config`
 
 #### Return type : `?Thor\Security\SecurityInterface`
 
@@ -34,10 +34,10 @@ A factory to create HttpServers.
 ### `produce()`
 #### Parameters
 
-* Thor\Http\Routing\Router `$router`
-* ?Thor\Security\SecurityInterface `$security`
-* Thor\Database\PdoExtension\PdoCollection `$pdoCollection`
-* Thor\Configuration\Configuration `$language`
+* [Router](Thor_Http_Routing_Router) `$router`
+* [SecurityInterface](?Thor_Security_SecurityInterface) `$security`
+* [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
+* [Configuration](Thor_Configuration_Configuration) `$language`
 
 #### Return type : `Thor\Http\Server\HttpServer`
 

@@ -40,7 +40,7 @@ A factory to create twig Functions.
 ### `authorized()`
 #### Parameters
 
-* ?Thor\Security\SecurityInterface `$security = null`
+* [SecurityInterface](?Thor_Security_SecurityInterface) `$security = null`
 
 #### Return type : `Twig\TwigFunction`
 
@@ -49,7 +49,7 @@ A factory to create twig Functions.
 ### `url()`
 #### Parameters
 
-* Thor\Http\Routing\Router `$router`
+* [Router](Thor_Http_Routing_Router) `$router`
 
 #### Return type : `Twig\TwigFunction`
 
@@ -63,7 +63,7 @@ A factory to create twig Functions.
 ### `render()`
 #### Parameters
 
-* Thor\Web\WebServer `$server`
+* [WebServer](Thor_Web_WebServer) `$server`
 
 #### Return type : `Twig\TwigFunction`
 

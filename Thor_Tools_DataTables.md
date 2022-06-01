@@ -18,7 +18,7 @@ Bridge for DataTables and PdoTable.
 #### Parameters
 
 * string `$className`
-* Thor\Database\PdoExtension\PdoHandler `$handler`
+* [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
 * array `$columns = []`
 * array `$formatters = []`
 

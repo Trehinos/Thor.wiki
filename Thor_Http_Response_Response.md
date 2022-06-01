@@ -28,9 +28,9 @@ Creates a new Response with default parameters.
 #### Parameters
 
 * string `$body`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 * array `$headers = []`
-* Thor\Http\ProtocolVersion `$version = (...)`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `self`
 
@@ -43,9 +43,9 @@ The body will be filled with the reason phrase corresponding the status.
 
 #### Parameters
 
-* Thor\Http\Response\HttpStatus `$status`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status`
 * array `$headers = []`
-* Thor\Http\ProtocolVersion `$version = (...)`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `self`
 
@@ -57,10 +57,10 @@ The body will be filled with the reason phrase corresponding the status.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\ProtocolVersion `$version`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
 * array `$headers`
-* Thor\Stream\StreamInterface `$body`
-* Thor\Http\Response\HttpStatus `$status`
+* [StreamInterface](Thor_Stream_StreamInterface) `$body`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status`
 
 #### Attributes
 
@@ -97,7 +97,7 @@ updated status and reason phrase.
 
 #### Parameters
 
-* Thor\Http\Response\HttpStatus `$status`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status`
 
 #### Return type : `static`
 

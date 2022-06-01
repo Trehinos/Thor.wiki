@@ -222,7 +222,7 @@
 ### `changeKeyCase()`
 #### Parameters
 
-* Thor\Structures\Collection\KeyCase `$case`
+* [KeyCase](Thor_Structures_Collection_KeyCase) `$case`
 
 #### Return type : `static`
 
@@ -257,7 +257,7 @@
 #### Parameters
 
 * ?callable `$filterFunction = null`
-* Thor\Structures\Collection\FilterMode `$mode = (...)`
+* [FilterMode](Thor_Structures_Collection_FilterMode) `$mode = (...)`
 
 #### Return type : `static`
 
@@ -368,7 +368,7 @@
 ### `unique()`
 #### Parameters
 
-* Thor\Structures\Collection\UniqueSortFlag `$sortFlag = (...)`
+* [UniqueSortFlag](Thor_Structures_Collection_UniqueSortFlag) `$sortFlag = (...)`
 
 #### Return type : `static`
 
@@ -611,8 +611,8 @@
 ### `multiSort()`
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder `$sortOrder = (...)`
-* Thor\Structures\Collection\SortFlag `$sortFlag = (...)`
+* [SortOrder](Thor_Structures_Collection_SortOrder) `$sortOrder = (...)`
+* [SortFlag](Thor_Structures_Collection_SortFlag) `$sortFlag = (...)`
 
 <hr>
 
@@ -662,8 +662,8 @@
 ### `sort()`
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder `$order = (...)`
-* Thor\Structures\Collection\SortFlag `$flag = (...)`
+* [SortOrder](Thor_Structures_Collection_SortOrder) `$order = (...)`
+* [SortFlag](Thor_Structures_Collection_SortFlag) `$flag = (...)`
 * bool `$preserveKeys = false`
 
 #### Return type : `bool`
@@ -673,8 +673,8 @@
 ### `kSort()`
 #### Parameters
 
-* Thor\Structures\Collection\SortOrder `$order = (...)`
-* Thor\Structures\Collection\SortFlag `$flag = (...)`
+* [SortOrder](Thor_Structures_Collection_SortOrder) `$order = (...)`
+* [SortFlag](Thor_Structures_Collection_SortFlag) `$flag = (...)`
 
 #### Return type : `bool`
 

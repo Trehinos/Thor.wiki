@@ -22,7 +22,7 @@ User permissions view and action and list WebController.
 ### `__construct()`
 #### Parameters
 
-* Thor\Web\WebServer `$webServer`
+* [WebServer](Thor_Web_WebServer) `$webServer`
 
 <hr>
 

@@ -58,9 +58,9 @@ Generates a custom JSON Response from specified data.
 #### Parameters
 
 * mixed `$data`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 * array `$headers = []`
-* Thor\Http\ProtocolVersion `$version = (...)`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `Thor\Http\Response\Response`
 
@@ -72,9 +72,9 @@ Generates a custom plain text response.
 #### Parameters
 
 * string `$body`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 * array `$headers = []`
-* Thor\Http\ProtocolVersion `$version = (...)`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `Thor\Http\Response\Response`
 
@@ -86,9 +86,9 @@ Generates a custom HTML response.
 #### Parameters
 
 * string `$body`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 * array `$headers = []`
-* Thor\Http\ProtocolVersion `$version = (...)`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 #### Return type : `Thor\Http\Response\Response`
 
@@ -163,7 +163,7 @@ The resource has been moved permanently with no guaranty on the method and body 
 
 #### Parameters
 
-* Thor\Http\UriInterface `$uri`
+* [UriInterface](Thor_Http_UriInterface) `$uri`
 
 #### Return type : `Thor\Http\Response\Response`
 
@@ -176,7 +176,7 @@ Used for a temporary redirect with no guaranties on the method and body idempote
 
 #### Parameters
 
-* Thor\Http\UriInterface `$uri`
+* [UriInterface](Thor_Http_UriInterface) `$uri`
 
 #### Return type : `Thor\Http\Response\Response`
 
@@ -191,7 +191,7 @@ Always redirect to a GET request.
 
 #### Parameters
 
-* Thor\Http\UriInterface `$uri`
+* [UriInterface](Thor_Http_UriInterface) `$uri`
 
 #### Return type : `Thor\Http\Response\Response`
 
@@ -206,7 +206,7 @@ Always redirect to a GET request.
 
 #### Parameters
 
-* ?Thor\Http\UriInterface `$contentLocation = null`
+* [UriInterface](?Thor_Http_UriInterface) `$contentLocation = null`
 * string `$eTag = ""`
 * DateTimeInterface `$date = (...)`
 * string `$cacheControl = "no-cache"`
@@ -224,7 +224,7 @@ Used for a temporary redirect with guaranties on the method and body idempotence
 
 #### Parameters
 
-* Thor\Http\UriInterface `$uri`
+* [UriInterface](Thor_Http_UriInterface) `$uri`
 
 #### Return type : `Thor\Http\Response\Response`
 
@@ -237,7 +237,7 @@ Used for a permanent redirect with guaranties on the method and body idempotence
 
 #### Parameters
 
-* Thor\Http\UriInterface `$uri`
+* [UriInterface](Thor_Http_UriInterface) `$uri`
 
 #### Return type : `Thor\Http\Response\Response`
 

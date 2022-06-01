@@ -13,8 +13,8 @@
 ### `__construct()`
 #### Parameters
 
-* Thor\Structures\Collection\Collection `$pdoArray`
-* ?Thor\Tools\Spreadsheet\Builder `$builder = null`
+* [Collection](Thor_Structures_Collection_Collection) `$pdoArray`
+* [Builder](?Thor_Tools_Spreadsheet_Builder) `$builder = null`
 
 <hr>
 

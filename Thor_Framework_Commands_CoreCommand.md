@@ -29,7 +29,7 @@ This Command class Contains main commands of Thor-Api commands :
 
 * string `$command`
 * array `$args`
-* Thor\Cli\CliKernel `$kernel`
+* [CliKernel](Thor_Cli_CliKernel) `$kernel`
 
 <hr>
 

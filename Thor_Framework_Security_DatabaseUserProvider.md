@@ -15,7 +15,7 @@ This class provides a way to retrieve a DbUser from DB.
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoTable\CrudHelper `$userCrud`
+* [CrudHelper](Thor_Database_PdoTable_CrudHelper) `$userCrud`
 * string `$usernameField`
 
 <hr>

@@ -20,9 +20,9 @@
 ### `__construct()`
 #### Parameters
 
-* Thor\Web\Assets\AssetType `$type`
+* [AssetType](Thor_Web_Assets_AssetType) `$type`
 * string `$filename`
-* Thor\Http\Uri `$uri`
+* [Uri](Thor_Http_Uri) `$uri`
 * array `$fileList = []`
 
 <hr>

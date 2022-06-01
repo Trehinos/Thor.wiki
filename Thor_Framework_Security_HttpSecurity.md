@@ -16,7 +16,7 @@ Default HTTP security context.
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoRequester `$requester`
+* [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
 * array `$firewalls = []`
 
 <hr>
@@ -24,7 +24,7 @@ Default HTTP security context.
 ### `protect()`
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `?Thor\Http\Response\ResponseInterface`
 

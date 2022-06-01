@@ -90,7 +90,7 @@ changed request method.
 
 #### Parameters
 
-* Thor\Http\Request\HttpMethod `$method`
+* [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 
 #### Return type : `static`
 
@@ -132,7 +132,7 @@ new UriInterface instance.
 
 #### Parameters
 
-* thor\Http\UriInterface `$uri`
+* [UriInterface](thor_Http_UriInterface) `$uri`
 * bool `$preserveHost = false`
 
 #### Return type : `static`

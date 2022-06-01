@@ -25,7 +25,7 @@ Base controller for web context.
 ### `__construct()`
 #### Parameters
 
-* Thor\Web\WebServer `$webServer`
+* [WebServer](Thor_Web_WebServer) `$webServer`
 
 <hr>
 
@@ -71,7 +71,7 @@ Returns a Response with twig rendering.
 
 * string `$fileName`
 * array `$params = []`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 * array `$headers = []`
 * bool `$retrieveMessages = false`
 

@@ -47,7 +47,7 @@ new protocol version.
 
 #### Parameters
 
-* Thor\Http\ProtocolVersion `$version`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
 
 #### Return type : `static`
 
@@ -202,7 +202,7 @@ new body stream.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface `$body`
+* [StreamInterface](Thor_Stream_StreamInterface) `$body`
 
 #### Return type : `static`
 

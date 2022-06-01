@@ -36,7 +36,7 @@ Sets the static Logger.
 
 #### Parameters
 
-* Thor\Debug\LogLevel `$level = (...)`
+* [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
 * string `$basePath = "/home/seb/thor2/thor/Debug/../"`
 * string `$dateFormat = "Y-m-d H:i:s.v"`
 
@@ -67,7 +67,7 @@ Writes a message with the static Logger.
 #### Parameters
 
 * Stringable|string `$message`
-* Thor\Debug\LogLevel `$level = (...)`
+* [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
 * array `$context = []`
 * bool `$print = false`
 
@@ -78,7 +78,7 @@ Gets the current static Logger.
 
 #### Parameters
 
-* Thor\Debug\LogLevel `$level = (...)`
+* [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
 * string `$basePath = "/home/seb/thor2/thor/Debug/../"`
 * string `$dateFormat = "Y-m-d H:i:s.v"`
 
@@ -93,7 +93,7 @@ Writes data encoded into JSON with the static Logger.
 
 * string `$label`
 * mixed `$data`
-* Thor\Debug\LogLevel `$level = (...)`
+* [LogLevel](Thor_Debug_LogLevel) `$level = (...)`
 
 <hr>
 
@@ -103,7 +103,7 @@ Writes data encoded into JSON with the static Logger.
 ### `__construct()`
 #### Parameters
 
-* Thor\Debug\LogLevel `$logLevel = (...)`
+* [LogLevel](Thor_Debug_LogLevel) `$logLevel = (...)`
 * string `$basePath = "/home/seb/thor2/thor/Debug/../"`
 * string `$dateFormat = ""`
 * ?string `$filename = null`
@@ -115,7 +115,7 @@ Logs with an arbitrary level.
 
 #### Parameters
 
-* Thor\Debug\LogLevel `$level`
+* [LogLevel](Thor_Debug_LogLevel) `$level`
 * Stringable|string `$message`
 * array `$context = []`
 

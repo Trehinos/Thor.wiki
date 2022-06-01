@@ -25,7 +25,7 @@ This Command contains user management Thor-Api commands :
 
 * string `$command`
 * array `$args`
-* Thor\Cli\CliKernel `$kernel`
+* [CliKernel](Thor_Cli_CliKernel) `$kernel`
 
 <hr>
 

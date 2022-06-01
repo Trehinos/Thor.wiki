@@ -21,8 +21,8 @@ Security constructor.
 
 #### Parameters
 
-* Thor\Security\Identity\ProviderInterface `$provider`
-* Thor\Security\Authentication\AuthenticatorInterface `$authenticator`
+* [ProviderInterface](Thor_Security_Identity_ProviderInterface) `$provider`
+* [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface) `$authenticator`
 * array `$firewalls = []`
 
 <hr>
@@ -37,7 +37,7 @@ Gets the firewalls of the security context.
 ### `addFirewall()`
 #### Parameters
 
-* Thor\Security\Firewall `$firewall`
+* [Firewall](Thor_Security_Firewall) `$firewall`
 
 <hr>
 

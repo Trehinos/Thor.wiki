@@ -46,11 +46,11 @@ Decodes the specified JSON string to a scalar or an array.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\Request\HttpMethod `$method`
+* [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * string `$target`
 * mixed `$data = null`
 * array `$headers = []`
-* Thor\Http\ProtocolVersion `$version = (...)`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version = (...)`
 
 <hr>
 

@@ -24,7 +24,7 @@
 #### Parameters
 
 * string `$filename`
-* Thor\Tools\Spreadsheet\FileType `$type`
+* [FileType](Thor_Tools_Spreadsheet_FileType) `$type`
 
 #### Return type : `self`
 
@@ -36,9 +36,9 @@
 ### `__construct()`
 #### Parameters
 
-* ?PhpOffice\PhpSpreadsheet\Spreadsheet `$spreadsheet = null`
-* Thor\Tools\Spreadsheet\FileType `$type = (...)`
-* Thor\Tools\Spreadsheet\StyleCollection `$styles = (...)`
+* [Spreadsheet](?PhpOffice_PhpSpreadsheet_Spreadsheet) `$spreadsheet = null`
+* [FileType](Thor_Tools_Spreadsheet_FileType) `$type = (...)`
+* [StyleCollection](Thor_Tools_Spreadsheet_StyleCollection) `$styles = (...)`
 
 <hr>
 

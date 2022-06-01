@@ -36,11 +36,11 @@ This class is intended to recognize a request target and let the RequestHandler 
 
 * ?string `$routeName = null`
 * ?string `$path = null`
-* Thor\Http\Request\HttpMethod|array `$method = (...)`
+* [HttpMethod|array](Thor_Http_Request_HttpMethod|array) `$method = (...)`
 * array `$parameters = []`
 * ?string `$controllerClass = null`
 * ?string `$controllerMethod = null`
-* ?Thor\Security\Authorization\Authorization `$authorization = null`
+* [Authorization](?Thor_Security_Authorization_Authorization) `$authorization = null`
 
 <hr>
 

@@ -23,7 +23,7 @@
 #### Parameters
 
 * string `$name`
-* Thor\Tools\Spreadsheet\StyleApplier `$style`
+* [StyleApplier](Thor_Tools_Spreadsheet_StyleApplier) `$style`
 
 #### Return type : `static`
 

@@ -57,7 +57,7 @@ Generates a random password.
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoTable\CrudHelper `$userCrud`
+* [CrudHelper](Thor_Database_PdoTable_CrudHelper) `$userCrud`
 
 <hr>
 

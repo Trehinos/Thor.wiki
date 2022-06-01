@@ -20,7 +20,7 @@
 
 * string `$command`
 * array `$args`
-* Thor\Cli\CliKernel `$kernel`
+* [CliKernel](Thor_Cli_CliKernel) `$kernel`
 
 <hr>
 

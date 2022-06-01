@@ -30,7 +30,7 @@ It defines shortcuts to access Server and Request objects.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\Server\HttpServer `$httpServer`
+* [HttpServer](Thor_Http_Server_HttpServer) `$httpServer`
 
 <hr>
 
@@ -135,7 +135,7 @@ Sends a redirect response with an Uri corresponding the route name.
 * string `$routeName`
 * array `$params = []`
 * array `$query = []`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 

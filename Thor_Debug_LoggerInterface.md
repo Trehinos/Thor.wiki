@@ -127,7 +127,7 @@ Logs with an arbitrary level.
 
 #### Parameters
 
-* Thor\Debug\LogLevel `$level`
+* [LogLevel](Thor_Debug_LogLevel) `$level`
 * Stringable|string `$message`
 * array `$context = []`
 

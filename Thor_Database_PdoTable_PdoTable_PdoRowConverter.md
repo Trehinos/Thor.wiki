@@ -50,7 +50,7 @@ Converts :
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\PdoRowInterface `$pdoRow`
+* [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface) `$pdoRow`
 
 <hr>
 

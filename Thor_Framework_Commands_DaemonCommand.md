@@ -27,7 +27,7 @@ This Command contains all daemons related Thor-Api commands :
 
 * string `$command`
 * array `$args`
-* Thor\Cli\CliKernel `$kernel`
+* [CliKernel](Thor_Cli_CliKernel) `$kernel`
 
 <hr>
 

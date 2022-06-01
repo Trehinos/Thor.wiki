@@ -15,7 +15,7 @@
 * string `$filename`
 * ?string `$key = null`
 * ?callable `$selector = null`
-* Thor\Tools\PlaceholderFormat `$format = (...)`
+* [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$format = (...)`
 
 #### Return type : `array`
 
@@ -26,7 +26,7 @@
 
 * string `$filename`
 * callable|array `$context = []`
-* Thor\Tools\PlaceholderFormat `$format = (...)`
+* [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$format = (...)`
 
 #### Return type : `array`
 

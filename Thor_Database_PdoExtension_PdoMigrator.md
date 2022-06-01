@@ -30,7 +30,7 @@ The migration files are loaded from `thor/res/static/{update.migration-folder}/m
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoCollection `$pdoCollection`
+* [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
 * array `$sqlMigrations`
 * int `$migrationIndex`
 

@@ -34,7 +34,7 @@ This static function returns a new WebKernel with specified configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration `$config`
+* [Configuration](Thor_Configuration_Configuration) `$config`
 
 #### Return type : `static`
 
@@ -46,7 +46,7 @@ This static function returns a new WebKernel with specified configuration.
 ### `__construct()`
 #### Parameters
 
-* Thor\Web\WebServer `$webServer`
+* [WebServer](Thor_Web_WebServer) `$webServer`
 
 <hr>
 
@@ -55,7 +55,7 @@ Makes the WebServer handle the ServerRequestInterface and returns its ResponseIn
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$serverRequest`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$serverRequest`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 

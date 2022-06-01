@@ -35,7 +35,7 @@
 ### `getSecurityFromFactory()`
 #### Parameters
 
-* Thor\Http\Server\HttpServer `$server`
+* [HttpServer](Thor_Http_Server_HttpServer) `$server`
 
 #### Return type : `?Thor\Security\SecurityInterface`
 

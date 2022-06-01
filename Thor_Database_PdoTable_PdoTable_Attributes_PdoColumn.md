@@ -25,7 +25,7 @@ to specify a column from which read and which to write data in the database.
 #### Parameters
 
 * string `$name`
-* Thor\Database\PdoTable\TableType\TableTypeInterface `$type`
+* [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface) `$type`
 * bool `$nullable = true`
 * mixed `$defaultValue = null`
 

@@ -14,7 +14,7 @@ A factory to create the WebServer.
 ### `creatWebServerFromConfiguration()`
 #### Parameters
 
-* Thor\Configuration\Configuration `$config`
+* [Configuration](Thor_Configuration_Configuration) `$config`
 
 #### Return type : `Thor\Web\WebServer`
 
@@ -23,11 +23,11 @@ A factory to create the WebServer.
 ### `produce()`
 #### Parameters
 
-* Thor\Http\Routing\Router `$router`
-* ?Thor\Security\SecurityInterface `$security`
-* Thor\Database\PdoExtension\PdoCollection `$pdoCollection`
-* Thor\Configuration\Configuration `$language`
-* ?Thor\Configuration\Configuration `$twig_config = null`
+* [Router](Thor_Http_Routing_Router) `$router`
+* [SecurityInterface](?Thor_Security_SecurityInterface) `$security`
+* [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
+* [Configuration](Thor_Configuration_Configuration) `$language`
+* [Configuration](?Thor_Configuration_Configuration) `$twig_config = null`
 
 #### Return type : `Thor\Web\WebServer`
 

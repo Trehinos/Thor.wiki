@@ -24,7 +24,7 @@
 #### Parameters
 
 * string `$name`
-* ?Thor\Web\Node `$parent = null`
+* [Node](?Thor_Web_Node) `$parent = null`
 
 <hr>
 
@@ -58,7 +58,7 @@
 ### `addChild()`
 #### Parameters
 
-* Thor\Web\Node `$node`
+* [Node](Thor_Web_Node) `$node`
 
 <hr>
 

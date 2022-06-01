@@ -117,7 +117,7 @@ and throws it again.
 
 #### Parameters
 
-* Thor\Cli\DaemonState `$state`
+* [DaemonState](Thor_Cli_DaemonState) `$state`
 * bool `$force = false`
 
 <hr>

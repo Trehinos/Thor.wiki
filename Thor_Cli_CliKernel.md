@@ -70,7 +70,7 @@ Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration `$config`
+* [Configuration](Thor_Configuration_Configuration) `$config`
 
 #### Return type : `static`
 
@@ -108,7 +108,7 @@ Construct a CliKernel with database and commands configuration.
 
 #### Parameters
 
-* Thor\Configuration\Configuration `$configuration`
+* [Configuration](Thor_Configuration_Configuration) `$configuration`
 
 <hr>
 

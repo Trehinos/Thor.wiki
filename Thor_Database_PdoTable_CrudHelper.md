@@ -47,7 +47,7 @@ Creates a new CRUD requester to manage PdoRows
 #### Parameters
 
 * string `$className`
-* Thor\Database\PdoExtension\PdoRequester `$requester`
+* [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
 
 <hr>
 
@@ -110,7 +110,7 @@ Returns `null` if the row has not been found.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria `$criteria`
+* [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 * array|string|null `$columns = null`
 
 #### Return type : `?array`
@@ -124,7 +124,7 @@ Returns `null` if the row has not been found.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria `$criteria`
+* [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
 #### Return type : `?object`
 
@@ -135,7 +135,7 @@ Gets multiple rows from the specified criteria.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria `$criteria`
+* [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
 #### Return type : `array`
 

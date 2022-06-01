@@ -21,7 +21,7 @@
 ### `__construct()`
 #### Parameters
 
-* Thor\Web\WebServer `$webServer`
+* [WebServer](Thor_Web_WebServer) `$webServer`
 
 <hr>
 
@@ -32,7 +32,7 @@
 #### Parameters
 
 * array `$data = []`
-* Thor\Http\Response\HttpStatus `$status = (...)`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
 #### Return type : `Thor\Http\Response\Response`
 

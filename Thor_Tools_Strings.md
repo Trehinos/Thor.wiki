@@ -33,7 +33,7 @@ Split a first element (head) and the rest of the string (tail) against a specifi
 
 * string `$string`
 * array `$context = []`
-* Thor\Tools\PlaceholderFormat `$placeholder = (...)`
+* [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$placeholder = (...)`
 
 #### Return type : `string`
 

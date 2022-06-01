@@ -35,7 +35,7 @@
 ### `getWriter()`
 #### Parameters
 
-* Thor\Tools\Spreadsheet\Builder `$builder`
+* [Builder](Thor_Tools_Spreadsheet_Builder) `$builder`
 
 #### Return type : `PhpOffice\PhpSpreadsheet\Writer\BaseWriter`
 

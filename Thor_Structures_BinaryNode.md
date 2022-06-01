@@ -29,8 +29,8 @@
 ### `depthArray()`
 #### Parameters
 
-* ?Thor\Structures\BinaryNode `$tree`
-* Thor\Structures\BinaryOrder `$order = (...)`
+* [BinaryNode](?Thor_Structures_BinaryNode) `$tree`
+* [BinaryOrder](Thor_Structures_BinaryOrder) `$order = (...)`
 
 #### Return type : `array`
 
@@ -39,7 +39,7 @@
 ### `breadthArray()`
 #### Parameters
 
-* ?Thor\Structures\BinaryNode `$tree`
+* [BinaryNode](?Thor_Structures_BinaryNode) `$tree`
 
 #### Return type : `array`
 
@@ -111,7 +111,7 @@
 #### Parameters
 
 * callable `$callback`
-* Thor\Structures\BinaryOrder `$order = (...)`
+* [BinaryOrder](Thor_Structures_BinaryOrder) `$order = (...)`
 
 #### Return type : `mixed`
 

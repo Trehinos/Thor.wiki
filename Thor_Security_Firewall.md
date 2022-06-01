@@ -29,8 +29,8 @@ Thor firewall.
 ### `__construct()`
 #### Parameters
 
-* Thor\Security\SecurityInterface `$security`
-* Thor\Http\Routing\Router `$router`
+* [SecurityInterface](Thor_Security_SecurityInterface) `$security`
+* [Router](Thor_Http_Routing_Router) `$router`
 * string `$pattern = "/"`
 * ?string `$redirect = null`
 * ?string `$loginRoute = null`
@@ -46,7 +46,7 @@ True if the Request will cause a redirection.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `bool`
 
@@ -57,7 +57,7 @@ True if the Request is excluded with its path.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `bool`
 
@@ -77,7 +77,7 @@ May call other collaborating code to generate the response.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 

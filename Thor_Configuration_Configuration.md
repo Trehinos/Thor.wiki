@@ -37,7 +37,7 @@
 ### `merge()`
 #### Parameters
 
-* Thor\Configuration\Configuration `$configuration`
+* [Configuration](Thor_Configuration_Configuration) `$configuration`
 
 #### Return type : `static`
 

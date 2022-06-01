@@ -22,7 +22,7 @@
 #### Parameters
 
 * string `$action`
-* Thor\Http\Request\HttpMethod `$method = (...)`
+* [HttpMethod](Thor_Http_Request_HttpMethod) `$method = (...)`
 
 <hr>
 

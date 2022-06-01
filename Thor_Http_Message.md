@@ -25,9 +25,9 @@ Default base implementation of MessageInterface.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\ProtocolVersion `$version`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
 * array `$headers`
-* Thor\Stream\StreamInterface `$body`
+* [StreamInterface](Thor_Stream_StreamInterface) `$body`
 
 <hr>
 
@@ -52,7 +52,7 @@ new protocol version.
 
 #### Parameters
 
-* Thor\Http\ProtocolVersion `$version`
+* [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
 
 #### Attributes
 
@@ -222,7 +222,7 @@ new body stream.
 
 #### Parameters
 
-* Thor\Stream\StreamInterface `$body`
+* [StreamInterface](Thor_Stream_StreamInterface) `$body`
 
 #### Attributes
 

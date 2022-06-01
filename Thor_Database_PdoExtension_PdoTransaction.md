@@ -23,7 +23,7 @@ The DBMS MUST be compatible with transactions.
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoHandler `$handler`
+* [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
 * bool `$autoTransaction = true`
 
 <hr>

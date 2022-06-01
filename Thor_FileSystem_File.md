@@ -34,7 +34,7 @@
 #### Parameters
 
 * string `$filename`
-* Thor\Stream\Stream|string|null `$content = null`
+* [Stream|string|null](Thor_Stream_Stream|string|null) `$content = null`
 
 <hr>
 

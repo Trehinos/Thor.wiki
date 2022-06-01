@@ -34,7 +34,7 @@
 #### Parameters
 
 * string `$name`
-* PhpOffice\PhpSpreadsheet\Style\Color `$color`
+* [Color](PhpOffice_PhpSpreadsheet_Style_Color) `$color`
 
 <hr>
 
@@ -43,14 +43,14 @@
 
 * string `$fontName = "Calibri"`
 * int `$size = 10`
-* ?PhpOffice\PhpSpreadsheet\Style\Color `$fontColor = null`
+* [Color](?PhpOffice_PhpSpreadsheet_Style_Color) `$fontColor = null`
 * string `$fillType = "solid"`
-* ?PhpOffice\PhpSpreadsheet\Style\Color `$fillStartColor = null`
-* ?PhpOffice\PhpSpreadsheet\Style\Color `$fillEndColor = null`
-* ?PhpOffice\PhpSpreadsheet\Style\Border `$borderTop = null`
-* ?PhpOffice\PhpSpreadsheet\Style\Border `$borderRight = null`
-* ?PhpOffice\PhpSpreadsheet\Style\Border `$borderBottom = null`
-* ?PhpOffice\PhpSpreadsheet\Style\Border `$borderLeft = null`
+* [Color](?PhpOffice_PhpSpreadsheet_Style_Color) `$fillStartColor = null`
+* [Color](?PhpOffice_PhpSpreadsheet_Style_Color) `$fillEndColor = null`
+* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderTop = null`
+* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderRight = null`
+* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderBottom = null`
+* [Border](?PhpOffice_PhpSpreadsheet_Style_Border) `$borderLeft = null`
 
 #### Return type : `self`
 
@@ -62,16 +62,16 @@
 ### `__construct()`
 #### Parameters
 
-* ?PhpOffice\PhpSpreadsheet\Style\Font `$font = null`
-* ?PhpOffice\PhpSpreadsheet\Style\Fill `$fill = null`
-* ?PhpOffice\PhpSpreadsheet\Style\Borders `$borders = null`
+* [Font](?PhpOffice_PhpSpreadsheet_Style_Font) `$font = null`
+* [Fill](?PhpOffice_PhpSpreadsheet_Style_Fill) `$fill = null`
+* [Borders](?PhpOffice_PhpSpreadsheet_Style_Borders) `$borders = null`
 
 <hr>
 
 ### `apply()`
 #### Parameters
 
-* PhpOffice\PhpSpreadsheet\Cell\Cell `$cell`
+* [Cell](PhpOffice_PhpSpreadsheet_Cell_Cell) `$cell`
 
 <hr>
 

@@ -26,11 +26,11 @@ In comparison with an HttpServer, this server handles a Twig Environment.
 ### `__construct()`
 #### Parameters
 
-* Thor\Http\Routing\Router `$router`
-* ?Thor\Security\SecurityInterface `$security`
-* Thor\Database\PdoExtension\PdoCollection `$pdoCollection`
-* Thor\Configuration\Configuration `$language`
-* ?Twig\Environment `$twig = null`
+* [Router](Thor_Http_Routing_Router) `$router`
+* [SecurityInterface](?Thor_Security_SecurityInterface) `$security`
+* [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
+* [Configuration](Thor_Configuration_Configuration) `$language`
+* [Environment](?Twig_Environment) `$twig = null`
 
 #### Attributes
 
@@ -58,7 +58,7 @@ In this case, `$server->getRouter()->errorRoute` stays null.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `Thor\Http\Routing\Route|false|null`
 

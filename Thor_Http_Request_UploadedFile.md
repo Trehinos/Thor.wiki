@@ -39,9 +39,9 @@ to an $array[name] = UploadedFile(...).
 ### `__construct()`
 #### Parameters
 
-* Thor\Stream\StreamInterface `$stream`
+* [StreamInterface](Thor_Stream_StreamInterface) `$stream`
 * ?int `$size`
-* Thor\Http\Request\UploadError `$errorStatus`
+* [UploadError](Thor_Http_Request_UploadError) `$errorStatus`
 * ?string `$clientFilename = null`
 * ?string `$clientMediaType = null`
 

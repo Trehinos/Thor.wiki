@@ -56,7 +56,7 @@ updated status and reason phrase.
 
 #### Parameters
 
-* Thor\Http\Response\HttpStatus `$status`
+* [HttpStatus](Thor_Http_Response_HttpStatus) `$status`
 
 #### Return type : `static`
 

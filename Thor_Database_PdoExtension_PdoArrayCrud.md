@@ -26,7 +26,7 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 
 * string `$tableName`
 * array `$primary`
-* Thor\Database\PdoExtension\PdoRequester `$requester`
+* [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
 
 <hr>
 
@@ -73,7 +73,7 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 ### `read()`
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria `$criteria`
+* [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 * array|string|null `$columns = null`
 
 #### Return type : `?array`
@@ -83,7 +83,7 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 ### `readOneBy()`
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria `$criteria`
+* [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
 #### Return type : `?array`
 
@@ -101,7 +101,7 @@ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 ### `readMultipleBy()`
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria `$criteria`
+* [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
 #### Return type : `array`
 

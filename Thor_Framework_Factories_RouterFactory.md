@@ -16,7 +16,7 @@ The router from configuration.
 ### `createRouterFromConfiguration()`
 #### Parameters
 
-* Thor\Framework\Configurations\RoutesConfiguration `$routes`
+* [RoutesConfiguration](Thor_Framework_Configurations_RoutesConfiguration) `$routes`
 
 #### Return type : `Thor\Http\Routing\Router`
 
@@ -34,7 +34,7 @@ The router from configuration.
 ### `createRoutesFromConfiguration()`
 #### Parameters
 
-* Thor\Framework\Configurations\RoutesConfiguration `$routes`
+* [RoutesConfiguration](Thor_Framework_Configurations_RoutesConfiguration) `$routes`
 
 #### Return type : `array`
 
@@ -49,7 +49,7 @@ The router from configuration.
 * ?string `$path = null`
 * ?string `$method = null`
 * ?array `$parameters = null`
-* ?Thor\Security\Authorization\Authorization `$authorization = null`
+* [Authorization](?Thor_Security_Authorization_Authorization) `$authorization = null`
 
 #### Return type : `array`
 

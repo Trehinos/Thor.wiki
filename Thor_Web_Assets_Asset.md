@@ -24,11 +24,11 @@
 ### `__construct()`
 #### Parameters
 
-* Thor\Web\Assets\AssetType `$type`
+* [AssetType](Thor_Web_Assets_AssetType) `$type`
 * string `$name`
 * string `$filename`
-* Thor\Http\UriInterface `$uri`
-* ?Thor\Stream\StreamInterface `$file = null`
+* [UriInterface](Thor_Http_UriInterface) `$uri`
+* [StreamInterface](?Thor_Stream_StreamInterface) `$file = null`
 
 <hr>
 

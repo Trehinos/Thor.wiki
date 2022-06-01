@@ -15,8 +15,8 @@ This class provides methods to execute DQL statements from a PdoAttributesReader
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoRequester `$requester`
-* Thor\Database\PdoTable\Driver\DriverInterface `$driver`
+* [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
+* [DriverInterface](Thor_Database_PdoTable_Driver_DriverInterface) `$driver`
 * string `$className`
 * bool `$isDebug = false`
 

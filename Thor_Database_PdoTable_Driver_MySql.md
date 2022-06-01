@@ -25,7 +25,7 @@
 ### `addColumn()`
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\Attributes\PdoColumn `$column`
+* [PdoColumn](Thor_Database_PdoTable_PdoTable_Attributes_PdoColumn) `$column`
 * ?string `$autoKey = null`
 
 #### Return type : `string`
@@ -35,7 +35,7 @@
 ### `addIndex()`
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex `$index`
+* [PdoIndex](Thor_Database_PdoTable_PdoTable_Attributes_PdoIndex) `$index`
 
 #### Return type : `string`
 
@@ -44,7 +44,7 @@
 ### `primaryKeys()`
 #### Parameters
 
-* Thor\Database\PdoTable\PdoTable\Attributes\PdoTable `$table`
+* [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable) `$table`
 * ?string `$autoKey = null`
 
 #### Return type : `string`

@@ -35,7 +35,7 @@
 ### `button()`
 #### Parameters
 
-* ?Thor\Web\Node `$icon`
+* [Node](?Thor_Web_Node) `$icon`
 * string `$label`
 * array `$attrs = []`
 

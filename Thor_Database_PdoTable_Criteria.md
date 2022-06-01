@@ -31,7 +31,7 @@ Returns a WHERE statement for the specified Criteria.
 
 #### Parameters
 
-* Thor\Database\PdoTable\Criteria `$criteria`
+* [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
 #### Return type : `string`
 

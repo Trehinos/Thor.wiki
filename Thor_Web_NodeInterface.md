@@ -48,7 +48,7 @@
 ### `addChild()`
 #### Parameters
 
-* Thor\Web\Node `$node`
+* [Node](Thor_Web_Node) `$node`
 
 <hr>
 

@@ -17,7 +17,7 @@ Defines a class which performs SQL queries on a PDO connection wrapped in a PdoH
 ### `__construct()`
 #### Parameters
 
-* Thor\Database\PdoExtension\PdoHandler `$handler`
+* [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
 
 <hr>
 

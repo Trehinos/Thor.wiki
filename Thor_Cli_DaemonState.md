@@ -30,7 +30,7 @@ Represents the current state of a Thor daemon.
 ### `__construct()`
 #### Parameters
 
-* Thor\Cli\Daemon `$daemon`
+* [Daemon](Thor_Cli_Daemon) `$daemon`
 
 <hr>
 

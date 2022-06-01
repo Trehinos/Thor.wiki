@@ -37,7 +37,7 @@ Changes Foreground and Background colors.
 
 #### Parameters
 
-* Thor\Cli\Console\Mode `$mode = (...)`
+* [Mode](Thor_Cli_Console_Mode) `$mode = (...)`
 
 #### Return type : `self`
 
@@ -53,8 +53,8 @@ Change Foreground color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color `$color = (...)`
-* ?Thor\Cli\Console\Mode `$mode = null`
+* [Color](Thor_Cli_Console_Color) `$color = (...)`
+* [Mode](?Thor_Cli_Console_Mode) `$mode = null`
 
 #### Return type : `self`
 
@@ -65,8 +65,8 @@ Change Foreground color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color `$fc = (...)`
-* ?Thor\Cli\Console\Mode `$mode = null`
+* [Color](Thor_Cli_Console_Color) `$fc = (...)`
+* [Mode](?Thor_Cli_Console_Mode) `$mode = null`
 
 #### Return type : `self`
 
@@ -77,8 +77,8 @@ Change Background color.
 
 #### Parameters
 
-* Thor\Cli\Console\Color `$bc = (...)`
-* ?Thor\Cli\Console\Mode `$mode = null`
+* [Color](Thor_Cli_Console_Color) `$bc = (...)`
+* [Mode](?Thor_Cli_Console_Mode) `$mode = null`
 
 #### Return type : `self`
 
@@ -142,7 +142,7 @@ Write all the texts with specified modes/colors.
 
 #### Parameters
 
-* Thor\Cli\Console\Color|Thor\Cli\Console\Mode|Thor\Cli\Console\CursorControl|Stringable|string `$elements = ""`
+* [CursorControl|Stringable|string](Thor_Cli_Console_Color|Thor_Cli_Console_Mode|Thor_Cli_Console_CursorControl|Stringable|string) `$elements = ""`
 
 #### Return type : `self`
 

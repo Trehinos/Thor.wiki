@@ -11,7 +11,7 @@
 ### `apply()`
 #### Parameters
 
-* PhpOffice\PhpSpreadsheet\Cell\Cell `$cell`
+* [Cell](PhpOffice_PhpSpreadsheet_Cell_Cell) `$cell`
 
 <hr>
 

@@ -20,7 +20,7 @@ May call other collaborating code to generate the response.
 
 #### Parameters
 
-* Thor\Http\Request\ServerRequestInterface `$request`
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
 #### Return type : `Thor\Http\Response\ResponseInterface`
 
