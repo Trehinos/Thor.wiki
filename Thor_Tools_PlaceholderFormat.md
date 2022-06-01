@@ -15,8 +15,61 @@
 
 ## Cases
 
-### SIGIL
-### CURLY
-### SHELL
-### BRACKETS
-### ESCAPE
+* `SIGIL`
+* `CURLY`
+* `SHELL`
+* `BRACKETS`
+* `ESCAPE`
+## Static methods
+
+* [cases](#cases)()
+
+## Public methods
+
+* [format](#format)()
+* [setReplace](#setReplace)()
+* [matches](#matches)()
+
+## Static methods
+
+### `cases()`
+#### Return type : `array`
+
+<hr>
+
+
+## Public methods
+
+### `format()`
+#### Parameters
+
+* `string $key`
+
+#### Return type : `string`
+
+<hr>
+
+### `setReplace()`
+#### Parameters
+
+* `array $replaces`
+* `string $key`
+* `mixed $value`
+
+<hr>
+
+### `matches()`
+#### Parameters
+
+* `string $key`
+* `string $str`
+
+#### Return type : `bool`
+
+<hr>
+
+
+## Public properties
+
+### `name:string`
+

@@ -5,10 +5,47 @@
 
 ## Cases
 
-### REGULAR
-### NUMERIC
-### STRING
-### STRING_CI
-### LOCALE_STRING
-### NATURAL
-### NATURAL_CI
+* `REGULAR` = 0
+* `NUMERIC` = 1
+* `STRING` = 2
+* `STRING_CI` = 10
+* `LOCALE_STRING` = 5
+* `NATURAL` = 6
+* `NATURAL_CI` = 14
+## Static methods
+
+* [cases](#cases)()
+* [from](#from)()
+* [tryFrom](#tryFrom)()
+
+## Static methods
+
+### `cases()`
+#### Return type : `array`
+
+<hr>
+
+### `from()`
+#### Parameters
+
+* `string|int $value`
+
+#### Return type : `static`
+
+<hr>
+
+### `tryFrom()`
+#### Parameters
+
+* `string|int $value`
+
+#### Return type : `?static`
+
+<hr>
+
+
+## Public properties
+
+### `name:string`
+### `value:int`
+

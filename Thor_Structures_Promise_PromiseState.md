@@ -5,6 +5,22 @@
 
 ## Cases
 
-### PENDING
-### FULFILLED
-### REJECTED
+* `PENDING`
+* `FULFILLED`
+* `REJECTED`
+## Static methods
+
+* [cases](#cases)()
+
+## Static methods
+
+### `cases()`
+#### Return type : `array`
+
+<hr>
+
+
+## Public properties
+
+### `name:string`
+

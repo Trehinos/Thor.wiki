@@ -4,6 +4,12 @@
 
 A class to control Cli output.
 
+## Class constants
+
+* `COLOR_START` = [
+* `COLOR_END` = m
+* `CLEAR` = [H[J
+
 ## Public methods
 
 * [__construct](#__construct)() : Constructs a new Console with default mode...

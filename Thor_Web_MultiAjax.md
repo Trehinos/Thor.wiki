@@ -21,6 +21,11 @@
 <hr>
 
 
+## Public properties
+
+### `method:Thor\Http\Request\HttpMethod`
+### `uri:Thor\Http\UriInterface`
+
 ## Protected methods
 
 ### `ajaxResponse()`
@@ -33,9 +38,4 @@
 
 <hr>
 
-
-## Public properties
-
-### `method:Thor\Http\Request\HttpMethod`
-### `uri:Thor\Http\UriInterface`
 

@@ -4,6 +4,10 @@
 
 Represents the current state of a Thor daemon.
 
+## Class constants
+
+* `DATE_FORMAT` = YmdHis
+
 ## Public methods
 
 * [__construct](#__construct)()

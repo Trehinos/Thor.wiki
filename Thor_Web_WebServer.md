@@ -38,6 +38,10 @@ Gets the Twig Environment of the server.
 <hr>
 
 
+## Public properties
+
+### `twig:?Twig\Environment`
+
 ## Protected methods
 
 ### `route()`
@@ -49,8 +53,4 @@ Gets the Twig Environment of the server.
 
 <hr>
 
-
-## Public properties
-
-### `twig:?Twig\Environment`
 

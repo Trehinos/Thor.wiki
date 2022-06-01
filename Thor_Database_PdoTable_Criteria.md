@@ -4,6 +4,11 @@
 
 Describes a where SQL statement.
 
+## Class constants
+
+* `GLUE_AND` = AND
+* `GLUE_OR` = OR
+
 ## Static methods
 
 * [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria...

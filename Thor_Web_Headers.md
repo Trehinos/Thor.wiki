@@ -2,6 +2,12 @@
 
 > **Namespace** : `Thor\Web\Headers`
 
+## Class constants
+
+* `AUTHORIZATION_BEARER` = Bearer
+* `TYPE_JSON` = application/json; charset=UTF-8
+* `TYPE_TEXT` = text/plain
+
 ## Static methods
 
 * [create](#create)()

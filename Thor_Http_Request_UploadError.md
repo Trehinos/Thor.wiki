@@ -7,11 +7,60 @@ This enumeration lists all possible file upload errors.
 
 ## Cases
 
-### NO_ERROR
-### INI_SIZE
-### FORM_SIZE
-### PARTIAL
-### NO_FILE
-### NO_TMP_DIR
-### CANT_WRITE
-### EXTENSION
+* `NO_ERROR` = 0
+* `INI_SIZE` = 1
+* `FORM_SIZE` = 2
+* `PARTIAL` = 3
+* `NO_FILE` = 4
+* `NO_TMP_DIR` = 6
+* `CANT_WRITE` = 7
+* `EXTENSION` = 8
+## Static methods
+
+* [cases](#cases)()
+* [from](#from)()
+* [tryFrom](#tryFrom)()
+
+## Public methods
+
+* [getErrorMessage](#getErrorMessage)()
+
+## Static methods
+
+### `cases()`
+#### Return type : `array`
+
+<hr>
+
+### `from()`
+#### Parameters
+
+* `string|int $value`
+
+#### Return type : `static`
+
+<hr>
+
+### `tryFrom()`
+#### Parameters
+
+* `string|int $value`
+
+#### Return type : `?static`
+
+<hr>
+
+
+## Public methods
+
+### `getErrorMessage()`
+#### Return type : `?string`
+
+<hr>
+
+
+## Public properties
+
+### `name:string`
+### `value:int`
+

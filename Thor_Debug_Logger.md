@@ -36,7 +36,7 @@ Sets the static Logger.
 #### Parameters
 
 * `Thor\Debug\LogLevel $level = (...)`
-* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $basePath = "/home/seb/thor/thor/Debug/../"`
 * `string $dateFormat = "Y-m-d H:i:s.v"`
 
 #### Return type : `self`
@@ -78,7 +78,7 @@ Gets the current static Logger.
 #### Parameters
 
 * `Thor\Debug\LogLevel $level = (...)`
-* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $basePath = "/home/seb/thor/thor/Debug/../"`
 * `string $dateFormat = "Y-m-d H:i:s.v"`
 
 #### Return type : `self`
@@ -103,7 +103,7 @@ Writes data encoded into JSON with the static Logger.
 #### Parameters
 
 * `Thor\Debug\LogLevel $logLevel = (...)`
-* `string $basePath = "/home/seb/thor2/thor/Debug/../"`
+* `string $basePath = "/home/seb/thor/thor/Debug/../"`
 * `string $dateFormat = ""`
 * `?string $filename = null`
 

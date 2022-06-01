@@ -5,7 +5,45 @@
 
 ## Cases
 
-### XLS
-### XLS2XLSX
-### XLSX
-### XLSX2XLS
+* `XLS`
+* `XLS2XLSX`
+* `XLSX`
+* `XLSX2XLS`
+## Static methods
+
+* [cases](#cases)()
+
+## Public methods
+
+* [getWriter](#getWriter)()
+* [getReader](#getReader)()
+
+## Static methods
+
+### `cases()`
+#### Return type : `array`
+
+<hr>
+
+
+## Public methods
+
+### `getWriter()`
+#### Parameters
+
+* `Thor\Tools\Spreadsheet\Builder $builder`
+
+#### Return type : `PhpOffice\PhpSpreadsheet\Writer\BaseWriter`
+
+<hr>
+
+### `getReader()`
+#### Return type : `PhpOffice\PhpSpreadsheet\Reader\BaseReader`
+
+<hr>
+
+
+## Public properties
+
+### `name:string`
+

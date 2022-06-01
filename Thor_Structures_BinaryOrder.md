@@ -5,6 +5,22 @@
 
 ## Cases
 
-### PRE
-### POST
-### IN
+* `PRE`
+* `POST`
+* `IN`
+## Static methods
+
+* [cases](#cases)()
+
+## Static methods
+
+### `cases()`
+#### Return type : `array`
+
+<hr>
+
+
+## Public properties
+
+### `name:string`
+

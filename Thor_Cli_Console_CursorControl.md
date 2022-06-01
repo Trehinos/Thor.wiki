@@ -2,6 +2,19 @@
 
 > **Namespace** : `Thor\Cli\Console\CursorControl`
 
+## Class constants
+
+* `HOME` = [0K
+* `UP` = [yA
+* `DOWN` = [yB
+* `RIGHT` = [xC
+* `LEFT` = [xD
+* `POS` = [y;xf
+* `SAVE` = [s
+* `UNSAVE` = [u
+* `SAVEALL` = 7
+* `RESTORE` = 8
+
 ## Static methods
 
 * [moveUp](#moveUp)() : Moves the cursor up...

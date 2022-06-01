@@ -5,6 +5,13 @@
 
 Holds and manages an URI.
 
+## Class constants
+
+* `SCHEME_HTTP` = http
+* `SCHEME_HTTPS` = https
+* `SCHEME_FTP` = ftp
+* `SCHEME_SSH` = ssh
+
 ## Static methods
 
 * [fromGlobals](#fromGlobals)() : Creates and returns an URI from $_SERVER globals...

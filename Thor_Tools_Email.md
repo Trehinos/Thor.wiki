@@ -2,6 +2,13 @@
 
 > **Namespace** : `Thor\Tools\Email`
 
+## Class constants
+
+* `UNIX_EOL` = 
+
+* `MAIL_EOL` = 
+
+
 ## Static methods
 
 * [normalize](#normalize)()
