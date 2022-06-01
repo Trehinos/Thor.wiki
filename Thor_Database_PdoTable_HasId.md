@@ -1,6 +1,6 @@
 # HasId `interface`
 
-> **FQN** : `Thor\Database\PdoTable\HasId`
+> **FQN** : `Thor\Database\PdoTable\HasId`  
 
 Adds an "id" column to a PdoRowInterface.
 

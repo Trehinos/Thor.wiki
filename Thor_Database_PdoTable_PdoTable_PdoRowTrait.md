@@ -1,6 +1,6 @@
 # PdoRowTrait `trait`
 
-> **FQN** : `Thor\Database\PdoTable\PdoTable\PdoRowTrait`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\PdoRowTrait`  
 
 Trait PdoRowTrait: implements PdoRowInterface with Pdo Attributes.
 

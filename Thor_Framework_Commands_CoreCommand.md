@@ -1,6 +1,6 @@
 # CoreCommand `final class`
 
-> **FQN** : `Thor\Framework\Commands\CoreCommand`
+> **FQN** : `Thor\Framework\Commands\CoreCommand`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
 This Command class Contains main commands of Thor-Api commands :

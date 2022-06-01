@@ -1,6 +1,6 @@
 # BaseType `abstract class`
 
-> **FQN** : `Thor\Database\PdoTable\TableType\BaseType`
+> **FQN** : `Thor\Database\PdoTable\TableType\BaseType`  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
 
 ## Public methods

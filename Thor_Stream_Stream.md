@@ -1,6 +1,6 @@
 # Stream `class`
 
-> **FQN** : `Thor\Stream\Stream`
+> **FQN** : `Thor\Stream\Stream`  
 > **Implements** : [StreamInterface](Thor_Stream_StreamInterface), [Stringable](Stringable)  
 
 Provides an object-oriented style for stream operations.

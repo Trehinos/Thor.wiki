@@ -1,6 +1,6 @@
 # Style `final class`
 
-> **FQN** : `Thor\Tools\Spreadsheet\Style`
+> **FQN** : `Thor\Tools\Spreadsheet\Style`  
 
 ## Public properties
 

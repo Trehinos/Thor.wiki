@@ -1,6 +1,6 @@
 # UploadedFileInterface `interface`
 
-> **FQN** : `Thor\Http\Request\UploadedFileInterface`
+> **FQN** : `Thor\Http\Request\UploadedFileInterface`  
 
 Value object representing a file uploaded through an HTTP request.
 

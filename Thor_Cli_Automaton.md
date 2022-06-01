@@ -1,6 +1,6 @@
 # Automaton `abstract class`
 
-> **FQN** : `Thor\Cli\Automaton`
+> **FQN** : `Thor\Cli\Automaton`  
 > **Extends** : [Daemon](Thor_Cli_Daemon)  
 > **Implements** : [Executable](Thor_Executable)  
 

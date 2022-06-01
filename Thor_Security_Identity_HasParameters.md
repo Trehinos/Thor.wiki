@@ -1,6 +1,6 @@
 # HasParameters `interface`
 
-> **FQN** : `Thor\Security\Identity\HasParameters`
+> **FQN** : `Thor\Security\Identity\HasParameters`  
 
 ## Public methods
 

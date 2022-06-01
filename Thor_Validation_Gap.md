@@ -1,6 +1,6 @@
 # Gap `class`
 
-> **FQN** : `Thor\Validation\Gap`
+> **FQN** : `Thor\Validation\Gap`  
 
 ## Public properties
 

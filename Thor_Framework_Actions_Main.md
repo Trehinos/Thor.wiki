@@ -1,6 +1,6 @@
 # Main `final class`
 
-> **FQN** : `Thor\Framework\Actions\Main`
+> **FQN** : `Thor\Framework\Actions\Main`  
 > **Extends** : [WebController](Thor_Web_WebController)  
 
 WebController, this is the main controller to serve Responses for the main routes of Thor.

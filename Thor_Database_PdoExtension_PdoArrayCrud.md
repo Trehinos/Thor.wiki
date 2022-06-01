@@ -1,6 +1,6 @@
 # PdoArrayCrud `final class`
 
-> **FQN** : `Thor\Database\PdoExtension\PdoArrayCrud`
+> **FQN** : `Thor\Database\PdoExtension\PdoArrayCrud`  
 
 For class CrudHelper : SQL CRUD operation requester for PdoRows.
 

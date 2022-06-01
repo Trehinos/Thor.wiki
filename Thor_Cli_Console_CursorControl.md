@@ -1,6 +1,6 @@
 # CursorControl `class`
 
-> **FQN** : `Thor\Cli\Console\CursorControl`
+> **FQN** : `Thor\Cli\Console\CursorControl`  
 
 ## Class constants
 

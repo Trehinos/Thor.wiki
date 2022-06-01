@@ -1,6 +1,6 @@
 # FileType `enum`
 
-> **FQN** : `Thor\Tools\Spreadsheet\FileType`
+> **FQN** : `Thor\Tools\Spreadsheet\FileType`  
 > **Implements** : [UnitEnum](UnitEnum)  
 
 ## Cases

@@ -1,6 +1,6 @@
 # ControllerHandler `class`
 
-> **FQN** : `Thor\Http\Server\ControllerHandler`
+> **FQN** : `Thor\Http\Server\ControllerHandler`  
 > **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
 
 Handles a request by instantiating a controller and sending its response.

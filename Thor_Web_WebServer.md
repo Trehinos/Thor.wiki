@@ -1,6 +1,6 @@
 # WebServer `class`
 
-> **FQN** : `Thor\Web\WebServer`
+> **FQN** : `Thor\Web\WebServer`  
 > **Extends** : [HttpServer](Thor_Http_Server_HttpServer)  
 > **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
 

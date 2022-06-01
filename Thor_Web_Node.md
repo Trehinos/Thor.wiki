@@ -1,6 +1,6 @@
 # Node `class`
 
-> **FQN** : `Thor\Web\Node`
+> **FQN** : `Thor\Web\Node`  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 
 ## Public methods

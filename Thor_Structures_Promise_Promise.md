@@ -1,6 +1,6 @@
 # Promise `class`
 
-> **FQN** : `Thor\Structures\Promise\Promise`
+> **FQN** : `Thor\Structures\Promise\Promise`  
 
 ## Public methods
 

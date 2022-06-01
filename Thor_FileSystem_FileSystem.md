@@ -1,6 +1,6 @@
 # FileSystem `final class`
 
-> **FQN** : `Thor\FileSystem\FileSystem`
+> **FQN** : `Thor\FileSystem\FileSystem`  
 
 Static utilities to control filesystem.
 

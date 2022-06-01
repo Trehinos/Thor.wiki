@@ -1,6 +1,6 @@
 # StyleApplier `interface`
 
-> **FQN** : `Thor\Tools\Spreadsheet\StyleApplier`
+> **FQN** : `Thor\Tools\Spreadsheet\StyleApplier`  
 
 ## Public methods
 

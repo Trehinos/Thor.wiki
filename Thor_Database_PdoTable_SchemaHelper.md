@@ -1,6 +1,6 @@
 # SchemaHelper `final class`
 
-> **FQN** : `Thor\Database\PdoTable\SchemaHelper`
+> **FQN** : `Thor\Database\PdoTable\SchemaHelper`  
 
 This class provides methods to execute DQL statements from a PdoAttributesReader.
 

@@ -1,6 +1,6 @@
 # HasPassword `interface`
 
-> **FQN** : `Thor\Security\Identity\HasPassword`
+> **FQN** : `Thor\Security\Identity\HasPassword`  
 
 ## Public methods
 

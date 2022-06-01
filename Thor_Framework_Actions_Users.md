@@ -1,6 +1,6 @@
 # Users `final class`
 
-> **FQN** : `Thor\Framework\Actions\Users`
+> **FQN** : `Thor\Framework\Actions\Users`  
 > **Extends** : [WebController](Thor_Web_WebController)  
 
 User forms view and action and list WebController.

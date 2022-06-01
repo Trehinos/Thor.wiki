@@ -1,6 +1,6 @@
 # BaseUser `class`
 
-> **FQN** : `Thor\Security\Identity\BaseUser`
+> **FQN** : `Thor\Security\Identity\BaseUser`  
 > **Implements** : [IdentityInterface](Thor_Security_Identity_IdentityInterface), [HasPassword](Thor_Security_Identity_HasPassword), [HasPermissions](Thor_Security_Authorization_HasPermissions), [HasParameters](Thor_Security_Identity_HasParameters)  
 
 This implementation of identity provide a simple User with username as identity and a hashed password.

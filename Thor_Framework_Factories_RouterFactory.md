@@ -1,6 +1,6 @@
 # RouterFactory `final class`
 
-> **FQN** : `Thor\Framework\Factories\RouterFactory`
+> **FQN** : `Thor\Framework\Factories\RouterFactory`  
 
 The router from configuration.
 

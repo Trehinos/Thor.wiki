@@ -1,6 +1,6 @@
 # Security `final class`
 
-> **FQN** : `Thor\Framework\Actions\Security`
+> **FQN** : `Thor\Framework\Actions\Security`  
 > **Extends** : [WebController](Thor_Web_WebController)  
 
 WebController of security routes (login, check and logout).

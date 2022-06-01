@@ -1,6 +1,6 @@
 # Api `final class`
 
-> **FQN** : `Thor\Framework\Actions\Api`
+> **FQN** : `Thor\Framework\Actions\Api`  
 > **Extends** : [HttpController](Thor_Http_HttpController)  
 
 HttpController to test the api.php entry point.

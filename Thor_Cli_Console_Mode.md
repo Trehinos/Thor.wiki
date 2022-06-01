@@ -1,6 +1,6 @@
 # Mode `enum`
 
-> **FQN** : `Thor\Cli\Console\Mode`
+> **FQN** : `Thor\Cli\Console\Mode`  
 > **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
 
 ## Cases

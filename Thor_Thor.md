@@ -1,6 +1,6 @@
 # Thor `final class`
 
-> **FQN** : `Thor\Thor`
+> **FQN** : `Thor\Thor`  
 
 A general utility class for Thor.
 

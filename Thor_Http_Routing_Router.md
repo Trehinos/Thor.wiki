@@ -1,6 +1,6 @@
 # Router `final class`
 
-> **FQN** : `Thor\Http\Routing\Router`
+> **FQN** : `Thor\Http\Routing\Router`  
 
 Describes a router.
 

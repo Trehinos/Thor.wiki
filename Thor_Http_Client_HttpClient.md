@@ -1,6 +1,6 @@
 # HttpClient `abstract class`
 
-> **FQN** : `Thor\Http\Client\HttpClient`
+> **FQN** : `Thor\Http\Client\HttpClient`  
 > **Implements** : [ClientInterface](Thor_Http_Client_ClientInterface)  
 
 ## Public methods

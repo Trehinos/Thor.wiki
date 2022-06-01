@@ -1,6 +1,6 @@
 # ResponseFactory `final class`
 
-> **FQN** : `Thor\Http\Response\ResponseFactory`
+> **FQN** : `Thor\Http\Response\ResponseFactory`  
 
 A factory to create standard Responses.
 

@@ -1,6 +1,6 @@
 # RegexFilter `class`
 
-> **FQN** : `Thor\Validation\Filters\RegexFilter`
+> **FQN** : `Thor\Validation\Filters\RegexFilter`  
 > **Implements** : [FilterInterface](Thor_Validation_FilterInterface)  
 
 Filters strings corresponding a regular expression.

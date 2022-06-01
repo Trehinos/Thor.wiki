@@ -1,6 +1,6 @@
 # Application `final class`
 
-> **FQN** : `Thor\Application`
+> **FQN** : `Thor\Application`  
 > **Implements** : [KernelInterface](Thor_KernelInterface), [Executable](Thor_Executable)  
 
 Main class of the framework. It loads the global configuration, sets the logger level

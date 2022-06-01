@@ -1,6 +1,6 @@
 # DbUser `class`
 
-> **FQN** : `Thor\Framework\Security\DbUser`
+> **FQN** : `Thor\Framework\Security\DbUser`  
 > **Extends** : [BaseUser](Thor_Security_Identity_BaseUser)  
 > **Implements** : [IdentityInterface](Thor_Security_Identity_IdentityInterface), [HasPassword](Thor_Security_Identity_HasPassword), [HasPermissions](Thor_Security_Authorization_HasPermissions), [HasParameters](Thor_Security_Identity_HasParameters), [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface), [HasPublicId](Thor_Database_PdoTable_HasPublicId)  
 

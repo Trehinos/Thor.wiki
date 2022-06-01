@@ -1,6 +1,6 @@
 # Console `class`
 
-> **FQN** : `Thor\Cli\Console\Console`
+> **FQN** : `Thor\Cli\Console\Console`  
 
 A class to control Cli output.
 

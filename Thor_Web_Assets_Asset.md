@@ -1,6 +1,6 @@
 # Asset `class`
 
-> **FQN** : `Thor\Web\Assets\Asset`
+> **FQN** : `Thor\Web\Assets\Asset`  
 > **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [AssetInterface](Thor_Web_Assets_AssetInterface)  
 

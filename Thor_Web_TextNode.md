@@ -1,6 +1,6 @@
 # TextNode `final class`
 
-> **FQN** : `Thor\Web\TextNode`
+> **FQN** : `Thor\Web\TextNode`  
 > **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 

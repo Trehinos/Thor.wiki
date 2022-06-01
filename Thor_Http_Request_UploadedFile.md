@@ -1,6 +1,6 @@
 # UploadedFile `class`
 
-> **FQN** : `Thor\Http\Request\UploadedFile`
+> **FQN** : `Thor\Http\Request\UploadedFile`  
 > **Implements** : [UploadedFileInterface](Thor_Http_Request_UploadedFileInterface)  
 
 This class can be used to manage files uploaded by an HTML form.

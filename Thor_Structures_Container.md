@@ -1,6 +1,6 @@
 # Container `class`
 
-> **FQN** : `Thor\Structures\Container`
+> **FQN** : `Thor\Structures\Container`  
 > **Extends** : [Item](Thor_Structures_Item)  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface), [ContainerInterface](Thor_Structures_ContainerInterface)  
 

@@ -1,6 +1,6 @@
 # StreamInterface `interface`
 
-> **FQN** : `Thor\Stream\StreamInterface`
+> **FQN** : `Thor\Stream\StreamInterface`  
 > **Implements** : [Stringable](Stringable)  
 
 Describes a data stream.

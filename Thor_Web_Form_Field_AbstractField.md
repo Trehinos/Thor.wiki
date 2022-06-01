@@ -1,6 +1,6 @@
 # AbstractField `abstract class`
 
-> **FQN** : `Thor\Web\Form\Field\AbstractField`
+> **FQN** : `Thor\Web\Form\Field\AbstractField`  
 > **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FieldInterface](Thor_Web_Form_Field_FieldInterface)  
 

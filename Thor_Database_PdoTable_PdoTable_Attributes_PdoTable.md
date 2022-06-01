@@ -1,6 +1,6 @@
 # PdoTable `class`
 
-> **FQN** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`  
 
 Describe a PdoTable attribute. Use this attribute on a PdoRowInterface implementor
 to specify the corresponding table name, primary keys and auto-increment.

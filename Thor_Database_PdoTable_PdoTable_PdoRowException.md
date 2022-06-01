@@ -1,6 +1,6 @@
 # PdoRowException `class`
 
-> **FQN** : `Thor\Database\PdoTable\PdoTable\PdoRowException`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\PdoRowException`  
 > **Extends** : [RuntimeException](RuntimeException)  
 > **Implements** : [Stringable](Stringable), [Throwable](Throwable)  
 

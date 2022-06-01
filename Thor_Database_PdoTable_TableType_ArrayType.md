@@ -1,6 +1,6 @@
 # ArrayType `class`
 
-> **FQN** : `Thor\Database\PdoTable\TableType\ArrayType`
+> **FQN** : `Thor\Database\PdoTable\TableType\ArrayType`  
 > **Extends** : [BaseType](Thor_Database_PdoTable_TableType_BaseType)  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
 

@@ -1,6 +1,6 @@
 # Form `abstract class`
 
-> **FQN** : `Thor\Web\Form\Form`
+> **FQN** : `Thor\Web\Form\Form`  
 > **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FormInterface](Thor_Web_Form_FormInterface)  
 

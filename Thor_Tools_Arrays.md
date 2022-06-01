@@ -1,6 +1,6 @@
 # Arrays `final class`
 
-> **FQN** : `Thor\Tools\Arrays`
+> **FQN** : `Thor\Tools\Arrays`  
 
 ## Static methods
 

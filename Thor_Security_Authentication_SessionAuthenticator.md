@@ -1,6 +1,6 @@
 # SessionAuthenticator `class`
 
-> **FQN** : `Thor\Security\Authentication\SessionAuthenticator`
+> **FQN** : `Thor\Security\Authentication\SessionAuthenticator`  
 > **Implements** : [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)  
 
 Authenticator interface of Thor security contexts.

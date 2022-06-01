@@ -1,6 +1,6 @@
 # TextField `class`
 
-> **FQN** : `Thor\Web\Form\Field\TextField`
+> **FQN** : `Thor\Web\Form\Field\TextField`  
 > **Extends** : [InputField](Thor_Web_Form_Field_InputField)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FieldInterface](Thor_Web_Form_Field_FieldInterface)  
 

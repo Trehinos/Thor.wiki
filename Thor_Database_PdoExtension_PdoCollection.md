@@ -1,6 +1,6 @@
 # PdoCollection `final class`
 
-> **FQN** : `Thor\Database\PdoExtension\PdoCollection`
+> **FQN** : `Thor\Database\PdoExtension\PdoCollection`  
 > **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : [Traversable](Traversable), [Countable](Countable), [Iterator](Iterator), [ArrayAccess](ArrayAccess)  
 

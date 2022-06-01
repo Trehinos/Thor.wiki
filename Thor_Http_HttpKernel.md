@@ -1,6 +1,6 @@
 # HttpKernel `class`
 
-> **FQN** : `Thor\Http\HttpKernel`
+> **FQN** : `Thor\Http\HttpKernel`  
 > **Implements** : [KernelInterface](Thor_KernelInterface), [Executable](Thor_Executable)  
 
 HttpKernel of Thor. It is by default instantiated with the `api.php` entry point.

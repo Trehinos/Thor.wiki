@@ -1,6 +1,6 @@
 # ConfigurationFromFile `class`
 
-> **FQN** : `Thor\Configuration\ConfigurationFromFile`
+> **FQN** : `Thor\Configuration\ConfigurationFromFile`  
 > **Extends** : [Configuration](Thor_Configuration_Configuration)  
 > **Implements** : [IteratorAggregate](IteratorAggregate), [Traversable](Traversable), [ArrayAccess](ArrayAccess), [Serializable](Serializable), [Countable](Countable)  
 

@@ -1,6 +1,6 @@
 # CliKernel `final class`
 
-> **FQN** : `Thor\Cli\CliKernel`
+> **FQN** : `Thor\Cli\CliKernel`  
 > **Implements** : [KernelInterface](Thor_KernelInterface), [Executable](Thor_Executable)  
 
 This class is the Kernel launched by the `thor.php` entry point.

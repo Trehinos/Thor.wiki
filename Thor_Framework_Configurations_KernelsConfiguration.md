@@ -1,6 +1,6 @@
 # KernelsConfiguration `final class`
 
-> **FQN** : `Thor\Framework\Configurations\KernelsConfiguration`
+> **FQN** : `Thor\Framework\Configurations\KernelsConfiguration`  
 > **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : [Countable](Countable), [Serializable](Serializable), [ArrayAccess](ArrayAccess), [Traversable](Traversable), [IteratorAggregate](IteratorAggregate)  
 

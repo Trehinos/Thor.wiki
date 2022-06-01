@@ -1,6 +1,6 @@
 # DaemonScheduler `final class`
 
-> **FQN** : `Thor\Cli\DaemonScheduler`
+> **FQN** : `Thor\Cli\DaemonScheduler`  
 > **Implements** : [KernelInterface](Thor_KernelInterface), [Executable](Thor_Executable)  
 
 This class is the Kernel of thor daemons.

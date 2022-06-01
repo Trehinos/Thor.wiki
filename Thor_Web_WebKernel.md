@@ -1,6 +1,6 @@
 # WebKernel `class`
 
-> **FQN** : `Thor\Web\WebKernel`
+> **FQN** : `Thor\Web\WebKernel`  
 > **Extends** : [HttpKernel](Thor_Http_HttpKernel)  
 > **Implements** : [Executable](Thor_Executable), [KernelInterface](Thor_KernelInterface)  
 

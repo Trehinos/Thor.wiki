@@ -1,6 +1,6 @@
 # FormInterface `interface`
 
-> **FQN** : `Thor\Web\Form\FormInterface`
+> **FQN** : `Thor\Web\Form\FormInterface`  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 
 ## Static methods

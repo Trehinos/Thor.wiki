@@ -1,6 +1,6 @@
 # SortFlag `enum`
 
-> **FQN** : `Thor\Structures\Collection\SortFlag`
+> **FQN** : `Thor\Structures\Collection\SortFlag`  
 > **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
 
 ## Cases

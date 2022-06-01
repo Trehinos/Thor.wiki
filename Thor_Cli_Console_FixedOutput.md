@@ -1,6 +1,6 @@
 # FixedOutput `class`
 
-> **FQN** : `Thor\Cli\Console\FixedOutput`
+> **FQN** : `Thor\Cli\Console\FixedOutput`  
 > **Implements** : [Stringable](Stringable)  
 
 ## Public methods

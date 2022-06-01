@@ -1,6 +1,6 @@
 # ResponseInterface `interface`
 
-> **FQN** : `Thor\Http\Response\ResponseInterface`
+> **FQN** : `Thor\Http\Response\ResponseInterface`  
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface)  
 
 Representation of an outgoing, server-side response.

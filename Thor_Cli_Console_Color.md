@@ -1,6 +1,6 @@
 # Color `enum`
 
-> **FQN** : `Thor\Cli\Console\Color`
+> **FQN** : `Thor\Cli\Console\Color`  
 > **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
 
 ## Cases

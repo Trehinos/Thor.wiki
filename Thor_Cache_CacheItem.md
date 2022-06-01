@@ -1,6 +1,6 @@
 # CacheItem `class`
 
-> **FQN** : `Thor\Cache\CacheItem`
+> **FQN** : `Thor\Cache\CacheItem`  
 > **Extends** : [Item](Thor_Structures_Item)  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
 

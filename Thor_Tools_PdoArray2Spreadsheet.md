@@ -1,6 +1,6 @@
 # PdoArray2Spreadsheet `final class`
 
-> **FQN** : `Thor\Tools\PdoArray2Spreadsheet`
+> **FQN** : `Thor\Tools\PdoArray2Spreadsheet`  
 
 ## Public methods
 

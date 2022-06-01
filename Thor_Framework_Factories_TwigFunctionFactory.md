@@ -1,6 +1,6 @@
 # TwigFunctionFactory `final class`
 
-> **FQN** : `Thor\Framework\Factories\TwigFunctionFactory`
+> **FQN** : `Thor\Framework\Factories\TwigFunctionFactory`  
 
 A factory to create twig Functions.
 

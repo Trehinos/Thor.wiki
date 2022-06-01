@@ -1,6 +1,6 @@
 # DateTimes `final class`
 
-> **FQN** : `Thor\Tools\DateTimes`
+> **FQN** : `Thor\Tools\DateTimes`  
 
 Provides some Date and Time utilities.
 

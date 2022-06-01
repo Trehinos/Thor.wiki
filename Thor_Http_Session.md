@@ -1,6 +1,6 @@
 # Session `final class`
 
-> **FQN** : `Thor\Http\Session`
+> **FQN** : `Thor\Http\Session`  
 
 Common operations on session with an autostart.
 

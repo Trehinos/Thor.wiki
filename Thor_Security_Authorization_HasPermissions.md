@@ -1,6 +1,6 @@
 # HasPermissions `interface`
 
-> **FQN** : `Thor\Security\Authorization\HasPermissions`
+> **FQN** : `Thor\Security\Authorization\HasPermissions`  
 
 ## Public methods
 

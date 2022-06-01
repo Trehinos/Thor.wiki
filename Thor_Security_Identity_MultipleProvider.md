@@ -1,6 +1,6 @@
 # MultipleProvider `class`
 
-> **FQN** : `Thor\Security\Identity\MultipleProvider`
+> **FQN** : `Thor\Security\Identity\MultipleProvider`  
 > **Implements** : [ProviderInterface](Thor_Security_Identity_ProviderInterface)  
 
 Gives a way to look for an Identity in multiple Providers.

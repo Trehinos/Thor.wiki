@@ -1,6 +1,6 @@
 # Repl `final class`
 
-> **FQN** : `Thor\Cli\Repl`
+> **FQN** : `Thor\Cli\Repl`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
 ## Public properties

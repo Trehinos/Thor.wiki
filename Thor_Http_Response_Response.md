@@ -1,6 +1,6 @@
 # Response `class`
 
-> **FQN** : `Thor\Http\Response\Response`
+> **FQN** : `Thor\Http\Response\Response`  
 > **Extends** : [Message](Thor_Http_Message)  
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface), [ResponseInterface](Thor_Http_Response_ResponseInterface)  
 

@@ -1,6 +1,6 @@
 # Security `abstract class`
 
-> **FQN** : `Thor\Security\Security`
+> **FQN** : `Thor\Security\Security`  
 > **Implements** : [SecurityInterface](Thor_Security_SecurityInterface)  
 
 Default abstract implementation of a Thor's Security context.

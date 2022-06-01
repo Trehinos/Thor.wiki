@@ -1,6 +1,6 @@
 # Folder `final class`
 
-> **FQN** : `Thor\FileSystem\Folder`
+> **FQN** : `Thor\FileSystem\Folder`  
 
 Static utilities to perform operations on folders.
 

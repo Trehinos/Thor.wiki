@@ -1,6 +1,6 @@
 # ValidatorInterface `interface`
 
-> **FQN** : `Thor\Validation\ValidatorInterface`
+> **FQN** : `Thor\Validation\ValidatorInterface`  
 
 Defines a way to validate data.
 

@@ -1,6 +1,6 @@
 # AbstractPdoRow `abstract class`
 
-> **FQN** : `Thor\Database\PdoTable\PdoTable\AbstractPdoRow`
+> **FQN** : `Thor\Database\PdoTable\PdoTable\AbstractPdoRow`  
 > **Extends** : [BasePdoRow](Thor_Database_PdoTable_PdoTable_BasePdoRow)  
 > **Implements** : [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface), [HasPublicId](Thor_Database_PdoTable_HasPublicId)  
 

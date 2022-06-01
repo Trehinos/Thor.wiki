@@ -1,6 +1,6 @@
 # HttpSecurity `class`
 
-> **FQN** : `Thor\Framework\Security\HttpSecurity`
+> **FQN** : `Thor\Framework\Security\HttpSecurity`  
 > **Extends** : [Security](Thor_Security_Security)  
 > **Implements** : [SecurityInterface](Thor_Security_SecurityInterface)  
 

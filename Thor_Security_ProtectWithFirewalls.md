@@ -1,6 +1,6 @@
 # ProtectWithFirewalls `trait`
 
-> **FQN** : `Thor\Security\ProtectWithFirewalls`
+> **FQN** : `Thor\Security\ProtectWithFirewalls`  
 
 Default implementation of SecurityInterface::protect().
 

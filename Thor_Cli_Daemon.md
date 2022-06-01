@@ -1,6 +1,6 @@
 # Daemon `abstract class`
 
-> **FQN** : `Thor\Cli\Daemon`
+> **FQN** : `Thor\Cli\Daemon`  
 > **Implements** : [Executable](Thor_Executable)  
 
 Describes a Thor Daemon defined in `thor/res/static/daemons/*`.

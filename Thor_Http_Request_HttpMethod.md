@@ -1,6 +1,6 @@
 # HttpMethod `enum`
 
-> **FQN** : `Thor\Http\Request\HttpMethod`
+> **FQN** : `Thor\Http\Request\HttpMethod`  
 > **Implements** : [UnitEnum](UnitEnum), [BackedEnum](BackedEnum)  
 
 This enumeration lists all valid HTTP Methods as defined by RFC-7231.

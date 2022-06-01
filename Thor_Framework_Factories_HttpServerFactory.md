@@ -1,6 +1,6 @@
 # HttpServerFactory `final class`
 
-> **FQN** : `Thor\Framework\Factories\HttpServerFactory`
+> **FQN** : `Thor\Framework\Factories\HttpServerFactory`  
 
 A factory to create HttpServers.
 

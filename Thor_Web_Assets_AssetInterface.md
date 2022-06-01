@@ -1,6 +1,6 @@
 # AssetInterface `interface`
 
-> **FQN** : `Thor\Web\Assets\AssetInterface`
+> **FQN** : `Thor\Web\Assets\AssetInterface`  
 
 ## Public methods
 

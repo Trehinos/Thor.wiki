@@ -1,6 +1,6 @@
 # File `class`
 
-> **FQN** : `Thor\FileSystem\File`
+> **FQN** : `Thor\FileSystem\File`  
 
 ## Static methods
 

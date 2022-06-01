@@ -1,6 +1,6 @@
 # Queue `interface`
 
-> **FQN** : `Thor\Structures\DataStructures\Queue`
+> **FQN** : `Thor\Structures\DataStructures\Queue`  
 
 ## Public methods
 

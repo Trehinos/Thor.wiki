@@ -1,6 +1,6 @@
 # Stack `interface`
 
-> **FQN** : `Thor\Structures\DataStructures\Stack`
+> **FQN** : `Thor\Structures\DataStructures\Stack`  
 
 ## Public methods
 

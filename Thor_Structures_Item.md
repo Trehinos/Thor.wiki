@@ -1,6 +1,6 @@
 # Item `class`
 
-> **FQN** : `Thor\Structures\Item`
+> **FQN** : `Thor\Structures\Item`  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
 
 Container's item default implementation.

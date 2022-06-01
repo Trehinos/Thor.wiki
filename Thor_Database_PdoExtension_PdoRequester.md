@@ -1,6 +1,6 @@
 # PdoRequester `class`
 
-> **FQN** : `Thor\Database\PdoExtension\PdoRequester`
+> **FQN** : `Thor\Database\PdoExtension\PdoRequester`  
 
 Defines a class which performs SQL queries on a PDO connection wrapped in a PdoHandler.
 

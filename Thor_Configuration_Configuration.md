@@ -1,6 +1,6 @@
 # Configuration `class`
 
-> **FQN** : `Thor\Configuration\Configuration`
+> **FQN** : `Thor\Configuration\Configuration`  
 > **Extends** : [ArrayObject](ArrayObject)  
 > **Implements** : [Countable](Countable), [Serializable](Serializable), [ArrayAccess](ArrayAccess), [Traversable](Traversable), [IteratorAggregate](IteratorAggregate)  
 

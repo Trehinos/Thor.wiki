@@ -1,6 +1,6 @@
 # Headers `final class`
 
-> **FQN** : `Thor\Web\Headers`
+> **FQN** : `Thor\Web\Headers`  
 
 ## Class constants
 

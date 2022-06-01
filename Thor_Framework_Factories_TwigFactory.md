@@ -1,6 +1,6 @@
 # TwigFactory `final class`
 
-> **FQN** : `Thor\Framework\Factories\TwigFactory`
+> **FQN** : `Thor\Framework\Factories\TwigFactory`  
 
 A factory to create the Twig Environment from configuration.
 

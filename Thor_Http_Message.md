@@ -1,6 +1,6 @@
 # Message `class`
 
-> **FQN** : `Thor\Http\Message`
+> **FQN** : `Thor\Http\Message`  
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface)  
 
 Default base implementation of MessageInterface.

@@ -1,6 +1,6 @@
 # SecurityInterface `interface`
 
-> **FQN** : `Thor\Security\SecurityInterface`
+> **FQN** : `Thor\Security\SecurityInterface`  
 
 Interface of a Security context of Thor.
 

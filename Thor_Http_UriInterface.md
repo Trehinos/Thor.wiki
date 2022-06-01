@@ -1,6 +1,6 @@
 # UriInterface `interface`
 
-> **FQN** : `Thor\Http\UriInterface`
+> **FQN** : `Thor\Http\UriInterface`  
 > **Implements** : [Stringable](Stringable)  
 
 Value object representing a URI.

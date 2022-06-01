@@ -1,6 +1,6 @@
 # CacheInterface `interface`
 
-> **FQN** : `Thor\Cache\CacheInterface`
+> **FQN** : `Thor\Cache\CacheInterface`  
 
 PSR-16 : SimpleCache interface
 

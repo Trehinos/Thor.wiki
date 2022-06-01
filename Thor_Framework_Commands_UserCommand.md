@@ -1,6 +1,6 @@
 # UserCommand `final class`
 
-> **FQN** : `Thor\Framework\Commands\UserCommand`
+> **FQN** : `Thor\Framework\Commands\UserCommand`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
 This Command contains user management Thor-Api commands :

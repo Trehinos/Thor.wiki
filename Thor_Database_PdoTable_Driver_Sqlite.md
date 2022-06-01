@@ -1,6 +1,6 @@
 # Sqlite `class`
 
-> **FQN** : `Thor\Database\PdoTable\Driver\Sqlite`
+> **FQN** : `Thor\Database\PdoTable\Driver\Sqlite`  
 > **Implements** : [DriverInterface](Thor_Database_PdoTable_Driver_DriverInterface)  
 
 ## Public methods

@@ -1,6 +1,6 @@
 # Request `class`
 
-> **FQN** : `Thor\Http\Request\Request`
+> **FQN** : `Thor\Http\Request\Request`  
 > **Extends** : [Message](Thor_Http_Message)  
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface), [RequestInterface](Thor_Http_Request_RequestInterface)  
 

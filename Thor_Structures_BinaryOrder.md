@@ -1,6 +1,6 @@
 # BinaryOrder `enum`
 
-> **FQN** : `Thor\Structures\BinaryOrder`
+> **FQN** : `Thor\Structures\BinaryOrder`  
 > **Implements** : [UnitEnum](UnitEnum)  
 
 ## Cases

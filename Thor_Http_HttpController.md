@@ -1,6 +1,6 @@
 # HttpController `abstract class`
 
-> **FQN** : `Thor\Http\HttpController`
+> **FQN** : `Thor\Http\HttpController`  
 
 This abstract class is a base class for every controller of an HttpServer.
 

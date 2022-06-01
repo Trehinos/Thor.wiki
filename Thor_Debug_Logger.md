@@ -1,6 +1,6 @@
 # Logger `final class`
 
-> **FQN** : `Thor\Debug\Logger`
+> **FQN** : `Thor\Debug\Logger`  
 > **Implements** : [LoggerInterface](Thor_Debug_LoggerInterface)  
 
 Logger class for Thor.

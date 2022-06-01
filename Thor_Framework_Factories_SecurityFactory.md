@@ -1,6 +1,6 @@
 # SecurityFactory `final class`
 
-> **FQN** : `Thor\Framework\Factories\SecurityFactory`
+> **FQN** : `Thor\Framework\Factories\SecurityFactory`  
 
 A factory to create the security context and firewalls from configuration.
 

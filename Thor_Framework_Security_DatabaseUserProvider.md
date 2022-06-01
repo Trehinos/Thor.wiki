@@ -1,6 +1,6 @@
 # DatabaseUserProvider `class`
 
-> **FQN** : `Thor\Framework\Security\DatabaseUserProvider`
+> **FQN** : `Thor\Framework\Security\DatabaseUserProvider`  
 > **Implements** : [ProviderInterface](Thor_Security_Identity_ProviderInterface)  
 
 This class provides a way to retrieve a DbUser from DB.

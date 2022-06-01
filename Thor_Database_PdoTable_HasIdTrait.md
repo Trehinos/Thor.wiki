@@ -1,6 +1,6 @@
 # HasIdTrait `trait`
 
-> **FQN** : `Thor\Database\PdoTable\HasIdTrait`
+> **FQN** : `Thor\Database\PdoTable\HasIdTrait`  
 
 Adds an "id" column to a PdoRowInterface.
 

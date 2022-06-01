@@ -1,6 +1,6 @@
 # Uri `class`
 
-> **FQN** : `Thor\Http\Uri`
+> **FQN** : `Thor\Http\Uri`  
 > **Implements** : [UriInterface](Thor_Http_UriInterface), [Stringable](Stringable)  
 
 Holds and manages an URI.
