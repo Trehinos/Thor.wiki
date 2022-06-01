@@ -1,18 +1,33 @@
-* [Setup documentation](setup)
-* Application
+[Setup documentation](setup)
+
+Structure
   * [Entry points, Kernel and application](entry-points-&-Kernels)
     * [ⓘ How to : create a custom kernel](entry-points#custom-kernels)
   * [Resources](resources) : configuration, static data and views.
     * [ⓘ How to : read a configuration/resource file](resources#how-to-read-a-yaml-resource-file-)
-* Thor libraries
+
+Thor libraries
   * [Classes documentation](documentation)
-  * In details :
-    * [Database](Database)
-      * [Database configuration](Database#database-configuration)
-      * [PdoExtension](Database#pdoextension-public-api)
-      * [PdoTable](Database#pdotable-public-api)
-        * [ⓘ How to : create an user class linked to a table](Database#example--create-a-user-class-linked-to-a-table-in-db)  
-      > Use ```CrudHelper``` to create a DAO easily.
+    * [Thor](#Thor-module)
+    * [Thor\Cache](#ThorCache-module)
+    * [Thor\Cli](#ThorCli-module)
+    * [Thor\Configuration](#ThorConfiguration-module)
+    * [Thor\Database](#ThorDatabase-module)
+    * [Thor\Debug](#ThorDebug-module)
+    * [Thor\FileSystem](#ThorFileSystem-module)
+    * [Thor\Framework](#ThorFramework-module)
+    * [Thor\Http](#ThorHttp-module)
+    * [Thor\Security](#ThorSecurity-module)
+    * [Thor\Stream](#ThorStream-module)
+    * [Thor\Structures](#ThorStructures-module)
+    * [Thor\Tools](#ThorTools-module)
+    * [Thor\Validation](#ThorValidation-module)
+    * [Thor\Web](#ThorWeb-module)
+  * [Database](Database)
+    * [Database configuration](Database#database-configuration)
+    * [PdoExtension](Database#pdoextension-public-api)
+    * [PdoTable](Database#pdotable-public-api)
+      * [ⓘ How to : create an user class linked to a table](Database#example--create-a-user-class-linked-to-a-table-in-db)
     * [Http module](http) and [routing](routing)
     * [Cli module](cli)
     - [Console utility class](cli#console-class-final)
