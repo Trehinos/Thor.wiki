@@ -14,6 +14,13 @@ require_once __DIR__ . '/../application.php';
 
 This file's role is to tell the application which kernel we want to use.
 
+### Default kernels
+
+* Console commands (entry point `bin/thor.php`) : [Thor\Cli\CliKernel](Thor_Cli_CliKernel)
+* Daemons (entry point `bin/daemon.php`) : [Thor\Cli\DaemonScheduler](Thor_Cli_DaemonScheduler)
+* Web (entry point `web/index.php`): [Thor\Web\WebKernel](Thor_Web_WebKernel)
+* API (Http) (entry point `web/api.php`): [Thor\Http\HttpKernel](Thor_Http_HttpKernel)
+
 ### Custom kernels
 
 For example, add a Custom Kernel which prints "Hello world" in a terminal :
@@ -23,7 +30,8 @@ Add the kernel in the kernels list. They are listed in ```thor/app/res/static/ke
 ```yaml
 cli: Thor\Cli\CliKernel
 daemon: Thor\Cli\DaemonScheduler
-http: Thor\Http\HttpKernel
+api: Thor\Http\HttpKernel
+web: Thor\Web\WebKernel
 custom: App\Kernels\CustomKernel
 ```
 
