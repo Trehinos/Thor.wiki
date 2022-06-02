@@ -10,8 +10,8 @@ Manual
     * [PdoTable](Database#pdotable-public-api)
 * [Http module](http) and [routing](routing)
 * [Cli module](cli)
-  *[Console utility class](cli#console-class-final)
-  *[Create a daemon](cli#example--create-a-daemon-and-cron-daemonscheduler)
+  * [Console utility class](cli#console-class-final)
+  * [Create a daemon](cli#example--create-a-daemon-and-cron-daemonscheduler)
 
 <hr>
 
