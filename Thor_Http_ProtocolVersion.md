@@ -3,48 +3,57 @@
 > **FQN** : `Thor\Http\ProtocolVersion`  
 > **Implements** : `UnitEnum`, `BackedEnum`  
 
-This enumeration contains different valid versions of the HTTP protocol.
+  This enumeration contains different valid versions of the HTTP protocol.
 
-## Cases
+## Summary
 
-* `HTTP09` = 0.9
-* `HTTP10` = 1.0
-* `HTTP11` = 1.1
-* `HTTP20` = 2.0
-* `HTTP30` = 3.0
-## Public properties
+### Cases
+
+* `HTTP09` = 0.9  
+  
+* `HTTP10` = 1.0  
+  
+* `HTTP11` = 1.1  
+  
+* `HTTP20` = 2.0  
+  
+* `HTTP30` = 3.0  
+  
+### Public properties
 
 * $name `:string`
 * $value `:string`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 * [from](#from)()
 * [tryFrom](#tryFrom)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
 
-<hr>
-
-### `from()`
-#### Parameters
-
-* `string`|`int` `$value`
-
-#### Return type : `static`
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 
-### `tryFrom()`
-#### Parameters
+#### `from()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `?static`
+##### Return type : `static`
+
+<hr>
+
+#### `tryFrom()`
+##### Parameters
+
+* `string`|`int` `$value`
+
+##### Return type : `?static`
 
 <hr>
 

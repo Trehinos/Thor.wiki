@@ -4,16 +4,20 @@
 > **Extends** : [BaseType](Thor_Database_PdoTable_TableType_BaseType)  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [toPhpValue](#toPhpValue)()
 * [toSqlValue](#toSqlValue)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$sqlType = "INTEGER(1)"`
 * `string` `$sqlTrue = "1"`
@@ -21,21 +25,21 @@
 
 <hr>
 
-### `toPhpValue()`
-#### Parameters
+#### `toPhpValue()`
+##### Parameters
 
 * `mixed` `$sqlValue`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `toSqlValue()`
-#### Parameters
+#### `toSqlValue()`
+##### Parameters
 
 * `mixed` `$phpValue`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 

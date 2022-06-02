@@ -4,13 +4,17 @@
 > **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : `Countable`, `Serializable`, `ArrayAccess`, `Traversable`, `IteratorAggregate`  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 
-## Public methods
+## Details
 
-### `__construct()`
+### Public methods
+
+#### `__construct()`
 <hr>
 
 

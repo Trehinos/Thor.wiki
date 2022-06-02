@@ -2,23 +2,26 @@
 
 > **FQN** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoTable`  
 
-Describe a PdoTable attribute. Use this attribute on a PdoRowInterface implementor
-to specify the corresponding table name, primary keys and auto-increment.
+  Describe a PdoTable attribute. Use this attribute on a PdoRowInterface implementor  to specify the corresponding table name, primary keys and auto-increment.
 
 ## Attributes
 
 * `#[Attribute(1)]`
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
-* [getTableName](#getTableName)() : Returns the SQL table name...
-* [getPrimaryKeys](#getPrimaryKeys)() : Returns the primary keys of the class...
-* [getAutoColumnName](#getAutoColumnName)() : Returns the auto-increment column name...
+* [getTableName](#getTableName)() :  Returns the SQL table name...
+* [getPrimaryKeys](#getPrimaryKeys)() :  Returns the primary keys of the class...
+* [getAutoColumnName](#getAutoColumnName)() :  Returns the auto-increment column name...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `?string` `$tableName = null`
 * `array` `$primary = []`
@@ -26,24 +29,24 @@ to specify the corresponding table name, primary keys and auto-increment.
 
 <hr>
 
-### `getTableName()`
-Returns the SQL table name.
+#### `getTableName()`
+  Returns the SQL table name.
 
-#### Return type : `?string`
-
-<hr>
-
-### `getPrimaryKeys()`
-Returns the primary keys of the class.
-
-#### Return type : `array`
+##### Return type : `?string`
 
 <hr>
 
-### `getAutoColumnName()`
-Returns the auto-increment column name. Can be null if none is defined.
+#### `getPrimaryKeys()`
+  Returns the primary keys of the class.
 
-#### Return type : `?string`
+##### Return type : `array`
+
+<hr>
+
+#### `getAutoColumnName()`
+  Returns the auto-increment column name. Can be null if none is defined.
+
+##### Return type : `?string`
 
 <hr>
 

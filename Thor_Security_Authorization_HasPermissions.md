@@ -2,18 +2,22 @@
 
 > **FQN** : `Thor\Security\Authorization\HasPermissions`  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [hasPermission](#hasPermission)()
 
-## Public methods
+## Details
 
-### `hasPermission()`
-#### Parameters
+### Public methods
+
+#### `hasPermission()`
+##### Parameters
 
 * `string` `$permission`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

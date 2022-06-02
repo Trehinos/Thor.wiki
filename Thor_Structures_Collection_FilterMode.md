@@ -3,44 +3,51 @@
 > **FQN** : `Thor\Structures\Collection\FilterMode`  
 > **Implements** : `UnitEnum`, `BackedEnum`  
 
-## Cases
+## Summary
 
-* `USE_VALUE` = 0
-* `USE_BOTH` = 1
-* `USE_KEY` = 2
-## Public properties
+### Cases
+
+* `USE_VALUE` = 0  
+  
+* `USE_BOTH` = 1  
+  
+* `USE_KEY` = 2  
+  
+### Public properties
 
 * $name `:string`
 * $value `:int`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 * [from](#from)()
 * [tryFrom](#tryFrom)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
 
-<hr>
-
-### `from()`
-#### Parameters
-
-* `string`|`int` `$value`
-
-#### Return type : `static`
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 
-### `tryFrom()`
-#### Parameters
+#### `from()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `?static`
+##### Return type : `static`
+
+<hr>
+
+#### `tryFrom()`
+##### Parameters
+
+* `string`|`int` `$value`
+
+##### Return type : `?static`
 
 <hr>
 

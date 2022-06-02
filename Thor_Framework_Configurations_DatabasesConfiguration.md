@@ -4,36 +4,40 @@
 > **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : `Countable`, `Serializable`, `ArrayAccess`, `Traversable`, `IteratorAggregate`  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getDefault](#getDefault)()
 * [getConfigurationOf](#getConfigurationOf)()
-* [createPdoCollection](#createPdoCollection)() : Creates the PdoCollection from a configuration array...
+* [createPdoCollection](#createPdoCollection)() :  Creates the PdoCollection from a configuration array...
 
-## Public methods
+## Details
 
-### `__construct()`
+### Public methods
+
+#### `__construct()`
 <hr>
 
-### `getDefault()`
-#### Return type : [Configuration](Thor_Configuration_Configuration)
+#### `getDefault()`
+##### Return type : [Configuration](Thor_Configuration_Configuration)
 
 <hr>
 
-### `getConfigurationOf()`
-#### Parameters
+#### `getConfigurationOf()`
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : [Configuration](Thor_Configuration_Configuration)
+##### Return type : [Configuration](Thor_Configuration_Configuration)
 
 <hr>
 
-### `createPdoCollection()`
-Creates the PdoCollection from a configuration array.
+#### `createPdoCollection()`
+  Creates the PdoCollection from a configuration array.
 
-#### Return type : [PdoCollection](Thor_Database_PdoExtension_PdoCollection)
+##### Return type : [PdoCollection](Thor_Database_PdoExtension_PdoCollection)
 
 <hr>
 

@@ -4,29 +4,33 @@
 > **Extends** : [Request](Thor_Http_Request_Request)  
 > **Implements** : [MessageInterface](Thor_Http_MessageInterface), [RequestInterface](Thor_Http_Request_RequestInterface), [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)  
 
-Describes an HTTP Request send to a Server.
+  Describes an HTTP Request send to a Server.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
-* [getServerParams](#getServerParams)() : Retrieve server parameters...
-* [getCookieParams](#getCookieParams)() : Retrieve cookies...
-* [withCookieParams](#withCookieParams)() : Return an instance with the specified cookies...
-* [getQueryParams](#getQueryParams)() : Retrieve query string arguments...
-* [withQueryParams](#withQueryParams)() : Return an instance with the specified query string arguments...
-* [getUploadedFiles](#getUploadedFiles)() : Retrieve normalized file upload data...
-* [withUploadedFiles](#withUploadedFiles)() : Create a new instance with the specified uploaded files...
-* [getParsedBody](#getParsedBody)() : Retrieve any parameters provided in the request body...
-* [withParsedBody](#withParsedBody)() : Return an instance with the specified body parameters...
-* [getAttributes](#getAttributes)() : Retrieve attributes derived from the request...
-* [getAttribute](#getAttribute)() : Retrieve a single derived request attribute...
-* [withAttribute](#withAttribute)() : Return an instance with the specified derived request attribute...
-* [withoutAttribute](#withoutAttribute)() : Return an instance that removes the specified derived request attribute...
+* [getServerParams](#getServerParams)() :  Retrieve server parameters...
+* [getCookieParams](#getCookieParams)() :  Retrieve cookies...
+* [withCookieParams](#withCookieParams)() :  Return an instance with the specified cookies...
+* [getQueryParams](#getQueryParams)() :  Retrieve query string arguments...
+* [withQueryParams](#withQueryParams)() :  Return an instance with the specified query string arguments...
+* [getUploadedFiles](#getUploadedFiles)() :  Retrieve normalized file upload data...
+* [withUploadedFiles](#withUploadedFiles)() :  Create a new instance with the specified uploaded files...
+* [getParsedBody](#getParsedBody)() :  Retrieve any parameters provided in the request body...
+* [withParsedBody](#withParsedBody)() :  Return an instance with the specified body parameters...
+* [getAttributes](#getAttributes)() :  Retrieve attributes derived from the request...
+* [getAttribute](#getAttribute)() :  Retrieve a single derived request attribute...
+* [withAttribute](#withAttribute)() :  Return an instance with the specified derived request attribute...
+* [withoutAttribute](#withoutAttribute)() :  Return an instance that removes the specified derived request attribute...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * [ProtocolVersion](Thor_Http_ProtocolVersion) `$version`
 * `array` `$headers`
@@ -40,236 +44,157 @@ Describes an HTTP Request send to a Server.
 * `array` `$serverParams = []`
 * `array` `$uploadedFiles = []`
 
-#### Attributes
+##### Attributes
 
 * `#[Pure()]`
 <hr>
 
-### `getServerParams()`
-Retrieve server parameters.
+#### `getServerParams()`
+  Retrieve server parameters.  
+ Retrieves data related to the incoming request environment,  typically derived from PHP's $_SERVER superglobal. The data IS NOT  REQUIRED to originate from $_SERVER.
 
-Retrieves data related to the incoming request environment,
-typically derived from PHP's $_SERVER superglobal. The data IS NOT
-REQUIRED to originate from $_SERVER.
-
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `getCookieParams()`
-Retrieve cookies.
+#### `getCookieParams()`
+  Retrieve cookies.  
+ Retrieves cookies sent by the client to the server.  
+ The data MUST be compatible with the structure of the $_COOKIE  superglobal.
 
-Retrieves cookies sent by the client to the server.
-
-The data MUST be compatible with the structure of the $_COOKIE
-superglobal.
-
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `withCookieParams()`
-Return an instance with the specified cookies.
+#### `withCookieParams()`
+  Return an instance with the specified cookies.  
+ The data IS NOT REQUIRED to come from the $_COOKIE superglobal, but MUST  be compatible with the structure of $_COOKIE. Typically, this data will  be injected at instantiation.  
+ This method MUST NOT update the related Cookie header of the request  instance, nor related values in the server params.  
+ This method MUST be implemented in such a way as to retain the  immutability of the message, and MUST return an instance that has the  updated cookie values.
 
-The data IS NOT REQUIRED to come from the $_COOKIE superglobal, but MUST
-be compatible with the structure of $_COOKIE. Typically, this data will
-be injected at instantiation.
-
-This method MUST NOT update the related Cookie header of the request
-instance, nor related values in the server params.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-updated cookie values.
-
-#### Parameters
+##### Parameters
 
 * `array` `$cookies`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `getQueryParams()`
-Retrieve query string arguments.
+#### `getQueryParams()`
+  Retrieve query string arguments.  
+ Retrieves the deserialized query string arguments, if any.  
+ Note: the query params might not be in sync with the URI or server  params. If you need to ensure you are only getting the original  values, you may need to parse the query string from `getUri()->getQuery()`  or from the `QUERY_STRING` server param.
 
-Retrieves the deserialized query string arguments, if any.
-
-Note: the query params might not be in sync with the URI or server
-params. If you need to ensure you are only getting the original
-values, you may need to parse the query string from `getUri()->getQuery()`
-or from the `QUERY_STRING` server param.
-
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `withQueryParams()`
-Return an instance with the specified query string arguments.
+#### `withQueryParams()`
+  Return an instance with the specified query string arguments.  
+ These values SHOULD remain immutable over the course of the incoming  request. They MAY be injected during instantiation, such as from PHP's  $_GET superglobal, or MAY be derived from some other value such as the  URI. In cases where the arguments are parsed from the URI, the data  MUST be compatible with what PHP's parse_str() would return for  purposes of how duplicate query parameters are handled, and how nested  sets are handled.  
+ Setting query string arguments MUST NOT change the URI stored by the  request, nor the values in the server params.  
+ This method MUST be implemented in such a way as to retain the  immutability of the message, and MUST return an instance that has the  updated query string arguments.
 
-These values SHOULD remain immutable over the course of the incoming
-request. They MAY be injected during instantiation, such as from PHP's
-$_GET superglobal, or MAY be derived from some other value such as the
-URI. In cases where the arguments are parsed from the URI, the data
-MUST be compatible with what PHP's parse_str() would return for
-purposes of how duplicate query parameters are handled, and how nested
-sets are handled.
-
-Setting query string arguments MUST NOT change the URI stored by the
-request, nor the values in the server params.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-updated query string arguments.
-
-#### Parameters
+##### Parameters
 
 * `array` `$query`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `getUploadedFiles()`
-Retrieve normalized file upload data.
+#### `getUploadedFiles()`
+  Retrieve normalized file upload data.  
+ This method returns upload metadata in a normalized tree, with each leaf  an instance of Psr\Http\Message\UploadedFileInterface.  
+ These values MAY be prepared from $_FILES or the message body during  instantiation, or MAY be injected via withUploadedFiles().
 
-This method returns upload metadata in a normalized tree, with each leaf
-an instance of Psr\Http\Message\UploadedFileInterface.
-
-These values MAY be prepared from $_FILES or the message body during
-instantiation, or MAY be injected via withUploadedFiles().
-
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `withUploadedFiles()`
-Create a new instance with the specified uploaded files.
+#### `withUploadedFiles()`
+  Create a new instance with the specified uploaded files.  
+ This method MUST be implemented in such a way as to retain the  immutability of the message, and MUST return an instance that has the  updated body parameters.
 
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-updated body parameters.
-
-#### Parameters
+##### Parameters
 
 * `array` `$uploadedFiles`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `getParsedBody()`
-Retrieve any parameters provided in the request body.
+#### `getParsedBody()`
+  Retrieve any parameters provided in the request body.  
+ If the request Content-Type is either application/x-www-form-urlencoded  or multipart/form-data, and the request method is POST, this method MUST  return the contents of $_POST.  
+ Otherwise, this method may return any results of deserializing  the request body content; as parsing returns structured content, the  potential types MUST be arrays or objects only. A null value indicates  the absence of body content.
 
-If the request Content-Type is either application/x-www-form-urlencoded
-or multipart/form-data, and the request method is POST, this method MUST
-return the contents of $_POST.
-
-Otherwise, this method may return any results of deserializing
-the request body content; as parsing returns structured content, the
-potential types MUST be arrays or objects only. A null value indicates
-the absence of body content.
-
-#### Return type : `object`|`array`|`null`
+##### Return type : `object`|`array`|`null`
 
 <hr>
 
-### `withParsedBody()`
-Return an instance with the specified body parameters.
+#### `withParsedBody()`
+  Return an instance with the specified body parameters.  
+ These MAY be injected during instantiation.  
+ If the request Content-Type is either application/x-www-form-urlencoded  or multipart/form-data, and the request method is POST, use this method  ONLY to inject the contents of $_POST.  
+ The data IS NOT REQUIRED to come from $_POST, but MUST be the results of  deserializing the request body content. Deserialization/parsing returns  structured data, and, as such, this method ONLY accepts arrays or objects,  or a null value if nothing was available to parse.  
+ As an example, if content negotiation determines that the request data  is a JSON payload, this method could be used to create a request  instance with the deserialized parameters.  
+ This method MUST be implemented in such a way as to retain the  immutability of the message, and MUST return an instance that has the  updated body parameters.
 
-These MAY be injected during instantiation.
-
-If the request Content-Type is either application/x-www-form-urlencoded
-or multipart/form-data, and the request method is POST, use this method
-ONLY to inject the contents of $_POST.
-
-The data IS NOT REQUIRED to come from $_POST, but MUST be the results of
-deserializing the request body content. Deserialization/parsing returns
-structured data, and, as such, this method ONLY accepts arrays or objects,
-or a null value if nothing was available to parse.
-
-As an example, if content negotiation determines that the request data
-is a JSON payload, this method could be used to create a request
-instance with the deserialized parameters.
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-updated body parameters.
-
-#### Parameters
+##### Parameters
 
 * `object`|`array`|`null` `$data`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `getAttributes()`
-Retrieve attributes derived from the request.
+#### `getAttributes()`
+  Retrieve attributes derived from the request.  
+ The request "attributes" may be used to allow injection of any  parameters derived from the request: e.g., the results of path  match operations; the results of decrypting cookies; the results of  deserializing non-form-encoded message bodies; etc. Attributes  will be application and request specific, and CAN be mutable.
 
-The request "attributes" may be used to allow injection of any
-parameters derived from the request: e.g., the results of path
-match operations; the results of decrypting cookies; the results of
-deserializing non-form-encoded message bodies; etc. Attributes
-will be application and request specific, and CAN be mutable.
-
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `getAttribute()`
-Retrieve a single derived request attribute.
+#### `getAttribute()`
+  Retrieve a single derived request attribute.  
+ Retrieves a single derived request attribute as described in  getAttributes(). If the attribute has not been previously set, returns  the default value as provided.  
+ This method obviates the need for a hasAttribute() method, as it allows  specifying a default value to return if the attribute is not found.
 
-Retrieves a single derived request attribute as described in
-getAttributes(). If the attribute has not been previously set, returns
-the default value as provided.
-
-This method obviates the need for a hasAttribute() method, as it allows
-specifying a default value to return if the attribute is not found.
-
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `mixed` `$default = null`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 
-### `withAttribute()`
-Return an instance with the specified derived request attribute.
+#### `withAttribute()`
+  Return an instance with the specified derived request attribute.  
+ This method allows setting a single derived request attribute as  described in getAttributes().  
+ This method MUST be implemented in such a way as to retain the  immutability of the message, and MUST return an instance that has the  updated attribute.
 
-This method allows setting a single derived request attribute as
-described in getAttributes().
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that has the
-updated attribute.
-
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `mixed` `$value`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `withoutAttribute()`
-Return an instance that removes the specified derived request attribute.
+#### `withoutAttribute()`
+  Return an instance that removes the specified derived request attribute.  
+ This method allows removing a single derived request attribute as  described in getAttributes().  
+ This method MUST be implemented in such a way as to retain the  immutability of the message, and MUST return an instance that removes  the attribute.
 
-This method allows removing a single derived request attribute as
-described in getAttributes().
-
-This method MUST be implemented in such a way as to retain the
-immutability of the message, and MUST return an instance that removes
-the attribute.
-
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 

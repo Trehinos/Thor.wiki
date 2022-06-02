@@ -3,30 +3,40 @@
 > **FQN** : `Thor\Http\Request\HttpMethod`  
 > **Implements** : `UnitEnum`, `BackedEnum`  
 
-This enumeration lists all valid HTTP Methods as defined by RFC-7231.
+  This enumeration lists all valid HTTP Methods as defined by RFC-7231.
 
-## Cases
+## Summary
 
-* `GET` = GET
-* `POST` = POST
-* `PUT` = PUT
-* `DELETE` = DELETE
-* `HEAD` = HEAD
-* `TRACE` = TRACE
-* `CONNECT` = CONNECT
-* `OPTIONS` = OPTIONS
-## Public properties
+### Cases
+
+* `GET` = GET  
+  
+* `POST` = POST  
+  
+* `PUT` = PUT  
+  
+* `DELETE` = DELETE  
+  
+* `HEAD` = HEAD  
+  
+* `TRACE` = TRACE  
+  
+* `CONNECT` = CONNECT  
+  
+* `OPTIONS` = OPTIONS  
+  
+### Public properties
 
 * $name `:string`
 * $value `:string`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 * [from](#from)()
 * [tryFrom](#tryFrom)()
 
-## Public methods
+### Public methods
 
 * [hasBody](#hasBody)()
 * [responseHasBody](#responseHasBody)()
@@ -35,61 +45,63 @@ This enumeration lists all valid HTTP Methods as defined by RFC-7231.
 * [compatibleWithCache](#compatibleWithCache)()
 * [compatibleWithHtml](#compatibleWithHtml)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
+
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 
-### `from()`
-#### Parameters
+#### `from()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `tryFrom()`
-#### Parameters
+#### `tryFrom()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `?static`
+##### Return type : `?static`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `hasBody()`
-#### Return type : `bool`
-
-<hr>
-
-### `responseHasBody()`
-#### Return type : `bool`
+#### `hasBody()`
+##### Return type : `bool`
 
 <hr>
 
-### `isSafe()`
-#### Return type : `bool`
+#### `responseHasBody()`
+##### Return type : `bool`
 
 <hr>
 
-### `isIdempotent()`
-#### Return type : `bool`
+#### `isSafe()`
+##### Return type : `bool`
 
 <hr>
 
-### `compatibleWithCache()`
-#### Return type : `bool`
+#### `isIdempotent()`
+##### Return type : `bool`
 
 <hr>
 
-### `compatibleWithHtml()`
-#### Return type : `bool`
+#### `compatibleWithCache()`
+##### Return type : `bool`
+
+<hr>
+
+#### `compatibleWithHtml()`
+##### Return type : `bool`
 
 <hr>
 

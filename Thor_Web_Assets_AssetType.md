@@ -3,63 +3,73 @@
 > **FQN** : `Thor\Web\Assets\AssetType`  
 > **Implements** : `UnitEnum`  
 
-## Cases
+## Summary
 
-* `STYLESHEET`
-* `JAVASCRIPT`
-* `IMAGE_PNG`
-* `IMAGE_GIF`
-* `IMAGE_BMP`
-* `IMAGE_JPEG`
-## Public properties
+### Cases
+
+* `STYLESHEET`  
+  
+* `JAVASCRIPT`  
+  
+* `IMAGE_PNG`  
+  
+* `IMAGE_GIF`  
+  
+* `IMAGE_BMP`  
+  
+* `IMAGE_JPEG`  
+  
+### Public properties
 
 * $name `:string`
 
-## Static methods
+### Static methods
 
 * [fromExtension](#fromExtension)()
 * [cases](#cases)()
 
-## Public methods
+### Public methods
 
 * [getExtension](#getExtension)()
 * [getMimeType](#getMimeType)()
 * [getHtmlArguments](#getHtmlArguments)()
 
-## Static methods
+## Details
 
-### `fromExtension()`
-#### Parameters
+### Static methods
+
+#### `fromExtension()`
+##### Parameters
 
 * `string` `$type`
 
-#### Return type : `self`
+##### Return type : `self`
 
 <hr>
 
-### `cases()`
-#### Return type : `array`
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `getExtension()`
-#### Return type : `string`
-
-<hr>
-
-### `getMimeType()`
-#### Return type : `string`
+#### `getExtension()`
+##### Return type : `string`
 
 <hr>
 
-### `getHtmlArguments()`
-#### Attributes
+#### `getMimeType()`
+##### Return type : `string`
+
+<hr>
+
+#### `getHtmlArguments()`
+##### Attributes
 
 * `#[ArrayShape({"tag":"string","src":"string","attrs":"array"})]`
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 

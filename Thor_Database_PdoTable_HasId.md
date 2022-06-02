@@ -2,16 +2,20 @@
 
 > **FQN** : `Thor\Database\PdoTable\HasId`  
 
-Adds an "id" column to a PdoRowInterface.
+  Adds an "id" column to a PdoRowInterface.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [getId](#getId)()
 
-## Public methods
+## Details
 
-### `getId()`
-#### Return type : `?int`
+### Public methods
+
+#### `getId()`
+##### Return type : `?int`
 
 <hr>
 

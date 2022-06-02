@@ -2,50 +2,54 @@
 
 > **FQN** : `Thor\Validation\Gap`  
 
-## Public properties
+## Summary
+
+### Public properties
 
 * $min `:int|float`
 * $max `:int|float`
 
-## Static methods
+### Static methods
 
 * [guard](#guard)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [__invoke](#__invoke)()
 
-## Static methods
+## Details
 
-### `guard()`
-#### Parameters
+### Static methods
+
+#### `guard()`
+##### Parameters
 
 * `int`|`float` `$value`
 * `int`|`float` `$min`
 * `int`|`float` `$max`
 
-#### Return type : `int`|`float`
+##### Return type : `int`|`float`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `int`|`float` `$min`
 * `int`|`float` `$max`
 
 <hr>
 
-### `__invoke()`
-#### Parameters
+#### `__invoke()`
+##### Parameters
 
 * `int`|`float` `$value`
 
-#### Return type : `int`|`float`
+##### Return type : `int`|`float`
 
 <hr>
 

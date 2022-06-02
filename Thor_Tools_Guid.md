@@ -3,60 +3,64 @@
 > **FQN** : `Thor\Tools\Guid`  
 > **Implements** : `Stringable`  
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [hex](#hex)()
 * [base64](#base64)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [get](#get)()
 * [__toString](#__toString)()
 * [getBase64](#getBase64)()
 
-## Static methods
+## Details
 
-### `hex()`
-#### Parameters
+### Static methods
 
-* `int` `$size = 16`
-
-#### Return type : `string`
-
-<hr>
-
-### `base64()`
-#### Parameters
+#### `hex()`
+##### Parameters
 
 * `int` `$size = 16`
 
-#### Return type : `string`
+##### Return type : `string`
+
+<hr>
+
+#### `base64()`
+##### Parameters
+
+* `int` `$size = 16`
+
+##### Return type : `string`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `int` `$size = 16`
 
 <hr>
 
-### `get()`
-#### Return type : `string`
+#### `get()`
+##### Return type : `string`
 
 <hr>
 
-### `__toString()`
-#### Return type : `string`
+#### `__toString()`
+##### Return type : `string`
 
 <hr>
 
-### `getBase64()`
-#### Return type : `string`
+#### `getBase64()`
+##### Return type : `string`
 
 <hr>
 

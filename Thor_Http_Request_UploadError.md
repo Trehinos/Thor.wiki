@@ -3,63 +3,75 @@
 > **FQN** : `Thor\Http\Request\UploadError`  
 > **Implements** : `UnitEnum`, `BackedEnum`  
 
-This enumeration lists all possible file upload errors.
+  This enumeration lists all possible file upload errors.
 
-## Cases
+## Summary
 
-* `NO_ERROR` = 0
-* `INI_SIZE` = 1
-* `FORM_SIZE` = 2
-* `PARTIAL` = 3
-* `NO_FILE` = 4
-* `NO_TMP_DIR` = 6
-* `CANT_WRITE` = 7
-* `EXTENSION` = 8
-## Public properties
+### Cases
+
+* `NO_ERROR` = 0  
+  
+* `INI_SIZE` = 1  
+  
+* `FORM_SIZE` = 2  
+  
+* `PARTIAL` = 3  
+  
+* `NO_FILE` = 4  
+  
+* `NO_TMP_DIR` = 6  
+  
+* `CANT_WRITE` = 7  
+  
+* `EXTENSION` = 8  
+  
+### Public properties
 
 * $name `:string`
 * $value `:int`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 * [from](#from)()
 * [tryFrom](#tryFrom)()
 
-## Public methods
+### Public methods
 
 * [getErrorMessage](#getErrorMessage)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
+
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 
-### `from()`
-#### Parameters
+#### `from()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `tryFrom()`
-#### Parameters
+#### `tryFrom()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `?static`
+##### Return type : `?static`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `getErrorMessage()`
-#### Return type : `?string`
+#### `getErrorMessage()`
+##### Return type : `?string`
 
 <hr>
 

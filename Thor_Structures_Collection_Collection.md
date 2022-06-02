@@ -3,14 +3,16 @@
 > **FQN** : `Thor\Structures\Collection\Collection`  
 > **Implements** : `ArrayAccess`, `Iterator`, `Countable`, `Traversable`  
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [combine](#combine)()
 * [fillKeys](#fillKeys)()
 * [fill](#fill)()
 * [range](#range)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [__serialize](#__serialize)()
@@ -82,621 +84,623 @@
 * [natSort](#natSort)()
 * [uSort](#uSort)()
 
-## Static methods
+## Details
 
-### `combine()`
-#### Parameters
+### Static methods
+
+#### `combine()`
+##### Parameters
 
 * `self` `$keys`
 * `self` `$values`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `fillKeys()`
-#### Parameters
+#### `fillKeys()`
+##### Parameters
 
 * `self` `$keys`
 * `mixed` `$value`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `fill()`
-#### Parameters
+#### `fill()`
+##### Parameters
 
 * `int` `$start = 0`
 * `int` `$count = 1`
 * `mixed` `$value = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `range()`
-#### Parameters
+#### `range()`
+##### Parameters
 
 * `string`|`int`|`float` `$start`
 * `string`|`int`|`float` `$end`
 * `int`|`float` `$step = 1`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `array` `$data = []`
 
 <hr>
 
-### `__serialize()`
-#### Attributes
+#### `__serialize()`
+##### Attributes
 
 * `#[ArrayShape({"data":"array"})]`
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `__unserialize()`
-#### Parameters
+#### `__unserialize()`
+##### Parameters
 
 * `array` `$data`
 
 <hr>
 
-### `toArray()`
-#### Return type : `array`
+#### `toArray()`
+##### Return type : `array`
 
 <hr>
 
-### `offsetExists()`
-#### Parameters
+#### `offsetExists()`
+##### Parameters
 
 * `mixed` `$offset`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `offsetGet()`
-#### Parameters
+#### `offsetGet()`
+##### Parameters
 
 * `mixed` `$offset`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 
-### `offsetSet()`
-#### Parameters
+#### `offsetSet()`
+##### Parameters
 
 * `mixed` `$offset`
 * `mixed` `$value`
 
 <hr>
 
-### `offsetUnset()`
-#### Parameters
+#### `offsetUnset()`
+##### Parameters
 
 * `mixed` `$offset`
 
 <hr>
 
-### `count()`
-#### Parameters
+#### `count()`
+##### Parameters
 
 * `bool` `$recursive = false`
 
-#### Return type : `int`
+##### Return type : `int`
 
 <hr>
 
-### `current()`
-#### Return type : `mixed`
+#### `current()`
+##### Return type : `mixed`
 
 <hr>
 
-### `next()`
+#### `next()`
 <hr>
 
-### `key()`
-#### Return type : `string`|`int`
-
-<hr>
-
-### `valid()`
-#### Return type : `bool`
+#### `key()`
+##### Return type : `string`|`int`
 
 <hr>
 
-### `rewind()`
+#### `valid()`
+##### Return type : `bool`
+
 <hr>
 
-### `changeKeyCase()`
-#### Parameters
+#### `rewind()`
+<hr>
+
+#### `changeKeyCase()`
+##### Parameters
 
 * [KeyCase](Thor_Structures_Collection_KeyCase) `$case`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `chunk()`
-#### Parameters
+#### `chunk()`
+##### Parameters
 
 * `int` `$length`
 * `bool` `$preserveKeys = false`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `column()`
-#### Parameters
+#### `column()`
+##### Parameters
 
 * `string`|`int`|`null` `$columnKey`
 * `string`|`int`|`null` `$indexKey = null`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `countValues()`
-#### Return type : `static`
+#### `countValues()`
+##### Return type : `static`
 
 <hr>
 
-### `filter()`
-#### Parameters
+#### `filter()`
+##### Parameters
 
 * `?callable` `$filterFunction = null`
 * [FilterMode](Thor_Structures_Collection_FilterMode) `$mode = (...)`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `flip()`
-#### Return type : `static`
+#### `flip()`
+##### Return type : `static`
 
 <hr>
 
-### `keys()`
-#### Parameters
+#### `keys()`
+##### Parameters
 
 * `mixed` `$searchValue = null`
 * `bool` `$strict = false`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `map()`
-#### Parameters
+#### `map()`
+##### Parameters
 
 * `?callable` `$function`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `merge()`
-#### Parameters
+#### `merge()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `mergeRecursive()`
-#### Parameters
+#### `mergeRecursive()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `pad()`
-#### Parameters
+#### `pad()`
+##### Parameters
 
 * `int` `$length`
 * `mixed` `$value`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `replace()`
-#### Parameters
+#### `replace()`
+##### Parameters
 
 * `self` `$replacements = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `replaceRecursive()`
-#### Parameters
+#### `replaceRecursive()`
+##### Parameters
 
 * `self` `$replacements = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `reverse()`
-#### Parameters
+#### `reverse()`
+##### Parameters
 
 * `bool` `$preserveKeys = false`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `slice()`
-#### Parameters
+#### `slice()`
+##### Parameters
 
 * `int` `$offset`
 * `?int` `$length = null`
 * `bool` `$preserveKeys = false`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `splice()`
-#### Parameters
+#### `splice()`
+##### Parameters
 
 * `int` `$offset`
 * `?int` `$length = null`
 * `self` `$replacement = (...)`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `unique()`
-#### Parameters
+#### `unique()`
+##### Parameters
 
 * [UniqueSortFlag](Thor_Structures_Collection_UniqueSortFlag) `$sortFlag = (...)`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `values()`
-#### Return type : `static`
+#### `values()`
+##### Return type : `static`
 
 <hr>
 
-### `diff()`
-#### Parameters
+#### `diff()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `uDiff()`
-#### Parameters
+#### `uDiff()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `diffAssoc()`
-#### Parameters
+#### `diffAssoc()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `diffUAssoc()`
-#### Parameters
+#### `diffUAssoc()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `uDiffAssoc()`
-#### Parameters
+#### `uDiffAssoc()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `uDiffUAssoc()`
-#### Parameters
+#### `uDiffUAssoc()`
+##### Parameters
 
 * `callable` `$compareKey`
 * `callable` `$compareValue`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `diffKey()`
-#### Parameters
+#### `diffKey()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `diffUKey()`
-#### Parameters
+#### `diffUKey()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `intersect()`
-#### Parameters
+#### `intersect()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `uIntersect()`
-#### Parameters
+#### `uIntersect()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `intersectAssoc()`
-#### Parameters
+#### `intersectAssoc()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `uIntersectAssoc()`
-#### Parameters
+#### `uIntersectAssoc()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `intersectKey()`
-#### Parameters
+#### `intersectKey()`
+##### Parameters
 
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `intersectUAssoc()`
-#### Parameters
+#### `intersectUAssoc()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `uIntersectUAssoc()`
-#### Parameters
+#### `uIntersectUAssoc()`
+##### Parameters
 
 * `callable` `$compareKey`
 * `callable` `$compareValue`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `intersectUKey()`
-#### Parameters
+#### `intersectUKey()`
+##### Parameters
 
 * `callable` `$compare`
 * `self` `$arrays = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `rand()`
-#### Parameters
+#### `rand()`
+##### Parameters
 
 * `int` `$num = 1`
 
-#### Return type : `static`|`string`|`int`
+##### Return type : `static`|`string`|`int`
 
 <hr>
 
-### `search()`
-#### Parameters
+#### `search()`
+##### Parameters
 
 * `mixed` `$needle`
 * `bool` `$strict = false`
 
-#### Return type : `string`|`int`|`false`
+##### Return type : `string`|`int`|`false`
 
 <hr>
 
-### `isList()`
-#### Return type : `bool`
+#### `isList()`
+##### Return type : `bool`
 
 <hr>
 
-### `keyExists()`
-#### Parameters
+#### `keyExists()`
+##### Parameters
 
 * `string`|`int` `$key`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `keyFirst()`
-#### Return type : `string`|`int`|`null`
+#### `keyFirst()`
+##### Return type : `string`|`int`|`null`
 
 <hr>
 
-### `keyLast()`
-#### Return type : `string`|`int`|`null`
+#### `keyLast()`
+##### Return type : `string`|`int`|`null`
 
 <hr>
 
-### `product()`
-#### Return type : `int`|`float`
+#### `product()`
+##### Return type : `int`|`float`
 
 <hr>
 
-### `sum()`
-#### Return type : `int`|`float`
+#### `sum()`
+##### Return type : `int`|`float`
 
 <hr>
 
-### `reduce()`
-#### Parameters
+#### `reduce()`
+##### Parameters
 
 * `callable` `$callback`
 * `mixed` `$initial = null`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 
-### `in()`
-#### Parameters
+#### `in()`
+##### Parameters
 
 * `mixed` `$needle`
 * `bool` `$strict = false`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `multiSort()`
-#### Parameters
+#### `multiSort()`
+##### Parameters
 
 * [SortOrder](Thor_Structures_Collection_SortOrder) `$sortOrder = (...)`
 * [SortFlag](Thor_Structures_Collection_SortFlag) `$sortFlag = (...)`
 
 <hr>
 
-### `pop()`
-#### Return type : `mixed`
+#### `pop()`
+##### Return type : `mixed`
 
 <hr>
 
-### `push()`
-#### Parameters
+#### `push()`
+##### Parameters
 
 * `mixed` `$values = ""`
 
-#### Return type : `int`
+##### Return type : `int`
 
 <hr>
 
-### `shift()`
-#### Return type : `mixed`
+#### `shift()`
+##### Return type : `mixed`
 
 <hr>
 
-### `unshift()`
-#### Parameters
+#### `unshift()`
+##### Parameters
 
 * `mixed` `$values = ""`
 
-#### Return type : `int`
+##### Return type : `int`
 
 <hr>
 
-### `walk()`
-#### Parameters
+#### `walk()`
+##### Parameters
 
 * `callable` `$callback`
 * `mixed` `$arg = null`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `shuffle()`
-#### Return type : `bool`
+#### `shuffle()`
+##### Return type : `bool`
 
 <hr>
 
-### `sort()`
-#### Parameters
+#### `sort()`
+##### Parameters
 
 * [SortOrder](Thor_Structures_Collection_SortOrder) `$order = (...)`
 * [SortFlag](Thor_Structures_Collection_SortFlag) `$flag = (...)`
 * `bool` `$preserveKeys = false`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `kSort()`
-#### Parameters
+#### `kSort()`
+##### Parameters
 
 * [SortOrder](Thor_Structures_Collection_SortOrder) `$order = (...)`
 * [SortFlag](Thor_Structures_Collection_SortFlag) `$flag = (...)`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `natSort()`
-#### Parameters
+#### `natSort()`
+##### Parameters
 
 * `bool` `$caseInsensitive = false`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `uSort()`
-#### Parameters
+#### `uSort()`
+##### Parameters
 
 * `callable` `$compare`
 * `bool` `$sortKeys = false`
 * `bool` `$preserveKeys = false`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

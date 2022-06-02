@@ -2,20 +2,24 @@
 
 > **FQN** : `Thor\Security\ProtectWithFirewalls`  
 
-Default implementation of SecurityInterface::protect().
+  Default implementation of SecurityInterface::protect().
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [protect](#protect)()
 
-## Public methods
+## Details
 
-### `protect()`
-#### Parameters
+### Public methods
+
+#### `protect()`
+##### Parameters
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

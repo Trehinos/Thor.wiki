@@ -2,9 +2,11 @@
 
 > **FQN** : `Thor\Tools\DataTables`  
 
-Bridge for DataTables and PdoTable.
+  Bridge for DataTables and PdoTable.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [process](#process)()
@@ -12,10 +14,12 @@ Bridge for DataTables and PdoTable.
 * [getColumns](#getColumns)()
 * [getDataTable](#getDataTable)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$className`
 * [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
@@ -24,34 +28,34 @@ Bridge for DataTables and PdoTable.
 
 <hr>
 
-### `process()`
-#### Parameters
+#### `process()`
+##### Parameters
 
 * `array` `$toProcess`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `getDatabase()`
-#### Return type : [Database](DataTables_Database)
+#### `getDatabase()`
+##### Return type : [Database](DataTables_Database)
 
 <hr>
 
-### `getColumns()`
-#### Return type : `array`
+#### `getColumns()`
+##### Return type : `array`
 
 <hr>
 
-### `getDataTable()`
-#### Parameters
+#### `getDataTable()`
+##### Parameters
 
 * `array` `$labels = []`
 
-#### Attributes
+##### Attributes
 
 * `#[ArrayShape({"table":"Thor\\Web\\Node","data":"string"})]`
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 

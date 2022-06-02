@@ -2,56 +2,59 @@
 
 > **FQN** : `Thor\Security\SecurityInterface`  
 
-Interface of a Security context of Thor.
+  Interface of a Security context of Thor.
 
-## Public methods
+## Summary
 
-* [getFirewalls](#getFirewalls)() : Gets the firewalls of the security context...
-* [getAuthenticator](#getAuthenticator)() : Gets the authenticator of this context...
-* [getProvider](#getProvider)() : Gets the provider of this context...
-* [protect](#protect)() : Protect the server from a Request...
-* [getCurrentIdentity](#getCurrentIdentity)() : Gets the current authenticated identity...
+### Public methods
 
-## Public methods
+* [getFirewalls](#getFirewalls)() :  Gets the firewalls of the security context...
+* [getAuthenticator](#getAuthenticator)() :  Gets the authenticator of this context...
+* [getProvider](#getProvider)() :  Gets the provider of this context...
+* [protect](#protect)() :  Protect the server from a Request...
+* [getCurrentIdentity](#getCurrentIdentity)() :  Gets the current authenticated identity...
 
-### `getFirewalls()`
-Gets the firewalls of the security context.
+## Details
 
-#### Return type : `array`
+### Public methods
 
-<hr>
+#### `getFirewalls()`
+  Gets the firewalls of the security context.
 
-### `getAuthenticator()`
-Gets the authenticator of this context.
-
-#### Return type : [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)
+##### Return type : `array`
 
 <hr>
 
-### `getProvider()`
-Gets the provider of this context.
+#### `getAuthenticator()`
+  Gets the authenticator of this context.
 
-#### Return type : [ProviderInterface](Thor_Security_Identity_ProviderInterface)
+##### Return type : [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)
 
 <hr>
 
-### `protect()`
-Protect the server from a Request.
+#### `getProvider()`
+  Gets the provider of this context.
 
-Returns null or a redirect response.
+##### Return type : [ProviderInterface](Thor_Security_Identity_ProviderInterface)
 
-#### Parameters
+<hr>
+
+#### `protect()`
+  Protect the server from a Request.  
+ Returns null or a redirect response.
+
+##### Parameters
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
-### `getCurrentIdentity()`
-Gets the current authenticated identity.
+#### `getCurrentIdentity()`
+  Gets the current authenticated identity.
 
-#### Return type : [IdentityInterface](Thor_Security_Identity_IdentityInterface)
+##### Return type : [IdentityInterface](Thor_Security_Identity_IdentityInterface)
 
 <hr>
 

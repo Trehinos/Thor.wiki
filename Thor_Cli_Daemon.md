@@ -3,48 +3,50 @@
 > **FQN** : `Thor\Cli\Daemon`  
 > **Implements** : [Executable](Thor_Executable)  
 
-Describes a Thor Daemon defined in `thor/res/static/daemons/*`.
+  Describes a Thor Daemon defined in `thor/res/static/daemons/*`.  
+ The daemon $name MUST match the filename.
 
-The daemon $name MUST match the filename.
+## Summary
 
-## Static methods
+### Static methods
 
-* [instantiate](#instantiate)() : Instantiate a Daemon from an array...
+* [instantiate](#instantiate)() :  Instantiate a Daemon from an array...
 
-## Public methods
+### Public methods
 
-* [__construct](#__construct)() : Construct a new Daemon...
-* [getName](#getName)() : ...
-* [getPeriodicity](#getPeriodicity)() : Get daemon periodicity...
-* [isActive](#isActive)() : Returns true if it is active...
-* [isNowRunnable](#isNowRunnable)() : Returns true if it is active and lastTime + periodicity > now...
-* [isEnabled](#isEnabled)() : Returns true if the daemon is enabled...
-* [getStartToday](#getStartToday)() : Gets the start of the active period of the daemon today...
-* [getEndToday](#getEndToday)() : Gets the end of the active period of the daemon today...
-* [executeIfRunnable](#executeIfRunnable)() : Execute the daemon if it is runnable...
+* [__construct](#__construct)() :  Construct a new Daemon...
+* [getName](#getName)() :  Returns the daemon name (MUST match the filename) ...
+* [getPeriodicity](#getPeriodicity)() :  Get daemon periodicity...
+* [isActive](#isActive)() :  Returns true if it is active...
+* [isNowRunnable](#isNowRunnable)() :  Returns true if it is active and lastTime + periodicity > now...
+* [isEnabled](#isEnabled)() :  Returns true if the daemon is enabled...
+* [getStartToday](#getStartToday)() :  Gets the start of the active period of the daemon today...
+* [getEndToday](#getEndToday)() :  Gets the end of the active period of the daemon today...
+* [executeIfRunnable](#executeIfRunnable)() :  Execute the daemon if it is runnable...
 
-## Static methods
+## Details
 
-### `instantiate()`
-Instantiate a Daemon from an array.
+### Static methods
 
-The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
+#### `instantiate()`
+  Instantiate a Daemon from an array.  
+ The array SHOULD be a Yaml::parseFile() result of a daemon YML file.
 
-#### Parameters
+##### Parameters
 
 * `array` `$info`
 
-#### Return type : [Daemon](Thor_Cli_Daemon)
+##### Return type : [Daemon](Thor_Cli_Daemon)
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-Construct a new Daemon.
+#### `__construct()`
+  Construct a new Daemon.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `int` `$periodicityInMinutes`
@@ -54,68 +56,65 @@ Construct a new Daemon.
 
 <hr>
 
-### `getName()`
-Returns the daemon name (MUST match the filename)
+#### `getName()`
+  Returns the daemon name (MUST match the filename)
 
-#### Return type : `string`
-
-<hr>
-
-### `getPeriodicity()`
-Get daemon periodicity.
-
-#### Return type : `int`
+##### Return type : `string`
 
 <hr>
 
-### `isActive()`
-Returns true if it is active.
+#### `getPeriodicity()`
+  Get daemon periodicity.
 
-A daemon is active if it is enabled and during it's activation period.
-
-#### Return type : `bool`
+##### Return type : `int`
 
 <hr>
 
-### `isNowRunnable()`
-Returns true if it is active and lastTime + periodicity > now.
+#### `isActive()`
+  Returns true if it is active.  
+ A daemon is active if it is enabled and during it's activation period.
 
-#### Parameters
+##### Return type : `bool`
+
+<hr>
+
+#### `isNowRunnable()`
+  Returns true if it is active and lastTime + periodicity > now.
+
+##### Parameters
 
 * `?DateTime` `$nextTime = null`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `isEnabled()`
-Returns true if the daemon is enabled.
+#### `isEnabled()`
+  Returns true if the daemon is enabled.
 
-#### Return type : `bool`
-
-<hr>
-
-### `getStartToday()`
-Gets the start of the active period of the daemon today.
-
-#### Return type : `DateTime`
+##### Return type : `bool`
 
 <hr>
 
-### `getEndToday()`
-Gets the end of the active period of the daemon today.
+#### `getStartToday()`
+  Gets the start of the active period of the daemon today.
 
-#### Return type : `DateTime`
+##### Return type : `DateTime`
 
 <hr>
 
-### `executeIfRunnable()`
-Execute the daemon if it is runnable.
+#### `getEndToday()`
+  Gets the end of the active period of the daemon today.
 
-In case of a Throwable is caught, it writes it in the state file
-and throws it again.
+##### Return type : `DateTime`
 
-#### Parameters
+<hr>
+
+#### `executeIfRunnable()`
+  Execute the daemon if it is runnable.  
+ In case of a Throwable is caught, it writes it in the state file  and throws it again.
+
+##### Parameters
 
 * [DaemonState](Thor_Cli_DaemonState) `$state`
 * `bool` `$force = false`

@@ -3,15 +3,11 @@
 > **FQN** : `Thor\Framework\Commands\CoreCommand`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
-This Command class Contains main commands of Thor-Api commands :
-- clear/cache
-- clear/logs
-- core/setup
-- core/update
-- route/set
-- route/list
+  This Command class Contains main commands of Thor-Api commands :   - clear/cache   - clear/logs   - core/setup   - core/update   - route/set   - route/list
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [routeSet](#routeSet)()
@@ -22,10 +18,12 @@ This Command class Contains main commands of Thor-Api commands :
 * [clearLogs](#clearLogs)()
 * [update](#update)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$command`
 * `array` `$args`
@@ -33,25 +31,25 @@ This Command class Contains main commands of Thor-Api commands :
 
 <hr>
 
-### `routeSet()`
+#### `routeSet()`
 <hr>
 
-### `setEnv()`
+#### `setEnv()`
 <hr>
 
-### `setup()`
+#### `setup()`
 <hr>
 
-### `routeList()`
+#### `routeList()`
 <hr>
 
-### `clearCache()`
+#### `clearCache()`
 <hr>
 
-### `clearLogs()`
+#### `clearLogs()`
 <hr>
 
-### `update()`
+#### `update()`
 <hr>
 
 

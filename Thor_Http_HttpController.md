@@ -2,149 +2,152 @@
 
 > **FQN** : `Thor\Http\HttpController`  
 
-This abstract class is a base class for every controller of an HttpServer.
+  This abstract class is a base class for every controller of an HttpServer.  
+ It defines shortcuts to access Server and Request objects.
 
-It defines shortcuts to access Server and Request objects.
+## Summary
 
-## Public properties
+### Public properties
 
 * $method `:Thor\Http\Request\HttpMethod`
 * $uri `:Thor\Http\UriInterface`
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
-* [getRequest](#getRequest)() : Gets the request send by the client...
-* [attribute](#attribute)() : Gets an attribute from the request...
-* [get](#get)() : Gets a query parameter from the request...
-* [post](#post)() : Gets a POST parameter from the request...
-* [server](#server)() : Gets a SERVER attribute from the request...
-* [cookie](#cookie)() : Gets a cookie value...
-* [header](#header)() : Gets a header from the request...
-* [file](#file)() : Gets an uploaded file from the request...
-* [redirect](#redirect)() : Sends a redirect response with an Uri corresponding the route name...
-* [getServer](#getServer)() : Gets the server which has executed this Controller...
+* [getRequest](#getRequest)() :  Gets the request send by the client...
+* [attribute](#attribute)() :  Gets an attribute from the request...
+* [get](#get)() :  Gets a query parameter from the request...
+* [post](#post)() :  Gets a POST parameter from the request...
+* [server](#server)() :  Gets a SERVER attribute from the request...
+* [cookie](#cookie)() :  Gets a cookie value...
+* [header](#header)() :  Gets a header from the request...
+* [file](#file)() :  Gets an uploaded file from the request...
+* [redirect](#redirect)() :  Sends a redirect response with an Uri corresponding the route name...
+* [getServer](#getServer)() :  Gets the server which has executed this Controller...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * [HttpServer](Thor_Http_Server_HttpServer) `$httpServer`
 
 <hr>
 
-### `getRequest()`
-Gets the request send by the client.
+#### `getRequest()`
+  Gets the request send by the client.
 
-#### Attributes
+##### Attributes
 
 * `#[Pure()]`
-#### Return type : [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)
+##### Return type : [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)
 
 <hr>
 
-### `attribute()`
-Gets an attribute from the request.
+#### `attribute()`
+  Gets an attribute from the request.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `mixed` `$default = null`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 
-### `get()`
-Gets a query parameter from the request.
+#### `get()`
+  Gets a query parameter from the request.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `array`|`string`|`null` `$default = null`
 
-#### Return type : `array`|`string`|`null`
+##### Return type : `array`|`string`|`null`
 
 <hr>
 
-### `post()`
-Gets a POST parameter from the request.
+#### `post()`
+  Gets a POST parameter from the request.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `array`|`string`|`null` `$default = null`
 
-#### Return type : `array`|`string`|`null`
+##### Return type : `array`|`string`|`null`
 
 <hr>
 
-### `server()`
-Gets a SERVER attribute from the request.
+#### `server()`
+  Gets a SERVER attribute from the request.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `array`|`string`|`null` `$default = null`
 
-#### Return type : `array`|`string`|`null`
+##### Return type : `array`|`string`|`null`
 
 <hr>
 
-### `cookie()`
-Gets a cookie value.
+#### `cookie()`
+  Gets a cookie value.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `array`|`string`|`null` `$default = null`
 
-#### Return type : `array`|`string`|`null`
+##### Return type : `array`|`string`|`null`
 
 <hr>
 
-### `header()`
-Gets a header from the request.
+#### `header()`
+  Gets a header from the request.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `array`|`string`|`null` `$default = null`
 
-#### Return type : `array`|`string`|`null`
+##### Return type : `array`|`string`|`null`
 
 <hr>
 
-### `file()`
-Gets an uploaded file from the request.
+#### `file()`
+  Gets an uploaded file from the request.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : [UploadedFileInterface](Thor_Http_Request_UploadedFileInterface)
+##### Return type : [UploadedFileInterface](Thor_Http_Request_UploadedFileInterface)
 
 <hr>
 
-### `redirect()`
-Sends a redirect response with an Uri corresponding the route name.
+#### `redirect()`
+  Sends a redirect response with an Uri corresponding the route name.
 
-#### Parameters
+##### Parameters
 
 * `string` `$routeName`
 * `array` `$params = []`
 * `array` `$query = []`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
-#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
-### `getServer()`
-Gets the server which has executed this Controller.
+#### `getServer()`
+  Gets the server which has executed this Controller.
 
-#### Return type : [HttpServer](Thor_Http_Server_HttpServer)
+##### Return type : [HttpServer](Thor_Http_Server_HttpServer)
 
 <hr>
 

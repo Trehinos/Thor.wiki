@@ -3,14 +3,16 @@
 > **FQN** : `Thor\Framework\Actions\Main`  
 > **Extends** : [WebController](Thor_Web_WebController)  
 
-WebController, this is the main controller to serve Responses for the main routes of Thor.
+  WebController, this is the main controller to serve Responses for the main routes of Thor.
 
-## Public properties
+## Summary
+
+### Public properties
 
 * $method `:Thor\Http\Request\HttpMethod`
 * $uri `:Thor\Http\UriInterface`
 
-## Public methods
+### Public methods
 
 * [index](#index)()
 * [indexPage](#indexPage)()
@@ -21,69 +23,71 @@ WebController, this is the main controller to serve Responses for the main route
 * [about](#about)()
 * [legal](#legal)()
 
-## Public methods
+## Details
 
-### `index()`
-#### Attributes
+### Public methods
+
+#### `index()`
+##### Attributes
 
 * `#[Route('index', '/', HttpMethod "GET")]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
-### `indexPage()`
-#### Attributes
+#### `indexPage()`
+##### Attributes
 
 * `#[Route('index-page', '/index', HttpMethod "GET")]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
-### `help()`
-#### Attributes
+#### `help()`
+##### Attributes
 
 * `#[Route('help', '/help', HttpMethod "GET")]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
-### `documentationPage()`
-#### Attributes
+#### `documentationPage()`
+##### Attributes
 
 * `#[Route('documentation', '/documentation', HttpMethod "GET")]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
-### `menu()`
-#### Attributes
+#### `menu()`
+##### Attributes
 
 * `#[Route('menu')]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
-### `changelog()`
-#### Attributes
+#### `changelog()`
+##### Attributes
 
 * `#[Route('changelog', '/changelog', HttpMethod "GET")]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
-### `about()`
-#### Attributes
+#### `about()`
+##### Attributes
 
 * `#[Route('about', '/about', HttpMethod "GET")]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 
-### `legal()`
-#### Attributes
+#### `legal()`
+##### Attributes
 
 * `#[Route('legal', '/legal', HttpMethod "GET")]`
-#### Return type : [Response](Thor_Http_Response_Response)
+##### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 

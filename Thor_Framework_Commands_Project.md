@@ -3,15 +3,18 @@
 > **FQN** : `Thor\Framework\Commands\Project`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
-## Public methods
+## Summary
 
-* [document](#document)() : Command `project/document`...
+### Public methods
 
-## Public methods
+* [document](#document)() :  Command `project/document`...
 
-### `document()`
-Command `project/document`.
-Generate a markdown file for each file in the specified folder.
+## Details
+
+### Public methods
+
+#### `document()`
+  Command `project/document`.  Generate a markdown file for each file in the specified folder.
 
 <hr>
 

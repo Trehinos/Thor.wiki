@@ -2,22 +2,26 @@
 
 > **FQN** : `Thor\Validation\FilterInterface`  
 
-Defines a way to filter data.
+  Defines a way to filter data.
 
-## Public methods
+## Summary
 
-* [filter](#filter)() : Returns the value if the data passes the filter or `false` if the filter fa...
+### Public methods
 
-## Public methods
+* [filter](#filter)() :  Returns the value if the data passes the filter or `false` if the filter f...
 
-### `filter()`
-Returns the value if the data passes the filter or `false` if the filter fails.
+## Details
 
-#### Parameters
+### Public methods
+
+#### `filter()`
+  Returns the value if the data passes the filter or `false` if the filter fails.
+
+##### Parameters
 
 * `mixed` `$value`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 

@@ -2,44 +2,48 @@
 
 > **FQN** : `Thor\Tools\Spreadsheet\Style`  
 
-## Public properties
+## Summary
+
+### Public properties
 
 * $font `:?PhpOffice\PhpSpreadsheet\Style\Font`
 * $fill `:?PhpOffice\PhpSpreadsheet\Style\Fill`
 * $borders `:?PhpOffice\PhpSpreadsheet\Style\Borders`
 
-## Static methods
+### Static methods
 
 * [color](#color)()
 * [setColor](#setColor)()
 * [createStyle](#createStyle)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [apply](#apply)()
 
-## Static methods
+## Details
 
-### `color()`
-#### Parameters
+### Static methods
+
+#### `color()`
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : [Color](PhpOffice_PhpSpreadsheet_Style_Color)
+##### Return type : [Color](PhpOffice_PhpSpreadsheet_Style_Color)
 
 <hr>
 
-### `setColor()`
-#### Parameters
+#### `setColor()`
+##### Parameters
 
 * `string` `$name`
 * [Color](PhpOffice_PhpSpreadsheet_Style_Color) `$color`
 
 <hr>
 
-### `createStyle()`
-#### Parameters
+#### `createStyle()`
+##### Parameters
 
 * `string` `$fontName = "Calibri"`
 * `int` `$size = 10`
@@ -52,15 +56,15 @@
 * [Border](PhpOffice_PhpSpreadsheet_Style_Border) `$borderBottom = null`
 * [Border](PhpOffice_PhpSpreadsheet_Style_Border) `$borderLeft = null`
 
-#### Return type : `self`
+##### Return type : `self`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * [Font](PhpOffice_PhpSpreadsheet_Style_Font) `$font = null`
 * [Fill](PhpOffice_PhpSpreadsheet_Style_Fill) `$fill = null`
@@ -68,8 +72,8 @@
 
 <hr>
 
-### `apply()`
-#### Parameters
+#### `apply()`
+##### Parameters
 
 * [Cell](PhpOffice_PhpSpreadsheet_Cell_Cell) `$cell`
 

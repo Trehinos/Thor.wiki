@@ -2,82 +2,85 @@
 
 > **FQN** : `Thor\Database\PdoTable\Criteria`  
 
-Describes a where SQL statement.
+  Describes a where SQL statement.
 
-## Class constants
+## Summary
+
+### Class constants
 
 * `GLUE_AND` = 'AND'
 * `GLUE_OR` = 'OR'
 
-## Public properties
+### Public properties
 
 * $criteria `:array`
 
-## Static methods
+### Static methods
 
-* [getWhere](#getWhere)() : Returns a WHERE statement for the specified Criteria...
-* [compile](#compile)() : Static method to generate SQL without a Criteria instantiation...
+* [getWhere](#getWhere)() :  Returns a WHERE statement for the specified Criteria...
+* [compile](#compile)() :  Static method to generate SQL without a Criteria instantiation...
 
-## Public methods
+### Public methods
 
-* [__construct](#__construct)() : ...
-* [getSql](#getSql)() : Get the SQL statement...
-* [getParams](#getParams)() : Returns the parameters of the SQL statement...
+* [__construct](#__construct)() :  **An example of criteria** :   ['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_I...
+* [getSql](#getSql)() :  Get the SQL statement...
+* [getParams](#getParams)() :  Returns the parameters of the SQL statement...
 
-## Static methods
+## Details
 
-### `getWhere()`
-Returns a WHERE statement for the specified Criteria.
+### Static methods
 
-#### Parameters
+#### `getWhere()`
+  Returns a WHERE statement for the specified Criteria.
+
+##### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `compile()`
-Static method to generate SQL without a Criteria instantiation.
+#### `compile()`
+  Static method to generate SQL without a Criteria instantiation.
 
-#### Parameters
+##### Parameters
 
 * `array` `$criteria`
 * `string` `$glue = "AND"`
 
-#### Attributes
+##### Attributes
 
 * `#[ArrayShape({"sql":"string","params":"array"})]`
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-**An example of criteria** :
+#### `__construct()`
+  **An example of criteria** :  
+ ['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]
 
-['SOCIETY' => 'Xerox', 'OR' => ['EMPLOYEE_ID' => [1, 14, 999], 'MANAGER_ID' => 4]]
-
-#### Parameters
+##### Parameters
 
 * `array` `$criteria = []`
 * `string` `$glue = "AND"`
 
 <hr>
 
-### `getSql()`
-Get the SQL statement. Without "WHERE".
+#### `getSql()`
+  Get the SQL statement. Without "WHERE".
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `getParams()`
-Returns the parameters of the SQL statement.
+#### `getParams()`
+  Returns the parameters of the SQL statement.
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 

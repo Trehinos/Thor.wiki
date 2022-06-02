@@ -4,7 +4,7 @@
 > **Extends** : [BaseUser](Thor_Security_Identity_BaseUser)  
 > **Implements** : [IdentityInterface](Thor_Security_Identity_IdentityInterface), [HasPassword](Thor_Security_Identity_HasPassword), [HasPermissions](Thor_Security_Authorization_HasPermissions), [HasParameters](Thor_Security_Identity_HasParameters), [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface), [HasPublicId](Thor_Database_PdoTable_HasPublicId)  
 
-This extension of BaseUser gives a way to have an Identity stored in DB.
+  This extension of BaseUser gives a way to have an Identity stored in DB.
 
 ## Attributes
 
@@ -15,68 +15,72 @@ This extension of BaseUser gives a way to have an Identity stored in DB.
 * `#[PdoColumn('permissions', ArrayType {}, false)]`
 * `#[PdoColumn('parameters', ArrayType {}, false)]`
 * `#[PdoIndex(["username"], true)]`
-## Static methods
+## Summary
+
+### Static methods
 
 * [getIndexes](#getIndexes)()
-* [getTableAttributes](#getTableAttributes)() : Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
+* [getTableAttributes](#getTableAttributes)() :  Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
 * [getPdoColumnsDefinitions](#getPdoColumnsDefinitions)()
 * [getPrimaryKeys](#getPrimaryKeys)()
-* [getPdoTable](#getPdoTable)() : Gets the PdoTable representing the table information of this PdoRowInterfac...
+* [getPdoTable](#getPdoTable)() :  Gets the PdoTable representing the table information of this PdoRowInterfa...
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [setUsername](#setUsername)()
 * [setPwdHashFrom](#setPwdHashFrom)()
 * [toPdoArray](#toPdoArray)()
-* [fromPdoArray](#fromPdoArray)() : This method hydrates the object from the $pdoArray array...
+* [fromPdoArray](#fromPdoArray)() :  This method hydrates the object from the $pdoArray array...
 * [getPrimary](#getPrimary)()
 * [getFormerPrimary](#getFormerPrimary)()
-* [reset](#reset)() : ...
+* [reset](#reset)() :  Sets the PdoRowTrait SQL table row primary key  as synced with the DB ...
 * [getPrimaryString](#getPrimaryString)()
-* [setPrimary](#setPrimary)() : Sets primary key(s)...
-* [getPublicId](#getPublicId)() : Gets the public_id of this class...
-* [generatePublicId](#generatePublicId)() : Generates a new GUID formatted public_id...
+* [setPrimary](#setPrimary)() :  Sets primary key(s)...
+* [getPublicId](#getPublicId)() :  Gets the public_id of this class...
+* [generatePublicId](#generatePublicId)() :  Generates a new GUID formatted public_id...
 
-## Static methods
+## Details
 
-### `getIndexes()`
-#### Return type : `array`
+### Static methods
+
+#### `getIndexes()`
+##### Return type : `array`
 
 <hr>
 
-### `getTableAttributes()`
-Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+#### `getTableAttributes()`
+  Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-#### Attributes
+##### Attributes
 
 * `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `getPdoColumnsDefinitions()`
-#### Return type : `array`
+#### `getPdoColumnsDefinitions()`
+##### Return type : `array`
 
 <hr>
 
-### `getPrimaryKeys()`
-#### Return type : `array`
+#### `getPrimaryKeys()`
+##### Return type : `array`
 
 <hr>
 
-### `getPdoTable()`
-Gets the PdoTable representing the table information of this PdoRowInterface.
+#### `getPdoTable()`
+  Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type : [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable)
+##### Return type : [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable)
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `?int` `$id = null`
 * `string` `$username = ""`
@@ -87,78 +91,77 @@ Gets the PdoTable representing the table information of this PdoRowInterface.
 
 <hr>
 
-### `setUsername()`
-#### Parameters
+#### `setUsername()`
+##### Parameters
 
 * `string` `$username`
 
 <hr>
 
-### `setPwdHashFrom()`
-#### Parameters
+#### `setPwdHashFrom()`
+##### Parameters
 
 * `string` `$clearPassword`
 
 <hr>
 
-### `toPdoArray()`
-#### Return type : `array`
+#### `toPdoArray()`
+##### Return type : `array`
 
 <hr>
 
-### `fromPdoArray()`
-This method hydrates the object from the $pdoArray array.
+#### `fromPdoArray()`
+  This method hydrates the object from the $pdoArray array.  
+ If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
-If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
-
-#### Parameters
+##### Parameters
 
 * `array` `$pdoArray`
 * `bool` `$fromDb = false`
 
 <hr>
 
-### `getPrimary()`
-#### Return type : `array`
+#### `getPrimary()`
+##### Return type : `array`
 
 <hr>
 
-### `getFormerPrimary()`
-#### Return type : `array`
+#### `getFormerPrimary()`
+##### Return type : `array`
 
 <hr>
 
-### `reset()`
-Sets the PdoRowTrait SQL table row primary key  as synced with the DB
+#### `reset()`
+  Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
 <hr>
 
-### `getPrimaryString()`
-#### Attributes
+#### `getPrimaryString()`
+##### Attributes
 
 * `#[Pure()]`
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `setPrimary()`
-Sets primary key(s).
+#### `setPrimary()`
+  Sets primary key(s).
 
-#### Parameters
+##### Parameters
 
 * `array` `$primary`
 
 <hr>
 
-### `getPublicId()`
-Gets the public_id of this class.
+#### `getPublicId()`
+  Gets the public_id of this class.
 
-#### Return type : `?string`
+##### Return type : `?string`
 
 <hr>
 
-### `generatePublicId()`
-Generates a new GUID formatted public_id..
+#### `generatePublicId()`
+  Generates a new GUID formatted public_id..
 
 <hr>
 

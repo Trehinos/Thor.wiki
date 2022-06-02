@@ -4,7 +4,9 @@
 > **Extends** : [Daemon](Thor_Cli_Daemon)  
 > **Implements** : [Executable](Thor_Executable)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [execute](#execute)()
 * [init](#init)()
@@ -13,31 +15,33 @@
 * [load](#load)()
 * [one](#one)()
 
-## Public methods
+## Details
 
-### `execute()`
+### Public methods
+
+#### `execute()`
 <hr>
 
-### `init()`
+#### `init()`
 <hr>
 
-### `before()`
+#### `before()`
 <hr>
 
-### `after()`
+#### `after()`
 <hr>
 
-### `load()`
-#### Return type : `array`
+#### `load()`
+##### Return type : `array`
 
 <hr>
 
-### `one()`
-#### Parameters
+#### `one()`
+##### Parameters
 
 * `mixed` `$item`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

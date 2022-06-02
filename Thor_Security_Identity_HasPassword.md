@@ -2,30 +2,33 @@
 
 > **FQN** : `Thor\Security\Identity\HasPassword`  
 
-## Public methods
+## Summary
 
-* [hasPassword](#hasPassword)() : Return true if this identity has a password...
-* [isPassword](#isPassword)() : Returns true if the specified clear password correspond this identity's pas...
+### Public methods
 
-## Public methods
+* [hasPassword](#hasPassword)() :  Return true if this identity has a password...
+* [isPassword](#isPassword)() :  Returns true if the specified clear password correspond this identity's pa...
 
-### `hasPassword()`
-Return true if this identity has a password.
+## Details
 
-#### Return type : `bool`
+### Public methods
+
+#### `hasPassword()`
+  Return true if this identity has a password.
+
+##### Return type : `bool`
 
 <hr>
 
-### `isPassword()`
-Returns true if the specified clear password correspond this identity's password.
+#### `isPassword()`
+  Returns true if the specified clear password correspond this identity's password.  
+ If hasPassword() === false, this method MUST return true.
 
-If hasPassword() === false, this method MUST return true.
-
-#### Parameters
+##### Parameters
 
 * `string` `$clearPassword`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

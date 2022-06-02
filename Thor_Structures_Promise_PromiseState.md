@@ -3,23 +3,30 @@
 > **FQN** : `Thor\Structures\Promise\PromiseState`  
 > **Implements** : `UnitEnum`  
 
-## Cases
+## Summary
 
-* `PENDING`
-* `FULFILLED`
-* `REJECTED`
-## Public properties
+### Cases
+
+* `PENDING`  
+  
+* `FULFILLED`  
+  
+* `REJECTED`  
+  
+### Public properties
 
 * $name `:string`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
+
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 

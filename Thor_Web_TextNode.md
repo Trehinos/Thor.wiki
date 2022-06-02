@@ -4,7 +4,9 @@
 > **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getHtml](#getHtml)()
@@ -15,57 +17,59 @@
 * [setData](#setData)()
 * [getData](#getData)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$data`
 * [Node](Thor_Web_Node) `$parent = null`
 
 <hr>
 
-### `getHtml()`
-#### Return type : `string`
+#### `getHtml()`
+##### Return type : `string`
 
 <hr>
 
-### `getChildren()`
-#### Return type : `array`
+#### `getChildren()`
+##### Return type : `array`
 
 <hr>
 
-### `addChild()`
-#### Parameters
+#### `addChild()`
+##### Parameters
 
 * [Node](Thor_Web_Node) `$node`
 
 <hr>
 
-### `setAttribute()`
-#### Parameters
+#### `setAttribute()`
+##### Parameters
 
 * `string` `$name`
 * `string`|`bool`|`null` `$value`
 
 <hr>
 
-### `setName()`
-#### Parameters
+#### `setName()`
+##### Parameters
 
 * `string` `$name`
 
 <hr>
 
-### `setData()`
-#### Parameters
+#### `setData()`
+##### Parameters
 
 * `mixed` `$data`
 
 <hr>
 
-### `getData()`
-#### Return type : `string`
+#### `getData()`
+##### Return type : `string`
 
 <hr>
 

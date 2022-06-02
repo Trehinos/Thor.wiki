@@ -3,49 +3,53 @@
 > **FQN** : `Thor\Env`  
 > **Implements** : `UnitEnum`, `BackedEnum`  
 
-Defines all valid Thor environments.
+  Defines all valid Thor environments.
 
-## Cases
+## Summary
 
-* `DEV` = DEV
-Developpement env...
-* `DEBUG` = DEBUG
-Debug env...
-* `PROD` = PROD
-Production env...
-## Public properties
+### Cases
+
+* `DEV` = DEV  
+    Developpement env. Everything is logged, all errors are dumped.
+* `DEBUG` = DEBUG  
+    Debug env. Errors and debug info ares logged, all errors are dumped.
+* `PROD` = PROD  
+    Production env. Errors are logged, errors are silenced.
+### Public properties
 
 * $name `:string`
 * $value `:string`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 * [from](#from)()
 * [tryFrom](#tryFrom)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
 
-<hr>
-
-### `from()`
-#### Parameters
-
-* `string`|`int` `$value`
-
-#### Return type : `static`
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 
-### `tryFrom()`
-#### Parameters
+#### `from()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `?static`
+##### Return type : `static`
+
+<hr>
+
+#### `tryFrom()`
+##### Parameters
+
+* `string`|`int` `$value`
+
+##### Return type : `?static`
 
 <hr>
 

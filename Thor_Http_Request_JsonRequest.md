@@ -4,47 +4,51 @@
 > **Extends** : [Request](Thor_Http_Request_Request)  
 > **Implements** : [RequestInterface](Thor_Http_Request_RequestInterface), [MessageInterface](Thor_Http_MessageInterface)  
 
-A class too create Json APIs.
+  A class too create Json APIs.
 
-## Static methods
+## Summary
 
-* [encode](#encode)() : Encodes specified data to JSON...
-* [decode](#decode)() : Decodes the specified JSON string to a scalar or an array...
+### Static methods
 
-## Public methods
+* [encode](#encode)() :  Encodes specified data to JSON...
+* [decode](#decode)() :  Decodes the specified JSON string to a scalar or an array...
+
+### Public methods
 
 * [__construct](#__construct)()
-* [getData](#getData)() : Get data as a decoded JSON (it can be any scalar or array)...
+* [getData](#getData)() :  Get data as a decoded JSON (it can be any scalar or array)...
 
-## Static methods
+## Details
 
-### `encode()`
-Encodes specified data to JSON.
+### Static methods
 
-#### Parameters
+#### `encode()`
+  Encodes specified data to JSON.
+
+##### Parameters
 
 * `mixed` `$data`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `decode()`
-Decodes the specified JSON string to a scalar or an array.
+#### `decode()`
+  Decodes the specified JSON string to a scalar or an array.
 
-#### Parameters
+##### Parameters
 
 * `string` `$json`
 
-#### Return type : `array`|`string`|`int`|`float`|`bool`|`null`
+##### Return type : `array`|`string`|`int`|`float`|`bool`|`null`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * `string` `$target`
@@ -54,10 +58,10 @@ Decodes the specified JSON string to a scalar or an array.
 
 <hr>
 
-### `getData()`
-Get data as a decoded JSON (it can be any scalar or array).
+#### `getData()`
+  Get data as a decoded JSON (it can be any scalar or array).
 
-#### Return type : `array`|`string`|`int`|`float`|`bool`|`null`
+##### Return type : `array`|`string`|`int`|`float`|`bool`|`null`
 
 <hr>
 

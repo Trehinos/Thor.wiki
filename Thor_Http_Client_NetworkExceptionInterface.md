@@ -3,24 +3,25 @@
 > **FQN** : `Thor\Http\Client\NetworkExceptionInterface`  
 > **Implements** : [ClientExceptionInterface](Thor_Http_Client_ClientExceptionInterface), `Stringable`, `Throwable`  
 
-Thrown when the request cannot be completed because of network issues.
+  Thrown when the request cannot be completed because of network issues.  
+ There is no response object as this exception is thrown when no response has been received.  
+ Example: the target host name can not be resolved or the connection failed.
 
-There is no response object as this exception is thrown when no response has been received.
+## Summary
 
-Example: the target host name can not be resolved or the connection failed.
+### Public methods
 
-## Public methods
+* [getRequest](#getRequest)() :  Returns the request...
 
-* [getRequest](#getRequest)() : Returns the request...
+## Details
 
-## Public methods
+### Public methods
 
-### `getRequest()`
-Returns the request.
+#### `getRequest()`
+  Returns the request.  
+ The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
 
-The request object MAY be a different object from the one passed to ClientInterface::sendRequest()
-
-#### Return type : [RequestInterface](Thor_Http_Request_RequestInterface)
+##### Return type : [RequestInterface](Thor_Http_Request_RequestInterface)
 
 <hr>
 

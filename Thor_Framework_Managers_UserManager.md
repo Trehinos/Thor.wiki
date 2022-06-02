@@ -2,164 +2,162 @@
 
 > **FQN** : `Thor\Framework\Managers\UserManager`  
 
-User manager class.
+  User manager class.
 
-## Static methods
+## Summary
 
-* [generatePassword](#generatePassword)() : Generates a random password...
+### Static methods
+
+* [generatePassword](#generatePassword)() :  Generates a random password...
 * [getPermissions](#getPermissions)()
 * [getPermissionLabelsFunction](#getPermissionLabelsFunction)()
 * [getLanguages](#getLanguages)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
-* [createUser](#createUser)() : Creates a user with specified username and password and returns public ID...
-* [updateUser](#updateUser)() : Updates a user in the database from its public ID...
-* [setPassword](#setPassword)() : Sets the password of an existing user identified by the specified public ID...
-* [deleteOne](#deleteOne)() : Deletes a user from its public ID...
-* [getFromUsername](#getFromUsername)() : Gets a user from Database from its username...
-* [verifyUserPassword](#verifyUserPassword)() : Verify if the clear password specified corresponds the user found with the ...
-* [getFromPublicId](#getFromPublicId)() : Gets a user from Database from its public ID...
-* [getUserCrud](#getUserCrud)() : Gets the CrudHelper of this manager...
+* [createUser](#createUser)() :  Creates a user with specified username and password and returns public ID...
+* [updateUser](#updateUser)() :  Updates a user in the database from its public ID...
+* [setPassword](#setPassword)() :  Sets the password of an existing user identified by the specified public I...
+* [deleteOne](#deleteOne)() :  Deletes a user from its public ID...
+* [getFromUsername](#getFromUsername)() :  Gets a user from Database from its username...
+* [verifyUserPassword](#verifyUserPassword)() :  Verify if the clear password specified corresponds the user found with the...
+* [getFromPublicId](#getFromPublicId)() :  Gets a user from Database from its public ID...
+* [getUserCrud](#getUserCrud)() :  Gets the CrudHelper of this manager...
 
-## Static methods
+## Details
 
-### `generatePassword()`
-Generates a random password.
+### Static methods
 
-#### Parameters
+#### `generatePassword()`
+  Generates a random password.
+
+##### Parameters
 
 * `int` `$size = 16`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `getPermissions()`
-#### Return type : `array`
+#### `getPermissions()`
+##### Return type : `array`
 
 <hr>
 
-### `getPermissionLabelsFunction()`
-#### Return type : `callable`
+#### `getPermissionLabelsFunction()`
+##### Return type : `callable`
 
 <hr>
 
-### `getLanguages()`
-#### Return type : `array`
+#### `getLanguages()`
+##### Return type : `array`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * [CrudHelper](Thor_Database_PdoTable_CrudHelper) `$userCrud`
 
 <hr>
 
-### `createUser()`
-Creates a user with specified username and password and returns public ID.
+#### `createUser()`
+  Creates a user with specified username and password and returns public ID.
 
-#### Parameters
+##### Parameters
 
 * `string` `$username`
 * `string` `$clearPassword`
 * `array` `$permissions = []`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `updateUser()`
-Updates a user in the database from its public ID.
+#### `updateUser()`
+  Updates a user in the database from its public ID.  
+ Returns `false` if the query fail or the user has not been persisted yet.
 
-Returns `false` if the query fail or the user has not been persisted yet.
-
-#### Parameters
+##### Parameters
 
 * `string` `$public_id`
 * `?string` `$username = null`
 * `?array` `$permissions = null`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `setPassword()`
-Sets the password of an existing user identified by the specified public ID.
+#### `setPassword()`
+  Sets the password of an existing user identified by the specified public ID.  
+ Returns `false` if the query fail or the user has not been persisted yet.
 
-Returns `false` if the query fail or the user has not been persisted yet.
-
-#### Parameters
+##### Parameters
 
 * `string` `$public_id`
 * `string` `$password`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `deleteOne()`
-Deletes a user from its public ID.
+#### `deleteOne()`
+  Deletes a user from its public ID.  
+ Returns `false` if the query fail or the user has not been persisted yet.
 
-Returns `false` if the query fail or the user has not been persisted yet.
-
-#### Parameters
+##### Parameters
 
 * `string` `$public_id`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `getFromUsername()`
-Gets a user from Database from its username.
+#### `getFromUsername()`
+  Gets a user from Database from its username.  
+ Returns `null` if the user is not found.
 
-Returns `null` if the user is not found.
-
-#### Parameters
+##### Parameters
 
 * `string` `$username`
 
-#### Return type : [DbUser](Thor_Framework_Security_DbUser)
+##### Return type : [DbUser](Thor_Framework_Security_DbUser)
 
 <hr>
 
-### `verifyUserPassword()`
-Verify if the clear password specified corresponds the user found with the specified public ID.
+#### `verifyUserPassword()`
+  Verify if the clear password specified corresponds the user found with the specified public ID.  
+ Returns true if it corresponds, false if not and null if the user is not found.
 
-Returns true if it corresponds, false if not and null if the user is not found.
-
-#### Parameters
+##### Parameters
 
 * `string` `$public_id`
 * `string` `$clearPassword`
 
-#### Return type : `?bool`
+##### Return type : `?bool`
 
 <hr>
 
-### `getFromPublicId()`
-Gets a user from Database from its public ID.
+#### `getFromPublicId()`
+  Gets a user from Database from its public ID.  
+ Returns `null` if the user is not found.
 
-Returns `null` if the user is not found.
-
-#### Parameters
+##### Parameters
 
 * `string` `$public_id`
 
-#### Return type : [DbUser](Thor_Framework_Security_DbUser)
+##### Return type : [DbUser](Thor_Framework_Security_DbUser)
 
 <hr>
 
-### `getUserCrud()`
-Gets the CrudHelper of this manager.
+#### `getUserCrud()`
+  Gets the CrudHelper of this manager.
 
-#### Return type : [CrudHelper](Thor_Database_PdoTable_CrudHelper)
+##### Return type : [CrudHelper](Thor_Database_PdoTable_CrudHelper)
 
 <hr>
 

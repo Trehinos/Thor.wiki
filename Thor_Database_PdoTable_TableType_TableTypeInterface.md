@@ -2,40 +2,44 @@
 
 > **FQN** : `Thor\Database\PdoTable\TableType\TableTypeInterface`  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [phpType](#phpType)()
 * [sqlType](#sqlType)()
 * [toPhpValue](#toPhpValue)()
 * [toSqlValue](#toSqlValue)()
 
-## Public methods
+## Details
 
-### `phpType()`
-#### Return type : `string`
+### Public methods
 
-<hr>
-
-### `sqlType()`
-#### Return type : `string`
+#### `phpType()`
+##### Return type : `string`
 
 <hr>
 
-### `toPhpValue()`
-#### Parameters
+#### `sqlType()`
+##### Return type : `string`
+
+<hr>
+
+#### `toPhpValue()`
+##### Parameters
 
 * `mixed` `$sqlValue`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 
-### `toSqlValue()`
-#### Parameters
+#### `toSqlValue()`
+##### Parameters
 
 * `mixed` `$phpValue`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 

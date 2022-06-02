@@ -3,25 +3,25 @@
 > **FQN** : `Thor\Framework\Commands\UserCommand`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
-This Command contains user management Thor-Api commands :
-- user/create
-- user/edit
-- user/delete
-- user/list
+  This Command contains user management Thor-Api commands :   - user/create   - user/edit   - user/delete   - user/list
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
-* [createUser](#createUser)() : ...
-* [editUser](#editUser)() : ...
+* [createUser](#createUser)() :  Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD ...
+* [editUser](#editUser)() :  Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NE...
 * [guardPid](#guardPid)()
-* [deleteUser](#deleteUser)() : ...
-* [listUsers](#listUsers)() : ...
+* [deleteUser](#deleteUser)() :  Thor\Framework user/delete -pid PID ...
+* [listUsers](#listUsers)() :  Thor\Framework user/list [-search SEARCH_STRING] ...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$command`
 * `array` `$args`
@@ -29,30 +29,30 @@ This Command contains user management Thor-Api commands :
 
 <hr>
 
-### `createUser()`
-Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
+#### `createUser()`
+  Thor\Framework user/create -username USERNAME -password CLEAR_PASSWORD
 
 <hr>
 
-### `editUser()`
-Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
+#### `editUser()`
+  Thor\Framework user/create -pid PID [-username NEW_USERNAME] [-password NEW_CLEAR_PASSWORD]
 
 <hr>
 
-### `guardPid()`
-#### Parameters
+#### `guardPid()`
+##### Parameters
 
 * `?string` `$pid`
 
 <hr>
 
-### `deleteUser()`
-Thor\Framework user/delete -pid PID
+#### `deleteUser()`
+  Thor\Framework user/delete -pid PID
 
 <hr>
 
-### `listUsers()`
-Thor\Framework user/list [-search SEARCH_STRING]
+#### `listUsers()`
+  Thor\Framework user/list [-search SEARCH_STRING]
 
 <hr>
 

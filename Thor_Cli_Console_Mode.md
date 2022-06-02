@@ -3,48 +3,59 @@
 > **FQN** : `Thor\Cli\Console\Mode`  
 > **Implements** : `UnitEnum`, `BackedEnum`  
 
-## Cases
+## Summary
 
-* `RESET` = 0
-* `BRIGHT` = 1
-* `DIM` = 2
-* `UNDERSCORE` = 3
-* `BLINK` = 5
-* `REVERSE` = 7
-* `HIDDEN` = 8
-## Public properties
+### Cases
+
+* `RESET` = 0  
+  
+* `BRIGHT` = 1  
+  
+* `DIM` = 2  
+  
+* `UNDERSCORE` = 3  
+  
+* `BLINK` = 5  
+  
+* `REVERSE` = 7  
+  
+* `HIDDEN` = 8  
+  
+### Public properties
 
 * $name `:string`
 * $value `:int`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 * [from](#from)()
 * [tryFrom](#tryFrom)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
 
-<hr>
-
-### `from()`
-#### Parameters
-
-* `string`|`int` `$value`
-
-#### Return type : `static`
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 
-### `tryFrom()`
-#### Parameters
+#### `from()`
+##### Parameters
 
 * `string`|`int` `$value`
 
-#### Return type : `?static`
+##### Return type : `static`
+
+<hr>
+
+#### `tryFrom()`
+##### Parameters
+
+* `string`|`int` `$value`
+
+##### Return type : `?static`
 
 <hr>
 

@@ -2,44 +2,47 @@
 
 > **FQN** : `Thor\Cli\Command`  
 
-Base class for any Thor command.
+  Base class for any Thor command.  
+ The command MUST extends this class and be defined in ``thor/res/static/commands.yml`.
 
-The command MUST extends this class and be defined in ``thor/res/static/commands.yml`.
+## Summary
 
-## Static methods
+### Static methods
 
-* [getArgs](#getArgs)() : Get arguments of this command with values from the command line...
+* [getArgs](#getArgs)() :  Get arguments of this command with values from the command line...
 
-## Public methods
+### Public methods
 
-* [__construct](#__construct)() : Construct a new Command in a CliKernel...
-* [set](#set)() : Set an argument of this command...
-* [get](#get)() : Get an argument of this command...
-* [error](#error)() : Displays an error and stops the execution of the program...
-* [usage](#usage)() : Display this command's usage...
-* [help](#help)() : Display this command's help...
+* [__construct](#__construct)() :  Construct a new Command in a CliKernel...
+* [set](#set)() :  Set an argument of this command...
+* [get](#get)() :  Get an argument of this command...
+* [error](#error)() :  Displays an error and stops the execution of the program...
+* [usage](#usage)() :  Display this command's usage...
+* [help](#help)() :  Display this command's help...
 
-## Static methods
+## Details
 
-### `getArgs()`
-Get arguments of this command with values from the command line.
+### Static methods
 
-#### Parameters
+#### `getArgs()`
+  Get arguments of this command with values from the command line.
+
+##### Parameters
 
 * `array` `$argumentsFromCommandLine`
 * `array` `$argsSpec`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-Construct a new Command in a CliKernel.
+#### `__construct()`
+  Construct a new Command in a CliKernel.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `array` `$args`
@@ -47,58 +50,56 @@ Construct a new Command in a CliKernel.
 
 <hr>
 
-### `set()`
-Set an argument of this command.
+#### `set()`
+  Set an argument of this command.
 
-#### Parameters
+##### Parameters
 
 * `string` `$arg`
 * `string`|`bool` `$value = true`
 
 <hr>
 
-### `get()`
-Get an argument of this command.
+#### `get()`
+  Get an argument of this command.
 
-#### Parameters
+##### Parameters
 
 * `string` `$arg`
 
-#### Return type : `string`|`bool`|`null`
+##### Return type : `string`|`bool`|`null`
 
 <hr>
 
-### `error()`
-Displays an error and stops the execution of the program.
+#### `error()`
+  Displays an error and stops the execution of the program.
 
-#### Parameters
+##### Parameters
 
 * `string` `$title`
 * `string` `$message`
 * `bool` `$displayUsage = false`
 * `bool` `$displayHelp = false`
 
-#### Return type : `never`
+##### Return type : `never`
 
 <hr>
 
-### `usage()`
-Display this command's usage.
+#### `usage()`
+  Display this command's usage.  
+ Uses CliKernel->displayCommandUsage().
 
-Uses CliKernel->displayCommandUsage().
-
-#### Parameters
+##### Parameters
 
 * `?string` `$name = null`
 
 <hr>
 
-### `help()`
-Display this command's help.
+#### `help()`
+  Display this command's help.  
+ Uses CliKernel->displayCommandDescription().
 
-Uses CliKernel->displayCommandDescription().
-
-#### Parameters
+##### Parameters
 
 * `?string` `$name = null`
 

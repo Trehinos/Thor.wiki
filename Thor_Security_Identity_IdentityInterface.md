@@ -2,18 +2,22 @@
 
 > **FQN** : `Thor\Security\Identity\IdentityInterface`  
 
-This interface provides a way to identify a user.
+  This interface provides a way to identify a user.
 
-## Public methods
+## Summary
 
-* [getIdentifier](#getIdentifier)() : Gets this identity identifier (a unique string identifying this identity)...
+### Public methods
 
-## Public methods
+* [getIdentifier](#getIdentifier)() :  Gets this identity identifier (a unique string identifying this identity)...
 
-### `getIdentifier()`
-Gets this identity identifier (a unique string identifying this identity).
+## Details
 
-#### Return type : `string`
+### Public methods
+
+#### `getIdentifier()`
+  Gets this identity identifier (a unique string identifying this identity).
+
+##### Return type : `string`
 
 <hr>
 
