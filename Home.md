@@ -2,7 +2,7 @@
 
 ## Manual
 
-## [Setup documentation](setup)
+### [Setup documentation](setup)
 
 ### [Entry points, Kernel and application](entry-points-&-Kernels)
 
