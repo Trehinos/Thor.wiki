@@ -1,7 +1,7 @@
 # Thor' entry points
 
 The **Thor** main script is ```thor/application.php```. This script is responsible to load the configuration, create the
-application with a **Kernel** corresponding the entry point then execute the application with its context.
+application with a **[Kernel](Thor_KernelInterface)** corresponding the entry point then execute the application with its context.
 
 ## Entry point and Kernel
 
