@@ -4,14 +4,18 @@
 > **Extends** : [InputField](Thor_Web_Form_Field_InputField)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FieldInterface](Thor_Web_Form_Field_FieldInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$name`
 * `?string` `$pattern = null`

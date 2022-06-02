@@ -3,9 +3,11 @@
 > **FQN** : `Thor\Database\PdoTable\PdoTable\BasePdoRow`  
 > **Implements** : [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface)  
 
- Default implementor of PdoRowInterface.
+  Default implementor of PdoRowInterface.
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [getIndexes](#getIndexes)()
 * [getTableAttributes](#getTableAttributes)() :  Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes...
@@ -13,105 +15,106 @@
 * [getPrimaryKeys](#getPrimaryKeys)()
 * [getPdoTable](#getPdoTable)() :  Gets the PdoTable representing the table information of this PdoRowInterfa...
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [toPdoArray](#toPdoArray)()
 * [fromPdoArray](#fromPdoArray)() :  This method hydrates the object from the $pdoArray array...
 * [getPrimary](#getPrimary)()
 * [getFormerPrimary](#getFormerPrimary)()
-* [reset](#reset)() :  Sets the PdoRowTrait SQL table row primary key  as synced with the DB...
+* [reset](#reset)() :  Sets the PdoRowTrait SQL table row primary key  as synced with the DB ...
 * [getPrimaryString](#getPrimaryString)()
 * [setPrimary](#setPrimary)() :  Sets primary key(s)...
 
-## Static methods
+## Details
 
-### `getIndexes()`
-#### Return type : `array`
+### Static methods
+
+#### `getIndexes()`
+##### Return type : `array`
 
 <hr>
 
-### `getTableAttributes()`
- Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
+#### `getTableAttributes()`
+  Gets all Thor\Database\PdoTable\Attributes\Pdo* attributes.
 
-#### Attributes
+##### Attributes
 
 * `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `getPdoColumnsDefinitions()`
-#### Return type : `array`
+#### `getPdoColumnsDefinitions()`
+##### Return type : `array`
 
 <hr>
 
-### `getPrimaryKeys()`
-#### Return type : `array`
+#### `getPrimaryKeys()`
+##### Return type : `array`
 
 <hr>
 
-### `getPdoTable()`
- Gets the PdoTable representing the table information of this PdoRowInterface.
+#### `getPdoTable()`
+  Gets the PdoTable representing the table information of this PdoRowInterface.
 
-#### Return type : [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable)
+##### Return type : [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable)
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `array` `$primaries = []`
 
 <hr>
 
-### `toPdoArray()`
-#### Return type : `array`
+#### `toPdoArray()`
+##### Return type : `array`
 
 <hr>
 
-### `fromPdoArray()`
- This method hydrates the object from the $pdoArray array.
-  
+#### `fromPdoArray()`
+  This method hydrates the object from the $pdoArray array.  
  If $fromDb is true, this equality MUST be true :  getFormerPrimary() === getPrimary(), after this method.
 
-#### Parameters
+##### Parameters
 
 * `array` `$pdoArray`
 * `bool` `$fromDb = false`
 
 <hr>
 
-### `getPrimary()`
-#### Return type : `array`
+#### `getPrimary()`
+##### Return type : `array`
 
 <hr>
 
-### `getFormerPrimary()`
-#### Return type : `array`
+#### `getFormerPrimary()`
+##### Return type : `array`
 
 <hr>
 
-### `reset()`
- Sets the PdoRowTrait SQL table row primary key  as synced with the DB
+#### `reset()`
+  Sets the PdoRowTrait SQL table row primary key  as synced with the DB
 
 <hr>
 
-### `getPrimaryString()`
-#### Attributes
+#### `getPrimaryString()`
+##### Attributes
 
 * `#[Pure()]`
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `setPrimary()`
- Sets primary key(s).
+#### `setPrimary()`
+  Sets primary key(s).
 
-#### Parameters
+##### Parameters
 
 * `array` `$primary`
 

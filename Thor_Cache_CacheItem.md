@@ -4,21 +4,24 @@
 > **Extends** : [Item](Thor_Structures_Item)  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
 
- This class represent an element of a Thor\Cache\Cache object.
+  This class represent an element of a Thor\Cache\Cache object.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)() :  Constructs a new CacheItem...
 * [expires](#expires)() :  Returns false if this item can't expire...
 * [hasExpired](#hasExpired)() :  Returns true if the item has expired...
 
-## Public methods
+## Details
 
-### `__construct()`
- Constructs a new CacheItem.
- .
+### Public methods
 
-#### Parameters
+#### `__construct()`
+  Constructs a new CacheItem.  .
+
+##### Parameters
 
 * `string` `$key`
 * `mixed` `$value`
@@ -26,17 +29,17 @@
 
 <hr>
 
-### `expires()`
- Returns false if this item can't expire.
+#### `expires()`
+  Returns false if this item can't expire.
 
-#### Return type : `DateTimeImmutable`|`false`
+##### Return type : `DateTimeImmutable`|`false`
 
 <hr>
 
-### `hasExpired()`
- Returns true if the item has expired.
+#### `hasExpired()`
+  Returns true if the item has expired.
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

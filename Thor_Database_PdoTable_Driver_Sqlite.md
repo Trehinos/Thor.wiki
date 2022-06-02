@@ -3,7 +3,9 @@
 > **FQN** : `Thor\Database\PdoTable\Driver\Sqlite`  
 > **Implements** : [DriverInterface](Thor_Database_PdoTable_Driver_DriverInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [createTable](#createTable)()
 * [addColumn](#addColumn)()
@@ -11,52 +13,54 @@
 * [createIndexes](#createIndexes)()
 * [addIndex](#addIndex)()
 
-## Public methods
+## Details
 
-### `createTable()`
-#### Parameters
+### Public methods
+
+#### `createTable()`
+##### Parameters
 
 * `string` `$className`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `addColumn()`
-#### Parameters
+#### `addColumn()`
+##### Parameters
 
 * [PdoColumn](Thor_Database_PdoTable_PdoTable_Attributes_PdoColumn) `$column`
 * `?string` `$autoKey = null`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `primaryKeys()`
-#### Parameters
+#### `primaryKeys()`
+##### Parameters
 
 * [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable) `$table`
 * `?string` `$autoKey = null`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `createIndexes()`
-#### Parameters
+#### `createIndexes()`
+##### Parameters
 
 * `string` `$className`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `addIndex()`
-#### Parameters
+#### `addIndex()`
+##### Parameters
 
 * [PdoIndex](Thor_Database_PdoTable_PdoTable_Attributes_PdoIndex) `$index`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 

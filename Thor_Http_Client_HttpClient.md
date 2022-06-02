@@ -3,25 +3,29 @@
 > **FQN** : `Thor\Http\Client\HttpClient`  
 > **Implements** : [ClientInterface](Thor_Http_Client_ClientInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [operation](#operation)()
 * [getAuthenticationToken](#getAuthenticationToken)()
 * [sendRequest](#sendRequest)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * [CurlClient](Thor_Http_Client_CurlClient) `$curl`
 * `string` `$baseUrl`
 
 <hr>
 
-### `operation()`
-#### Parameters
+#### `operation()`
+##### Parameters
 
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * `string` `$operation`
@@ -31,21 +35,21 @@
 * `bool` `$isJson = true`
 * `bool` `$isAuthenticated = false`
 
-#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
-### `getAuthenticationToken()`
-#### Return type : `?string`
+#### `getAuthenticationToken()`
+##### Return type : `?string`
 
 <hr>
 
-### `sendRequest()`
-#### Parameters
+#### `sendRequest()`
+##### Parameters
 
 * [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 
-#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

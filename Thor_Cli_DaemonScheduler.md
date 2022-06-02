@@ -3,16 +3,17 @@
 > **FQN** : `Thor\Cli\DaemonScheduler`  
 > **Implements** : [KernelInterface](Thor_KernelInterface), [Executable](Thor_Executable)  
 
- This class is the Kernel of thor daemons.
-  
+  This class is the Kernel of thor daemons.  
  Its entry point is `thor/bin/daemon.php`.
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [create](#create)() :  Creates the DaemonScheduler with the daemons' configuration...
 * [createFromConfiguration](#createFromConfiguration)() :  Creates the DaemonScheduler with the specified configuration...
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [execute](#execute)() :  Executed by the entry point `thor/bin/daemons...
@@ -20,68 +21,69 @@
 * [getDaemons](#getDaemons)() :  Gets daemons of this DaemonScheduler...
 * [getDaemon](#getDaemon)()
 
-## Static methods
+## Details
 
-### `create()`
- Creates the DaemonScheduler with the daemons' configuration.
+### Static methods
 
-#### Return type : `static`
+#### `create()`
+  Creates the DaemonScheduler with the daemons' configuration.
+
+##### Return type : `static`
 
 <hr>
 
-### `createFromConfiguration()`
- Creates the DaemonScheduler with the specified configuration.
+#### `createFromConfiguration()`
+  Creates the DaemonScheduler with the specified configuration.
 
-#### Parameters
+##### Parameters
 
 * [Configuration](Thor_Configuration_Configuration) `$config`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `array` `$daemons`
 
 <hr>
 
-### `execute()`
- Executed by the entry point `thor/bin/daemons.php`.
-  
+#### `execute()`
+  Executed by the entry point `thor/bin/daemons.php`.  
  Usage : php thor/bin/daemons.php [daemonName]
 
 <hr>
 
-### `executeDaemon()`
- Executes the specified daemon.
+#### `executeDaemon()`
+  Executes the specified daemon.
 
-#### Parameters
+##### Parameters
 
 * [Daemon](Thor_Cli_Daemon) `$daemon`
 * `bool` `$force = false`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `getDaemons()`
- Gets daemons of this DaemonScheduler.
+#### `getDaemons()`
+  Gets daemons of this DaemonScheduler.
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `getDaemon()`
-#### Parameters
+#### `getDaemon()`
+##### Parameters
 
 * `string` `$daemonName`
 
-#### Return type : [Daemon](Thor_Cli_Daemon)
+##### Return type : [Daemon](Thor_Cli_Daemon)
 
 <hr>
 

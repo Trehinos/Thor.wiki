@@ -2,9 +2,11 @@
 
 > **FQN** : `Thor\Framework\Factories\TwigFilterFactory`  
 
- A factory to create twig Filters.
+  A factory to create twig Filters.
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [_](#_)()
 * [classname](#classname)()
@@ -14,44 +16,46 @@
 * [fromUtf8](#fromUtf8)()
 * [format](#format)()
 
-## Static methods
+## Details
 
-### `_()`
-#### Parameters
+### Static methods
+
+#### `_()`
+##### Parameters
 
 * [WebServer](Thor_Web_WebServer) `$server`
 
-#### Return type : [TwigFilter](Twig_TwigFilter)
+##### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
-### `classname()`
-#### Return type : [TwigFilter](Twig_TwigFilter)
+#### `classname()`
+##### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
-### `datetimeRelative()`
-#### Return type : [TwigFilter](Twig_TwigFilter)
+#### `datetimeRelative()`
+##### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
-### `date2date()`
-#### Return type : [TwigFilter](Twig_TwigFilter)
+#### `date2date()`
+##### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
-### `toUtf8()`
-#### Return type : [TwigFilter](Twig_TwigFilter)
+#### `toUtf8()`
+##### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
-### `fromUtf8()`
-#### Return type : [TwigFilter](Twig_TwigFilter)
+#### `fromUtf8()`
+##### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 
-### `format()`
-#### Return type : [TwigFilter](Twig_TwigFilter)
+#### `format()`
+##### Return type : [TwigFilter](Twig_TwigFilter)
 
 <hr>
 

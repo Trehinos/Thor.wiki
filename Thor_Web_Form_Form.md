@@ -4,7 +4,9 @@
 > **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FormInterface](Thor_Web_Form_FormInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getAction](#getAction)()
@@ -16,65 +18,67 @@
 * [getField](#getField)()
 * [getFields](#getFields)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$action`
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method = (...)`
 
 <hr>
 
-### `getAction()`
-#### Return type : `string`
+#### `getAction()`
+##### Return type : `string`
 
 <hr>
 
-### `getMethod()`
-#### Return type : [HttpMethod](Thor_Http_Request_HttpMethod)
+#### `getMethod()`
+##### Return type : [HttpMethod](Thor_Http_Request_HttpMethod)
 
 <hr>
 
-### `getFieldValues()`
-#### Return type : `array`
+#### `getFieldValues()`
+##### Return type : `array`
 
 <hr>
 
-### `getFieldValue()`
-#### Parameters
+#### `getFieldValue()`
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 
-### `setFieldsData()`
-#### Parameters
+#### `setFieldsData()`
+##### Parameters
 
 * `array` `$data`
 
 <hr>
 
-### `setFields()`
-#### Parameters
+#### `setFields()`
+##### Parameters
 
 * `array` `$data`
 
 <hr>
 
-### `getField()`
-#### Parameters
+#### `getField()`
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : [FieldInterface](Thor_Web_Form_Field_FieldInterface)
+##### Return type : [FieldInterface](Thor_Web_Form_Field_FieldInterface)
 
 <hr>
 
-### `getFields()`
-#### Return type : `array`
+#### `getFields()`
+##### Return type : `array`
 
 <hr>
 

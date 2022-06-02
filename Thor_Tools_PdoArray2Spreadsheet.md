@@ -2,29 +2,33 @@
 
 > **FQN** : `Thor\Tools\PdoArray2Spreadsheet`  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [toXlsx](#toXlsx)()
 * [build](#build)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * [Collection](Thor_Structures_Collection_Collection) `$pdoArray`
 * [Builder](Thor_Tools_Spreadsheet_Builder) `$builder = null`
 
 <hr>
 
-### `toXlsx()`
-#### Return type : [Spreadsheet](PhpOffice_PhpSpreadsheet_Spreadsheet)
+#### `toXlsx()`
+##### Return type : [Spreadsheet](PhpOffice_PhpSpreadsheet_Spreadsheet)
 
 <hr>
 
-### `build()`
-#### Parameters
+#### `build()`
+##### Parameters
 
 * `int` `$options = 0`
 

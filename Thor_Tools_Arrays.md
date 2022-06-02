@@ -2,35 +2,38 @@
 
 > **FQN** : `Thor\Tools\Arrays`  
 
-## Static methods
+## Summary
 
-* [turnOver](#turnOver)() :  Transform an array
- [
+### Static methods
+
+* [turnOver](#turnOver)() :  Transform an array  [ 
+
       0 => ['KEY' => 'VALUE', 'KEY2' => '', ...
 
-## Static methods
+## Details
 
-### `turnOver()`
- Transform an array
- [
-      0 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
-      1 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
-      2 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
-      3 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
-      ...
- ]
- into an array
- [
-      'KEY' => [0 => 'VALUE', 1 => '', 2 => '', 3 => ''...],
-      'KEY2' => [0 => 'VALUE', 1 => '', 2 => '', 3 => ''...],
-      ...
- ]
+### Static methods
 
-#### Parameters
+#### `turnOver()`
+  Transform an array  [
+
+       0 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
+       1 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
+       2 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
+       3 => ['KEY' => 'VALUE', 'KEY2' => '', ...],
+       ...
+  ]  into an array  [
+
+       'KEY' => [0 => 'VALUE', 1 => '', 2 => '', 3 => ''...],
+       'KEY2' => [0 => 'VALUE', 1 => '', 2 => '', 3 => ''...],
+       ...
+  ]
+
+##### Parameters
 
 * `array` `$input`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 

@@ -4,13 +4,13 @@
 > **Extends** : [Item](Thor_Structures_Item)  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface), [ContainerInterface](Thor_Structures_ContainerInterface)  
 
- This is NOT the PSR's interface of Container.
-  
- This file defines a container & composite implementation.
-  
+  This is NOT the PSR's interface of Container.  
+ This file defines a container & composite implementation.  
  A composite can contains Items and other composites (as a composite IS an item).
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getValue](#getValue)() :  Gets the container items...
@@ -21,100 +21,96 @@
 * [copyInto](#copyInto)() :  Copy the content of this Container into the specified Container...
 * [removeItem](#removeItem)() :  Removes one item in the container...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$key`
 * [Collection](Thor_Structures_Collection_Collection) `$data = (...)`
 
 <hr>
 
-### `getValue()`
- Gets the container items.
+#### `getValue()`
+  Gets the container items.
 
-#### Return type : [Collection](Thor_Structures_Collection_Collection)
+##### Return type : [Collection](Thor_Structures_Collection_Collection)
 
 <hr>
 
-### `setItem()`
- Sets one item in the container.
-  
+#### `setItem()`
+  Sets one item in the container.  
  If another item with the same name is already in the container, it is replaced by the specified item.
 
-#### Parameters
+##### Parameters
 
 * [ItemInterface](Thor_Structures_ItemInterface) `$child`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `getItem()`
- Gets one item from the container.
-  
+#### `getItem()`
+  Gets one item from the container.  
  If no item matches the specified key, this method returns null.
 
-#### Parameters
+##### Parameters
 
 * `string` `$key`
 
-#### Return type : [ItemInterface](Thor_Structures_ItemInterface)
+##### Return type : [ItemInterface](Thor_Structures_ItemInterface)
 
 <hr>
 
-### `hasItem()`
- Returns true if an item matches the specified key.
+#### `hasItem()`
+  Returns true if an item matches the specified key.
 
-#### Parameters
+##### Parameters
 
 * `string` `$key`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `eachItem()`
- Performs an operation on each item in the container.
-  
- If $keys is specified, only performs the operation on the matched items.
-  
- $operation signature : function (string $key, ContainerInterface|ItemInterface|null $value): mixed
-  
+#### `eachItem()`
+  Performs an operation on each item in the container.  
+ If $keys is specified, only performs the operation on the matched items.  
+ $operation signature : function (string $key, ContainerInterface|ItemInterface|null $value): mixed  
  This function returns the list of $operation results.
 
-#### Parameters
+##### Parameters
 
 * `callable` `$operation`
 * `?array` `$keys = null`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `copyInto()`
- Copy the content of this Container into the specified Container.
+#### `copyInto()`
+  Copy the content of this Container into the specified Container.
 
-#### Parameters
+##### Parameters
 
 * [ContainerInterface](Thor_Structures_ContainerInterface) `$container`
 * `?array` `$keys = null`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `removeItem()`
- Removes one item in the container.
-  
+#### `removeItem()`
+  Removes one item in the container.  
  Returns true if the item was successfully removed, or false otherwise.
 
-#### Parameters
+##### Parameters
 
 * `string` `$key`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

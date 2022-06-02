@@ -2,9 +2,11 @@
 
 > **FQN** : `Thor\FileSystem\Folder`  
 
- Static utilities to perform operations on folders.
+  Static utilities to perform operations on folders.
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [removeTree](#removeTree)() :  Removes all elements in the corresponding $path and returns an array of al...
 * [copyTree](#copyTree)() :  Copies the specified path to $dest...
@@ -13,12 +15,14 @@
 * [fileList](#fileList)()
 * [removeIfEmpty](#removeIfEmpty)() :  Removes a folder if it is empty...
 
-## Static methods
+## Details
 
-### `removeTree()`
- Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+### Static methods
 
-#### Parameters
+#### `removeTree()`
+  Removes all elements in the corresponding $path and returns an array of all files effectively deleted.
+
+##### Parameters
 
 * `string` `$path`
 * `string`|`false` `$mask = false`
@@ -26,24 +30,24 @@
 * `bool` `$removeFirst = true`
 * `?callable` `$removeCondition = null`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `copyTree()`
- Copies the specified path to $dest.
+#### `copyTree()`
+  Copies the specified path to $dest.
 
-#### Parameters
+##### Parameters
 
 * `string` `$path`
 * `string` `$dest`
 
 <hr>
 
-### `mapFiles()`
- Performs an operation on each file in the $path folder. Recursively.
+#### `mapFiles()`
+  Performs an operation on each file in the $path folder. Recursively.
 
-#### Parameters
+##### Parameters
 
 * `string` `$path`
 * `callable` `$mappedFunction`
@@ -51,10 +55,10 @@
 
 <hr>
 
-### `createIfNotExists()`
- Creates (a) folder(s) recursively if the path does not exist.
+#### `createIfNotExists()`
+  Creates (a) folder(s) recursively if the path does not exist.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `int` `$permissions = 511`
@@ -62,25 +66,24 @@
 
 <hr>
 
-### `fileList()`
-#### Parameters
+#### `fileList()`
+##### Parameters
 
 * `string` `$path`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `removeIfEmpty()`
- Removes a folder if it is empty.
-  
+#### `removeIfEmpty()`
+  Removes a folder if it is empty.  
  Returns true if the folder is effectively deleted.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

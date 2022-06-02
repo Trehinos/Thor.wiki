@@ -4,33 +4,37 @@
 > **Extends** : [BasePdoRow](Thor_Database_PdoTable_PdoTable_BasePdoRow)  
 > **Implements** : [PdoRowInterface](Thor_Database_PdoTable_PdoTable_PdoRowInterface), [HasPublicId](Thor_Database_PdoTable_HasPublicId)  
 
- Merges BasePdoRow and HasPublicId.
+  Merges BasePdoRow and HasPublicId.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getPublicId](#getPublicId)() :  Gets the public_id of this class...
 * [generatePublicId](#generatePublicId)() :  Generates a new GUID formatted public_id...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `?string` `$public_id = null`
 * `array` `$primaries = []`
 
 <hr>
 
-### `getPublicId()`
- Gets the public_id of this class.
+#### `getPublicId()`
+  Gets the public_id of this class.
 
-#### Return type : `?string`
+##### Return type : `?string`
 
 <hr>
 
-### `generatePublicId()`
- Generates a new GUID formatted public_id..
+#### `generatePublicId()`
+  Generates a new GUID formatted public_id..
 
 <hr>
 

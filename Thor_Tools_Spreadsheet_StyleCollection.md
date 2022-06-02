@@ -4,37 +4,41 @@
 > **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : `Traversable`, `Countable`, `Iterator`, `ArrayAccess`  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [addStyle](#addStyle)()
 * [getStyle](#getStyle)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `array` `$styles = []`
 
 <hr>
 
-### `addStyle()`
-#### Parameters
+#### `addStyle()`
+##### Parameters
 
 * `string` `$name`
 * [StyleApplier](Thor_Tools_Spreadsheet_StyleApplier) `$style`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `getStyle()`
-#### Parameters
+#### `getStyle()`
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : [Style](Thor_Tools_Spreadsheet_Style)
+##### Return type : [Style](Thor_Tools_Spreadsheet_Style)
 
 <hr>
 

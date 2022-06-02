@@ -2,9 +2,11 @@
 
 > **FQN** : `Thor\Cache\CacheInterface`  
 
- PSR-16 : SimpleCache interface
+  PSR-16 : SimpleCache interface
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [get](#get)() :  Fetches a value from the cache...
 * [set](#set)() :  Persists data in the cache, uniquely referenced by a key with an optional ...
@@ -15,99 +17,97 @@
 * [deleteMultiple](#deleteMultiple)() :  Deletes multiple cache items in a single operation...
 * [has](#has)() :  Determines whether an item is present in the cache...
 
-## Public methods
+## Details
 
-### `get()`
- Fetches a value from the cache.
+### Public methods
 
-#### Parameters
+#### `get()`
+  Fetches a value from the cache.
+
+##### Parameters
 
 * `string` `$key`
 * `mixed` `$default = null`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 
-### `set()`
- Persists data in the cache, uniquely referenced by a key with an optional expiration TTL time.
+#### `set()`
+  Persists data in the cache, uniquely referenced by a key with an optional expiration TTL time.
 
-#### Parameters
+##### Parameters
 
 * `string` `$key`
 * `mixed` `$value`
 * `DateInterval`|`int`|`null` `$ttl = null`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `delete()`
- Delete an item from the cache by its unique key.
+#### `delete()`
+  Delete an item from the cache by its unique key.
 
-#### Parameters
+##### Parameters
 
 * `string` `$key`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `clear()`
- Wipes clean the entire cache's keys.
+#### `clear()`
+  Wipes clean the entire cache's keys.
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `getMultiple()`
- Obtains multiple cache items by their unique keys.
+#### `getMultiple()`
+  Obtains multiple cache items by their unique keys.
 
-#### Parameters
+##### Parameters
 
 * `iterable` `$keys`
 * `mixed` `$default = null`
 
-#### Return type : `iterable`
+##### Return type : `iterable`
 
 <hr>
 
-### `setMultiple()`
- Persists a set of key => value pairs in the cache, with an optional TTL.
+#### `setMultiple()`
+  Persists a set of key => value pairs in the cache, with an optional TTL.
 
-#### Parameters
+##### Parameters
 
 * `iterable` `$values`
 * `DateInterval`|`int`|`null` `$ttl = null`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `deleteMultiple()`
- Deletes multiple cache items in a single operation.
+#### `deleteMultiple()`
+  Deletes multiple cache items in a single operation.
 
-#### Parameters
+##### Parameters
 
 * `iterable` `$keys`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `has()`
- Determines whether an item is present in the cache.
-  
- NOTE: It is recommended that has() is only to be used for cache warming type purposes
- and not to be used within your live applications operations for get/set, as this method
- is subject to a race condition where your has() will return true and immediately after,
- another script can remove it, making the state of your app out of date.
+#### `has()`
+  Determines whether an item is present in the cache.  
+ NOTE: It is recommended that has() is only to be used for cache warming type purposes  and not to be used within your live applications operations for get/set, as this method  is subject to a race condition where your has() will return true and immediately after,  another script can remove it, making the state of your app out of date.
 
-#### Parameters
+##### Parameters
 
 * `string` `$key`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

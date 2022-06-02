@@ -3,23 +3,30 @@
 > **FQN** : `Thor\Structures\BinaryOrder`  
 > **Implements** : `UnitEnum`  
 
-## Cases
+## Summary
 
-* `PRE`
-* `POST`
-* `IN`
-## Public properties
+### Cases
+
+* `PRE`  
+  
+* `POST`  
+  
+* `IN`  
+  
+### Public properties
 
 * $name `:string`
 
-## Static methods
+### Static methods
 
 * [cases](#cases)()
 
-## Static methods
+## Details
 
-### `cases()`
-#### Return type : `array`
+### Static methods
+
+#### `cases()`
+##### Return type : `array`
 
 <hr>
 

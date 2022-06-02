@@ -2,20 +2,24 @@
 
 > **FQN** : `Thor\Structures\DataStructures\Queue`  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [dequeue](#dequeue)()
 * [queue](#queue)()
 
-## Public methods
+## Details
 
-### `dequeue()`
-#### Return type : `mixed`
+### Public methods
+
+#### `dequeue()`
+##### Return type : `mixed`
 
 <hr>
 
-### `queue()`
-#### Parameters
+#### `queue()`
+##### Parameters
 
 * `mixed` `$value`
 

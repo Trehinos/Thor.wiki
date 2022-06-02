@@ -2,22 +2,26 @@
 
 > **FQN** : `Thor\Validation\ValidatorInterface`  
 
- Defines a way to validate data.
+  Defines a way to validate data.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [isValid](#isValid)() :  Returns true if the value is valid for this Validator...
 
-## Public methods
+## Details
 
-### `isValid()`
- Returns true if the value is valid for this Validator.
+### Public methods
 
-#### Parameters
+#### `isValid()`
+  Returns true if the value is valid for this Validator.
+
+##### Parameters
 
 * `mixed` `$value`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

@@ -4,7 +4,9 @@
 > **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : `ArrayAccess`, `Iterator`, `Countable`, `Traversable`, [ListInterface](Thor_Structures_DataStructures_ListInterface), [Stack](Thor_Structures_DataStructures_Stack), [Iterator](Thor_Structures_DataStructures_Iterator), [Queue](Thor_Structures_DataStructures_Queue)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [last](#last)()
 * [first](#first)()
@@ -14,43 +16,45 @@
 * [queue](#queue)()
 * [previous](#previous)()
 
-## Public methods
+## Details
 
-### `last()`
-#### Return type : `mixed`
+### Public methods
 
-<hr>
-
-### `first()`
-#### Return type : `mixed`
+#### `last()`
+##### Return type : `mixed`
 
 <hr>
 
-### `dequeue()`
-#### Return type : `mixed`
+#### `first()`
+##### Return type : `mixed`
 
 <hr>
 
-### `second()`
-#### Return type : `mixed`
+#### `dequeue()`
+##### Return type : `mixed`
 
 <hr>
 
-### `penultimate()`
-#### Return type : `mixed`
+#### `second()`
+##### Return type : `mixed`
 
 <hr>
 
-### `queue()`
-#### Parameters
+#### `penultimate()`
+##### Return type : `mixed`
+
+<hr>
+
+#### `queue()`
+##### Parameters
 
 * `mixed` `$value`
 * `string`|`int`|`null` `$key = null`
 
 <hr>
 
-### `previous()`
-#### Return type : `mixed`
+#### `previous()`
+##### Return type : `mixed`
 
 <hr>
 

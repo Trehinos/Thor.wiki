@@ -2,9 +2,11 @@
 
 > **FQN** : `Thor\FileSystem\FileSystem`  
 
- Static utilities to control filesystem.
+  Static utilities to control filesystem.
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [isDir](#isDir)()
 * [deleteIfExists](#deleteIfExists)() :  Deletes a file if it exists...
@@ -21,71 +23,73 @@
 * [permissions](#permissions)() :  Gets the file's permissions...
 * [permissionsString](#permissionsString)() :  Returns a permissions string like in a `ls -la` command...
 
-## Static methods
+## Details
 
-### `isDir()`
-#### Parameters
+### Static methods
 
-* `string` `$name`
-
-#### Return type : `bool`
-
-<hr>
-
-### `deleteIfExists()`
- Deletes a file if it exists. Do nothing otherwise.
-
-#### Parameters
+#### `isDir()`
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `readable()`
-#### Parameters
+#### `deleteIfExists()`
+  Deletes a file if it exists. Do nothing otherwise.
+
+##### Parameters
+
+* `string` `$name`
+
+##### Return type : `bool`
+
+<hr>
+
+#### `readable()`
+##### Parameters
 
 * `string` `$filename`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `writable()`
-#### Parameters
+#### `writable()`
+##### Parameters
 
 * `string` `$filename`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `exists()`
- Returns if a file exists.
+#### `exists()`
+  Returns if a file exists.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `appendIfExists()`
- Appends in a file if it exists. Do nothing otherwise (no error thrown).
+#### `appendIfExists()`
+  Appends in a file if it exists. Do nothing otherwise (no error thrown).
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `string` `$data`
 
 <hr>
 
-### `write()`
- Writes in a file.
+#### `write()`
+  Writes in a file.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `string` `$data`
@@ -93,89 +97,87 @@
 
 <hr>
 
-### `chown()`
- Sets owner (and group) of a file.
+#### `chown()`
+  Sets owner (and group) of a file.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `string` `$user`
 * `?string` `$group = null`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `chmod()`
- Sets a file's permissions.
+#### `chmod()`
+  Sets a file's permissions.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `int` `$permissions`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `read()`
- Reads from a file.
- Returns null if the file doesn't exist.
+#### `read()`
+  Reads from a file.  Returns null if the file doesn't exist.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `?string`
+##### Return type : `?string`
 
 <hr>
 
-### `hasPermission()`
- Returns true if the file as the exact specified permissions.
+#### `hasPermission()`
+  Returns true if the file as the exact specified permissions.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 * `int` `$permission`
 
-#### Attributes
+##### Attributes
 
 * `#[Pure()]`
-#### Return type : `?bool`
+##### Return type : `?bool`
 
 <hr>
 
-### `getExtension()`
- Returns the last part of a (*.{ext}) string.
- Returns null if no '.' is found.
+#### `getExtension()`
+  Returns the last part of a (*.{ext}) string.  Returns null if no '.' is found.
 
-#### Parameters
+##### Parameters
 
 * `string` `$filename`
 
-#### Return type : `?string`
+##### Return type : `?string`
 
 <hr>
 
-### `permissions()`
- Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
+#### `permissions()`
+  Gets the file's permissions. If the file is not found, returns null. Returns false if an error occurs.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `int`|`false`|`null`
+##### Return type : `int`|`false`|`null`
 
 <hr>
 
-### `permissionsString()`
- Returns a permissions string like in a `ls -la` command.
+#### `permissionsString()`
+  Returns a permissions string like in a `ls -la` command.
 
-#### Parameters
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `?string`
+##### Return type : `?string`
 
 <hr>
 

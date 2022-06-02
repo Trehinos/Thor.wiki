@@ -2,26 +2,30 @@
 
 > **FQN** : `Thor\Structures\ItemInterface`  
 
- Interface for a Container Item.
+  Interface for a Container Item.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [getKey](#getKey)() :  Gets the key of the Item...
 * [getValue](#getValue)() :  Gets the item's value...
 
-## Public methods
+## Details
 
-### `getKey()`
- Gets the key of the Item.
+### Public methods
 
-#### Return type : `string`
+#### `getKey()`
+  Gets the key of the Item.
+
+##### Return type : `string`
 
 <hr>
 
-### `getValue()`
- Gets the item's value.
+#### `getValue()`
+  Gets the item's value.
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 

@@ -4,30 +4,34 @@
 > **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : `Countable`, `Serializable`, `ArrayAccess`, `Traversable`, `IteratorAggregate`  
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [get](#get)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 
-## Static methods
+## Details
 
-### `get()`
-#### Parameters
+### Static methods
+
+#### `get()`
+##### Parameters
 
 * `mixed` `$args = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `string` `$lang`
 

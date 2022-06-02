@@ -4,69 +4,71 @@
 > **Extends** : [Collection](Thor_Structures_Collection_Collection)  
 > **Implements** : `Traversable`, `Countable`, `Iterator`, `ArrayAccess`  
 
- Holds a collection of PdoHandlers.
+  Holds a collection of PdoHandlers.
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [createFromConfiguration](#createFromConfiguration)() :  Creates the PdoCollection from a configuration array...
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [add](#add)() :  Adds a new PdoHandler in the collection...
 * [get](#get)() :  Gets a PdoHandler from its name...
 * [all](#all)() :  Gets all PdoHandlers in this collection...
 
-## Static methods
+## Details
 
-### `createFromConfiguration()`
- Creates the PdoCollection from a configuration array.
+### Static methods
 
-#### Parameters
+#### `createFromConfiguration()`
+  Creates the PdoCollection from a configuration array.
+
+##### Parameters
 
 * [DatabasesConfiguration](Thor_Framework_Configurations_DatabasesConfiguration) `$db_config`
 
-#### Return type : `self`
+##### Return type : `self`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
+#### `__construct()`
 <hr>
 
-### `add()`
- Adds a new PdoHandler in the collection.
-  
+#### `add()`
+  Adds a new PdoHandler in the collection.  
  Fluent method.
 
-#### Parameters
+##### Parameters
 
 * `string` `$connectionName`
 * [PdoHandler](Thor_Database_PdoExtension_PdoHandler) `$handler`
 
-#### Return type : `self`
+##### Return type : `self`
 
 <hr>
 
-### `get()`
- Gets a PdoHandler from its name.
-  
+#### `get()`
+  Gets a PdoHandler from its name.  
  If the PdoHandler is not found in the collection, this method returns null.
 
-#### Parameters
+##### Parameters
 
 * `string` `$connectionName = "default"`
 
-#### Return type : [PdoHandler](Thor_Database_PdoExtension_PdoHandler)
+##### Return type : [PdoHandler](Thor_Database_PdoExtension_PdoHandler)
 
 <hr>
 
-### `all()`
- Gets all PdoHandlers in this collection.
+#### `all()`
+  Gets all PdoHandlers in this collection.
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 

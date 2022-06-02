@@ -2,30 +2,34 @@
 
 > **FQN** : `Thor\Web\Assets\AssetInterface`  
 
-## Public methods
+## Summary
 
-* [getContent](#getContent)() :  Gets the file content...
-* [getFilename](#getFilename)() :  Gets the file name...
+### Public methods
+
+* [getContent](#getContent)() :  Gets the file content ...
+* [getFilename](#getFilename)() :  Gets the file name ...
 * [getType](#getType)()
 
-## Public methods
+## Details
 
-### `getContent()`
- Gets the file content
+### Public methods
 
-#### Return type : `string`
+#### `getContent()`
+  Gets the file content
 
-<hr>
-
-### `getFilename()`
- Gets the file name
-
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `getType()`
-#### Return type : [AssetType](Thor_Web_Assets_AssetType)
+#### `getFilename()`
+  Gets the file name
+
+##### Return type : `string`
+
+<hr>
+
+#### `getType()`
+##### Return type : [AssetType](Thor_Web_Assets_AssetType)
 
 <hr>
 

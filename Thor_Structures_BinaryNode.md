@@ -2,16 +2,18 @@
 
 > **FQN** : `Thor\Structures\BinaryNode`  
 
-## Public properties
+## Summary
+
+### Public properties
 
 * $value `:mixed`
 
-## Static methods
+### Static methods
 
 * [depthArray](#depthArray)()
 * [breadthArray](#breadthArray)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [left](#left)()
@@ -24,96 +26,98 @@
 * [has](#has)()
 * [each](#each)()
 
-## Static methods
+## Details
 
-### `depthArray()`
-#### Parameters
+### Static methods
+
+#### `depthArray()`
+##### Parameters
 
 * [BinaryNode](Thor_Structures_BinaryNode) `$tree`
 * [BinaryOrder](Thor_Structures_BinaryOrder) `$order = (...)`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `breadthArray()`
-#### Parameters
+#### `breadthArray()`
+##### Parameters
 
 * [BinaryNode](Thor_Structures_BinaryNode) `$tree`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `mixed` `$value`
 
 <hr>
 
-### `left()`
-#### Parameters
+#### `left()`
+##### Parameters
 
 * `mixed` `$left = null`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `right()`
-#### Parameters
+#### `right()`
+##### Parameters
 
 * `mixed` `$right = null`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
-### `leftNode()`
-#### Return type : `?static`
+#### `leftNode()`
+##### Return type : `?static`
 
 <hr>
 
-### `rightNode()`
-#### Return type : `?static`
+#### `rightNode()`
+##### Return type : `?static`
 
 <hr>
 
-### `hasLeft()`
-#### Return type : `bool`
+#### `hasLeft()`
+##### Return type : `bool`
 
 <hr>
 
-### `hasRight()`
-#### Return type : `bool`
+#### `hasRight()`
+##### Return type : `bool`
 
 <hr>
 
-### `isLeaf()`
-#### Return type : `bool`
+#### `isLeaf()`
+##### Return type : `bool`
 
 <hr>
 
-### `has()`
-#### Parameters
+#### `has()`
+##### Parameters
 
 * `mixed` `$value`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `each()`
-#### Parameters
+#### `each()`
+##### Parameters
 
 * `callable` `$callback`
 * [BinaryOrder](Thor_Structures_BinaryOrder) `$order = (...)`
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 

@@ -4,14 +4,18 @@
 > **Extends** : [AbstractField](Thor_Web_Form_Field_AbstractField)  
 > **Implements** : [FieldInterface](Thor_Web_Form_Field_FieldInterface), [NodeInterface](Thor_Web_NodeInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$name`
 * `bool` `$multiple`

@@ -4,42 +4,46 @@
 > **Extends** : `ArrayObject`  
 > **Implements** : `Countable`, `Serializable`, `ArrayAccess`, `Traversable`, `IteratorAggregate`  
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [get](#get)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)()
 * [merge](#merge)()
 
-## Static methods
+## Details
 
-### `get()`
-#### Parameters
+### Static methods
+
+#### `get()`
+##### Parameters
 
 * `mixed` `$args = ""`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
-#### Parameters
+#### `__construct()`
+##### Parameters
 
 * `array` `$configArray = []`
 
 <hr>
 
-### `merge()`
-#### Parameters
+#### `merge()`
+##### Parameters
 
 * [Configuration](Thor_Configuration_Configuration) `$configuration`
 
-#### Return type : `static`
+##### Return type : `static`
 
 <hr>
 

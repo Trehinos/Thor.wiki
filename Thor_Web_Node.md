@@ -3,7 +3,9 @@
 > **FQN** : `Thor\Web\Node`  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getParent](#getParent)()
@@ -18,79 +20,81 @@
 * [getHtml](#getHtml)()
 * [setData](#setData)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$name`
 * [Node](Thor_Web_Node) `$parent = null`
 
 <hr>
 
-### `getParent()`
-#### Return type : [Node](Thor_Web_Node)
+#### `getParent()`
+##### Return type : [Node](Thor_Web_Node)
 
 <hr>
 
-### `setAttribute()`
-#### Parameters
+#### `setAttribute()`
+##### Parameters
 
 * `string` `$name`
 * `string`|`bool`|`null` `$value`
 
 <hr>
 
-### `getAttributes()`
-#### Return type : `array`
+#### `getAttributes()`
+##### Return type : `array`
 
 <hr>
 
-### `getAttribute()`
-#### Parameters
+#### `getAttribute()`
+##### Parameters
 
 * `string` `$name`
 
-#### Return type : `?string`
+##### Return type : `?string`
 
 <hr>
 
-### `addChild()`
-#### Parameters
+#### `addChild()`
+##### Parameters
 
 * [Node](Thor_Web_Node) `$node`
 
 <hr>
 
-### `getName()`
-#### Return type : `string`
+#### `getName()`
+##### Return type : `string`
 
 <hr>
 
-### `setName()`
-#### Parameters
+#### `setName()`
+##### Parameters
 
 * `string` `$name`
 
 <hr>
 
-### `getData()`
-#### Return type : `string`
+#### `getData()`
+##### Return type : `string`
 
 <hr>
 
-### `getChildren()`
-#### Return type : `array`
+#### `getChildren()`
+##### Return type : `array`
 
 <hr>
 
-### `getHtml()`
-#### Return type : `string`
+#### `getHtml()`
+##### Return type : `string`
 
 <hr>
 
-### `setData()`
-#### Parameters
+#### `setData()`
+##### Parameters
 
 * `mixed` `$data`
 

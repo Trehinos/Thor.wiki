@@ -3,35 +3,39 @@
 > **FQN** : `Thor\Structures\Item`  
 > **Implements** : [ItemInterface](Thor_Structures_ItemInterface)  
 
- Container's item default implementation.
+  Container's item default implementation.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getKey](#getKey)() :  Gets the key of the Item...
 * [getValue](#getValue)() :  Gets the item's value...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$key`
 * `mixed` `$value`
 
 <hr>
 
-### `getKey()`
- Gets the key of the Item.
+#### `getKey()`
+  Gets the key of the Item.
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `getValue()`
- Gets the item's value.
+#### `getValue()`
+  Gets the item's value.
 
-#### Return type : `mixed`
+##### Return type : `mixed`
 
 <hr>
 

@@ -3,9 +3,11 @@
 > **FQN** : `Thor\Security\Authentication\SessionAuthenticator`  
 > **Implements** : [AuthenticatorInterface](Thor_Security_Authentication_AuthenticatorInterface)  
 
- Authenticator interface of Thor security contexts.
+  Authenticator interface of Thor security contexts.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [authenticate](#authenticate)() :  Authenticate an identity...
@@ -13,43 +15,43 @@
 * [isAuthenticated](#isAuthenticated)() :  Returns true if an identity is currently authenticated...
 * [current](#current)() :  Returns the identifier of the current authenticated identity...
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$key = "identity"`
 
 <hr>
 
-### `authenticate()`
- Authenticate an identity.
-  
- After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`
- and `$this->isAuthenticated()` MUST return true.
+#### `authenticate()`
+  Authenticate an identity.  
+ After the execution of this method, `$this->current()` MUST return `$identity->getIdentifier()`  and `$this->isAuthenticated()` MUST return true.
 
-#### Parameters
+##### Parameters
 
 * [IdentityInterface](Thor_Security_Identity_IdentityInterface) `$identity`
 
 <hr>
 
-### `quash()`
- De-authenticate the current authenticated identity.
+#### `quash()`
+  De-authenticate the current authenticated identity.
 
 <hr>
 
-### `isAuthenticated()`
- Returns true if an identity is currently authenticated.
+#### `isAuthenticated()`
+  Returns true if an identity is currently authenticated.
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `current()`
- Returns the identifier of the current authenticated identity.
+#### `current()`
+  Returns the identifier of the current authenticated identity.
 
-#### Return type : `?string`
+##### Return type : `?string`
 
 <hr>
 

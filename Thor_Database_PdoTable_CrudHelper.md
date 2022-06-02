@@ -3,13 +3,15 @@
 > **FQN** : `Thor\Database\PdoTable\CrudHelper`  
 > **Implements** : [CrudInterface](Thor_Database_PdoTable_CrudInterface)  
 
- Class CrudHelper : SQL CRUD operation requester for PdoRows.
+  Class CrudHelper : SQL CRUD operation requester for PdoRows.
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [instantiateFromRow](#instantiateFromRow)()
 
-## Public methods
+### Public methods
 
 * [__construct](#__construct)() :  CrudHelper constructor...
 * [listAll](#listAll)() :  List all rows of the entity managed by this Crud...
@@ -23,147 +25,143 @@
 * [updateOne](#updateOne)() :  Updates all column of the corresponding row in DB...
 * [deleteOne](#deleteOne)() :  Delete the corresponding row in DB...
 
-## Static methods
+## Details
 
-### `instantiateFromRow()`
-#### Parameters
+### Static methods
+
+#### `instantiateFromRow()`
+##### Parameters
 
 * `string` `$className`
 * `array` `$row`
 * `bool` `$fromDb = false`
 * `mixed` `$constructorArguments = ""`
 
-#### Return type : `object`
+##### Return type : `object`
 
 <hr>
 
 
-## Public methods
+### Public methods
 
-### `__construct()`
- CrudHelper constructor.
- Creates a new CRUD requester to manage PdoRows
+#### `__construct()`
+  CrudHelper constructor.  Creates a new CRUD requester to manage PdoRows
 
-#### Parameters
+##### Parameters
 
 * `string` `$className`
 * [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
 
 <hr>
 
-### `listAll()`
- List all rows of the entity managed by this Crud.
+#### `listAll()`
+  List all rows of the entity managed by this Crud.
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `table()`
- Gets the table name.
+#### `table()`
+  Gets the table name.
 
-#### Attributes
+##### Attributes
 
 * `#[Pure()]`
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `createOne()`
- Create one row in DB.
+#### `createOne()`
+  Create one row in DB.
 
-#### Parameters
+##### Parameters
 
 * `object` `$row`
 
-#### Return type : `string`
+##### Return type : `string`
 
 <hr>
 
-### `createMultiple()`
- Creates multiple rows in DB.
+#### `createMultiple()`
+  Creates multiple rows in DB.
 
-#### Parameters
+##### Parameters
 
 * `array` `$rows`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `readOne()`
- Gets one row from its primary keys.
-  
+#### `readOne()`
+  Gets one row from its primary keys.  
  Returns `null` if the row has not been found.
 
-#### Parameters
+##### Parameters
 
 * `array` `$primaries`
 
-#### Return type : `?object`
+##### Return type : `?object`
 
 <hr>
 
-### `read()`
- Gets one/some/all column(s) of one row.
-  
+#### `read()`
+  Gets one/some/all column(s) of one row.  
  Returns `null` if the row has not been found.
 
-#### Parameters
+##### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 * `array`|`string`|`null` `$columns = null`
 
-#### Return type : `?array`
+##### Return type : `?array`
 
 <hr>
 
-### `readOneBy()`
- Gets one row from the specified criteria.
-  
+#### `readOneBy()`
+  Gets one row from the specified criteria.  
  Returns `null` if the row has not been found.
 
-#### Parameters
+##### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
-#### Return type : `?object`
+##### Return type : `?object`
 
 <hr>
 
-### `readMultipleBy()`
- Gets multiple rows from the specified criteria.
+#### `readMultipleBy()`
+  Gets multiple rows from the specified criteria.
 
-#### Parameters
+##### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `updateOne()`
- Updates all column of the corresponding row in DB.
-  
+#### `updateOne()`
+  Updates all column of the corresponding row in DB.  
  Returns true if the statement has correctly been executed.
 
-#### Parameters
+##### Parameters
 
 * `object` `$row`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 
-### `deleteOne()`
- Delete the corresponding row in DB.
-  
+#### `deleteOne()`
+  Delete the corresponding row in DB.  
  Returns true if the statement has correctly been executed.
 
-#### Parameters
+##### Parameters
 
 * `object` `$row`
 
-#### Return type : `bool`
+##### Return type : `bool`
 
 <hr>
 

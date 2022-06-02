@@ -3,29 +3,33 @@
 > **FQN** : `Thor\Framework\Security\DatabaseUserProvider`  
 > **Implements** : [ProviderInterface](Thor_Security_Identity_ProviderInterface)  
 
- This class provides a way to retrieve a DbUser from DB.
+  This class provides a way to retrieve a DbUser from DB.
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getIdentity](#getIdentity)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * [CrudHelper](Thor_Database_PdoTable_CrudHelper) `$userCrud`
 * `string` `$usernameField`
 
 <hr>
 
-### `getIdentity()`
-#### Parameters
+#### `getIdentity()`
+##### Parameters
 
 * `string` `$identifier`
 
-#### Return type : [DbUser](Thor_Framework_Security_DbUser)
+##### Return type : [DbUser](Thor_Framework_Security_DbUser)
 
 <hr>
 

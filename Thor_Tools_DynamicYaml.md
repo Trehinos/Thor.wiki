@@ -2,33 +2,37 @@
 
 > **FQN** : `Thor\Tools\DynamicYaml`  
 
-## Static methods
+## Summary
+
+### Static methods
 
 * [withAutoContext](#withAutoContext)()
 * [fromFile](#fromFile)()
 
-## Static methods
+## Details
 
-### `withAutoContext()`
-#### Parameters
+### Static methods
+
+#### `withAutoContext()`
+##### Parameters
 
 * `string` `$filename`
 * `?string` `$key = null`
 * `?callable` `$selector = null`
 * [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$format = (...)`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 
-### `fromFile()`
-#### Parameters
+#### `fromFile()`
+##### Parameters
 
 * `string` `$filename`
 * `callable`|`array` `$context = []`
 * [PlaceholderFormat](Thor_Tools_PlaceholderFormat) `$format = (...)`
 
-#### Return type : `array`
+##### Return type : `array`
 
 <hr>
 

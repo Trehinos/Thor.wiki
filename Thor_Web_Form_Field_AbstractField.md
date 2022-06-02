@@ -4,17 +4,21 @@
 > **Extends** : [Node](Thor_Web_Node)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [FieldInterface](Thor_Web_Form_Field_FieldInterface)  
 
-## Public methods
+## Summary
+
+### Public methods
 
 * [__construct](#__construct)()
 * [getName](#getName)()
 * [getValue](#getValue)()
 * [setValue](#setValue)()
 
-## Public methods
+## Details
 
-### `__construct()`
-#### Parameters
+### Public methods
+
+#### `__construct()`
+##### Parameters
 
 * `string` `$type`
 * `string` `$name`
@@ -25,18 +29,18 @@
 
 <hr>
 
-### `getName()`
-#### Return type : `string`
+#### `getName()`
+##### Return type : `string`
 
 <hr>
 
-### `getValue()`
-#### Return type : `?string`
+#### `getValue()`
+##### Return type : `?string`
 
 <hr>
 
-### `setValue()`
-#### Parameters
+#### `setValue()`
+##### Parameters
 
 * `mixed` `$value`
 
