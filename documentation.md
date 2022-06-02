@@ -1,4 +1,4 @@
-# Thor\'s classes documentation
+# Thor\'s classes reference
 
 ## Summary
 
