@@ -2,21 +2,21 @@
 
 ## Manual
 
-### [Setup documentation](setup)
+### ⬇️ [Setup documentation](setup)
 
-### [Entry points, Kernel and application](entry-points-&-Kernels)
+### ▶️ [Entry points, Kernel and application](entry-points-&-Kernels)
 
-### [Resources](resources)
+### 📂 [Resources](resources)
 
-### [Database](Database)
+### 💽 [Database](Database)
 
 * [Database configuration](Database#database-configuration)
 * [PdoExtension](Database#pdoextension-public-api)
 * [PdoTable](Database#pdotable-public-api)
 
-### [Http module](http) and [routing](routing)
+### 🌐 [Http module](http) and [routing](routing)
 
-### [Cli module](cli)
+### 🖥️ [Cli module](cli)
 
 * [Console utility class](cli#console-class-final)
 * [Create a daemon](cli#example--create-a-daemon-and-cron-daemonscheduler)
