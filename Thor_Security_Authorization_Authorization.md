@@ -5,30 +5,26 @@
 ## Attributes
 
 * `#[Attribute(4)]`
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [isAuthorized](#isAuthorized)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$permissions = ""`
 
 <hr>
 
-#### `isAuthorized()`
-##### Parameters
+### `isAuthorized()`
+#### Parameters
 
 * [HasPermissions](Thor_Security_Authorization_HasPermissions) `$hasPermissions`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 

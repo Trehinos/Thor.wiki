@@ -2,20 +2,16 @@
 
 > **FQN** : `Thor\Framework\Factories\ServerRequestFactory`  
 
-  A factory to create a ServerRequest from globals.
+ A factory to create a ServerRequest from globals.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [createFromGlobals](#createFromGlobals)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `createFromGlobals()`
-##### Return type : [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)
+### `createFromGlobals()`
+#### Return type : [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface)
 
 <hr>
 

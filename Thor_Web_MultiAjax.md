@@ -3,42 +3,38 @@
 > **FQN** : `Thor\Web\MultiAjax`  
 > **Extends** : [WebController](Thor_Web_WebController)  
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $method `:Thor\Http\Request\HttpMethod`
 * $uri `:Thor\Http\UriInterface`
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 
-### Protected methods
+## Protected methods
 
 * [ajaxResponse](#ajaxResponse)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [WebServer](Thor_Web_WebServer) `$webServer`
 
 <hr>
 
 
-### Protected methods
+## Protected methods
 
-#### `ajaxResponse()`
-##### Parameters
+### `ajaxResponse()`
+#### Parameters
 
 * `array` `$data = []`
 * [HttpStatus](Thor_Http_Response_HttpStatus) `$status = (...)`
 
-##### Return type : [Response](Thor_Http_Response_Response)
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 

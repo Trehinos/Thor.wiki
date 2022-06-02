@@ -2,20 +2,16 @@
 
 > **FQN** : `Thor\Database\PdoTable\HasPublicId`  
 
-  Adds a "public_id" column to a PdoRowInterface.
+ Adds a "public_id" column to a PdoRowInterface.
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [getPublicId](#getPublicId)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `getPublicId()`
-##### Return type : `?string`
+### `getPublicId()`
+#### Return type : `?string`
 
 <hr>
 

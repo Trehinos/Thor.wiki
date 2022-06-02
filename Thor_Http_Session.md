@@ -2,11 +2,9 @@
 
 > **FQN** : `Thor\Http\Session`  
 
-  Common operations on session with an autostart.
+ Common operations on session with an autostart.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [abort](#abort)() :  Rollbacks changes and terminate the session...
 * [rollback](#rollback)() :  Rollbacks changes without terminate the session...
@@ -15,76 +13,77 @@
 * [clear](#clear)() :  Clears the current session...
 * [commit](#commit)() :  Writes changes in SESSION and terminate the session...
 * [remove](#remove)() :  Removes and unsets one element in session...
-* [write](#write)() :  Sets an element in session ...
+* [write](#write)() :  Sets an element in session...
 * [read](#read)() :  Reads an element from session...
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `abort()`
-  Rollbacks changes and terminate the session.
+### `abort()`
+ Rollbacks changes and terminate the session.
 
 <hr>
 
-#### `rollback()`
-  Rollbacks changes without terminate the session.
+### `rollback()`
+ Rollbacks changes without terminate the session.
 
 <hr>
 
-#### `start()`
-  Starts a session if not started. If $regenerateId is true, it creates a new session ID.
+### `start()`
+ Starts a session if not started. If $regenerateId is true, it creates a new session ID.
 
-##### Parameters
+#### Parameters
 
 * `bool` `$regenerateId = false`
 
 <hr>
 
-#### `delete()`
-  Deletes all data in session, commit, and delete the session cookie.  Then start a session with a new ID.
+### `delete()`
+ Deletes all data in session, commit, and delete the session cookie.
+ Then start a session with a new ID.
 
 <hr>
 
-#### `clear()`
-  Clears the current session.  Does not invalidate the cookie, so a start() may retrieve the original data.
+### `clear()`
+ Clears the current session.
+ Does not invalidate the cookie, so a start() may retrieve the original data.
 
 <hr>
 
-#### `commit()`
-  Writes changes in SESSION and terminate the session.
+### `commit()`
+ Writes changes in SESSION and terminate the session.
 
 <hr>
 
-#### `remove()`
-  Removes and unsets one element in session.
+### `remove()`
+ Removes and unsets one element in session.
 
-##### Parameters
+#### Parameters
 
 * `string` `$name`
 
 <hr>
 
-#### `write()`
-  Sets an element in session
+### `write()`
+ Sets an element in session
 
-##### Parameters
+#### Parameters
 
 * `string` `$name`
 * `mixed` `$value`
 
 <hr>
 
-#### `read()`
-  Reads an element from session.  
+### `read()`
+ Reads an element from session.
+  
  Returns $default if the element is not found.
 
-##### Parameters
+#### Parameters
 
 * `string` `$name`
 * `mixed` `$default = null`
 
-##### Return type : `mixed`
+#### Return type : `mixed`
 
 <hr>
 

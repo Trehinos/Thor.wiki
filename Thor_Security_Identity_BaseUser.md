@@ -3,11 +3,9 @@
 > **FQN** : `Thor\Security\Identity\BaseUser`  
 > **Implements** : [IdentityInterface](Thor_Security_Identity_IdentityInterface), [HasPassword](Thor_Security_Identity_HasPassword), [HasPermissions](Thor_Security_Authorization_HasPermissions), [HasParameters](Thor_Security_Identity_HasParameters)  
 
-  This implementation of identity provide a simple User with username as identity and a hashed password.
+ This implementation of identity provide a simple User with username as identity and a hashed password.
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [getIdentifier](#getIdentifier)() :  Gets this identity identifier (a unique string identifying this identity)...
@@ -23,12 +21,10 @@
 * [getParameter](#getParameter)()
 * [getParameters](#getParameters)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$username`
 * `string` `$clearPassword`
@@ -37,90 +33,90 @@
 
 <hr>
 
-#### `getIdentifier()`
-  Gets this identity identifier (a unique string identifying this identity).
+### `getIdentifier()`
+ Gets this identity identifier (a unique string identifying this identity).
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `setUsername()`
-##### Parameters
+### `setUsername()`
+#### Parameters
 
 * `string` `$username`
 
 <hr>
 
-#### `isPassword()`
-  Returns true if the specified clear password correspond this user's password.
+### `isPassword()`
+ Returns true if the specified clear password correspond this user's password.
 
-##### Parameters
+#### Parameters
 
 * `string` `$clearPassword`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
-#### `hasPassword()`
-##### Return type : `bool`
+### `hasPassword()`
+#### Return type : `bool`
 
 <hr>
 
-#### `hasPermission()`
-##### Parameters
+### `hasPermission()`
+#### Parameters
 
 * `string` `$permission`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
-#### `addPermission()`
-##### Parameters
-
-* `string` `$permission`
-
-<hr>
-
-#### `removePermission()`
-##### Parameters
+### `addPermission()`
+#### Parameters
 
 * `string` `$permission`
 
 <hr>
 
-#### `getPermissions()`
-##### Return type : `array`
+### `removePermission()`
+#### Parameters
+
+* `string` `$permission`
 
 <hr>
 
-#### `setPermissions()`
-##### Parameters
+### `getPermissions()`
+#### Return type : `array`
+
+<hr>
+
+### `setPermissions()`
+#### Parameters
 
 * `array` `$permissions`
 
 <hr>
 
-#### `setParameter()`
-##### Parameters
+### `setParameter()`
+#### Parameters
 
 * `string` `$key`
 * `mixed` `$value`
 
 <hr>
 
-#### `getParameter()`
-##### Parameters
+### `getParameter()`
+#### Parameters
 
 * `string` `$key`
 
-##### Return type : `mixed`
+#### Return type : `mixed`
 
 <hr>
 
-#### `getParameters()`
-##### Return type : `array`
+### `getParameters()`
+#### Return type : `array`
 
 <hr>
 

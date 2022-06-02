@@ -2,68 +2,64 @@
 
 > **FQN** : `Thor\Security\PasswordHasher`  
 
-  A utility class to generate and test hashed passwords.
+ A utility class to generate and test hashed passwords.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [hashPassword](#hashPassword)() :  Hash a password and returns the hash...
 * [verify](#verify)() :  Verify if a password correspond a hash...
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [hash](#hash)() :  Hash a password and returns it...
 
-## Details
+## Static methods
 
-### Static methods
+### `hashPassword()`
+ Hash a password and returns the hash.
 
-#### `hashPassword()`
-  Hash a password and returns the hash.
-
-##### Parameters
+#### Parameters
 
 * `string` `$password`
 * `string` `$algo = "argon2id"`
 * `array` `$options = []`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `verify()`
-  Verify if a password correspond a hash.
+### `verify()`
+ Verify if a password correspond a hash.
 
-##### Parameters
+#### Parameters
 
 * `string` `$password`
 * `string` `$hash`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$algo = "argon2id"`
 * `array` `$options = []`
 
 <hr>
 
-#### `hash()`
-  Hash a password and returns it.
+### `hash()`
+ Hash a password and returns it.
 
-##### Parameters
+#### Parameters
 
 * `string` `$password`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 

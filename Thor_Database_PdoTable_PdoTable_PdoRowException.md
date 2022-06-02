@@ -4,26 +4,22 @@
 > **Extends** : `RuntimeException`  
 > **Implements** : `Stringable`, `Throwable`  
 
-  This class describes a RuntimeException thrown by the Thor's PdoTable module.
+ This class describes a RuntimeException thrown by the Thor's PdoTable module.
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * mixed `$message = ""`
 * mixed `$code = 0`
 * `?Throwable` `$previous = null`
 
-##### Attributes
+#### Attributes
 
 * `#[Pure()]`
 <hr>

@@ -2,36 +2,33 @@
 
 > **FQN** : `Thor\Database\PdoExtension\PdoMigrator`  
 
-  Defines a class which updates current schema with a set of DQL queries.
+ Defines a class which updates current schema with a set of DQL queries.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [createFromConfiguration](#createFromConfiguration)() :  Create a PdoMigrator from `thor/res/config/update...
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [migrate](#migrate)() :  Migrates all databases to the specified migrationIndex...
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `createFromConfiguration()`
-  Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.  
+### `createFromConfiguration()`
+ Create a PdoMigrator from `thor/res/config/update.yml` and `thor/res/config/database.yml`.
+  
  The migration files are loaded from `thor/res/static/{update.migration-folder}/migration_{migrationIndex}.yml`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [PdoCollection](Thor_Database_PdoExtension_PdoCollection) `$pdoCollection`
 * `array` `$sqlMigrations`
@@ -39,15 +36,16 @@
 
 <hr>
 
-#### `migrate()`
-  Migrates all databases to the specified migrationIndex.  
+### `migrate()`
+ Migrates all databases to the specified migrationIndex.
+  
  If $nextIndex is explicitly null, it will migrate to the last index.
 
-##### Parameters
+#### Parameters
 
 * `?int` `$nextIndex`
 
-##### Return type : `int`
+#### Return type : `int`
 
 <hr>
 

@@ -2,26 +2,22 @@
 
 > **FQN** : `Thor\Database\PdoTable\HasIdTrait`  
 
-  Adds an "id" column to a PdoRowInterface.
+ Adds an "id" column to a PdoRowInterface.
 
 ## Attributes
 
 * `#[PdoColumn('id', IntegerType {"size":10}, false)]`
 * `#[PdoIndex(["id"], true)]`
-## Summary
-
-### Public methods
+## Public methods
 
 * [getId](#getId)() :  Gets the public_id of this class...
 
-## Details
+## Public methods
 
-### Public methods
+### `getId()`
+ Gets the public_id of this class.
 
-#### `getId()`
-  Gets the public_id of this class.
-
-##### Return type : `?int`
+#### Return type : `?int`
 
 <hr>
 

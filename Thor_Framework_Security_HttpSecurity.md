@@ -4,33 +4,29 @@
 > **Extends** : [Security](Thor_Security_Security)  
 > **Implements** : [SecurityInterface](Thor_Security_SecurityInterface)  
 
-  Default HTTP security context.
+ Default HTTP security context.
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [protect](#protect)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
 * `array` `$firewalls = []`
 
 <hr>
 
-#### `protect()`
-##### Parameters
+### `protect()`
+#### Parameters
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

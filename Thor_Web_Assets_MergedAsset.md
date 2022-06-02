@@ -4,25 +4,21 @@
 > **Extends** : [Asset](Thor_Web_Assets_Asset)  
 > **Implements** : [AssetInterface](Thor_Web_Assets_AssetInterface), [NodeInterface](Thor_Web_NodeInterface)  
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $type `:Thor\Web\Assets\AssetType`
 * $name `:string`
 * $filename `:string`
 * $uri `:Thor\Http\UriInterface`
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [AssetType](Thor_Web_Assets_AssetType) `$type`
 * `string` `$filename`

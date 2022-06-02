@@ -2,56 +2,58 @@
 
 > **FQN** : `Thor\Tools\DateTimes`  
 
-  Provides some Date and Time utilities.
+ Provides some Date and Time utilities.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [format](#format)()
-* [getRelativeDateTime](#getRelativeDateTime)() :  Returns a string from a DateTimeInterface, accordingly to relative time  b...
+* [getRelativeDateTime](#getRelativeDateTime)() :  Returns a string from a DateTimeInterface, accordingly to relative time
+ b...
 * [period](#period)() :  Returns a DatePeriod between $start and $end with $interval interval...
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `format()`
-##### Parameters
+### `format()`
+#### Parameters
 
 * `string` `$date`
 * `string` `$from = "Y-m-d"`
 * `string` `$to = "d/m/Y"`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `getRelativeDateTime()`
-  Returns a string from a DateTimeInterface, accordingly to relative time  between $relativeTo (default is now) and $date :  - `< 24h` and **today** : "H:i"  - `< 24h` and **yesterday** : "$yesterday H:i"  - `> 24h` : $dateFormat
+### `getRelativeDateTime()`
+ Returns a string from a DateTimeInterface, accordingly to relative time
+ between $relativeTo (default is now) and $date :
+ - `< 24h` and **today** : "H:i"
+ - `< 24h` and **yesterday** : "$yesterday H:i"
+ - `> 24h` : $dateFormat
 
-##### Parameters
+#### Parameters
 
 * `DateTimeInterface` `$date`
 * `string` `$dateFormat = "Y-m-d"`
 * `string` `$yesterday = "Yesterday"`
 * `DateTimeInterface` `$relativeTo = (...)`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `period()`
-  Returns a DatePeriod between $start and $end with $interval interval.  
+### `period()`
+ Returns a DatePeriod between $start and $end with $interval interval.
+  
  Il $end is not specified, it will be the last day of $start's month.
 
-##### Parameters
+#### Parameters
 
 * `DateTimeInterface` `$start`
 * `?DateTimeInterface` `$end = null`
 * `string` `$interval = "P1D"`
 
-##### Return type : `DatePeriod`
+#### Return type : `DatePeriod`
 
 <hr>
 

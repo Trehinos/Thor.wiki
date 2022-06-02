@@ -4,17 +4,13 @@
 > **Extends** : [Daemon](Thor_Cli_Daemon)  
 > **Implements** : [Executable](Thor_Executable)  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [execute](#execute)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `execute()`
+### `execute()`
 <hr>
 
 

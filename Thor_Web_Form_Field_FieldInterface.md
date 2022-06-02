@@ -3,30 +3,26 @@
 > **FQN** : `Thor\Web\Form\Field\FieldInterface`  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [getName](#getName)()
 * [getValue](#getValue)()
 * [setValue](#setValue)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `getName()`
-##### Return type : `string`
+### `getName()`
+#### Return type : `string`
 
 <hr>
 
-#### `getValue()`
-##### Return type : `mixed`
+### `getValue()`
+#### Return type : `mixed`
 
 <hr>
 
-#### `setValue()`
-##### Parameters
+### `setValue()`
+#### Parameters
 
 * `mixed` `$value`
 

@@ -2,20 +2,18 @@
 
 > **FQN** : `Thor\Tools\Email`  
 
-## Summary
-
-### Class constants
+## Class constants
 
 * `UNIX_EOL` = '
 '
 * `MAIL_EOL` = '
 '
 
-### Static methods
+## Static methods
 
 * [normalize](#normalize)()
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [file](#file)()
@@ -29,24 +27,22 @@
 * [send](#send)()
 * [addPart](#addPart)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `normalize()`
-##### Parameters
+### `normalize()`
+#### Parameters
 
 * `string` `$message`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$from`
 * `string` `$subject`
@@ -57,89 +53,89 @@
 
 <hr>
 
-#### `file()`
-##### Parameters
+### `file()`
+#### Parameters
 
 * `string` `$filepath`
 * `?string` `$filename = null`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `from()`
-##### Parameters
+### `from()`
+#### Parameters
 
 * `?string` `$from = null`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `subject()`
-##### Parameters
+### `subject()`
+#### Parameters
 
 * `?string` `$subject = null`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `rawMessage()`
-##### Parameters
+### `rawMessage()`
+#### Parameters
 
 * `?string` `$rawMessage = null`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `set()`
-##### Parameters
+### `set()`
+#### Parameters
 
 * `string` `$varName`
 * `mixed` `$value = true`
 
-##### Return type : `static`
+#### Return type : `static`
 
 <hr>
 
-#### `header()`
-##### Parameters
+### `header()`
+#### Parameters
 
 * `?string` `$header = null`
 * `?string` `$value = null`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `to()`
-##### Parameters
+### `to()`
+#### Parameters
 
 * `?string` `$email`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `getMessage()`
-##### Return type : `string`
+### `getMessage()`
+#### Return type : `string`
 
 <hr>
 
-#### `send()`
-##### Return type : `bool`
+### `send()`
+#### Return type : `bool`
 
 <hr>
 
-#### `addPart()`
-##### Parameters
+### `addPart()`
+#### Parameters
 
 * `array` `$headers`
 * `string` `$body`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 

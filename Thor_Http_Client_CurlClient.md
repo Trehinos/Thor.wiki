@@ -3,15 +3,14 @@
 > **FQN** : `Thor\Http\Client\CurlClient`  
 > **Implements** : [ClientInterface](Thor_Http_Client_ClientInterface)  
 
-  Provides an implementation of ClientInterface to send requests with Curl.
+ Provides an implementation of ClientInterface to send requests with Curl.
 
-## Summary
+## Static methods
 
-### Static methods
+* [toHeadersLines](#toHeadersLines)() :  Transforms a ['Header' => value] array to an array :
+  * ['Header: value']...
 
-* [toHeadersLines](#toHeadersLines)() :  Transforms a ['Header' => value] array to an array :   * ['Header: value']...
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [sendRequest](#sendRequest)() :  Sends the specified request and returns the server's response...
@@ -20,64 +19,64 @@
 * [getCurlHandle](#getCurlHandle)() :  Returns the CurlHandle of this client...
 * [__destruct](#__destruct)()
 
-## Details
+## Static methods
 
-### Static methods
+### `toHeadersLines()`
+ Transforms a ['Header' => value] array to an array :
+  * ['Header: value'] if value is a string,
+  * ['Header: value1, value2...'] if value is an array.
 
-#### `toHeadersLines()`
-  Transforms a ['Header' => value] array to an array :   * ['Header: value'] if value is a string,   * ['Header: value1, value2...'] if value is an array.
-
-##### Parameters
+#### Parameters
 
 * `array` `$headers`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
+### `__construct()`
 <hr>
 
-#### `sendRequest()`
-  Sends the specified request and returns the server's response.
+### `sendRequest()`
+ Sends the specified request and returns the server's response.
 
-##### Parameters
+#### Parameters
 
 * [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 
-##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
-#### `execute()`
-  Sends the request to the server.
+### `execute()`
+ Sends the request to the server.
 
-##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 
-#### `prepare()`
-  Prepares a request to be sent with `execute()`.
+### `prepare()`
+ Prepares a request to be sent with `execute()`.
 
-##### Parameters
+#### Parameters
 
 * [RequestInterface](Thor_Http_Request_RequestInterface) `$request`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
-#### `getCurlHandle()`
-  Returns the CurlHandle of this client.
+### `getCurlHandle()`
+ Returns the CurlHandle of this client.
 
-##### Return type : `CurlHandle`
+#### Return type : `CurlHandle`
 
 <hr>
 
-#### `__destruct()`
+### `__destruct()`
 <hr>
 
 

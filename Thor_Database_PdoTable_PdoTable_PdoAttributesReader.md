@@ -2,54 +2,50 @@
 
 > **FQN** : `Thor\Database\PdoTable\PdoTable\PdoAttributesReader`  
 
-  Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
+ Class used to read PdoTable\Attributes of a class extending PdoRowInterface.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [pdoTableInformation](#pdoTableInformation)() :  Returns attributes of the specified class...
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [getAttributes](#getAttributes)() :  Returns attributes of the read class...
 
-## Details
+## Static methods
 
-### Static methods
+### `pdoTableInformation()`
+ Returns attributes of the specified class.
 
-#### `pdoTableInformation()`
-  Returns attributes of the specified class.
-
-##### Parameters
+#### Parameters
 
 * `string` `$className`
 
-##### Attributes
+#### Attributes
 
 * `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$classname`
 
 <hr>
 
-#### `getAttributes()`
-  Returns attributes of the read class.
+### `getAttributes()`
+ Returns attributes of the read class.
 
-##### Attributes
+#### Attributes
 
 * `#[ArrayShape({"table":"Thor\\Database\\PdoTable\\PdoTable\\Attributes\\PdoTable","columns":"array","indexes":"array","foreign_keys":"array"})]`
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 

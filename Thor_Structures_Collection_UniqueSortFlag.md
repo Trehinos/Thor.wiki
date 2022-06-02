@@ -3,53 +3,45 @@
 > **FQN** : `Thor\Structures\Collection\UniqueSortFlag`  
 > **Implements** : `UnitEnum`, `BackedEnum`  
 
-## Summary
+## Cases
 
-### Cases
-
-* `REGULAR` = 0  
-  
-* `NUMERIC` = 1  
-  
-* `STRING` = 2  
-  
-* `LOCALE_STRING` = 5  
-  
-### Public properties
+* `REGULAR` = 0
+* `NUMERIC` = 1
+* `STRING` = 2
+* `LOCALE_STRING` = 5
+## Public properties
 
 * $name `:string`
 * $value `:int`
 
-### Static methods
+## Static methods
 
 * [cases](#cases)()
 * [from](#from)()
 * [tryFrom](#tryFrom)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `cases()`
-##### Return type : `array`
+### `cases()`
+#### Return type : `array`
 
 <hr>
 
-#### `from()`
-##### Parameters
+### `from()`
+#### Parameters
 
 * `string`|`int` `$value`
 
-##### Return type : `static`
+#### Return type : `static`
 
 <hr>
 
-#### `tryFrom()`
-##### Parameters
+### `tryFrom()`
+#### Parameters
 
 * `string`|`int` `$value`
 
-##### Return type : `?static`
+#### Return type : `?static`
 
 <hr>
 

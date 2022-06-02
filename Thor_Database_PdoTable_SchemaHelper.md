@@ -2,22 +2,18 @@
 
 > **FQN** : `Thor\Database\PdoTable\SchemaHelper`  
 
-  This class provides methods to execute DQL statements from a PdoAttributesReader.
+ This class provides methods to execute DQL statements from a PdoAttributesReader.
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [createTable](#createTable)() :  Create the table in the database...
 * [dropTable](#dropTable)() :  Drop the table in the database...
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [PdoRequester](Thor_Database_PdoExtension_PdoRequester) `$requester`
 * [DriverInterface](Thor_Database_PdoTable_Driver_DriverInterface) `$driver`
@@ -26,17 +22,17 @@
 
 <hr>
 
-#### `createTable()`
-  Create the table in the database.
+### `createTable()`
+ Create the table in the database.
 
-##### Return type : `string`|`bool`
+#### Return type : `string`|`bool`
 
 <hr>
 
-#### `dropTable()`
-  Drop the table in the database.
+### `dropTable()`
+ Drop the table in the database.
 
-##### Return type : `string`|`bool`
+#### Return type : `string`|`bool`
 
 <hr>
 

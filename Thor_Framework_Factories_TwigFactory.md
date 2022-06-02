@@ -2,56 +2,52 @@
 
 > **FQN** : `Thor\Framework\Factories\TwigFactory`  
 
-  A factory to create the Twig Environment from configuration.
+ A factory to create the Twig Environment from configuration.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [createTwigFromConfiguration](#createTwigFromConfiguration)()
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [produce](#produce)()
 * [addDefaults](#addDefaults)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `createTwigFromConfiguration()`
-##### Parameters
+### `createTwigFromConfiguration()`
+#### Parameters
 
 * [WebServer](Thor_Web_WebServer) `$server`
 * [Configuration](Thor_Configuration_Configuration) `$twig_config`
 
-##### Return type : [Environment](Twig_Environment)
+#### Return type : [Environment](Twig_Environment)
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [Configuration](Thor_Configuration_Configuration) `$twigConfig`
 
 <hr>
 
-#### `produce()`
-##### Return type : [Environment](Twig_Environment)
+### `produce()`
+#### Return type : [Environment](Twig_Environment)
 
 <hr>
 
-#### `addDefaults()`
-##### Parameters
+### `addDefaults()`
+#### Parameters
 
 * [WebServer](Thor_Web_WebServer) `$server`
 * [Router](Thor_Http_Routing_Router) `$router`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 

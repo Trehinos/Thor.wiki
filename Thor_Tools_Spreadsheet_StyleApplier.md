@@ -2,18 +2,14 @@
 
 > **FQN** : `Thor\Tools\Spreadsheet\StyleApplier`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [apply](#apply)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `apply()`
-##### Parameters
+### `apply()`
+#### Parameters
 
 * [Cell](PhpOffice_PhpSpreadsheet_Cell_Cell) `$cell`
 

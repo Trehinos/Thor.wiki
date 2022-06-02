@@ -2,11 +2,9 @@
 
 > **FQN** : `Thor\Thor`  
 
-  A general utility class for Thor.
+ A general utility class for Thor.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [version](#version)()
 * [versionName](#versionName)()
@@ -16,48 +14,46 @@
 * [isDebug](#isDebug)() :  Returns true if the current Thor's environment is Env::DEBUG or Env::DEV...
 * [getEnv](#getEnv)() :  Gets the current Thor's environment...
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `version()`
-##### Return type : `string`
+### `version()`
+#### Return type : `string`
 
 <hr>
 
-#### `versionName()`
-##### Return type : `string`
+### `versionName()`
+#### Return type : `string`
 
 <hr>
 
-#### `appName()`
-##### Return type : `string`
+### `appName()`
+#### Return type : `string`
 
 <hr>
 
-#### `vendor()`
-##### Return type : `string`
+### `vendor()`
+#### Return type : `string`
 
 <hr>
 
-#### `isDev()`
-  Returns true if the current Thor's environment is Env::DEV.
+### `isDev()`
+ Returns true if the current Thor's environment is Env::DEV.
 
-##### Return type : `bool`
-
-<hr>
-
-#### `isDebug()`
-  Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
-
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
-#### `getEnv()`
-  Gets the current Thor's environment.
+### `isDebug()`
+ Returns true if the current Thor's environment is Env::DEBUG or Env::DEV.
 
-##### Return type : [Env](Thor_Env)
+#### Return type : `bool`
+
+<hr>
+
+### `getEnv()`
+ Gets the current Thor's environment.
+
+#### Return type : [Env](Thor_Env)
 
 <hr>
 

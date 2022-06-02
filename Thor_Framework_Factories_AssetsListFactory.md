@@ -2,28 +2,24 @@
 
 > **FQN** : `Thor\Framework\Factories\AssetsListFactory`  
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [produce](#produce)()
 * [listFromConfiguration](#listFromConfiguration)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `produce()`
-##### Parameters
+### `produce()`
+#### Parameters
 
 * [Configuration](Thor_Configuration_Configuration) `$assetsDataList`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `listFromConfiguration()`
-##### Return type : `array`
+### `listFromConfiguration()`
+#### Return type : `array`
 
 <hr>
 

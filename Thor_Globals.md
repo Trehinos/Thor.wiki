@@ -2,11 +2,9 @@
 
 > **FQN** : `Thor\Globals`  
 
-  Defines some of Thor's common paths.
+ Defines some of Thor's common paths.
 
-## Summary
-
-### Class constants
+## Class constants
 
 * `CODE_DIR` = '/home/seb/thor2/thor/../'
 * `BIN_DIR` = '/home/seb/thor2/thor/../bin/'
@@ -18,23 +16,25 @@
 * `VENDORS_DIR` = '/home/seb/thor2/thor/../vendors/'
 * `VAR_DIR` = '/home/seb/thor2/thor/../var/'
 
-### Static methods
+## Static methods
 
 * [path](#path)() :  Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Glob...
 
-## Details
+## Static methods
 
-### Static methods
+### `path()`
+ Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Globals::CONST_NAME_DIR`.
+  
+ ### Example :
+ ```php
+ Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/export.xlsx'
+ ```
 
-#### `path()`
-  Substitutes `{CONST_NAME}_DIR` in **$pathString** with corresponding `Globals::CONST_NAME_DIR`.  
- ### Example :  ```php  Globals::path('{VAR}exports/export.xlsx'); // === Globals::VAR_DIR . 'exports/export.xlsx'  ```
-
-##### Parameters
+#### Parameters
 
 * `string` `$pathString`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 

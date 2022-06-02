@@ -3,38 +3,34 @@
 > **FQN** : `Thor\Framework\Actions\Assets`  
 > **Extends** : [WebController](Thor_Web_WebController)  
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $method `:Thor\Http\Request\HttpMethod`
 * $uri `:Thor\Http\UriInterface`
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [asset](#asset)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [WebServer](Thor_Web_WebServer) `$webServer`
 
 <hr>
 
-#### `asset()`
-##### Parameters
+### `asset()`
+#### Parameters
 
 * `string` `$identifier`
 
-##### Attributes
+#### Attributes
 
 * `#[Route('load-asset', '/asset/$asset', {"asset":".+"})]`
-##### Return type : [Response](Thor_Http_Response_Response)
+#### Return type : [Response](Thor_Http_Response_Response)
 
 <hr>
 

@@ -3,54 +3,46 @@
 > **FQN** : `Thor\Tools\Spreadsheet\FileType`  
 > **Implements** : `UnitEnum`  
 
-## Summary
+## Cases
 
-### Cases
-
-* `XLS`  
-  
-* `XLS2XLSX`  
-  
-* `XLSX`  
-  
-* `XLSX2XLS`  
-  
-### Public properties
+* `XLS`
+* `XLS2XLSX`
+* `XLSX`
+* `XLSX2XLS`
+## Public properties
 
 * $name `:string`
 
-### Static methods
+## Static methods
 
 * [cases](#cases)()
 
-### Public methods
+## Public methods
 
 * [getWriter](#getWriter)()
 * [getReader](#getReader)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `cases()`
-##### Return type : `array`
+### `cases()`
+#### Return type : `array`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `getWriter()`
-##### Parameters
+### `getWriter()`
+#### Parameters
 
 * [Builder](Thor_Tools_Spreadsheet_Builder) `$builder`
 
-##### Return type : [BaseWriter](PhpOffice_PhpSpreadsheet_Writer_BaseWriter)
+#### Return type : [BaseWriter](PhpOffice_PhpSpreadsheet_Writer_BaseWriter)
 
 <hr>
 
-#### `getReader()`
-##### Return type : [BaseReader](PhpOffice_PhpSpreadsheet_Reader_BaseReader)
+### `getReader()`
+#### Return type : [BaseReader](PhpOffice_PhpSpreadsheet_Reader_BaseReader)
 
 <hr>
 

@@ -2,11 +2,9 @@
 
 > **FQN** : `Thor\Database\PdoExtension\PdoArrayCrud`  
 
-  For class CrudHelper : SQL CRUD operation requester for PdoRows.
+ For class CrudHelper : SQL CRUD operation requester for PdoRows.
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [listAll](#listAll)()
@@ -21,12 +19,10 @@
 * [updateOne](#updateOne)()
 * [deleteOne](#deleteOne)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$tableName`
 * `array` `$primary`
@@ -34,98 +30,98 @@
 
 <hr>
 
-#### `listAll()`
-##### Return type : `array`
+### `listAll()`
+#### Return type : `array`
 
 <hr>
 
-#### `table()`
-##### Attributes
+### `table()`
+#### Attributes
 
 * `#[Pure()]`
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `createOne()`
-##### Parameters
+### `createOne()`
+#### Parameters
 
 * `array` `$row`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `createMultiple()`
-##### Parameters
+### `createMultiple()`
+#### Parameters
 
 * `array` `$rows`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
-#### `readOne()`
-##### Parameters
+### `readOne()`
+#### Parameters
 
 * `array` `$primaries`
 
-##### Return type : `?array`
+#### Return type : `?array`
 
 <hr>
 
-#### `read()`
-##### Parameters
+### `read()`
+#### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 * `array`|`string`|`null` `$columns = null`
 
-##### Return type : `?array`
+#### Return type : `?array`
 
 <hr>
 
-#### `readOneBy()`
-##### Parameters
+### `readOneBy()`
+#### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
-##### Return type : `?array`
+#### Return type : `?array`
 
 <hr>
 
-#### `readOneFromPid()`
-##### Parameters
+### `readOneFromPid()`
+#### Parameters
 
 * `string` `$pid`
 
-##### Return type : `?array`
+#### Return type : `?array`
 
 <hr>
 
-#### `readMultipleBy()`
-##### Parameters
+### `readMultipleBy()`
+#### Parameters
 
 * [Criteria](Thor_Database_PdoTable_Criteria) `$criteria`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `updateOne()`
-##### Parameters
+### `updateOne()`
+#### Parameters
 
 * `array` `$row`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
-#### `deleteOne()`
-##### Parameters
+### `deleteOne()`
+#### Parameters
 
 * `array` `$row`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 

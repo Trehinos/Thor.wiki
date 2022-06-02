@@ -2,30 +2,26 @@
 
 > **FQN** : `Thor\Framework\Factories\WebServerFactory`  
 
-  A factory to create the WebServer.
+ A factory to create the WebServer.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [creatWebServerFromConfiguration](#creatWebServerFromConfiguration)()
 * [produce](#produce)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `creatWebServerFromConfiguration()`
-##### Parameters
+### `creatWebServerFromConfiguration()`
+#### Parameters
 
 * [Configuration](Thor_Configuration_Configuration) `$config`
 
-##### Return type : [WebServer](Thor_Web_WebServer)
+#### Return type : [WebServer](Thor_Web_WebServer)
 
 <hr>
 
-#### `produce()`
-##### Parameters
+### `produce()`
+#### Parameters
 
 * [Router](Thor_Http_Routing_Router) `$router`
 * [SecurityInterface](Thor_Security_SecurityInterface) `$security`
@@ -33,7 +29,7 @@
 * [Configuration](Thor_Configuration_Configuration) `$language`
 * [Configuration](Thor_Configuration_Configuration) `$twig_config = null`
 
-##### Return type : [WebServer](Thor_Web_WebServer)
+#### Return type : [WebServer](Thor_Web_WebServer)
 
 <hr>
 

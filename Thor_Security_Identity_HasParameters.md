@@ -2,37 +2,33 @@
 
 > **FQN** : `Thor\Security\Identity\HasParameters`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [setParameter](#setParameter)()
 * [getParameter](#getParameter)()
 * [getParameters](#getParameters)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `setParameter()`
-##### Parameters
+### `setParameter()`
+#### Parameters
 
 * `string` `$key`
 * `mixed` `$value`
 
 <hr>
 
-#### `getParameter()`
-##### Parameters
+### `getParameter()`
+#### Parameters
 
 * `string` `$key`
 
-##### Return type : `mixed`
+#### Return type : `mixed`
 
 <hr>
 
-#### `getParameters()`
-##### Return type : `array`
+### `getParameters()`
+#### Return type : `array`
 
 <hr>
 

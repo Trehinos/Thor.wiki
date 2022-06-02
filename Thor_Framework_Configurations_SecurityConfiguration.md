@@ -4,9 +4,7 @@
 > **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : `Countable`, `Serializable`, `ArrayAccess`, `Traversable`, `IteratorAggregate`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [security](#security)()
@@ -14,34 +12,32 @@
 * [securityFactoryName](#securityFactoryName)()
 * [getSecurityFromFactory](#getSecurityFromFactory)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
+### `__construct()`
 <hr>
 
-#### `security()`
-##### Return type : `bool`
-
-<hr>
-
-#### `pdoHandler()`
-##### Return type : `string`
+### `security()`
+#### Return type : `bool`
 
 <hr>
 
-#### `securityFactoryName()`
-##### Return type : `?string`
+### `pdoHandler()`
+#### Return type : `string`
 
 <hr>
 
-#### `getSecurityFromFactory()`
-##### Parameters
+### `securityFactoryName()`
+#### Return type : `?string`
+
+<hr>
+
+### `getSecurityFromFactory()`
+#### Parameters
 
 * [HttpServer](Thor_Http_Server_HttpServer) `$server`
 
-##### Return type : [SecurityInterface](Thor_Security_SecurityInterface)
+#### Return type : [SecurityInterface](Thor_Security_SecurityInterface)
 
 <hr>
 

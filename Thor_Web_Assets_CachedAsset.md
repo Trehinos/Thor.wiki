@@ -4,16 +4,14 @@
 > **Extends** : [MergedAsset](Thor_Web_Assets_MergedAsset)  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface), [AssetInterface](Thor_Web_Assets_AssetInterface)  
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $type `:Thor\Web\Assets\AssetType`
 * $name `:string`
 * $filename `:string`
 * $uri `:Thor\Http\UriInterface`
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [hasExpired](#hasExpired)() :  Returns true if the item has expired...
@@ -21,12 +19,10 @@
 * [cache](#cache)()
 * [getFilename](#getFilename)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [AssetType](Thor_Web_Assets_AssetType) `$type`
 * `string` `$filename`
@@ -38,23 +34,23 @@
 
 <hr>
 
-#### `hasExpired()`
-  Returns true if the item has expired.
+### `hasExpired()`
+ Returns true if the item has expired.
 
-##### Return type : `bool`
-
-<hr>
-
-#### `getCacheFilename()`
-##### Return type : `string`
+#### Return type : `bool`
 
 <hr>
 
-#### `cache()`
+### `getCacheFilename()`
+#### Return type : `string`
+
 <hr>
 
-#### `getFilename()`
-##### Return type : `string`
+### `cache()`
+<hr>
+
+### `getFilename()`
+#### Return type : `string`
 
 <hr>
 

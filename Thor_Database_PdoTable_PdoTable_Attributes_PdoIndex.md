@@ -2,14 +2,12 @@
 
 > **FQN** : `Thor\Database\PdoTable\PdoTable\Attributes\PdoIndex`  
 
-  Represents an table index.
+ Represents an table index.
 
 ## Attributes
 
 * `#[Attribute(73)]`
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [getName](#getName)() :  Gets the index's name...
@@ -17,12 +15,10 @@
 * [isUnique](#isUnique)() :  Returns true if the index is an unique index...
 * [getSql](#getSql)() :  Gets the constraint's SQL...
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `array` `$columnNames`
 * `bool` `$isUnique = false`
@@ -30,34 +26,34 @@
 
 <hr>
 
-#### `getName()`
-  Gets the index's name.
+### `getName()`
+ Gets the index's name.
 
-##### Return type : `string`
-
-<hr>
-
-#### `getColumnNames()`
-  Gets the column names of this index.
-
-##### Return type : `array`
+#### Return type : `string`
 
 <hr>
 
-#### `isUnique()`
-  Returns true if the index is an unique index.
+### `getColumnNames()`
+ Gets the column names of this index.
 
-##### Return type : `bool`
+#### Return type : `array`
 
 <hr>
 
-#### `getSql()`
-  Gets the constraint's SQL.
+### `isUnique()`
+ Returns true if the index is an unique index.
 
-##### Attributes
+#### Return type : `bool`
+
+<hr>
+
+### `getSql()`
+ Gets the constraint's SQL.
+
+#### Attributes
 
 * `#[Pure()]`
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 

@@ -4,41 +4,37 @@
 > **Extends** : [BaseType](Thor_Database_PdoTable_TableType_BaseType)  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [toPhpValue](#toPhpValue)()
 * [toSqlValue](#toSqlValue)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `int` `$sqlStringSize = 4096`
 * `string` `$sqlStringType = "VARCHAR"`
 
 <hr>
 
-#### `toPhpValue()`
-##### Parameters
+### `toPhpValue()`
+#### Parameters
 
 * `mixed` `$sqlValue`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `toSqlValue()`
-##### Parameters
+### `toSqlValue()`
+#### Parameters
 
 * `mixed` `$phpValue`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 

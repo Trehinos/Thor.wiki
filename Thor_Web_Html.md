@@ -2,58 +2,54 @@
 
 > **FQN** : `Thor\Web\Html`  
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [icon](#icon)()
 * [node](#node)()
 * [button](#button)()
 * [div](#div)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `icon()`
-##### Parameters
+### `icon()`
+#### Parameters
 
 * `string` `$iconName`
 * `string` `$iconCollection = "fas"`
 
-##### Return type : [Node](Thor_Web_Node)
+#### Return type : [Node](Thor_Web_Node)
 
 <hr>
 
-#### `node()`
-##### Parameters
+### `node()`
+#### Parameters
 
 * `string` `$tag`
 * `array` `$attrs = []`
 * `array` `$content = []`
 
-##### Return type : [Node](Thor_Web_Node)
+#### Return type : [Node](Thor_Web_Node)
 
 <hr>
 
-#### `button()`
-##### Parameters
+### `button()`
+#### Parameters
 
 * [Node](Thor_Web_Node) `$icon`
 * `string` `$label`
 * `array` `$attrs = []`
 
-##### Return type : [Node](Thor_Web_Node)
+#### Return type : [Node](Thor_Web_Node)
 
 <hr>
 
-#### `div()`
-##### Parameters
+### `div()`
+#### Parameters
 
 * `array` `$attrs = []`
 * `array` `$content = [...]`
 
-##### Return type : [Node](Thor_Web_Node)
+#### Return type : [Node](Thor_Web_Node)
 
 <hr>
 

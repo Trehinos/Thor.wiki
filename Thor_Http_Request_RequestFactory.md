@@ -2,16 +2,14 @@
 
 > **FQN** : `Thor\Http\Request\RequestFactory`  
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $userAgent `:string`
 
-### Static methods
+## Static methods
 
 * [get](#get)()
-* [http11Request](#http11Request)() :  Performs a Request::create() with some default headers ...
+* [http11Request](#http11Request)() :  Performs a Request::create() with some default headers...
 * [head](#head)()
 * [post](#post)()
 * [formPost](#formPost)()
@@ -20,24 +18,22 @@
 * [put](#put)()
 * [jsonPut](#jsonPut)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `get()`
-##### Parameters
+### `get()`
+#### Parameters
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * `array` `$headers = []`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 
-#### `http11Request()`
-  Performs a Request::create() with some default headers
+### `http11Request()`
+ Performs a Request::create() with some default headers
 
-##### Parameters
+#### Parameters
 
 * [HttpMethod](Thor_Http_Request_HttpMethod) `$method`
 * [UriInterface](Thor_Http_UriInterface) `$uri`
@@ -45,84 +41,84 @@
 * `array` `$headers = []`
 * `string` `$contentType = "text/plain"`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 
-#### `head()`
-##### Parameters
+### `head()`
+#### Parameters
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * `array` `$headers = []`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 
-#### `post()`
-##### Parameters
+### `post()`
+#### Parameters
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * `array` `$data`
 * `array` `$headers = []`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 
-#### `formPost()`
-##### Parameters
+### `formPost()`
+#### Parameters
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * `array` `$data`
 * `array` `$headers = []`
 * `?string` `$boundary = null`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 
-#### `multipart()`
-##### Parameters
+### `multipart()`
+#### Parameters
 
 * `array` `$data`
 * `string` `$boundary`
 * `string` `$contentDisposition = "form-data"`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `jsonPost()`
-##### Parameters
+### `jsonPost()`
+#### Parameters
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * `array` `$data`
 * `array` `$headers = []`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 
-#### `put()`
-##### Parameters
+### `put()`
+#### Parameters
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * `array` `$data`
 * `array` `$headers = []`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 
-#### `jsonPut()`
-##### Parameters
+### `jsonPut()`
+#### Parameters
 
 * [UriInterface](Thor_Http_UriInterface) `$uri`
 * `array` `$data`
 * `array` `$headers = []`
 
-##### Return type : [Request](Thor_Http_Request_Request)
+#### Return type : [Request](Thor_Http_Request_Request)
 
 <hr>
 

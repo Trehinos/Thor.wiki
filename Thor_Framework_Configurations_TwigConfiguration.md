@@ -4,36 +4,32 @@
 > **Extends** : [ConfigurationFromFile](Thor_Configuration_ConfigurationFromFile)  
 > **Implements** : `Countable`, `Serializable`, `ArrayAccess`, `Traversable`, `IteratorAggregate`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [getStaticPath](#getStaticPath)()
 * [getWebCachePath](#getWebCachePath)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
+### `__construct()`
 <hr>
 
-#### `getStaticPath()`
-##### Parameters
+### `getStaticPath()`
+#### Parameters
 
 * `string` `$filename`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `getWebCachePath()`
-##### Parameters
+### `getWebCachePath()`
+#### Parameters
 
 * `string` `$filename`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 

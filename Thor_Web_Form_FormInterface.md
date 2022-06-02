@@ -3,13 +3,11 @@
 > **FQN** : `Thor\Web\Form\FormInterface`  
 > **Implements** : [NodeInterface](Thor_Web_NodeInterface)  
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [formDefinition](#formDefinition)()
 
-### Public methods
+## Public methods
 
 * [getAction](#getAction)()
 * [getMethod](#getMethod)()
@@ -18,53 +16,51 @@
 * [getFields](#getFields)()
 * [getField](#getField)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `formDefinition()`
-##### Return type : `array`
+### `formDefinition()`
+#### Return type : `array`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `getAction()`
-##### Return type : `string`
-
-<hr>
-
-#### `getMethod()`
-##### Return type : [HttpMethod](Thor_Http_Request_HttpMethod)
+### `getAction()`
+#### Return type : `string`
 
 <hr>
 
-#### `setFields()`
-##### Parameters
+### `getMethod()`
+#### Return type : [HttpMethod](Thor_Http_Request_HttpMethod)
+
+<hr>
+
+### `setFields()`
+#### Parameters
 
 * `array` `$data`
 
 <hr>
 
-#### `setData()`
-##### Parameters
+### `setData()`
+#### Parameters
 
 * `mixed` `$data`
 
 <hr>
 
-#### `getFields()`
-##### Return type : `array`
+### `getFields()`
+#### Return type : `array`
 
 <hr>
 
-#### `getField()`
-##### Parameters
+### `getField()`
+#### Parameters
 
 * `string` `$name`
 
-##### Return type : [FieldInterface](Thor_Web_Form_Field_FieldInterface)
+#### Return type : [FieldInterface](Thor_Web_Form_Field_FieldInterface)
 
 <hr>
 

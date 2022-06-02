@@ -2,15 +2,13 @@
 
 > **FQN** : `Thor\Cli\DaemonState`  
 
-  Represents the current state of a Thor daemon.
+ Represents the current state of a Thor daemon.
 
-## Summary
-
-### Class constants
+## Class constants
 
 * `DATE_FORMAT` = 'YmdHis'
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [getFileName](#getFileName)() :  Gets the configuration filepath of the daemon bound with this state object...
@@ -27,110 +25,111 @@
 * [setLastRun](#setLastRun)() :  Sets the lastRun field...
 * [setNextRun](#setNextRun)() :  Sets the lastRun field...
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [Daemon](Thor_Cli_Daemon) `$daemon`
 
 <hr>
 
-#### `getFileName()`
-  Gets the configuration filepath of the daemon bound with this state object.
+### `getFileName()`
+ Gets the configuration filepath of the daemon bound with this state object.
 
-##### Attributes
+#### Attributes
 
 * `#[Pure()]`
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `getPid()`
-  Gets system PID of the daemon. Returns null if the daemon is not running.  
+### `getPid()`
+ Gets system PID of the daemon. Returns null if the daemon is not running.
+  
  The PID is loaded from the state file at load(), this value can be outdated at the moment it is read.
 
-##### Return type : `?string`
+#### Return type : `?string`
 
 <hr>
 
-#### `setPid()`
-  Sets the system PID. It does not **change** the PID :  this method is used to update the daemon state.
+### `setPid()`
+ Sets the system PID. It does not **change** the PID :
+ this method is used to update the daemon state.
 
-##### Parameters
+#### Parameters
 
 * `?string` `$pid`
 
 <hr>
 
-#### `load()`
-  Loads the current state of the daemon from state file.
+### `load()`
+ Loads the current state of the daemon from state file.
 
 <hr>
 
-#### `write()`
-  Writes the state of the daemon in the state file.
+### `write()`
+ Writes the state of the daemon in the state file.
 
 <hr>
 
-#### `error()`
-  Sets the error field. Set to null to disable error.
+### `error()`
+ Sets the error field. Set to null to disable error.
 
-##### Parameters
+#### Parameters
 
 * `?string` `$errorMessage`
 
 <hr>
 
-#### `getError()`
-  Gets the last error of this daemon.
+### `getError()`
+ Gets the last error of this daemon.
 
-##### Return type : `?string`
+#### Return type : `?string`
 
 <hr>
 
-#### `setRunning()`
-  Sets the running state of the daemon.  
+### `setRunning()`
+ Sets the running state of the daemon.
+  
  If set to true, the lastRun field will also be set.
 
-##### Parameters
+#### Parameters
 
 * `bool` `$running`
 
 <hr>
 
-#### `isRunning()`
-  Returns true if the daemon is now running.
+### `isRunning()`
+ Returns true if the daemon is now running.
 
-##### Return type : `bool`
-
-<hr>
-
-#### `getNextRun()`
-##### Return type : `?DateTime`
+#### Return type : `bool`
 
 <hr>
 
-#### `getLastRun()`
-##### Return type : `?DateTime`
+### `getNextRun()`
+#### Return type : `?DateTime`
 
 <hr>
 
-#### `setLastRun()`
-  Sets the lastRun field.
+### `getLastRun()`
+#### Return type : `?DateTime`
 
-##### Parameters
+<hr>
+
+### `setLastRun()`
+ Sets the lastRun field.
+
+#### Parameters
 
 * `?DateTime` `$lastRun`
 
 <hr>
 
-#### `setNextRun()`
-  Sets the lastRun field.
+### `setNextRun()`
+ Sets the lastRun field.
 
-##### Parameters
+#### Parameters
 
 * `?DateTime` `$nextRun`
 

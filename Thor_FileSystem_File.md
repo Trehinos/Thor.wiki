@@ -2,13 +2,11 @@
 
 > **FQN** : `Thor\FileSystem\File`  
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [readFromDisk](#readFromDisk)()
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [isSynced](#isSynced)()
@@ -18,61 +16,59 @@
 * [read](#read)()
 * [readAll](#readAll)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `readFromDisk()`
-##### Parameters
+### `readFromDisk()`
+#### Parameters
 
 * `string` `$path`
 
-##### Return type : `static`
+#### Return type : `static`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$filename`
 * [Stream](Thor_Stream_Stream)|`string`|`null` `$content = null`
 
 <hr>
 
-#### `isSynced()`
-##### Return type : `bool`
+### `isSynced()`
+#### Return type : `bool`
 
 <hr>
 
-#### `writeToDisk()`
+### `writeToDisk()`
 <hr>
 
-#### `size()`
-##### Return type : `int`
+### `size()`
+#### Return type : `int`
 
 <hr>
 
-#### `append()`
-##### Parameters
+### `append()`
+#### Parameters
 
 * `string` `$data`
 
 <hr>
 
-#### `read()`
-##### Parameters
+### `read()`
+#### Parameters
 
 * `int` `$length = 1`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `readAll()`
-##### Return type : `string`
+### `readAll()`
+#### Return type : `string`
 
 <hr>
 

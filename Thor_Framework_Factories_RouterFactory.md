@@ -2,50 +2,46 @@
 
 > **FQN** : `Thor\Framework\Factories\RouterFactory`  
 
-  The router from configuration.
+ The router from configuration.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [createRouterFromConfiguration](#createRouterFromConfiguration)()
 * [createRouterFromRoutes](#createRouterFromRoutes)()
 * [createRoutesFromConfiguration](#createRoutesFromConfiguration)()
 * [createRoute](#createRoute)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `createRouterFromConfiguration()`
-##### Parameters
+### `createRouterFromConfiguration()`
+#### Parameters
 
 * [RoutesConfiguration](Thor_Framework_Configurations_RoutesConfiguration) `$routes`
 
-##### Return type : [Router](Thor_Http_Routing_Router)
+#### Return type : [Router](Thor_Http_Routing_Router)
 
 <hr>
 
-#### `createRouterFromRoutes()`
-##### Parameters
+### `createRouterFromRoutes()`
+#### Parameters
 
 * `array` `$routes`
 
-##### Return type : [Router](Thor_Http_Routing_Router)
+#### Return type : [Router](Thor_Http_Routing_Router)
 
 <hr>
 
-#### `createRoutesFromConfiguration()`
-##### Parameters
+### `createRoutesFromConfiguration()`
+#### Parameters
 
 * [RoutesConfiguration](Thor_Framework_Configurations_RoutesConfiguration) `$routes`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `createRoute()`
-##### Parameters
+### `createRoute()`
+#### Parameters
 
 * `string` `$routeName`
 * `string` `$className`
@@ -55,7 +51,7 @@
 * `?array` `$parameters = null`
 * [Authorization](Thor_Security_Authorization_Authorization) `$authorization = null`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 

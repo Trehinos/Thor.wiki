@@ -3,19 +3,15 @@
 > **FQN** : `Thor\Cli\Console\FixedOutput`  
 > **Implements** : `Stringable`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [__toString](#__toString)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$text = ""`
 * `int` `$size = 10`
@@ -23,8 +19,8 @@
 
 <hr>
 
-#### `__toString()`
-##### Return type : `string`
+### `__toString()`
+#### Return type : `string`
 
 <hr>
 

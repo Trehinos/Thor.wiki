@@ -3,11 +3,9 @@
 > **FQN** : `Thor\Security\Firewall`  
 > **Implements** : [RequestHandlerInterface](Thor_Http_Server_RequestHandlerInterface)  
 
-  Thor firewall.
+ Thor firewall.
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $isAuthenticated `:bool`
 * $pattern `:string`
@@ -18,7 +16,7 @@
 * $excludedRoutes `:array`
 * $excludedPaths `:array`
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [redirect](#redirect)() :  True if the Request will cause a redirection...
@@ -26,12 +24,10 @@
 * [routeIsExcluded](#routeIsExcluded)() :  True if the matched route of the router is in this firewall's excluded rou...
 * [handle](#handle)() :  Handles a request and produces a response...
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * [SecurityInterface](Thor_Security_SecurityInterface) `$security`
 * [Router](Thor_Http_Routing_Router) `$router`
@@ -45,44 +41,45 @@
 
 <hr>
 
-#### `redirect()`
-  True if the Request will cause a redirection.
+### `redirect()`
+ True if the Request will cause a redirection.
 
-##### Parameters
-
-* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
-
-##### Return type : `bool`
-
-<hr>
-
-#### `pathIsExcluded()`
-  True if the Request is excluded with its path.
-
-##### Parameters
+#### Parameters
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
-#### `routeIsExcluded()`
-  True if the matched route of the router is in this firewall's excluded routes.
+### `pathIsExcluded()`
+ True if the Request is excluded with its path.
 
-##### Return type : `bool`
+#### Parameters
+
+* [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
+
+#### Return type : `bool`
 
 <hr>
 
-#### `handle()`
-  Handles a request and produces a response.  
+### `routeIsExcluded()`
+ True if the matched route of the router is in this firewall's excluded routes.
+
+#### Return type : `bool`
+
+<hr>
+
+### `handle()`
+ Handles a request and produces a response.
+  
  May call other collaborating code to generate the response.
 
-##### Parameters
+#### Parameters
 
 * [ServerRequestInterface](Thor_Http_Request_ServerRequestInterface) `$request`
 
-##### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
+#### Return type : [ResponseInterface](Thor_Http_Response_ResponseInterface)
 
 <hr>
 

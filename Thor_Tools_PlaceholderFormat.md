@@ -3,63 +3,58 @@
 > **FQN** : `Thor\Tools\PlaceholderFormat`  
 > **Implements** : `UnitEnum`  
 
-  * `SIGIL` : "Your name is $name."  
- * `CURLY` : "Your name is {name}."  
- * `SHELL` : "Your name is ${name}."  
- * `BRACKETS` : "Your name is [=name]."  
+ * `SIGIL` : "Your name is $name."
+  
+ * `CURLY` : "Your name is {name}."
+  
+ * `SHELL` : "Your name is ${name}."
+  
+ * `BRACKETS` : "Your name is [=name]."
+  
  * `ESCAPE` : "Your name is \\(name)."
 
-## Summary
+## Cases
 
-### Cases
-
-* `SIGIL`  
-  
-* `CURLY`  
-  
-* `SHELL`  
-  
-* `BRACKETS`  
-  
-* `ESCAPE`  
-  
-### Public properties
+* `SIGIL`
+* `CURLY`
+* `SHELL`
+* `BRACKETS`
+* `ESCAPE`
+## Public properties
 
 * $name `:string`
 
-### Static methods
+## Static methods
 
 * [cases](#cases)()
 
-### Public methods
+## Public methods
 
 * [format](#format)()
 * [setReplace](#setReplace)()
 * [matches](#matches)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `cases()`
-##### Return type : `array`
+### `cases()`
+#### Return type : `array`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `format()`
-##### Parameters
+### `format()`
+#### Parameters
 
 * `string` `$key`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `setReplace()`
-##### Parameters
+### `setReplace()`
+#### Parameters
 
 * `array` `$replaces`
 * `string` `$key`
@@ -67,13 +62,13 @@
 
 <hr>
 
-#### `matches()`
-##### Parameters
+### `matches()`
+#### Parameters
 
 * `string` `$key`
 * `string` `$str`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 

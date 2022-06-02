@@ -3,18 +3,14 @@
 > **FQN** : `Thor\Structures\DataStructures\Iterator`  
 > **Implements** : `Iterator`, `Traversable`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [previous](#previous)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `previous()`
-##### Return type : `mixed`
+### `previous()`
+#### Return type : `mixed`
 
 <hr>
 

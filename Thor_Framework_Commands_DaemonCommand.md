@@ -3,11 +3,14 @@
 > **FQN** : `Thor\Framework\Commands\DaemonCommand`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
-  This Command contains all daemons related Thor-Api commands :   - daemon/start   - daemon/stop   - damon/reset   - daemon/status   - daemon/kill
+ This Command contains all daemons related Thor-Api commands :
+  - daemon/start
+  - daemon/stop
+  - damon/reset
+  - daemon/status
+  - daemon/kill
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [daemonStart](#daemonStart)()
@@ -17,12 +20,10 @@
 * [daemonStatus](#daemonStatus)()
 * [daemonKill](#daemonKill)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$command`
 * `array` `$args`
@@ -30,22 +31,22 @@
 
 <hr>
 
-#### `daemonStart()`
+### `daemonStart()`
 <hr>
 
-#### `daemonReset()`
+### `daemonReset()`
 <hr>
 
-#### `daemonRun()`
+### `daemonRun()`
 <hr>
 
-#### `daemonStop()`
+### `daemonStop()`
 <hr>
 
-#### `daemonStatus()`
+### `daemonStatus()`
 <hr>
 
-#### `daemonKill()`
+### `daemonKill()`
 <hr>
 
 

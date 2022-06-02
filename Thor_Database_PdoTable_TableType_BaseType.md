@@ -3,9 +3,7 @@
 > **FQN** : `Thor\Database\PdoTable\TableType\BaseType`  
 > **Implements** : [TableTypeInterface](Thor_Database_PdoTable_TableType_TableTypeInterface)  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [phpType](#phpType)()
@@ -13,43 +11,41 @@
 * [toPhpValue](#toPhpValue)()
 * [toSqlValue](#toSqlValue)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$sqlType`
 * `string` `$phpType`
 
 <hr>
 
-#### `phpType()`
-##### Return type : `string`
+### `phpType()`
+#### Return type : `string`
 
 <hr>
 
-#### `sqlType()`
-##### Return type : `string`
+### `sqlType()`
+#### Return type : `string`
 
 <hr>
 
-#### `toPhpValue()`
-##### Parameters
+### `toPhpValue()`
+#### Parameters
 
 * `mixed` `$sqlValue`
 
-##### Return type : `mixed`
+#### Return type : `mixed`
 
 <hr>
 
-#### `toSqlValue()`
-##### Parameters
+### `toSqlValue()`
+#### Parameters
 
 * `mixed` `$phpValue`
 
-##### Return type : `mixed`
+#### Return type : `mixed`
 
 <hr>
 

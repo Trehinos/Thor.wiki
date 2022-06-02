@@ -2,9 +2,7 @@
 
 > **FQN** : `Thor\Database\PdoTable\Driver\DriverInterface`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [addColumn](#addColumn)()
 * [addIndex](#addIndex)()
@@ -12,54 +10,52 @@
 * [createTable](#createTable)()
 * [createIndexes](#createIndexes)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `addColumn()`
-##### Parameters
+### `addColumn()`
+#### Parameters
 
 * [PdoColumn](Thor_Database_PdoTable_PdoTable_Attributes_PdoColumn) `$column`
 * `?string` `$autoKey = null`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `addIndex()`
-##### Parameters
+### `addIndex()`
+#### Parameters
 
 * [PdoIndex](Thor_Database_PdoTable_PdoTable_Attributes_PdoIndex) `$index`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `primaryKeys()`
-##### Parameters
+### `primaryKeys()`
+#### Parameters
 
 * [PdoTable](Thor_Database_PdoTable_PdoTable_Attributes_PdoTable) `$table`
 * `?string` `$autoKey = null`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `createTable()`
-##### Parameters
+### `createTable()`
+#### Parameters
 
 * `string` `$className`
 
-##### Return type : `string`
+#### Return type : `string`
 
 <hr>
 
-#### `createIndexes()`
-##### Parameters
+### `createIndexes()`
+#### Parameters
 
 * `string` `$className`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 

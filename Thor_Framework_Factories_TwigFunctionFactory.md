@@ -2,11 +2,9 @@
 
 > **FQN** : `Thor\Framework\Factories\TwigFunctionFactory`  
 
-  A factory to create twig Functions.
+ A factory to create twig Functions.
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [toast](#toast)()
 * [asset](#asset)()
@@ -18,72 +16,70 @@
 * [dump](#dump)()
 * [uuid](#uuid)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `toast()`
-##### Return type : [TwigFunction](Twig_TwigFunction)
+### `toast()`
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `asset()`
-##### Parameters
+### `asset()`
+#### Parameters
 
 * `array` `$assetsList`
 
-##### Return type : [TwigFunction](Twig_TwigFunction)
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `option()`
-##### Return type : [TwigFunction](Twig_TwigFunction)
+### `option()`
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `authorized()`
-##### Parameters
+### `authorized()`
+#### Parameters
 
 * [SecurityInterface](Thor_Security_SecurityInterface) `$security = null`
 
-##### Return type : [TwigFunction](Twig_TwigFunction)
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `url()`
-##### Parameters
+### `url()`
+#### Parameters
 
 * [Router](Thor_Http_Routing_Router) `$router`
 
-##### Return type : [TwigFunction](Twig_TwigFunction)
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `icon()`
-##### Return type : [TwigFunction](Twig_TwigFunction)
+### `icon()`
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `render()`
-##### Parameters
+### `render()`
+#### Parameters
 
 * [WebServer](Thor_Web_WebServer) `$server`
 
-##### Return type : [TwigFunction](Twig_TwigFunction)
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `dump()`
-##### Return type : [TwigFunction](Twig_TwigFunction)
+### `dump()`
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 
-#### `uuid()`
-##### Parameters
+### `uuid()`
+#### Parameters
 
 * `int` `$defaultSize = 8`
 
-##### Return type : [TwigFunction](Twig_TwigFunction)
+#### Return type : [TwigFunction](Twig_TwigFunction)
 
 <hr>
 

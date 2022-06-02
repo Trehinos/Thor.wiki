@@ -2,12 +2,11 @@
 
 > **FQN** : `Thor\Database\PdoExtension\PdoHandler`  
 
-  This class offer a PDO wrapper, to differ the database connection from the object instantiation.  
+ This class offer a PDO wrapper, to differ the database connection from the object instantiation.
+  
  Use PdoHandler->getPdo() to get the PDO object and connect to the database.
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $dsn `:string`
 * $user `:?string`
@@ -15,21 +14,19 @@
 * $defaultCase `:int`
 * $customOptions `:array`
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)() :  Constructs a new PdoHandler...
 * [getDriverName](#getDriverName)()
 * [isConnected](#isConnected)() :  Returns true if PDO object has been constructed, false otherwise...
 * [getPdo](#getPdo)() :  Returns the current PDO object or constructs it with the PdoHandler parame...
 
-## Details
+## Public methods
 
-### Public methods
+### `__construct()`
+ Constructs a new PdoHandler.
 
-#### `__construct()`
-  Constructs a new PdoHandler.
-
-##### Parameters
+#### Parameters
 
 * `string` `$dsn`
 * `?string` `$user = null`
@@ -39,22 +36,22 @@
 
 <hr>
 
-#### `getDriverName()`
-##### Return type : `?string`
+### `getDriverName()`
+#### Return type : `?string`
 
 <hr>
 
-#### `isConnected()`
-  Returns true if PDO object has been constructed, false otherwise.
+### `isConnected()`
+ Returns true if PDO object has been constructed, false otherwise.
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
-#### `getPdo()`
-  Returns the current PDO object or constructs it with the PdoHandler parameters.
+### `getPdo()`
+ Returns the current PDO object or constructs it with the PdoHandler parameters.
 
-##### Return type : `PDO`
+#### Return type : `PDO`
 
 <hr>
 

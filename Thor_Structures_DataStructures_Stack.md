@@ -2,28 +2,24 @@
 
 > **FQN** : `Thor\Structures\DataStructures\Stack`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [pop](#pop)()
 * [push](#push)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `pop()`
-##### Return type : `mixed`
+### `pop()`
+#### Return type : `mixed`
 
 <hr>
 
-#### `push()`
-##### Parameters
+### `push()`
+#### Parameters
 
 * `mixed` `$value = ""`
 
-##### Return type : `int`
+#### Return type : `int`
 
 <hr>
 

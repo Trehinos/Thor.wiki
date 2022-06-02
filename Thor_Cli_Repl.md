@@ -3,24 +3,20 @@
 > **FQN** : `Thor\Cli\Repl`  
 > **Extends** : [Command](Thor_Cli_Command)  
 
-## Summary
-
-### Public properties
+## Public properties
 
 * $prompt `:string`
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [repl](#repl)()
 * [read](#read)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$command`
 * `array` `$args`
@@ -28,11 +24,11 @@
 
 <hr>
 
-#### `repl()`
+### `repl()`
 <hr>
 
-#### `read()`
-##### Return type : `string`
+### `read()`
+#### Return type : `string`
 
 <hr>
 

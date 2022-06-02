@@ -4,70 +4,66 @@
 > **Extends** : [Configuration](Thor_Configuration_Configuration)  
 > **Implements** : `IteratorAggregate`, `Traversable`, `ArrayAccess`, `Serializable`, `Countable`  
 
-## Summary
-
-### Static methods
+## Static methods
 
 * [get](#get)()
 * [fromFile](#fromFile)() :  Gets the configuration from a file in the resources' folder...
 * [loadYml](#loadYml)()
 * [writeTo](#writeTo)()
 
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 
-## Details
+## Static methods
 
-### Static methods
-
-#### `get()`
-##### Parameters
+### `get()`
+#### Parameters
 
 * `mixed` `$args = ""`
 
-##### Return type : `static`
+#### Return type : `static`
 
 <hr>
 
-#### `fromFile()`
-  Gets the configuration from a file in the resources' folder.
+### `fromFile()`
+ Gets the configuration from a file in the resources' folder.
 
-##### Parameters
+#### Parameters
 
 * `string` `$name`
 * `bool` `$staticResource = false`
 
-##### Return type : `static`
+#### Return type : `static`
 
 <hr>
 
-#### `loadYml()`
-##### Parameters
+### `loadYml()`
+#### Parameters
 
 * `string` `$name`
 * `bool` `$staticResource = false`
 
-##### Return type : `array`
+#### Return type : `array`
 
 <hr>
 
-#### `writeTo()`
-##### Parameters
+### `writeTo()`
+#### Parameters
 
 * [Configuration](Thor_Configuration_Configuration) `$configuration`
 * `string` `$name`
 * `bool` `$staticResource = false`
 
-##### Return type : `bool`
+#### Return type : `bool`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `string` `$filename`
 * `bool` `$isStatic = false`

@@ -2,43 +2,39 @@
 
 > **FQN** : `Thor\Structures\Promise\Promise`  
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [__construct](#__construct)()
 * [getState](#getState)()
 * [then](#then)()
 * [wait](#wait)()
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `__construct()`
-##### Parameters
+### `__construct()`
+#### Parameters
 
 * `mixed` `$value = null`
 
 <hr>
 
-#### `getState()`
-##### Return type : [PromiseState](Thor_Structures_Promise_PromiseState)
+### `getState()`
+#### Return type : [PromiseState](Thor_Structures_Promise_PromiseState)
 
 <hr>
 
-#### `then()`
-##### Parameters
+### `then()`
+#### Parameters
 
 * `?callable` `$onFulfillment = null`
 * `?callable` `$onRejection = null`
 
-##### Return type : `static`
+#### Return type : `static`
 
 <hr>
 
-#### `wait()`
-##### Parameters
+### `wait()`
+#### Parameters
 
 * `bool` `$unwrap = true`
 

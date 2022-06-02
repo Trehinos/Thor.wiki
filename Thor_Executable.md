@@ -2,20 +2,16 @@
 
 > **FQN** : `Thor\Executable`  
 
-  This interface describes a process that can be executed.
+ This interface describes a process that can be executed.
 
-## Summary
-
-### Public methods
+## Public methods
 
 * [execute](#execute)() :  Executes the process...
 
-## Details
+## Public methods
 
-### Public methods
-
-#### `execute()`
-  Executes the process.
+### `execute()`
+ Executes the process.
 
 <hr>
 

@@ -2,9 +2,7 @@
 
 > **FQN** : `Thor\Cli\Console\CursorControl`  
 
-## Summary
-
-### Class constants
+## Class constants
 
 * `HOME` = '[0K'
 * `UP` = '[yA'
@@ -17,7 +15,7 @@
 * `SAVEALL` = '7'
 * `RESTORE` = '8'
 
-### Static methods
+## Static methods
 
 * [moveUp](#moveUp)() :  Moves the cursor up...
 * [moveDown](#moveDown)() :  Moves the cursor down...
@@ -26,81 +24,79 @@
 * [locate](#locate)() :  Locate the cursor at the specified row ($y) and column ($x)...
 * [home](#home)() :  Locate the cursor at the specified row ($y) and column ($x)...
 
-### Public methods
+## Public methods
 
 * [resolves](#resolves)()
 
-## Details
+## Static methods
 
-### Static methods
+### `moveUp()`
+ Moves the cursor up.
 
-#### `moveUp()`
-  Moves the cursor up.
-
-##### Parameters
+#### Parameters
 
 * `int` `$y`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
-#### `moveDown()`
-  Moves the cursor down.
+### `moveDown()`
+ Moves the cursor down.
 
-##### Parameters
+#### Parameters
 
 * `int` `$y`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
-#### `moveLeft()`
-  Moves the cursor left.
+### `moveLeft()`
+ Moves the cursor left.
 
-##### Parameters
+#### Parameters
 
 * `int` `$x`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
-#### `moveRight()`
-  Moves the cursors right.
+### `moveRight()`
+ Moves the cursors right.
 
-##### Parameters
+#### Parameters
 
 * `int` `$x`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
-#### `locate()`
-  Locate the cursor at the specified row ($y) and column ($x).
+### `locate()`
+ Locate the cursor at the specified row ($y) and column ($x).
 
-##### Parameters
+#### Parameters
 
 * `int` `$y`
 * `int` `$x`
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
-#### `home()`
-  Locate the cursor at the specified row ($y) and column ($x).
+### `home()`
+ Locate the cursor at the specified row ($y) and column ($x).
 
-##### Return type : `self`
+#### Return type : `self`
 
 <hr>
 
 
-### Public methods
+## Public methods
 
-#### `resolves()`
+### `resolves()`
 <hr>
 
 
