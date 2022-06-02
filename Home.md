@@ -14,7 +14,7 @@
 
 ## Thor libraries
 
-- [Classes documentation](documentation)
+- [Classes reference](documentation)
     - [Thor](documentation#Thor-module)
     - [Thor\Cache](documentation#ThorCache-module)
     - [Thor\Cli](documentation#ThorCli-module)
